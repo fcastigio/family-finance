@@ -1,0 +1,9 @@
+{
+  "name": "financas-familia",
+  "private": true,
+  "type": "module",
+  "description": "Orçamento familiar compartilhado — PWA estático para GitHub Pages",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
