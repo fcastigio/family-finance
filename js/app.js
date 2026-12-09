@@ -13,6 +13,7 @@ import {
   ensureTemplateCategory, fxTransferCost, accountBalance, netWorthBreakdown, invLatest,
 } from './store.js';
 import { estimate, quarterlyPlan, taxParams, parsePaystub } from './tax.js';
+import { cashForecast, cardPayFrom } from './forecast.js';
 import { GitHubStore, makeInvite, parseInvite, serialize } from './github.js';
 import { parseCSV, guessMapping, rowsToTx, toCSV } from './csv.js';
 import { ratesOn, rateFromBRL, fxTable } from './fx.js';
@@ -43,7 +44,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.7';
+const APP_VERSION = '5.8';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -501,6 +502,7 @@ function viewDashboard() {
   </section>
 
   ${upcomingSection(mk, due)}
+  ${mk === currentMonth() ? forecastSection() : ''}
 
   ${netWorthCompact(mk)}
   ${netWorthTable()}
@@ -508,6 +510,42 @@ function viewDashboard() {
 }
 
 /** Contas fixas pendentes nos próximos 7 dias (e as atrasadas do mês). Em outros meses: todas as pendentes. */
+// ---------- Saldo previsto por conta (próximos 30 dias) ----------
+function forecastSection() {
+  const rows = cashForecast(30);
+  if (!rows.length) return '';
+  const open = S.fcOpen || (S.fcOpen = {});
+  const until = rows[0].until;
+  const warnN = rows.filter((r) => r.tracked && r.min < 0).length;
+  const ev = (e, cur) => `<li class="${e.late ? 'late' : ''}">
+      <span class="fc-d">${shortDate(e.date).slice(0, 5)}</span>
+      <span class="fc-l">${e.kind === 'card' ? `💳 ${t('Fatura {c}', { c: esc(e.label) })}` : esc(e.label)}${e.late ? ` <small class="neg">${t('atrasada (venceu {d})', { d: shortDate(e.dueDate).slice(0, 5) })}</small>` : ''}${e.partial ? ` <small class="muted">${t('parcial — o ciclo ainda está aberto')}</small>` : ''}${e.variable ? ` <small class="muted">${t('valor estimado')}</small>` : ''}</span>
+      <span class="fc-v ${e.amount < 0 ? '' : 'pos'}">${e.amount > 0 ? '+' : '−'}${fmc(Math.abs(e.amount), cur)}</span>
+      <span class="fc-r ${e.running < 0 ? 'neg' : ''}">${fmc(e.running, cur)}</span></li>`;
+  return `<section class="card fc-card">
+    <div class="card-head"><h2>${t('Saldo previsto — próximos 30 dias')}</h2>${warnN ? `<span class="pill neg">⚠️ ${plural(warnN, '{n} conta fica negativa', '{n} contas ficam negativas')}</span>` : ''}</div>
+    <div class="table-scroll"><table class="fc-table">
+      <thead><tr><th>${t('Conta')}</th><th class="num">${t('Hoje')}</th><th class="num">${t('Entra')}</th><th class="num">${t('Sai')}</th><th class="num">${t('Em {d}', { d: shortDate(until).slice(0, 5) })}</th><th class="num">${t('Menor saldo')}</th></tr></thead>
+      ${rows.map((r) => {
+        const cur = r.currency;
+        const isOpen = open[r.acc.id] ?? (r.tracked && r.min < 0);
+        return `<tbody>
+        <tr class="fc-row ${r.events.length ? 'click' : ''}" ${r.events.length ? `data-act="fcToggle" data-id="${r.acc.id}"` : ''}>
+          <td><span class="fc-name">${r.events.length ? `<span class="caret">${isOpen ? '▾' : '▸'}</span>` : ''}${acctLogo(r.acc, 'xs')}${esc(r.acc.name)}</span></td>
+          <td class="num">${r.tracked ? `${flag(cur)}${fmc0(r.start, cur)}` : `<button class="link small" data-act="editAccount" data-id="${r.acc.id}">${t('sem saldo inicial')}</button>`}</td>
+          <td class="num pos">${r.inflow ? `+${fmc0(r.inflow, cur)}` : '—'}</td>
+          <td class="num">${r.outflow ? `−${fmc0(r.outflow, cur)}` : '—'}</td>
+          <td class="num"><b class="${r.end < 0 ? 'neg' : ''}">${r.tracked ? fmc0(r.end, cur) : '—'}</b></td>
+          <td class="num ${r.tracked && r.min < 0 ? 'neg' : ''}">${r.tracked ? `${fmc0(r.min, cur)}<br><small class="muted">${shortDate(r.minDate).slice(0, 5)}</small>` : '—'}</td>
+        </tr>
+        ${isOpen && r.events.length ? `<tr class="fc-detail"><td colspan="6"><ul class="fc-events">${r.events.map((e) => ev(e, cur)).join('')}</ul></td></tr>` : ''}
+        </tbody>`;
+      }).join('')}
+    </table></div>
+    <p class="muted small">${t('Conta o saldo de hoje, as contas fixas e salários ainda não lançados e as faturas dos cartões na conta que paga cada uma. Gastos no débito fora das contas fixas não entram.')}</p>
+  </section>`;
+}
+
 function upcomingSection(mk, due) {
   if (!due.length) {
     return `<section class="card"><div class="card-head"><h2>${t('Próximas contas')}</h2><a href="#/recorrentes" class="link">${t('Cadastrar')}</a></div>
@@ -3042,6 +3080,10 @@ function openAccount(id, kindHint) {
         <label>${t('Dia de fechamento')}<input name="closingDay" type="number" min="1" max="31" value="${a.closingDay || ''}"></label>
         <label>${t('Dia de vencimento')}<input name="dueDay" type="number" min="1" max="31" value="${a.dueDay || ''}"></label>
       </div>
+      <label>${t('Fatura paga pela conta')}<select name="payFrom">
+        <option value="">${(() => { const auto = a.id ? store.get('accounts', cardPayFrom({ ...a, payFrom: '' })) : null; return auto ? t('Automático ({n})', { n: esc(auto.name) }) : t('Automático (pela última fatura paga)'); })()}</option>
+        ${store.list('accounts').filter((x) => acctKind(x) !== 'card').map((x) => `<option value="${x.id}" ${a.payFrom === x.id ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}
+      </select></label>
       <input type="hidden" name="color" value="${esc(a.color || 'graphite')}">
       <div class="field"><span class="flabel">${t('Cor do cartão')}</span>
         <div class="swatches">${Object.entries(CARD_COLORS).map(([k, v]) => `<button type="button" class="swatch ${a.color === k ? 'on' : ''}" style="background:${v}" data-act="pickColor" data-v="${k}" aria-label="${k}"></button>`).join('')}</div></div>
@@ -3255,6 +3297,14 @@ async function impDo() {
 // =====================================================================
 const formOf = () => $('#modal-root form');
 const ACTIONS = {
+  fcToggle: (el) => {
+    if (el.closest('button')) return;
+    S.fcOpen = S.fcOpen || {};
+    const id = el.dataset.id;
+    const cur = S.fcOpen[id];
+    S.fcOpen[id] = cur == null ? !el.querySelector('.caret')?.textContent.includes('▾') : !cur;
+    render();
+  },
   taxTab: (el) => { S.taxTab = el.dataset.v; render(); },
   taxYear: (el) => { S.taxYear = taxYearOf() + Number(el.dataset.d); render(); },
   newPaystub: () => openPaystub(null),
@@ -4052,7 +4102,7 @@ const FORMS = {
     if (kind === 'card') {
       Object.assign(rec, {
         network: f.network.value, last4, color: f.color.value,
-        closingDay: Number(f.closingDay.value) || '', dueDay: Number(f.dueDay.value) || '',
+        closingDay: Number(f.closingDay.value) || '', dueDay: Number(f.dueDay.value) || '', payFrom: f.payFrom?.value || '',
       });
     }
     store.upsert('accounts', rec, `${kind === 'card' ? t('Cartão') : t('Conta')} ${rec.name}`);

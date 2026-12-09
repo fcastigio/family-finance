@@ -763,3 +763,36 @@ details.bgroup > summary > span:first-child { flex: 1; }
 .tax-table.wide td:first-child { min-width: 120px; }
 .table-scroll { max-width: 100%; }
 main { min-width: 0; } main > .card, main .grid2 > .card { min-width: 0; }
+
+/* saldo previsto */
+.fc-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.fc-table th, .fc-table td { padding: 8px 6px; text-align: left; vertical-align: top; }
+.fc-table thead th { font-size: 12px; font-weight: 500; color: var(--text-3); border-bottom: 1px solid var(--line); }
+.fc-table .num { text-align: right; white-space: nowrap; }
+.fc-table tbody { border-bottom: 1px solid var(--line); }
+.fc-table tr.click { cursor: pointer; }
+.fc-table tr.click:hover td { background: var(--surface-2); }
+.fc-name { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; white-space: nowrap; }
+.fc-name .caret { color: var(--text-3); width: 10px; }
+.fc-detail td { padding-top: 0; }
+.fc-events { list-style: none; margin: 0; padding: 0 0 6px 16px; }
+.fc-events li { display: grid; grid-template-columns: 44px 1fr auto 96px; gap: 8px; padding: 4px 0; font-size: 13px; align-items: baseline; border-top: 1px dashed var(--line); }
+.fc-events li:first-child { border-top: 0; }
+.fc-events li.late { background: var(--err-soft); }
+.fc-events .fc-d { color: var(--text-3); }
+.fc-events .fc-v, .fc-events .fc-r { text-align: right; white-space: nowrap; }
+.fc-events .fc-r { color: var(--text-2); }
+.pill { font-size: 12px; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); }
+.pill.neg { background: var(--err-soft); color: var(--neg); font-weight: 600; }
+@media (max-width: 520px) { .fc-events li { grid-template-columns: 40px 1fr auto; } .fc-events .fc-r { grid-column: 3; font-size: 12px; } }
+@media (max-width: 600px) {
+  .fc-table th:nth-child(3), .fc-table td:nth-child(3), .fc-table th:nth-child(4), .fc-table td:nth-child(4) { display: none; }
+  .fc-name { white-space: normal; }
+  .fc-table th, .fc-table td { padding: 8px 4px; }
+  .fc-events { padding-left: 0; }
+}
+@media (max-width: 600px) {
+  .fc-table { font-size: 13px; }
+  .fc-table .flag, .fc-name .logo-box { display: none; }
+  .fc-table thead th { font-size: 11px; }
+}
