@@ -44,7 +44,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.8';
+const APP_VERSION = '5.9';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -473,8 +473,8 @@ function viewDashboard() {
   const netProj = incProj - expProj; // mesma conta do "saldo do mês" (poupança/investimento não é gasto)
   const rateProj = incProj > 0 ? netProj / incProj : null;
   const isCur = mk === currentMonth();
-  const kpiP = (label, real, proj, cls, v, extra = '') => `<div class="kpi ${cls}"><span>${label}</span>
-    <b>${fm0(proj)}</b><small>${proj !== real ? t('até agora {v}', { v: fm0(real) }) : (isCur ? t('tudo já lançado') : '')}${extra}</small>${v}</div>`;
+  const kpiP = (label, real, proj, cls, v, extra = '', drill = '') => `<${drill ? `button type="button" data-act="monthDrill" data-v="${drill}" data-m="${mk}" aria-label="${t('Ver as transações de {k}', { k: label })}"` : 'div'} class="kpi ${cls} ${drill ? 'drill' : ''}"><span>${label}${drill ? ' <i class="drill-ic">›</i>' : ''}</span>
+    <b>${fm0(proj)}</b><small>${proj !== real ? t('até agora {v}', { v: fm0(real) }) : (isCur ? t('tudo já lançado') : '')}${extra}</small>${v}</${drill ? 'button' : 'div'}>`;
 
   return `${pageHeader(t('Painel'))}
   ${tokenWarning()}
@@ -483,8 +483,8 @@ function viewDashboard() {
     <div class="card-head"><h2>${t('Mês em resumo')}</h2><a href="#/relatorios" class="link">${t('Relatórios')}</a></div>
     <p class="muted small">${pendingExp || pendingInc ? t('Previsto para o fim do mês: o que já foi lançado + as contas fixas que ainda faltam. As comparações usam o previsto.') : t('Valores lançados no mês.')}</p>
     <div class="kpis kpis3">
-      ${kpiP(t('Receitas'), s.income, incProj, '', vars(incProj, sPM.income, sPY.income))}
-      ${kpiP(t('Despesas'), s.expense, expProj, '', vars(expProj, sPM.expense, sPY.expense, { inverse: true }))}
+      ${kpiP(t('Receitas'), s.income, incProj, '', vars(incProj, sPM.income, sPY.income), '', 'income')}
+      ${kpiP(t('Despesas'), s.expense, expProj, '', vars(expProj, sPM.expense, sPY.expense, { inverse: true }), '', 'expense')}
       ${kpiP(t('Saldo do mês'), s.net, netProj, netProj < 0 ? 'neg' : 'pos', vars(netProj, sPM.net, sPY.net),
         rateProj != null ? ` · ${t('poupança {p}', { p: pct(rateProj) })}` : '')}
     </div>
@@ -507,6 +507,70 @@ function viewDashboard() {
   ${netWorthCompact(mk)}
   ${netWorthTable()}
   ${goalsMini() ? `<section class="card">${goalsMini()}</section>` : ''}`;
+}
+
+// ---------- Detalhe de Receitas / Despesas do mês (toque no "Mês em resumo") ----------
+function openMonthDrill(type, mk) {
+  const isInc = type === 'income';
+  const pm = addMonths(mk, -1);
+  const isSav = (tx) => !!store.get('categories', tx.categoryId)?.savings;
+  const pick = (m) => txOfMonth(m).filter((tx) => tx.type === type && (isInc || !isSav(tx)));
+  const txs = pick(mk).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : baseAmount(b) - baseAmount(a)));
+  const prevBy = {};
+  for (const tx of pick(pm)) prevBy[tx.categoryId] = (prevBy[tx.categoryId] || 0) + baseAmount(tx);
+  const pending = recurringDueIn(mk).filter((d) => !d.posted && (isInc ? d.rec.type === 'income' : d.rec.type !== 'income' && !store.get('categories', d.rec.categoryId)?.savings));
+  const pendAmt = (d) => baseAmount({ amount: d.rec.amount, currency: d.rec.currency });
+  const real = txs.reduce((a, tx) => a + baseAmount(tx), 0);
+  const pend = pending.reduce((a, d) => a + pendAmt(d), 0);
+  const total = real + pend;
+  const savingsOut = isInc ? [] : txOfMonth(mk).filter((tx) => tx.type === 'expense' && isSav(tx));
+  // Agrupa por categoria (lançado + a lançar), maior primeiro
+  const groups = {};
+  const g = (cid) => (groups[cid || ''] ||= { cid: cid || '', real: 0, pend: 0, txs: [], recs: [] });
+  for (const tx of txs) { const x = g(tx.categoryId); x.real += baseAmount(tx); x.txs.push(tx); }
+  for (const d of pending) { const x = g(d.rec.categoryId); x.pend += pendAmt(d); x.recs.push(d.rec); }
+  const list = Object.values(groups).sort((a, b) => (b.real + b.pend) - (a.real + a.pend));
+  const open = S.drillOpen || (S.drillOpen = {});
+  const dayOf = (r) => `${mk}-${pad(Math.min(r.day || 1, daysInMonth(mk)))}`;
+  const row = (tx) => {
+    const a = account(tx.accountId);
+    const foreign = (tx.currency || base()) !== base();
+    return `<li class="dr-tx" data-act="drillEdit" data-id="${tx.id}">
+      <span class="dr-d">${shortDate(tx.date).slice(0, 5)}</span>
+      <span class="dr-l"><b>${esc(tx.desc || cname(cat(tx.categoryId)))}</b>${a ? `<small class="muted">${esc(a.name)}${tx.receipt?.path ? ' · 📎' : ''}${tx.review ? ` · ${t('para revisar')}` : ''}</small>` : ''}</span>
+      <span class="dr-v">${fm(baseAmount(tx))}${foreign ? `<small class="muted">${flag(tx.currency)}${fmc(tx.amount, tx.currency)}</small>` : ''}</span></li>`;
+  };
+  const recRow = (r) => `<li class="dr-tx pend">
+      <span class="dr-d">${shortDate(dayOf(r)).slice(0, 5)}</span>
+      <span class="dr-l"><b>${esc(r.desc)}</b><small class="muted">${t('conta fixa ainda não lançada')}${r.variable ? ` · ${t('valor estimado')}` : ''}</small></span>
+      <span class="dr-v">${fm(baseAmount({ amount: r.amount, currency: r.currency }))}<button class="btn sm" data-act="drillPost" data-id="${r.id}" data-type="${type}" data-m="${mk}">${isInc ? t('Receber') : t('Lançar')}</button></span></li>`;
+  const html = `${modalHead(`${isInc ? t('Receitas') : t('Despesas')} · ${monthLabel(mk)}`)}
+    <div class="drill">
+      <div class="dr-sum">
+        <div><span>${t('Lançado')}</span><b>${fm0(real)}</b><small>${plural(txs.length, '{n} lançamento', '{n} lançamentos')}</small></div>
+        ${pend ? `<div><span>${t('A lançar')}</span><b>${fm0(pend)}</b><small>${plural(pending.length, '{n} conta fixa', '{n} contas fixas')}</small></div>` : ''}
+        <div class="tot"><span>${pend ? t('Previsto') : t('Total')}</span><b>${fm0(total)}</b><small>${t('igual ao Painel')}</small></div>
+      </div>
+      ${!list.length ? `<p class="empty">${t('Nada lançado neste mês.')}</p>` : `<ul class="dr-groups">${list.map((x) => {
+        const c = cat(x.cid);
+        const sum = x.real + x.pend;
+        const prev = prevBy[x.cid] || 0;
+        const delta = sum - prev;
+        const isOpen = open[`${type}:${x.cid}`] ?? list.length <= 3;
+        return `<li class="dr-g ${isOpen ? 'open' : ''}">
+          <button type="button" class="dr-gh" data-act="drillToggle" data-k="${type}:${esc(x.cid)}" data-type="${type}" data-m="${mk}">
+            <span class="dr-cat">${c ? `${esc(c.icon)} ${esc(cname(c))}` : t('Sem categoria')}<small class="muted">${plural(x.txs.length, '{n} lançamento', '{n} lançamentos')}${x.recs.length ? ` + ${plural(x.recs.length, '{n} a lançar', '{n} a lançar')}` : ''}</small></span>
+            <span class="dr-num"><b>${fm0(sum)}</b><small class="muted">${pct(total ? sum / total : 0)}${prev || sum ? ` · <span class="${!delta ? '' : (delta > 0) === isInc ? 'pos' : 'neg'}">${delta >= 0 ? '+' : '−'}${fm0(Math.abs(delta))} ${t('vs. {m}', { m: monthLabel(pm, true) })}</span>` : ''}</small></span>
+            <span class="dr-bar"><i style="width:${total ? Math.max(2, (sum / total) * 100) : 0}%"></i></span>
+          </button>
+          ${isOpen ? `<ul class="dr-list">${x.recs.map(recRow).join('')}${x.txs.map(row).join('')}</ul>` : ''}
+        </li>`;
+      }).join('')}</ul>`}
+      ${savingsOut.length ? `<p class="muted small">${t('Aportes em poupança e investimentos ({v}) não contam como despesa.', { v: fm0(savingsOut.reduce((a, tx) => a + baseAmount(tx), 0)) })}</p>` : ''}
+      <p class="muted small">${t('Transferências entre contas não entram. Toque num lançamento para editar.')}</p>
+      <div class="modal-actions"><button type="button" class="btn ghost" data-act="drillToList" data-type="${type}" data-m="${mk}">${t('Abrir em Lançamentos')}</button></div>
+    </div>`;
+  openModal(html, { wide: true });
 }
 
 /** Contas fixas pendentes nos próximos 7 dias (e as atrasadas do mês). Em outros meses: todas as pendentes. */
@@ -3297,6 +3361,29 @@ async function impDo() {
 // =====================================================================
 const formOf = () => $('#modal-root form');
 const ACTIONS = {
+  monthDrill: (el) => { S.drillOpen = {}; openMonthDrill(el.dataset.v, el.dataset.m); },
+  drillToggle: (el) => {
+    S.drillOpen = S.drillOpen || {};
+    const k = el.dataset.k;
+    S.drillOpen[k] = !el.closest('.dr-g').classList.contains('open');
+    const scroll = $('#modal-root .modal')?.scrollTop || 0;
+    openMonthDrill(el.dataset.type, el.dataset.m);
+    const m = $('#modal-root .modal'); if (m) m.scrollTop = scroll;
+  },
+  drillEdit: (el) => { const tx = store.get('transactions', el.dataset.id); if (tx) { closeModal(); openTx(tx); } },
+  drillPost: (el) => {
+    const r = store.get('recurring', el.dataset.id);
+    if (!r) return;
+    if (postRecurring(r, el.dataset.m)) { toast(t('{d} lançado', { d: r.desc })); openMonthDrill(el.dataset.type, el.dataset.m); }
+  },
+  drillToList: (el) => {
+    S.month = el.dataset.m;
+    S.f = { cat: '', person: '', account: '', type: el.dataset.type };
+    S.q = '';
+    closeModal();
+    location.hash = '#/lancamentos';
+    render();
+  },
   fcToggle: (el) => {
     if (el.closest('button')) return;
     S.fcOpen = S.fcOpen || {};

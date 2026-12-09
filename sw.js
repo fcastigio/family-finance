@@ -1,7 +1,7 @@
 // Service worker: o app abre offline. Rede primeiro (para sempre pegar a versão
 // nova publicada no GitHub Pages) e cache como reserva. A API do GitHub nunca é
 // cacheada — os dados financeiros ficam só no localStorage do aparelho.
-const CACHE = 'financas-v5-8';
+const CACHE = 'financas-v5-9';
 const ICONS = 'financas-icons-v1';
 const OCR = 'financas-ocr-v1'; // leitor de recibos (~8 MB), baixado só quando usado
 const ICON_HOSTS = ['www.google.com', 't0.gstatic.com', 't1.gstatic.com', 't2.gstatic.com', 't3.gstatic.com', 'icons.duckduckgo.com'];
