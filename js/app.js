@@ -13,7 +13,7 @@ import {
   ensureTemplateCategory, fxTransferCost, accountBalance, netWorthBreakdown, invLatest,
 } from './store.js';
 import { estimate, quarterlyPlan, taxParams, parsePaystub } from './tax.js';
-import { cashForecast, cardPayFrom } from './forecast.js';
+import { cashForecast, cardPayFrom, addDays } from './forecast.js';
 import { GitHubStore, makeInvite, parseInvite, serialize } from './github.js';
 import { parseCSV, guessMapping, rowsToTx, toCSV } from './csv.js';
 import { ratesOn, rateFromBRL, fxTable } from './fx.js';
@@ -44,7 +44,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.10';
+const APP_VERSION = '5.11';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -452,59 +452,190 @@ function viewDashboard() {
   const pending = due.filter((d) => !d.posted);
   const pendingExp = pending.filter((d) => d.rec.type !== 'income')
     .reduce((acc, d) => acc + baseAmount({ amount: d.rec.amount, currency: d.rec.currency }), 0);
-  const projected = s.expense + pendingExp;
 
-  const usedPct = budTotal ? budSpent / budTotal : 0;
-  // Comparativos: mês anterior e mesmo mês do ano anterior.
-  const pm = addMonths(mk, -1);
-  const sPM = monthSummary(pm);
-  const emptyPM = !txOfMonth(pm).length;
-  const partial = mk === currentMonth() ? ` <span class="partial">${t('(mês em andamento)')}</span>` : '';
-  const kpi = (label, val, cls = '', extra = '', vars = '') =>
-    `<div class="kpi ${cls}"><span>${label}</span><b>${val}</b>${extra ? `<small>${extra}</small>` : ''}${vars}</div>`;
-  const vars = (cur, pMonth, { inverse = false, pp = false } = {}) => (emptyPM ? '' : `<div class="vars">
-    ${varLine(t('vs. {m}', { m: monthLabel(pm, true) }), cur, pMonth, { inverse, pp })}</div>`);
-
-  // Previsto = realizado + contas fixas ainda não lançadas neste mês.
   const pendingInc = pending.filter((d) => d.rec.type === 'income')
     .reduce((acc, d) => acc + baseAmount({ amount: d.rec.amount, currency: d.rec.currency }), 0);
   const incProj = s.income + pendingInc, expProj = s.expense + pendingExp;
   const netProj = incProj - expProj; // mesma conta do "saldo do mês" (poupança/investimento não é gasto)
   const rateProj = incProj > 0 ? netProj / incProj : null;
   const isCur = mk === currentMonth();
-  const kpiP = (label, real, proj, cls, v, extra = '', drill = '') => `<${drill ? `button type="button" data-act="monthDrill" data-v="${drill}" data-m="${mk}" aria-label="${t('Ver as transações de {k}', { k: label })}"` : 'div'} class="kpi ${cls} ${drill ? 'drill' : ''}"><span>${label}${drill ? ' <i class="drill-ic">›</i>' : ''}</span>
-    <b>${fm0(proj)}</b><small>${proj !== real ? t('até agora {v}', { v: fm0(real) }) : (isCur ? t('tudo já lançado') : '')}${extra}</small>${v}</${drill ? 'button' : 'div'}>`;
+  const fc = isCur ? cashForecast(30) : [];
+  const drillKpi = (label, val, type) => `<button type="button" class="mk drill" data-act="monthDrill" data-v="${type}" data-m="${mk}" aria-label="${t('Ver as transações de {k}', { k: label })}">
+    <span><i class="dot ${type === 'income' ? 'inc' : 'exp'}"></i>${label} <i class="drill-ic">›</i></span><b>${fm0(val)}</b></button>`;
+  const scale = Math.max(incProj, expProj, 1);
+  const paceTxt = prog < 1 && prog > 0
+    ? (budSpent <= paceAmt + 1 ? `<span class="muted">${t('dentro do ritmo')}</span>` : `<span class="neg">${t('{v} acima do ritmo', { v: fm0(budSpent - paceAmt) })}</span>`)
+    : budSpent <= budTotal ? `<span class="muted">${t('Sobrou {v}', { v: fm0(budTotal - budSpent) })}</span>` : `<span class="neg">${t('Estourou {v}', { v: fm0(budSpent - budTotal) })}</span>`;
+  const budAlerts = alerts.filter((a) => a.kind !== 'nobudget');
 
   return `${pageHeader(t('Painel'))}
-  ${tokenWarning()}
-  ${reviewBanner()}
+  ${attentionSection(mk, due, fc)}
   <section class="card month-card">
     <div class="card-head"><h2>${t('Mês em resumo')}</h2><a href="#/relatorios" class="link">${t('Relatórios')}</a></div>
-    <div class="kpis kpis3">
-      ${kpiP(t('Receitas'), s.income, incProj, '', vars(incProj, sPM.income), '', 'income')}
-      ${kpiP(t('Despesas'), s.expense, expProj, '', vars(expProj, sPM.expense, { inverse: true }), '', 'expense')}
-      ${kpiP(t('Saldo do mês'), s.net, netProj, netProj < 0 ? 'neg' : 'pos', vars(netProj, sPM.net),
-        rateProj != null ? ` · ${t('poupança {p}', { p: pct(rateProj) })}` : '')}
+    <div class="mk3">
+      ${drillKpi(t('Receitas'), incProj, 'income')}
+      ${drillKpi(t('Despesas'), expProj, 'expense')}
+      <div class="mk"><span>${t('Saldo')}</span><b class="${netProj < 0 ? 'neg' : 'pos'}">${fm0(netProj)}</b>${rateProj != null && rateProj > 0 ? `<small>${t('poupança {p}', { p: pct(rateProj) })}</small>` : ''}</div>
+    </div>
+    <div class="ie-bars" role="img" aria-label="${esc(`${t('Receitas')} ${fm0(incProj)} · ${t('Despesas')} ${fm0(expProj)}`)}">
+      <i class="inc" style="width:${((incProj / scale) * 100).toFixed(1)}%"></i><i class="exp" style="width:${((expProj / scale) * 100).toFixed(1)}%"></i>
     </div>
     ${budTotal ? `<div class="big-progress">
-      <div class="bp-nums"><b>${t('Orçamento')}</b> ${fm0(budSpent)} ${t('de')} ${fm0(budTotal)} <span class="muted">(${pct(usedPct)})</span><a href="#/orcamento" class="link">${t('Ver')}</a></div>
+      <div class="bp-nums"><b>${t('Orçamento')}</b> ${fm0(budSpent)} ${t('de')} ${fm0(budTotal)} · ${paceTxt}<a href="#/orcamento" class="link">${t('Ver')}</a></div>
       ${progressBar(budSpent, budTotal, paceTotal)}
-      <p class="muted small">${prog < 1 && prog > 0
-        ? `${t('{p} do mês decorrido', { p: pct(prog) })} · ${budSpent <= paceAmt + 1 ? t('dentro do ritmo') : t('{v} acima do ritmo', { v: fm0(budSpent - paceAmt) })}`
-        : budSpent <= budTotal ? t('Sobrou {v}', { v: fm0(budTotal - budSpent) }) : t('Estourou {v}', { v: fm0(budSpent - budTotal) })}</p>
-      ${alerts.filter((a) => a.kind !== 'nobudget').length ? `<ul class="alerts">${alerts.filter((a) => a.kind !== 'nobudget').slice(0, 3).map((a) => `
+      ${budAlerts.length ? `<ul class="alerts">${budAlerts.slice(0, 3).map((a) => `
         <li class="${a.kind}"><span class="a-ic">${a.kind === 'over' ? '▲' : '◆'}</span>
           <span class="a-name">${esc(a.c.icon)} ${esc(cname(a.c))}</span>
           <span class="a-txt">${a.kind === 'over' ? t('estourou {v}', { v: fm0(a.sp - a.b) }) : t('{p} usado', { p: pct(a.sp / a.b) })}</span></li>`).join('')}</ul>` : ''}
     </div>` : ''}
   </section>
 
-  ${upcomingSection(mk, due)}
-  ${mk === currentMonth() ? forecastSection() : ''}
-
-  ${netWorthCompact(mk)}
-  ${netWorthTable()}
+  ${isCur ? nextDaysSection(mk, due, fc) : upcomingSection(mk, due)}
+  ${netWorthCard(mk)}
   ${goalsMini() ? `<section class="card">${goalsMini()}</section>` : ''}`;
+}
+
+/** O que pede ação agora: token, itens para revisar, conta que fica negativa, contas atrasadas, faturas vencendo. */
+function attentionSection(mk, due, fc) {
+  const items = [];
+  const n = tokenDaysLeft();
+  if (n != null && n <= 30) {
+    items.push(`<a class="at neg" href="#/ajustes"><span class="at-ic">🔑</span><span class="at-t">${n < 0 ? t('O token do GitHub deste aparelho venceu') : t('O token do GitHub deste aparelho vence em {n} dias', { n })}</span><span class="at-go">${t('Renovar')} ›</span></a>`);
+  }
+  const rv = reviewList().length;
+  if (rv) items.push(`<a class="at warn" href="#/lancamentos" data-act="goReview"><span class="at-ic"><b class="rb-n">${rv}</b></span><span class="at-t">${plural(rv, 'lançamento para revisar', 'lançamentos para revisar')}</span><span class="at-go">›</span></a>`);
+  if (mk === currentMonth()) {
+    for (const r of fc) {
+      if (!r.tracked || r.min >= 0) continue;
+      items.push(`<button type="button" class="at neg" data-act="nextTab" data-v="saldo" data-id="${r.acc.id}"><span class="at-ic">⚠️</span><span class="at-t">${t('{a} fica negativa em {d}', { a: esc(r.acc.name), d: shortDate(r.minDate).slice(0, 5) })}</span><span class="at-go"><b>${fmc0(r.min, r.currency)}</b> ›</span></button>`);
+    }
+    const today = Number(todayISO().slice(8, 10));
+    const late = due.filter((d) => !d.posted && Math.min(d.rec.day || 1, daysInMonth(mk)) < today);
+    if (late.length) items.push(`<button type="button" class="at warn" data-act="nextTab" data-v="contas"><span class="at-ic">⏰</span><span class="at-t">${plural(late.length, '{n} conta fixa atrasada', '{n} contas fixas atrasadas')}</span><span class="at-go">›</span></button>`);
+    const soon = addDays(todayISO(), 7);
+    for (const r of fc) {
+      for (const e of r.events) {
+        if (e.kind !== 'card' || e.partial || e.dueDate > soon) continue;
+        items.push(`<button type="button" class="at ${e.late ? 'neg' : ''}" data-act="nextTab" data-v="saldo" data-id="${r.acc.id}"><span class="at-ic">💳</span><span class="at-t">${t('Fatura {c}', { c: esc(e.label) })}</span><span class="at-go"><span class="${e.late ? 'neg' : ''}">${e.late ? `${t('atrasada')} · ` : ''}${shortDate(e.dueDate).slice(0, 5)}</span> · <b>${fmc0(-e.amount, r.currency)}</b> ›</span></button>`);
+      }
+    }
+  }
+  return items.length ? `<nav class="attn" aria-label="${t('Pede atenção')}">${items.join('')}</nav>` : '';
+}
+
+/** Mês atual: um cartão com duas abas — contas fixas a lançar e saldo previsto por conta. */
+function nextDaysSection(mk, due, fc) {
+  const rows = fc.filter((r) => r.tracked);
+  const pend = due.filter((d) => !d.posted);
+  const today = Number(todayISO().slice(8, 10));
+  const soonN = pend.filter((d) => Math.min(d.rec.day || 1, daysInMonth(mk)) <= today + 7).length;
+  const tab = rows.length ? (S.nextTab || 'contas') : 'contas';
+  const tabBtn = (v, label) => `<button type="button" role="tab" aria-selected="${tab === v}" class="${tab === v ? 'on' : ''}" data-act="nextTab" data-v="${v}">${label}</button>`;
+  return `<section class="card next-card" id="proximos">
+    <div class="card-head"><h2>${t('Próximos dias')}</h2>${tab === 'contas' ? `<a href="#/recorrentes" class="link">${t('Ver todas')}</a>` : ''}</div>
+    ${rows.length ? `<div class="seg" role="tablist">${tabBtn('contas', `${t('Contas a lançar')}${soonN ? ` <b class="cnt">${soonN}</b>` : ''}`)}${tabBtn('saldo', t('Saldo por conta'))}</div>` : ''}
+    ${tab === 'saldo' ? forecastBody(rows) : dueBody(mk, due)}
+  </section>`;
+}
+
+// ---------- Saldo previsto por conta (próximos 30 dias): hoje → fim; detalhe ao tocar ----------
+function forecastBody(rows) {
+  const open = S.fcOpen || (S.fcOpen = {});
+  const until = rows[0].until;
+  const ev = (e, cur) => `<li class="${e.late ? 'late' : ''}">
+      <span class="fc-d">${shortDate(e.date).slice(0, 5)}</span>
+      <span class="fc-l">${e.kind === 'card' ? `💳 ${t('Fatura {c}', { c: esc(e.label) })}` : esc(e.label)}${e.late ? ` <small class="neg">${t('atrasada')}</small>` : ''}${e.partial ? ` <small class="muted">${t('parcial')}</small>` : ''}${e.variable ? ' <small class="muted">~</small>' : ''}</span>
+      <span class="fc-v ${e.amount < 0 ? '' : 'pos'}">${e.amount > 0 ? '+' : '−'}${fmc0(Math.abs(e.amount), cur)}</span>
+      <span class="fc-r ${e.running < 0 ? 'neg' : ''}">${fmc0(e.running, cur)}</span></li>`;
+  return `<div class="fc-cols muted"><span></span><span>${t('Hoje')}</span><span>${t('Em {d}', { d: shortDate(until).slice(0, 5) })}</span></div>
+    <ul class="fc-list">${rows.map((r) => {
+      const cur = r.currency;
+      const isOpen = open[r.acc.id] ?? r.min < 0;
+      return `<li class="${isOpen ? 'open' : ''}">
+        <button type="button" class="fc-h" ${r.events.length ? `data-act="fcToggle" data-id="${r.acc.id}" data-open="${isOpen ? 1 : 0}" aria-expanded="${isOpen}"` : 'disabled'}>
+          <span class="fc-name">${acctLogo(r.acc, 'xs')}<span>${esc(r.acc.name)}</span></span>
+          <span class="fc-now">${flag(cur)}${fmc0(r.start, cur)}</span>
+          <b class="fc-end ${r.end < 0 ? 'neg' : ''}">${fmc0(r.end, cur)}</b>
+          ${r.min < 0 ? `<small class="fc-min neg">${t('mínimo {v} em {d}', { v: fmc0(r.min, cur), d: shortDate(r.minDate).slice(0, 5) })}</small>` : ''}
+        </button>
+        ${isOpen && r.events.length ? `<ul class="fc-events">${r.events.map((e) => ev(e, cur)).join('')}</ul>` : ''}
+      </li>`;
+    }).join('')}</ul>`;
+}
+
+/** Contas fixas pendentes nos próximos 7 dias (e as atrasadas do mês). Em outros meses: todas as pendentes. */
+function dueBody(mk, due) {
+  if (!due.length) return `<p class="empty">${t('Cadastre aluguel, escola, internet… e lance todo mês com um toque.')} <a href="#/recorrentes" class="link">${t('Cadastrar')}</a></p>`;
+  const isCur = mk === currentMonth();
+  const today = Number(todayISO().slice(8, 10));
+  const dayOf = (r) => Math.min(r.day || 1, daysInMonth(mk));
+  const pend = due.filter((d) => !d.posted);
+  const soon = isCur ? pend.filter((d) => dayOf(d.rec) <= today + 7) : pend;
+  const row = ({ rec }) => {
+    const inc = rec.type === 'income';
+    const late = isCur && dayOf(rec) < today;
+    return `<li class="${late ? 'late' : ''}">
+      <span class="d-day">${pad(dayOf(rec))}</span>
+      <span class="d-name">${esc(cat(rec.categoryId).icon)} ${esc(rec.desc)}${late ? ` <em class="tag warn">${t('atrasada')}</em>` : ''}</span>
+      <span class="d-amt ${inc ? 'pos' : ''}">${flag(rec.currency)}${inc ? '+' : ''}${fmc(rec.amount, rec.currency || base())}${rec.variable ? '<em>~</em>' : ''}</span>
+      <button class="btn sm" data-act="postRecurring" data-id="${rec.id}">${inc ? t('Receber') : t('Lançar')}</button></li>`;
+  };
+  return `${soon.length ? `<ul class="due-list">${soon.sort((a, b) => dayOf(a.rec) - dayOf(b.rec)).map(row).join('')}</ul>`
+      : `<p class="ok-note">✓ ${isCur ? t('Nada a lançar nos próximos 7 dias.') : t('Nada pendente.')}</p>`}
+    ${soon.filter((d) => !d.rec.variable).length > 1 ? `<button class="btn ghost sm" data-act="postAllRecurring">${t('Lançar todas as de valor fixo')}</button>` : ''}`;
+}
+
+function upcomingSection(mk, due) {
+  return `<section class="card">
+    <div class="card-head"><h2>${t('Contas fixas pendentes')}</h2><a href="#/recorrentes" class="link">${t('Ver todas')}</a></div>
+    ${dueBody(mk, due)}
+  </section>`;
+}
+
+// ---------- Patrimônio: total + variação; composição (contas, cartões, investimentos) fechada até tocar ----------
+function netWorthCard(mk) {
+  const invs = store.list('investments');
+  const nb = netWorthBreakdown();
+  const accIn = nb.accounts.filter((r) => r.status === 'in');
+  if (!invs.length && !accIn.length) return netWorthSection(mk);
+  const cm = currentMonth();
+  const nw = (m) => netWorthAt(m, m === cm);
+  const now = nw(mk), pm = nw(addMonths(mk, -1));
+  const hasNW = (m) => invs.some((inv) => invTimeline(inv).some((x) => x.date <= `${m}-31`));
+  const brl = rateFor('BRL');
+  const head = `<div class="card-head"><h2>${t('Patrimônio')}</h2><a href="#/relatorios" class="link">${t('Detalhes')}</a></div>
+    <div class="nw-row"><b class="nw-big">${fm0(now)}</b>${base() !== 'BRL' ? `<small class="muted">≈ ${fmc0(now * brl, 'BRL')}</small>` : ''}</div>
+    ${hasNW(addMonths(mk, -1)) ? `<div class="vars">${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -1), true) }), now, pm)}</div>` : ''}`;
+  if (mk !== cm) return `<section class="card nw-compact">${head}</section>`;
+
+  const open = S.nwOpen || (S.nwOpen = {});
+  const shown = accIn.filter((r) => Math.abs(r.base) >= 0.5); // sem saldo inicial ou zerado: só em Ajustes
+  const name = (logo, label, title = '') => `<div class="nw-n"${title ? ` title="${esc(title)}"` : ''}>${logo}<span>${label}</span></div>`;
+  const own = (v, cur) => (cur === base() ? '' : `${flag(cur)}${fmc0(v, cur)}`);
+  const cells = (first, mid, last, cls = '') => (mid ? `<td>${first}</td><td class="num">${mid}</td>` : `<td colspan="2">${first}</td>`) + `<td class="num ${cls}">${last}</td>`;
+  const accRow = (r) => `<tr class="leaf">${cells(name(acctLogo(r.acc, 'xs'), esc(r.acc.name)), own(r.value, r.currency), fm0(r.base), r.base < 0 ? 'neg' : '')}</tr>`;
+  const banks = shown.filter((r) => !r.card), cards = shown.filter((r) => r.card);
+  const sum = (rows) => rows.reduce((a, r) => a + r.base, 0);
+  const group = (key, label, rows, body) => rows.length ? `
+    <tbody class="nw-g">
+      <tr class="g-head" data-act="nwToggle" data-k="${key}" aria-expanded="${!!open[key]}"><th colspan="2">${name(`<span class="caret">${open[key] ? '▾' : '▸'}</span>`, `${esc(label)} <small class="muted">· ${rows.length}</small>`)}</th><th class="num ${sum(rows) < 0 ? 'neg' : ''}">${fm0(sum(rows))}</th></tr>
+      ${open[key] ? body : ''}
+    </tbody>` : '';
+  const classes = INV_CLASSES.map((k) => [k, nb.investments.filter((r) => (r.inv.class || 'other') === k).sort((a, b) => b.base - a.base)]).filter(([, rows]) => rows.length);
+  const invBody = classes.map(([k, rows]) => `
+    <tr class="sub" data-act="nwToggle" data-k="c-${k}"><td colspan="2">${name(`<span class="caret">${open[`c-${k}`] ? '▾' : '▸'}</span>`, `${CLASS_ICON[k] || ''} ${esc(className(k))} <small class="muted">· ${rows.length}</small>`)}</td><td class="num">${fm0(sum(rows))}</td></tr>
+    ${open[`c-${k}`] ? rows.map((r) => `<tr class="leaf l2">${cells(name('', esc(r.inv.name), r.date ? t('atualizado em {d}', { d: shortDate(r.date) }) : ''), own(r.value, r.currency), fm0(r.base))}</tr>`).join('') : ''}`).join('');
+  const nwNow = netWorthAt(cm, true);
+  const ok = Math.abs(nwNow - nb.total) < 1;
+  return `<section class="card nw-compact">${head}
+    <table class="nw-table">
+      <colgroup><col><col class="c2"><col class="c3"></colgroup>
+      ${group('banks', t('Contas'), banks, banks.map(accRow).join(''))}
+      ${group('cards', t('Cartões'), cards, cards.map(accRow).join(''))}
+      ${group('inv', t('Investimentos'), nb.investments, invBody)}
+    </table>
+    ${ok ? '' : `<p class="muted small nw-foot">⚠️ ${t('Diferença de {v} para o patrimônio do painel.', { v: fm0(nwNow - nb.total) })}</p>`}
+  </section>`;
 }
 
 // ---------- Detalhe de Receitas / Despesas do mês (toque no "Mês em resumo") ----------
@@ -516,6 +647,7 @@ function openMonthDrill(type, mk) {
   const txs = pick(mk).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : baseAmount(b) - baseAmount(a)));
   const prevBy = {};
   for (const tx of pick(pm)) prevBy[tx.categoryId] = (prevBy[tx.categoryId] || 0) + baseAmount(tx);
+  const prevTotal = Object.values(prevBy).reduce((a, v) => a + v, 0);
   const pending = recurringDueIn(mk).filter((d) => !d.posted && (isInc ? d.rec.type === 'income' : d.rec.type !== 'income' && !store.get('categories', d.rec.categoryId)?.savings));
   const pendAmt = (d) => baseAmount({ amount: d.rec.amount, currency: d.rec.currency });
   const real = txs.reduce((a, tx) => a + baseAmount(tx), 0);
@@ -547,7 +679,7 @@ function openMonthDrill(type, mk) {
       <div class="dr-sum">
         <div><span>${t('Lançado')}</span><b>${fm0(real)}</b><small>${plural(txs.length, '{n} lançamento', '{n} lançamentos')}</small></div>
         ${pend ? `<div><span>${t('A lançar')}</span><b>${fm0(pend)}</b><small>${plural(pending.length, '{n} conta fixa', '{n} contas fixas')}</small></div>` : ''}
-        <div class="tot"><span>${pend ? t('Previsto') : t('Total')}</span><b>${fm0(total)}</b><small>${t('igual ao Painel')}</small></div>
+        <div class="tot"><span>${pend ? t('Previsto') : t('Total')}</span><b>${fm0(total)}</b>${prevTotal ? varLine(t('vs. {m}', { m: monthLabel(pm, true) }), total, prevTotal, { inverse: !isInc }) : ''}</div>
       </div>
       ${!list.length ? `<p class="empty">${t('Nada lançado neste mês.')}</p>` : `<ul class="dr-groups">${list.map((x) => {
         const c = cat(x.cid);
@@ -569,131 +701,6 @@ function openMonthDrill(type, mk) {
       <div class="modal-actions"><button type="button" class="btn ghost" data-act="drillToList" data-type="${type}" data-m="${mk}">${t('Abrir em Lançamentos')}</button></div>
     </div>`;
   openModal(html, { wide: true });
-}
-
-/** Contas fixas pendentes nos próximos 7 dias (e as atrasadas do mês). Em outros meses: todas as pendentes. */
-// ---------- Saldo previsto por conta (próximos 30 dias) ----------
-function forecastSection() {
-  const rows = cashForecast(30);
-  if (!rows.length) return '';
-  const open = S.fcOpen || (S.fcOpen = {});
-  const until = rows[0].until;
-  const warnN = rows.filter((r) => r.tracked && r.min < 0).length;
-  const ev = (e, cur) => `<li class="${e.late ? 'late' : ''}">
-      <span class="fc-d">${shortDate(e.date).slice(0, 5)}</span>
-      <span class="fc-l">${e.kind === 'card' ? `💳 ${t('Fatura {c}', { c: esc(e.label) })}` : esc(e.label)}${e.late ? ` <small class="neg">${t('atrasada (venceu {d})', { d: shortDate(e.dueDate).slice(0, 5) })}</small>` : ''}${e.partial ? ` <small class="muted">${t('parcial — o ciclo ainda está aberto')}</small>` : ''}${e.variable ? ` <small class="muted">${t('valor estimado')}</small>` : ''}</span>
-      <span class="fc-v ${e.amount < 0 ? '' : 'pos'}">${e.amount > 0 ? '+' : '−'}${fmc(Math.abs(e.amount), cur)}</span>
-      <span class="fc-r ${e.running < 0 ? 'neg' : ''}">${fmc(e.running, cur)}</span></li>`;
-  return `<section class="card fc-card">
-    <div class="card-head"><h2>${t('Saldo previsto — próximos 30 dias')}</h2>${warnN ? `<span class="pill neg">⚠️ ${plural(warnN, '{n} conta fica negativa', '{n} contas ficam negativas')}</span>` : ''}</div>
-    <div class="table-scroll"><table class="fc-table">
-      <thead><tr><th>${t('Conta')}</th><th class="num">${t('Hoje')}</th><th class="num">${t('Entra')}</th><th class="num">${t('Sai')}</th><th class="num">${t('Em {d}', { d: shortDate(until).slice(0, 5) })}</th><th class="num">${t('Menor saldo')}</th></tr></thead>
-      ${rows.map((r) => {
-        const cur = r.currency;
-        const isOpen = open[r.acc.id] ?? (r.tracked && r.min < 0);
-        return `<tbody>
-        <tr class="fc-row ${r.events.length ? 'click' : ''}" ${r.events.length ? `data-act="fcToggle" data-id="${r.acc.id}"` : ''}>
-          <td><span class="fc-name">${r.events.length ? `<span class="caret">${isOpen ? '▾' : '▸'}</span>` : ''}${acctLogo(r.acc, 'xs')}${esc(r.acc.name)}</span></td>
-          <td class="num">${r.tracked ? `${flag(cur)}${fmc0(r.start, cur)}` : `<button class="link small" data-act="editAccount" data-id="${r.acc.id}">${t('sem saldo inicial')}</button>`}</td>
-          <td class="num pos">${r.inflow ? `+${fmc0(r.inflow, cur)}` : '—'}</td>
-          <td class="num">${r.outflow ? `−${fmc0(r.outflow, cur)}` : '—'}</td>
-          <td class="num"><b class="${r.end < 0 ? 'neg' : ''}">${r.tracked ? fmc0(r.end, cur) : '—'}</b></td>
-          <td class="num ${r.tracked && r.min < 0 ? 'neg' : ''}">${r.tracked ? `${fmc0(r.min, cur)}<br><small class="muted">${shortDate(r.minDate).slice(0, 5)}</small>` : '—'}</td>
-        </tr>
-        ${isOpen && r.events.length ? `<tr class="fc-detail"><td colspan="6"><ul class="fc-events">${r.events.map((e) => ev(e, cur)).join('')}</ul></td></tr>` : ''}
-        </tbody>`;
-      }).join('')}
-    </table></div>
-  </section>`;
-}
-
-function upcomingSection(mk, due) {
-  if (!due.length) {
-    return `<section class="card"><div class="card-head"><h2>${t('Próximas contas')}</h2><a href="#/recorrentes" class="link">${t('Cadastrar')}</a></div>
-      <p class="empty">${t('Cadastre aluguel, escola, internet… e lance todo mês com um toque.')}</p></section>`;
-  }
-  const isCur = mk === currentMonth();
-  const today = Number(todayISO().slice(8, 10));
-  const dayOf = (r) => Math.min(r.day || 1, daysInMonth(mk));
-  const pend = due.filter((d) => !d.posted);
-  const soon = isCur ? pend.filter((d) => dayOf(d.rec) <= today + 7) : pend;
-  const row = ({ rec }) => {
-    const inc = rec.type === 'income';
-    const late = isCur && dayOf(rec) < today;
-    return `<li class="${late ? 'late' : ''}">
-      <span class="d-day">${pad(dayOf(rec))}</span>
-      <span class="d-name">${esc(cat(rec.categoryId).icon)} ${esc(rec.desc)}${late ? ` <em class="tag warn">${t('atrasada')}</em>` : ''}</span>
-      <span class="d-amt ${inc ? 'pos' : ''}">${flag(rec.currency)}${inc ? '+' : ''}${fmc(rec.amount, rec.currency || base())}${rec.variable ? '<em>~</em>' : ''}</span>
-      <button class="btn sm" data-act="postRecurring" data-id="${rec.id}">${inc ? t('Receber') : t('Lançar')}</button></li>`;
-  };
-  return `<section class="card">
-    <div class="card-head"><h2>${isCur ? t('Próximos 7 dias') : t('Contas fixas pendentes')}</h2><a href="#/recorrentes" class="link">${t('Ver todas')}</a></div>
-    ${soon.length ? `<ul class="due-list">${soon.sort((a, b) => dayOf(a.rec) - dayOf(b.rec)).map(row).join('')}</ul>`
-      : `<p class="ok-note">✓ ${t('Nada a lançar nos próximos 7 dias.')}</p>`}
-
-    ${soon.filter((d) => !d.rec.variable).length > 1 ? `<button class="btn ghost sm" data-act="postAllRecurring">${t('Lançar todas as de valor fixo')}</button>` : ''}
-  </section>`;
-}
-
-/** Patrimônio em uma linha: total, variações e link para os detalhes. */
-function netWorthCompact(mk) {
-  const invs = store.list('investments');
-  if (!invs.length) return netWorthSection(mk);
-  const cm = currentMonth();
-  const nw = (m) => netWorthAt(m, m === cm);
-  const now = nw(mk), pm = nw(addMonths(mk, -1));
-  const hasNW = (m) => invs.some((inv) => invTimeline(inv).some((x) => x.date <= `${m}-31`));
-  const brl = rateFor('BRL');
-  return `<section class="card nw-compact">
-    <div class="card-head"><h2>${t('Patrimônio total')}</h2><a href="#/relatorios" class="link">${t('Detalhes')}</a></div>
-    <div class="nw-row"><b class="nw-big">${fm0(now)}</b>${base() !== 'BRL' ? `<small class="muted">≈ ${fmc0(now * brl, 'BRL')}</small>` : ''}</div>
-    ${hasNW(addMonths(mk, -1)) ? `<div class="vars">${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -1), true) }), now, pm)}</div>` : ''}
-  </section>`;
-}
-
-// ---------- Onde está o patrimônio: contas + cartões + investimentos = patrimônio ----------
-function netWorthTable() {
-  const nb = netWorthBreakdown();
-  if (!nb.investments.length && !nb.accounts.some((r) => r.status === 'in')) return '';
-  const open = S.nwOpen || (S.nwOpen = {});
-  const own = (v, cur) => (cur === base() ? '' : `${flag(cur)}${fmc0(v, cur)}`);
-  const statusTag = (r) => {
-    if (r.status === 'noOpening') return `<button class="link small" data-act="editAccount" data-id="${r.acc.id}">${t('sem saldo inicial')}</button>`;
-    if (r.status === 'later' && r.from) return `<small class="muted">${t('soma a partir de {d}', { d: shortDate(r.from) })}</small>`;
-    return '';
-  };
-  const accRow = (r) => {
-    const v = r.value; // cartão: saldo negativo = valor devido
-    return `<tr class="${r.status === 'in' ? '' : 'off'}">
-      <td>${acctLogo(r.acc, 'xs')}<span>${esc(r.acc.name)}${r.status !== 'in' ? `<br>${statusTag(r)}` : ''}</span></td>
-      <td class="num">${v == null ? '—' : r.currency === base() ? '' : `${flag(r.currency)}${fmc0(v, r.currency)}`}</td>
-      <td class="num ${r.status === 'in' && r.base < 0 ? 'neg' : ''}">${r.status === 'in' ? fm0(r.base) : v == null ? '' : `<s>${fm0(toBase(v, r.currency))}</s>`}</td></tr>`;
-  };
-  const banks = nb.accounts.filter((r) => !r.card), cards = nb.accounts.filter((r) => r.card);
-  const sum = (rows) => rows.reduce((a, r) => a + r.base, 0);
-  const group = (key, label, rows, body) => rows.length ? `
-    <tbody class="nw-g">
-      <tr class="g-head" data-act="nwToggle" data-k="${key}"><th>${open[key] === false ? '▸' : '▾'} ${esc(label)}</th><th></th><th class="num">${fm0(sum(rows))}</th></tr>
-      ${open[key] === false ? '' : body}
-    </tbody>` : '';
-  const classes = INV_CLASSES.map((k) => [k, nb.investments.filter((r) => (r.inv.class || 'other') === k).sort((a, b) => b.base - a.base)]).filter(([, rows]) => rows.length);
-  const invBody = classes.map(([k, rows]) => `
-    <tr class="sub" data-act="nwToggle" data-k="c-${k}"><td>${open[`c-${k}`] ? '▾' : '▸'} ${CLASS_ICON[k] || ''} ${esc(className(k))} <small class="muted">· ${rows.length}</small></td><td></td><td class="num">${fm0(sum(rows))}</td></tr>
-    ${open[`c-${k}`] ? rows.map((r) => `<tr class="leaf"><td><span>${esc(r.inv.name)}${r.date ? `<br><small class="muted">${t('atualizado em {d}', { d: shortDate(r.date) })}</small>` : ''}</span></td>
-      <td class="num">${own(r.value, r.currency)}</td><td class="num">${fm0(r.base)}</td></tr>`).join('') : ''}`).join('');
-  const nwNow = netWorthAt(currentMonth(), true);
-  const ok = Math.abs(nwNow - nb.total) < 1;
-  return `<section class="card nw-table-card">
-    <div class="card-head"><h2>${t('Onde está o patrimônio')}</h2><a href="#/investimentos" class="link">${t('Investimentos')}</a></div>
-    <table class="nw-table">
-      <thead><tr><th>${t('Conta / investimento')}</th><th class="num">${t('Na moeda')}</th><th class="num">${t('Em {c}', { c: base() })}</th></tr></thead>
-      ${group('banks', t('Contas'), banks, banks.map(accRow).join(''))}
-      ${group('cards', t('Cartões (fatura a pagar)'), cards, cards.map(accRow).join(''))}
-      ${group('inv', t('Investimentos'), nb.investments, invBody)}
-      <tfoot><tr><th>${t('Patrimônio total')}</th><th></th><th class="num">${fm0(nb.total)}</th></tr></tfoot>
-    </table>
-    ${ok ? '' : `<p class="muted small nw-foot">⚠️ ${t('Diferença de {v} para o patrimônio do painel.', { v: fm0(nwNow - nb.total) })}</p>`}
-  </section>`;
 }
 
 function viewReports() {
@@ -860,21 +867,8 @@ function tokenDaysLeft() {
   if (!d || !store.device.sync) return null;
   return Math.ceil((new Date(`${d}T23:59:59`) - new Date()) / 864e5);
 }
-function tokenWarning() {
-  const n = tokenDaysLeft();
-  if (n == null || n > 30) return '';
-  return `<a class="token-warn" href="#/ajustes">⚠️ <b>${n < 0 ? t('O token do GitHub deste aparelho venceu') : t('O token do GitHub deste aparelho vence em {n} dias', { n })}</b>
-    — ${t('a sincronização vai parar. Gere um novo em github.com › Settings › Developer settings › Fine-grained tokens e cole em Ajustes.')}</a>`;
-}
-
 // ---- Fila "Para revisar" ----------------------------------------------------------------------
 const reviewList = () => store.list('transactions').filter((tx) => tx.review && tx.type !== 'transfer').sort((a, b) => b.date.localeCompare(a.date));
-function reviewBanner() {
-  const n = reviewList().length;
-  if (!n) return '';
-  return `<a class="review-banner" href="#/lancamentos" data-act="goReview"><span class="rb-n">${n}</span>
-    <span>${plural(n, 'lançamento para revisar', 'lançamentos para revisar')}<small>${t('Confira a categoria com um toque')}</small></span><span>›</span></a>`;
-}
 function reviewSection() {
   const all = reviewList();
   if (!all.length) return '';
@@ -3374,12 +3368,15 @@ const ACTIONS = {
     render();
   },
   fcToggle: (el) => {
-    if (el.closest('button')) return;
     S.fcOpen = S.fcOpen || {};
-    const id = el.dataset.id;
-    const cur = S.fcOpen[id];
-    S.fcOpen[id] = cur == null ? !el.querySelector('.caret')?.textContent.includes('▾') : !cur;
+    S.fcOpen[el.dataset.id] = el.dataset.open !== '1';
     render();
+  },
+  nextTab: (el) => {
+    S.nextTab = el.dataset.v;
+    if (el.dataset.id) { S.fcOpen = S.fcOpen || {}; S.fcOpen[el.dataset.id] = true; }
+    render();
+    if (el.closest('.attn')) setTimeout(() => document.getElementById('proximos')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
   },
   taxTab: (el) => { S.taxTab = el.dataset.v; render(); },
   taxYear: (el) => { S.taxYear = taxYearOf() + Number(el.dataset.d); render(); },
@@ -3417,7 +3414,7 @@ const ACTIONS = {
   nwToggle: (el) => {
     const k = el.dataset.k;
     S.nwOpen = S.nwOpen || {};
-    S.nwOpen[k] = k.startsWith('c-') ? !S.nwOpen[k] : S.nwOpen[k] === false;
+    S.nwOpen[k] = !S.nwOpen[k];
     render();
   },
   fixOpening: (el) => {

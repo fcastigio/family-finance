@@ -825,3 +825,68 @@ button.kpi.drill:focus-visible { outline: 2px solid var(--accent); outline-offse
 .dr-tx .dr-l { display: flex; flex-direction: column; min-width: 0; }
 .dr-tx .dr-l b { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dr-tx .dr-v { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Painel v5.11 — mais enxuto */
+.attn { display: flex; flex-direction: column; margin-bottom: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); overflow: hidden; }
+.attn .at { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 14px; border: 0; border-top: 1px solid var(--line); background: none; font: inherit; font-size: 14px; color: var(--text); text-align: left; text-decoration: none; cursor: pointer; width: 100%; }
+.attn .at:first-child { border-top: 0; }
+.attn .at:hover { background: var(--surface-2, rgba(0,0,0,.03)); }
+.attn .at-ic { display: inline-flex; justify-content: center; font-size: 16px; }
+.attn .at-ic .rb-n { min-width: 24px; height: 24px; font-size: 12px; }
+.attn .at-t { font-weight: 550; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.attn .at-go { color: var(--text-3); white-space: nowrap; font-size: 13px; }
+.attn .at-go b { color: var(--text); font-weight: 600; }
+.attn .at.neg { box-shadow: inset 3px 0 0 var(--neg); }
+.attn .at.neg .at-go b { color: var(--neg); }
+.attn .at.warn { box-shadow: inset 3px 0 0 var(--warn); }
+
+.month-card .mk3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 6px 0 10px; }
+.month-card .mk { display: flex; flex-direction: column; gap: 1px; min-width: 0; padding: 4px 0; border: 0; background: none; font: inherit; color: var(--text); text-align: left; }
+.month-card .mk + .mk { padding-left: 10px; border-left: 1px solid var(--line); }
+.month-card button.mk { cursor: pointer; border-radius: 0; }
+.month-card button.mk:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.month-card .mk span { font-size: 12px; color: var(--text-2); font-weight: 550; }
+.month-card .mk b { font-size: 22px; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.month-card .mk b.pos { color: var(--pos); } .month-card .mk b.neg { color: var(--neg); }
+.month-card .mk small { font-size: 12px; color: var(--text-3); }
+.ie-bars { display: flex; flex-direction: column; gap: 2px; }
+.ie-bars i { display: block; height: 6px; border-radius: 0 4px 4px 0; min-width: 2px; }
+.ie-bars i.inc { background: var(--inc); } .ie-bars i.exp { background: var(--exp); }
+.month-card .bp-nums .neg { color: var(--neg); font-weight: 600; }
+@media (max-width: 700px) { .month-card .mk b { font-size: 19px; } .month-card .mk + .mk { padding-left: 8px; } }
+
+.next-card .seg { display: flex; gap: 4px; padding: 3px; margin: 4px 0 8px; border-radius: 10px; background: var(--surface-2, rgba(0,0,0,.05)); }
+.next-card .seg button { flex: 1; min-height: 34px; border: 0; border-radius: 8px; background: none; font: inherit; font-size: 13.5px; font-weight: 550; color: var(--text-2); cursor: pointer; }
+.next-card .seg button.on { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+.next-card .seg .cnt { display: inline-block; min-width: 18px; padding: 0 5px; border-radius: 9px; background: var(--text-3); color: var(--surface); font-size: 11px; line-height: 18px; }
+.fc-cols, .fc-h { display: grid; grid-template-columns: minmax(0, 1fr) 96px 96px; gap: 8px; align-items: center; }
+.fc-cols { font-size: 12px; padding: 0 0 4px; } .fc-cols span { text-align: right; }
+.fc-list { list-style: none; margin: 0; padding: 0; }
+.fc-list > li { border-top: 1px solid var(--line); }
+.fc-h { width: 100%; padding: 9px 0; border: 0; background: none; font: inherit; font-size: 14px; color: var(--text); text-align: left; cursor: pointer; font-variant-numeric: tabular-nums; }
+.fc-h:disabled { cursor: default; opacity: 1; }
+.fc-h .fc-name { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.fc-h .fc-name > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fc-h .fc-now { text-align: right; color: var(--text-2); white-space: nowrap; }
+.fc-h .fc-end { text-align: right; white-space: nowrap; }
+.fc-h .fc-min { grid-column: 1 / -1; font-size: 12px; font-weight: 600; }
+.fc-list .fc-events { margin: 0 0 8px; }
+@media (max-width: 700px) { .fc-cols, .fc-h { grid-template-columns: minmax(0, 1fr) 84px 84px; } .fc-h .fc-now .flag { display: none; } }
+
+.nw-compact .nw-table { margin-top: 10px; table-layout: fixed; }
+.nw-compact .nw-table col.c2 { width: 30%; } .nw-compact .nw-table col.c3 { width: 30%; }
+.nw-compact .nw-table td:first-child { display: table-cell; }
+.nw-compact .nw-table .g-head th { padding-top: 9px; border-bottom: 0; border-top: 1px solid var(--line); }
+.nw-compact .nw-n { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.nw-compact .nw-n > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nw-compact .nw-n .caret { width: 12px; color: var(--text-3); flex: none; }
+.nw-compact tr.leaf td:first-child { padding-left: 20px; }
+.nw-compact tr.sub td:first-child { padding-left: 14px; }
+.nw-compact tr.leaf.l2 td:first-child { padding-left: 40px; }
+.nw-compact .nw-table td.neg, .nw-compact .nw-table th.neg { color: var(--neg); }
+@media (max-width: 700px) { .nw-compact .nw-table col.c2 { width: 27%; } .nw-compact .nw-table col.c3 { width: 28%; } .nw-compact tr.leaf.l2 td:first-child { padding-left: 28px; } }
+.month-card .mk .dot { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; vertical-align: 0; }
+.month-card .mk .dot.inc { background: var(--inc); } .month-card .mk .dot.exp { background: var(--exp); }
+.next-card .seg .cnt { margin-left: 5px; }
+.attn .at-go .neg { color: var(--neg); font-weight: 600; }
+.dr-sum .var { display: block; margin-top: 2px; } .dr-sum .var b { font-size: inherit; letter-spacing: 0; }
