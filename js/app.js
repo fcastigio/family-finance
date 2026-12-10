@@ -13,7 +13,8 @@ import {
   ensureTemplateCategory, fxTransferCost, accountBalance, netWorthBreakdown, invLatest,
 } from './store.js';
 import { estimate, quarterlyPlan, taxParams, parsePaystub } from './tax.js';
-import { cashForecast, cardPayFrom, addDays } from './forecast.js';
+import { cashForecast, cardPayFrom, addDays, billDueOn } from './forecast.js';
+import { classifyTransfer } from './importxfer.js';
 import { GitHubStore, makeInvite, parseInvite, serialize } from './github.js';
 import { parseCSV, guessMapping, rowsToTx, toCSV } from './csv.js';
 import { ratesOn, rateFromBRL, fxTable } from './fx.js';
@@ -44,7 +45,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.14';
+const APP_VERSION = '5.15';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -3273,9 +3274,9 @@ function renderImport() {
         <tbody>${rows.map((r, i) => `<tr class="${r.include ? '' : 'skip'}">
           <td><input type="checkbox" data-change="impRow" data-i="${i}" ${r.include ? 'checked' : ''}></td>
           <td class="nowrap">${shortDate(r.date)}</td>
-          <td>${esc(r.desc)}${r.dup ? ` <em class="tag warn">${t('já lançado?')}</em>` : ''}</td>
+          <td>${esc(r.desc)}${r.dup ? ` <em class="tag warn">${t('já lançado?')}</em>` : ''}${r.untracked && r.type === 'expense' ? ` <em class="tag" title="${esc(t('Pagamento de fatura do {c} sem as compras no app: conta como despesa', { c: r.untracked }))}">${t('fatura sem compras no app')}</em>` : ''}</td>
           <td class="r nowrap ${r.type === 'income' ? 'pos' : ''}">${r.type === 'income' ? '+' : r.type === 'transfer' ? '⇄' : '−'}${fmc(r.amount, st.currency)}</td>
-          <td>${r.type === 'transfer' ? `<span class="tag">⇄ ${t('Transferência')}</span> <button type="button" class="link small" data-act="impUnTransfer" data-i="${i}">${t('é gasto/receita')}</button>`
+          <td>${r.type === 'transfer' ? `<span class="tag">⇄ ${r.fromId === st.accountId ? `→ ${esc(account(r.toId)?.name || t('fora do app'))}` : `${esc(account(r.fromId)?.name || t('fora do app'))} →`}</span> <button type="button" class="link small" data-act="impUnTransfer" data-i="${i}">${t('é gasto/receita')}</button>`
             : `<select data-change="impCat" data-i="${i}">${groupsOf(r.type).map((g) => `<optgroup label="${esc(groupName(g))}">${
             categoriesSorted(r.type).filter((c) => c.group === g).map((c) => `<option value="${c.id}" ${r.categoryId === c.id ? 'selected' : ''}>${esc(cname(c))}</option>`).join('')}</optgroup>`).join('')}</select>`}</td>
         </tr>`).join('')}</tbody></table></div>
@@ -3321,15 +3322,21 @@ function impBuildRows() {
   const existing = store.list('transactions');
   const fallback = { expense: 'c-outros-gastos', income: 'c-outras-receitas' };
   st.currency = account(st.accountId)?.currency || base();
+  const ctx = { accounts: store.list('accounts'), transactions: existing, payFrom: cardPayFrom, billDue: billDueOn };
   st.rows = parsed.map((p) => {
     const dup = existing.some((tx) => tx.date === p.date && Math.abs(Number(tx.amount) - p.amount) < 0.005
       && (normDesc(tx.desc) === normDesc(p.desc) || (st.accountId && tx.accountId === st.accountId)));
-    const transfer = /payment.*thank|autopay|pagamento (de )?fatura|online payment|transfer/i.test(p.desc);
+    const xf = p.catName ? null : classifyTransfer(p, st.accountId, ctx);
     let categoryId = findCategory(p.catName, p.type) || guessCategory(p.desc, p.type);
     let review = !categoryId || /verificar|check/i.test(p.notes || '');
     if (!categoryId || store.get('categories', categoryId)?.type !== p.type) { categoryId = store.get('categories', fallback[p.type]) ? fallback[p.type] : categoriesSorted(p.type)[0]?.id; review = true; }
-    // Pagamento de fatura / transferência: entra como Transferência (não conta como gasto nem receita).
-    if (transfer && !p.catName) return { ...p, type: 'transfer', origType: p.type, categoryId: '', review: false, dup, transfer: true, include: !dup };
+    // Pagamento de fatura / transferência: entra como Transferência (não conta como gasto nem receita),
+    // saindo da conta que paga e entrando no cartão — senão a fatura somaria com as compras do cartão.
+    if (xf?.untracked) {
+      return { ...p, categoryId, review: true, dup, transfer: false, include: !dup, untracked: xf.card.name,
+        notes: [p.notes, t('Pagamento de fatura do {c} sem as compras no app: conta como despesa', { c: xf.card.name })].filter(Boolean).join(' · ') };
+    }
+    if (xf) return { ...p, type: 'transfer', origType: p.type, categoryId: '', review: false, dup: dup || xf.dup, transfer: true, include: !(dup || xf.dup), fromId: xf.fromId, toId: xf.toId };
     return { ...p, categoryId, review, dup, transfer: false, include: !dup };
   });
 }
@@ -3351,6 +3358,7 @@ async function impDo() {
     type: r.type, date: r.date, desc: r.desc, amount: round2(r.amount), currency: st.currency,
     fx: st.currency === base() ? 1 : fxFor(r.date), categoryId: r.categoryId,
     accountId: st.accountId, notes: r.notes || '', createdBy: store.device.me, source: 'csv',
+    ...(r.type === 'transfer' ? { accountId: r.fromId || undefined, ...(r.toId ? { toAccountId: r.toId } : {}) } : {}),
     ...(r.review ? { review: true } : {}),
   }));
   store.upsertMany('transactions', recs, t('Importou {n} lançamentos de {f}', { n: recs.length, f: st.fileName }));

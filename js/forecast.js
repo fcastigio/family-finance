@@ -50,6 +50,15 @@ export function cardBill(card, cycle, today = todayISO()) {
   return { owed: round2(owed), paid: round2(paid), due: round2(Math.max(0, owed - paid)) };
 }
 
+/** Quanto faltava pagar da última fatura fechada antes de `payDate` (null se o cartão não tem fechamento/vencimento). */
+export function billDueOn(card, payDate) {
+  const cd = Number(card.closingDay) || 0, dd = Number(card.dueDay) || 0;
+  if (!cd || !dd) return null;
+  const open = openStatement(cd, dd, payDate);
+  const prev = openStatement(cd, dd, addDays(open.start, -1));
+  return cardBill(card, prev, addDays(payDate, -1)).due;
+}
+
 /** Faturas a pagar dentro do período: a fechada (se ainda não paga) e a aberta, se vencer até o fim do período. */
 export function cardBills(card, today, until) {
   const cd = Number(card.closingDay) || 0, dd = Number(card.dueDay) || 0;
