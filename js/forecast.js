@@ -96,6 +96,28 @@ export function cashForecast(days = 30, today = todayISO()) {
     }
   }
 
+  // Lançamentos já feitos com data futura (ex.: salário lançado antes de cair): ainda não estão no saldo de hoje
+  for (const tx of store.list('transactions')) {
+    if (!tx.date || tx.date <= today || tx.date > until) continue;
+    const label = tx.desc || '';
+    if (tx.type === 'transfer') {
+      if (byAcc.has(tx.accountId)) {
+        const acc = store.get('accounts', tx.accountId);
+        push(tx.accountId, { date: tx.date, dueDate: tx.date, label, amount: -round2(convert(Number(tx.amount) || 0, tx.currency || base(), curOf(acc))), kind: 'entered' });
+      }
+      if (byAcc.has(tx.toAccountId)) {
+        const acc = store.get('accounts', tx.toAccountId);
+        const v = tx.toAmount && tx.toCurrency ? convert(Number(tx.toAmount), tx.toCurrency, curOf(acc)) : convert(Number(tx.amount) || 0, tx.currency || base(), curOf(acc));
+        push(tx.toAccountId, { date: tx.date, dueDate: tx.date, label, amount: round2(v), kind: 'entered' });
+      }
+      continue;
+    }
+    if (!byAcc.has(tx.accountId) || tx.linkKind === 'fx') continue;
+    const acc = store.get('accounts', tx.accountId);
+    const v = convert(Number(tx.amount) || 0, tx.currency || base(), curOf(acc));
+    push(tx.accountId, { date: tx.date, dueDate: tx.date, label, amount: round2(tx.type === 'income' ? v : -v), kind: 'entered' });
+  }
+
   // Faturas de cartão, na conta que paga
   for (const card of store.list('accounts').filter(isCard)) {
     const from = cardPayFrom(card);

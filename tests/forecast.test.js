@@ -47,3 +47,14 @@ test('previsão da conta: saldo de hoje, luz atrasada, fatura, salário e alugue
   assert.equal(f.min, 800);
   assert.equal(f.minDate, '2026-12-11');
 });
+
+test('lançamento já feito com data futura entra na previsão (e não some do saldo)', () => {
+  setup();
+  // salário lançado hoje (09/12) com data de 15/12: a conta fixa fica "lançada" e o valor precisa aparecer como entrada
+  store.upsert('transactions', { id: 't9', type: 'income', date: '2026-12-15', amount: 4000, currency: 'USD', fx: 1, accountId: 'chk', categoryId: 'c-salario', recurringId: 'r2', desc: 'Salário' });
+  const [f] = cashForecast(30, '2026-12-09');
+  const sal = f.events.filter((e) => e.label === 'Salário' && e.date === '2026-12-15');
+  assert.equal(sal.length, 1);
+  assert.equal(sal[0].amount, 4000);
+  assert.equal(f.start, 1600);
+});

@@ -44,7 +44,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.9';
+const APP_VERSION = '5.10';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -456,15 +456,14 @@ function viewDashboard() {
 
   const usedPct = budTotal ? budSpent / budTotal : 0;
   // Comparativos: mês anterior e mesmo mês do ano anterior.
-  const pm = addMonths(mk, -1), py = addMonths(mk, -12);
-  const sPM = monthSummary(pm), sPY = monthSummary(py);
-  const emptyPM = !txOfMonth(pm).length, emptyPY = !txOfMonth(py).length;
+  const pm = addMonths(mk, -1);
+  const sPM = monthSummary(pm);
+  const emptyPM = !txOfMonth(pm).length;
   const partial = mk === currentMonth() ? ` <span class="partial">${t('(mês em andamento)')}</span>` : '';
   const kpi = (label, val, cls = '', extra = '', vars = '') =>
     `<div class="kpi ${cls}"><span>${label}</span><b>${val}</b>${extra ? `<small>${extra}</small>` : ''}${vars}</div>`;
-  const vars = (cur, pMonth, pYear, { inverse = false, pp = false } = {}) => `<div class="vars">
-    ${varLine(t('vs. {m}', { m: monthLabel(pm, true) }), cur, pMonth, { inverse, pp, noData: emptyPM })}
-    ${varLine(t('vs. {m}', { m: monthLabel(py, true) }), cur, pYear, { inverse, pp, noData: emptyPY })}</div>`;
+  const vars = (cur, pMonth, { inverse = false, pp = false } = {}) => (emptyPM ? '' : `<div class="vars">
+    ${varLine(t('vs. {m}', { m: monthLabel(pm, true) }), cur, pMonth, { inverse, pp })}</div>`);
 
   // Previsto = realizado + contas fixas ainda não lançadas neste mês.
   const pendingInc = pending.filter((d) => d.rec.type === 'income')
@@ -481,11 +480,10 @@ function viewDashboard() {
   ${reviewBanner()}
   <section class="card month-card">
     <div class="card-head"><h2>${t('Mês em resumo')}</h2><a href="#/relatorios" class="link">${t('Relatórios')}</a></div>
-    <p class="muted small">${pendingExp || pendingInc ? t('Previsto para o fim do mês: o que já foi lançado + as contas fixas que ainda faltam. As comparações usam o previsto.') : t('Valores lançados no mês.')}</p>
     <div class="kpis kpis3">
-      ${kpiP(t('Receitas'), s.income, incProj, '', vars(incProj, sPM.income, sPY.income), '', 'income')}
-      ${kpiP(t('Despesas'), s.expense, expProj, '', vars(expProj, sPM.expense, sPY.expense, { inverse: true }), '', 'expense')}
-      ${kpiP(t('Saldo do mês'), s.net, netProj, netProj < 0 ? 'neg' : 'pos', vars(netProj, sPM.net, sPY.net),
+      ${kpiP(t('Receitas'), s.income, incProj, '', vars(incProj, sPM.income), '', 'income')}
+      ${kpiP(t('Despesas'), s.expense, expProj, '', vars(expProj, sPM.expense, { inverse: true }), '', 'expense')}
+      ${kpiP(t('Saldo do mês'), s.net, netProj, netProj < 0 ? 'neg' : 'pos', vars(netProj, sPM.net),
         rateProj != null ? ` · ${t('poupança {p}', { p: pct(rateProj) })}` : '')}
     </div>
     ${budTotal ? `<div class="big-progress">
@@ -498,7 +496,7 @@ function viewDashboard() {
         <li class="${a.kind}"><span class="a-ic">${a.kind === 'over' ? '▲' : '◆'}</span>
           <span class="a-name">${esc(a.c.icon)} ${esc(cname(a.c))}</span>
           <span class="a-txt">${a.kind === 'over' ? t('estourou {v}', { v: fm0(a.sp - a.b) }) : t('{p} usado', { p: pct(a.sp / a.b) })}</span></li>`).join('')}</ul>` : ''}
-    </div>` : `<p class="muted small">${t('Sem orçamento para este mês.')} <a href="#/orcamento" class="link">${t('Definir orçamento')}</a></p>`}
+    </div>` : ''}
   </section>
 
   ${upcomingSection(mk, due)}
@@ -606,7 +604,6 @@ function forecastSection() {
         </tbody>`;
       }).join('')}
     </table></div>
-    <p class="muted small">${t('Conta o saldo de hoje, as contas fixas e salários ainda não lançados e as faturas dos cartões na conta que paga cada uma. Gastos no débito fora das contas fixas não entram.')}</p>
   </section>`;
 }
 
@@ -620,8 +617,6 @@ function upcomingSection(mk, due) {
   const dayOf = (r) => Math.min(r.day || 1, daysInMonth(mk));
   const pend = due.filter((d) => !d.posted);
   const soon = isCur ? pend.filter((d) => dayOf(d.rec) <= today + 7) : pend;
-  const rest = pend.length - soon.length;
-  const doneN = due.length - pend.length;
   const row = ({ rec }) => {
     const inc = rec.type === 'income';
     const late = isCur && dayOf(rec) < today;
@@ -635,7 +630,7 @@ function upcomingSection(mk, due) {
     <div class="card-head"><h2>${isCur ? t('Próximos 7 dias') : t('Contas fixas pendentes')}</h2><a href="#/recorrentes" class="link">${t('Ver todas')}</a></div>
     ${soon.length ? `<ul class="due-list">${soon.sort((a, b) => dayOf(a.rec) - dayOf(b.rec)).map(row).join('')}</ul>`
       : `<p class="ok-note">✓ ${t('Nada a lançar nos próximos 7 dias.')}</p>`}
-    <p class="muted small">${t('{a} de {b} contas fixas do mês já lançadas', { a: doneN, b: due.length })}${rest > 0 ? ` · ${plural(rest, '{n} vence depois', '{n} vencem depois')}` : ''}</p>
+
     ${soon.filter((d) => !d.rec.variable).length > 1 ? `<button class="btn ghost sm" data-act="postAllRecurring">${t('Lançar todas as de valor fixo')}</button>` : ''}
   </section>`;
 }
@@ -646,16 +641,13 @@ function netWorthCompact(mk) {
   if (!invs.length) return netWorthSection(mk);
   const cm = currentMonth();
   const nw = (m) => netWorthAt(m, m === cm);
-  const now = nw(mk), pm = nw(addMonths(mk, -1)), py = nw(addMonths(mk, -12));
+  const now = nw(mk), pm = nw(addMonths(mk, -1));
   const hasNW = (m) => invs.some((inv) => invTimeline(inv).some((x) => x.date <= `${m}-31`));
   const brl = rateFor('BRL');
   return `<section class="card nw-compact">
     <div class="card-head"><h2>${t('Patrimônio total')}</h2><a href="#/relatorios" class="link">${t('Detalhes')}</a></div>
     <div class="nw-row"><b class="nw-big">${fm0(now)}</b>${base() !== 'BRL' ? `<small class="muted">≈ ${fmc0(now * brl, 'BRL')}</small>` : ''}</div>
-    <div class="vars">
-      ${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -1), true) }), now, pm, { noData: !hasNW(addMonths(mk, -1)) })}
-      ${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -12), true) }), now, py, { noData: !hasNW(addMonths(mk, -12)) })}
-    </div>
+    ${hasNW(addMonths(mk, -1)) ? `<div class="vars">${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -1), true) }), now, pm)}</div>` : ''}
   </section>`;
 }
 
@@ -691,19 +683,16 @@ function netWorthTable() {
       <td class="num">${own(r.value, r.currency)}</td><td class="num">${fm0(r.base)}</td></tr>`).join('') : ''}`).join('');
   const nwNow = netWorthAt(currentMonth(), true);
   const ok = Math.abs(nwNow - nb.total) < 1;
-  const off = nb.accounts.filter((r) => r.status !== 'in');
   return `<section class="card nw-table-card">
     <div class="card-head"><h2>${t('Onde está o patrimônio')}</h2><a href="#/investimentos" class="link">${t('Investimentos')}</a></div>
     <table class="nw-table">
       <thead><tr><th>${t('Conta / investimento')}</th><th class="num">${t('Na moeda')}</th><th class="num">${t('Em {c}', { c: base() })}</th></tr></thead>
       ${group('banks', t('Contas'), banks, banks.map(accRow).join(''))}
       ${group('cards', t('Cartões (fatura a pagar)'), cards, cards.map(accRow).join(''))}
-      ${group('inv', t('Investimentos (sem conta corrente)'), nb.investments, invBody)}
+      ${group('inv', t('Investimentos'), nb.investments, invBody)}
       <tfoot><tr><th>${t('Patrimônio total')}</th><th></th><th class="num">${fm0(nb.total)}</th></tr></tfoot>
     </table>
-    <p class="muted small nw-foot">${ok ? `✓ ${t('Fecha com o patrimônio do painel.')}` : `⚠️ ${t('Diferença de {v} para o patrimônio do painel.', { v: fm0(nwNow - nb.total) })}`}
-      ${off.length ? ` ${t('Contas sem saldo inicial não somam — toque para informar.')}` : ''}
-      ${base() !== 'BRL' ? ` ${t('Valores em reais convertidos pela cotação de hoje.')}` : ''}</p>
+    ${ok ? '' : `<p class="muted small nw-foot">⚠️ ${t('Diferença de {v} para o patrimônio do painel.', { v: fm0(nwNow - nb.total) })}</p>`}
   </section>`;
 }
 
