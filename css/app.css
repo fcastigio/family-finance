@@ -890,3 +890,19 @@ button.kpi.drill:focus-visible { outline: 2px solid var(--accent); outline-offse
 .next-card .seg .cnt { margin-left: 5px; }
 .attn .at-go .neg { color: var(--neg); font-weight: 600; }
 .dr-sum .var { display: block; margin-top: 2px; } .dr-sum .var b { font-size: inherit; letter-spacing: 0; }
+
+/* Relatórios v5.12 */
+.nw-card .chart, .rep-card .chart { height: 160px; }
+.nw-card .nw-ytd { margin: 6px 0 8px; }
+.sw.bar { background: var(--bar); }
+.sw.tk { width: 2px; height: 12px; border-radius: 0; background: var(--text); opacity: .6; }
+.top-list { list-style: none; margin: 0; padding: 0; }
+.top-list li { border-top: 1px solid var(--line); }
+.top-list li:first-child { border-top: 0; }
+.top-list button { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 10px; align-items: center; width: 100%; padding: 8px 0; border: 0; background: none; font: inherit; color: var(--text); text-align: left; cursor: pointer; }
+.top-list .tl-ic { font-size: 17px; text-align: center; }
+.top-list .tl-l { display: flex; flex-direction: column; min-width: 0; }
+.top-list .tl-l b { font-weight: 550; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.top-list .tl-l small, .top-list .tl-v small { font-size: 12px; }
+.top-list .tl-v { display: flex; flex-direction: column; align-items: flex-end; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 700px) { .rep-card .card-head { flex-wrap: wrap; gap: 4px 12px; } }

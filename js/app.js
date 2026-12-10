@@ -44,7 +44,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.11';
+const APP_VERSION = '5.12';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -708,18 +708,18 @@ function viewReports() {
   const s = monthSummary(mk);
   return `${pageHeader(t('Relatórios'))}
   ${netWorthSection(mk)}
-  <section class="card">
-    <div class="card-head"><h2>${t('Últimos 12 meses')}</h2>
+  <section class="card rep-card">
+    <div class="card-head"><h2>${t('Receitas e despesas')}</h2>
       <div class="legend"><span><i class="sw inc"></i>${t('Receitas')}</span><span><i class="sw exp"></i>${t('Despesas')}</span></div></div>
     ${trendChart(mk)}
   </section>
   <div class="grid2">
-    <section class="card">
-      <div class="card-head"><h2>${t('Despesas por grupo')}</h2></div>
+    <section class="card rep-card">
+      <div class="card-head"><h2>${t('Despesas por grupo')}</h2>${categoriesSorted('expense').some((c) => budgetFor(c.id, mk) > 0) ? `<div class="legend"><span><i class="sw bar"></i>${t('Gasto')}</span><span><i class="sw tk"></i>${t('Orçamento')}</span></div>` : ''}</div>
       ${groupBreakdown(mk, s)}
     </section>
-    <section class="card">
-      <div class="card-head"><h2>${t('Maiores despesas do mês')}</h2></div>
+    <section class="card rep-card">
+      <div class="card-head"><h2>${t('Maiores despesas do mês')}</h2><a href="#/lancamentos" class="link">${t('Ver todas')}</a></div>
       ${topExpenses(mk)}
     </section>
   </div>`;
@@ -752,7 +752,7 @@ function netWorthSection(mk) {
   }
   const cm = currentMonth();
   const nw = (m) => netWorthAt(m, m === cm);
-  const now = nw(mk), pm = nw(addMonths(mk, -1)), py = nw(addMonths(mk, -12));
+  const now = nw(mk), pm = nw(addMonths(mk, -1));
   const hasNW = (m) => invs.some((inv) => invTimeline(inv).some((x) => x.date <= `${m}-31`));
   const series = Array.from({ length: 12 }, (_, i) => addMonths(mk, i - 11)).map((m) => ({ m, nw: nw(m) }));
   // Composição no fim do mês, por classe.
@@ -769,23 +769,19 @@ function netWorthSection(mk) {
     ? invs.reduce((acc, inv) => acc + toBase(invStats(inv, year).ytdGain, inv.currency), 0) : null;
   const brl = rateFor('BRL');
   return `<section class="card nw-card">
-    <div class="card-head"><h2>${t('Patrimônio total')}</h2><a href="#/investimentos" class="link">${t('Ver investimentos')}</a></div>
+    <div class="card-head"><h2>${t('Patrimônio')}</h2><a href="#/investimentos" class="link">${t('Investimentos')}</a></div>
     <div class="nw-grid">
       <div class="nw-main">
         <b class="nw-big">${fm0(now)}</b>
         ${base() !== 'BRL' ? `<small class="muted">≈ ${fmc0(now * brl, 'BRL')}</small>` : ''}
-        <div class="vars">
-          ${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -1), true) }), now, pm, { noData: !hasNW(addMonths(mk, -1)) })}
-          ${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -12), true) }), now, py, { noData: !hasNW(addMonths(mk, -12)) })}
-        </div>
-        ${ytd !== null ? `<p class="nw-ytd">${t('Rendimento dos investimentos no ano')}: <b class="${ytd < 0 ? 'neg' : 'pos'}">${ytd >= 0 ? '+' : ''}${fm0(ytd)}</b></p>` : ''}
+        ${hasNW(addMonths(mk, -1)) ? `<div class="vars">${varLine(t('vs. fim de {m}', { m: monthLabel(addMonths(mk, -1), true) }), now, pm)}</div>` : ''}
+        ${ytd !== null ? `<p class="nw-ytd">${t('Rendimento no ano')} <b class="${ytd < 0 ? 'neg' : 'pos'}">${ytd >= 0 ? '+' : ''}${fm0(ytd)}</b></p>` : ''}
         <ul class="hbars nw-mix">${classes.slice(0, 5).map(([k, v]) => `<li><span class="hb-name">${esc(className(k))}</span>
           <span class="hb-track"><i class="goal" style="width:${(v / now) * 100}%"></i></span>
-          <span class="hb-val">${pct(v / now)} <small class="muted">${compact(v)}</small></span></li>`).join('')}</ul>
+          <span class="hb-val">${compact(v)} <small class="muted">${pct(v / now)}</small></span></li>`).join('')}</ul>
       </div>
       <div class="nw-chart">${barChart(series, [{ key: 'nw', cls: 'nw', label: t('Patrimônio') }], { onClickAct: 'setMonth', selected: mk, aria: t('Patrimônio nos últimos 12 meses') })}</div>
     </div>
-    <p class="muted small">${t('Soma dos investimentos e contas de saldo cadastrados, no fim de cada mês, convertidos para {c}. Variações incluem aportes, resgates e câmbio.', { c: base() })}</p>
   </section>`;
 }
 
@@ -828,16 +824,19 @@ function barChart(points, series, { onClickAct = null, selected = null, aria = '
 }
 
 function trendChart(endMk) {
-  const data = Array.from({ length: 12 }, (_, i) => addMonths(endMk, i - 11)).map((m) => {
+  let data = Array.from({ length: 12 }, (_, i) => addMonths(endMk, i - 11)).map((m) => {
     const s = monthSummary(m);
     return { m, income: s.income, expense: s.expense, net: s.net, extra: `${t('Saldo')} ${fm0(s.net)}` };
   });
+  // Meses antes do primeiro lançamento não dizem nada: começa no primeiro mês com dados (mínimo 6 colunas)
+  const first = data.findIndex((d) => d.income || d.expense);
+  if (first > 0) data = data.slice(Math.min(first, data.length - 6));
   return `${barChart(data, [
     { key: 'income', cls: 'inc', label: t('Receitas') }, { key: 'expense', cls: 'exp', label: t('Despesas') },
   ], { onClickAct: 'setMonth', selected: S.month, aria: t('Receitas e despesas dos últimos 12 meses') })}
   <details class="table-view"><summary>${t('Ver como tabela')}</summary>
     <table class="tbl"><thead><tr><th>${t('Mês')}</th><th class="r">${t('Receitas')}</th><th class="r">${t('Despesas')}</th><th class="r">${t('Saldo')}</th></tr></thead>
-    <tbody>${data.map((d) => `<tr><td>${monthLabel(d.m, true)}</td><td class="r">${fm0(d.income)}</td><td class="r">${fm0(d.expense)}</td><td class="r ${d.net < 0 ? 'neg' : ''}">${fm0(d.net)}</td></tr>`).join('')}</tbody></table>
+    <tbody>${data.filter((d) => d.income || d.expense).reverse().map((d) => `<tr><td>${monthLabel(d.m, true)}</td><td class="r">${fm0(d.income)}</td><td class="r">${fm0(d.expense)}</td><td class="r ${d.net < 0 ? 'neg' : ''}">${fm0(d.net)}</td></tr>`).join('')}</tbody></table>
   </details>`;
 }
 
@@ -857,8 +856,7 @@ function groupBreakdown(mk, s) {
       <span class="hb-track"><i class="${r.bud && r.spent > r.bud ? 'over' : ''}" style="width:${(r.spent / max) * 100}%"></i>
         ${r.bud ? `<b class="tick" style="left:${(r.bud / max) * 100}%"></b>` : ''}</span>
       <span class="hb-val">${fm0(r.spent)}</span>
-    </li>`).join('')}</ul>
-    <p class="muted small">${t('Barra = gasto · traço = orçamento do grupo')}</p>`;
+    </li>`).join('')}</ul>`;
 }
 
 // ---- Vencimento do token do GitHub (cada aparelho tem o seu) -----------------------------------
@@ -905,7 +903,15 @@ function topExpenses(mk) {
   const list = txOfMonth(mk).filter((tx) => tx.type === 'expense' && !cat(tx.categoryId).savings)
     .sort((a, b) => baseAmount(b) - baseAmount(a)).slice(0, 6);
   if (!list.length) return `<p class="empty">${t('Sem despesas neste mês.')}</p>`;
-  return `<ul class="tx-list top-exp">${list.map(txRow).join('')}</ul>`;
+  const tot = monthSummary(mk).expense;
+  return `<ul class="top-list">${list.map((tx) => {
+    const c = cat(tx.categoryId);
+    const v = baseAmount(tx);
+    return `<li><button type="button" data-act="editTx" data-id="${tx.id}">
+      <span class="tl-ic">${esc(c.icon || '•')}</span>
+      <span class="tl-l"><b>${esc(tx.desc || cname(c))}</b><small class="muted">${shortDate(tx.date).slice(0, 5)} · ${esc(cname(c))}</small></span>
+      <span class="tl-v">${fm0(v)}<small class="muted">${tot ? pct(v / tot) : ''}</small></span></button></li>`;
+  }).join('')}</ul>`;
 }
 
 /** Quem deu entrada no lançamento (o aparelho de quem lançou). */
