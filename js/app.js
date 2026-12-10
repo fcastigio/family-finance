@@ -44,7 +44,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.12';
+const APP_VERSION = '5.13';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -344,6 +344,8 @@ function scheduleRender(kind) {
 
 function render() {
   const app = $('#app');
+  const tipEl = $('#tip');
+  if (tipEl) tipEl.hidden = true; // o elemento do gráfico some ao redesenhar; o balão não pode ficar preso
   if (!store.ready) { app.className = 'onboarding'; app.innerHTML = renderOnboarding(); return; }
   if (!store.device.me && meta().people.length) { app.className = 'onboarding'; app.innerHTML = renderWhoAmI(); return; }
 
@@ -754,7 +756,7 @@ function netWorthSection(mk) {
   const nw = (m) => netWorthAt(m, m === cm);
   const now = nw(mk), pm = nw(addMonths(mk, -1));
   const hasNW = (m) => invs.some((inv) => invTimeline(inv).some((x) => x.date <= `${m}-31`));
-  const series = Array.from({ length: 12 }, (_, i) => addMonths(mk, i - 11)).map((m) => ({ m, nw: nw(m) }));
+  const series = Array.from({ length: 12 }, (_, i) => addMonths(chartEnd(mk), i - 11)).map((m) => ({ m, nw: nw(m) }));
   // Composição no fim do mês, por classe.
   const byClass = {};
   for (const inv of invs) {
@@ -823,14 +825,26 @@ function barChart(points, series, { onClickAct = null, selected = null, aria = '
   </div>`;
 }
 
-function trendChart(endMk) {
+/** Fim da janela de 12 meses dos gráficos: fica no mês atual, para a barra tocada não sair do lugar.
+ *  Só anda se o mês escolhido estiver fora da janela. */
+function chartEnd(mk) {
+  const cm = currentMonth();
+  if (mk > cm) return mk;
+  return mk < addMonths(cm, -11) ? addMonths(mk, 11) : cm;
+}
+
+function trendChart(selMk) {
+  const endMk = chartEnd(selMk);
   let data = Array.from({ length: 12 }, (_, i) => addMonths(endMk, i - 11)).map((m) => {
     const s = monthSummary(m);
     return { m, income: s.income, expense: s.expense, net: s.net, extra: `${t('Saldo')} ${fm0(s.net)}` };
   });
   // Meses antes do primeiro lançamento não dizem nada: começa no primeiro mês com dados (mínimo 6 colunas)
   const first = data.findIndex((d) => d.income || d.expense);
-  if (first > 0) data = data.slice(Math.min(first, data.length - 6));
+  if (first < 0) return `<p class="empty">${t('Nada lançado neste período.')}</p>`;
+  const selIdx = data.findIndex((d) => d.m === selMk);
+  const from = Math.min(first, data.length - 6, selIdx < 0 ? Infinity : selIdx);
+  if (from > 0) data = data.slice(from);
   return `${barChart(data, [
     { key: 'income', cls: 'inc', label: t('Receitas') }, { key: 'expense', cls: 'exp', label: t('Despesas') },
   ], { onClickAct: 'setMonth', selected: S.month, aria: t('Receitas e despesas dos últimos 12 meses') })}
@@ -4422,7 +4436,7 @@ function bindGlobalEvents() {
   };
   document.addEventListener('pointerover', show);
   document.addEventListener('pointerdown', show);
-  document.addEventListener('scroll', () => { tip.hidden = true; }, { passive: true });
+  document.addEventListener('scroll', () => { tip.hidden = true; }, { passive: true, capture: true });
 }
 
 let toastTimer;

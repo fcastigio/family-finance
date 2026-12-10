@@ -467,6 +467,7 @@ export const EN = {
  "Nada encontrado com esses filtros.": "Nothing found with these filters.",
  "Nada encontrado. Use \"Sem instituição\" e envie uma imagem própria.": "Nothing found. Use \"No institution\" and upload your own image.",
  "Nada lançado neste mês.": "Nothing entered this month.",
+ "Nada lançado neste período.": "Nothing entered in this period.",
  "Nada pendente.": "Nothing pending.",
  "Negativo = despesa (Chase, bancos)": "Negative = expense (Chase, banks)",
  "Nenhum cartão.": "No cards.",
