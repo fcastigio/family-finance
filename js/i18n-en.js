@@ -439,6 +439,7 @@ export const EN = {
  "Líquido": "Net",
  "Líquido (net pay)": "Net pay",
  "MM/DD/AAAA (EUA)": "MM/DD/YYYY (US)",
+ "Maiores despesas": "Biggest expenses",
  "Maiores despesas do mês": "Biggest expenses this month",
  "Mais": "More",
  "Mais opções": "More options",

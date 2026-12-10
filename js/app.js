@@ -44,7 +44,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.13';
+const APP_VERSION = '5.14';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -717,11 +717,11 @@ function viewReports() {
   </section>
   <div class="grid2">
     <section class="card rep-card">
-      <div class="card-head"><h2>${t('Despesas por grupo')}</h2>${categoriesSorted('expense').some((c) => budgetFor(c.id, mk) > 0) ? `<div class="legend"><span><i class="sw bar"></i>${t('Gasto')}</span><span><i class="sw tk"></i>${t('Orçamento')}</span></div>` : ''}</div>
+      <div class="card-head"><h2>${t('Despesas por grupo')} · ${monthLabel(mk, true)}</h2>${categoriesSorted('expense').some((c) => budgetFor(c.id, mk) > 0) ? `<div class="legend"><span><i class="sw bar"></i>${t('Gasto')}</span><span><i class="sw tk"></i>${t('Orçamento')}</span></div>` : ''}</div>
       ${groupBreakdown(mk, s)}
     </section>
     <section class="card rep-card">
-      <div class="card-head"><h2>${t('Maiores despesas do mês')}</h2><a href="#/lancamentos" class="link">${t('Ver todas')}</a></div>
+      <div class="card-head"><h2>${t('Maiores despesas')} · ${monthLabel(mk, true)}</h2><a href="#/lancamentos" class="link">${t('Ver todas')}</a></div>
       ${topExpenses(mk)}
     </section>
   </div>`;
@@ -850,7 +850,7 @@ function trendChart(selMk) {
   ], { onClickAct: 'setMonth', selected: S.month, aria: t('Receitas e despesas dos últimos 12 meses') })}
   <details class="table-view"><summary>${t('Ver como tabela')}</summary>
     <table class="tbl"><thead><tr><th>${t('Mês')}</th><th class="r">${t('Receitas')}</th><th class="r">${t('Despesas')}</th><th class="r">${t('Saldo')}</th></tr></thead>
-    <tbody>${data.filter((d) => d.income || d.expense).reverse().map((d) => `<tr><td>${monthLabel(d.m, true)}</td><td class="r">${fm0(d.income)}</td><td class="r">${fm0(d.expense)}</td><td class="r ${d.net < 0 ? 'neg' : ''}">${fm0(d.net)}</td></tr>`).join('')}</tbody></table>
+    <tbody>${data.filter((d) => d.income || d.expense).reverse().map((d) => `<tr class="${d.m === selMk ? 'sel' : ''}"><td>${monthLabel(d.m, true)}</td><td class="r">${fm0(d.income)}</td><td class="r">${fm0(d.expense)}</td><td class="r ${d.net < 0 ? 'neg' : ''}">${fm0(d.net)}</td></tr>`).join('')}</tbody></table>
   </details>`;
 }
 

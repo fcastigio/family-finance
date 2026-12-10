@@ -906,3 +906,5 @@ button.kpi.drill:focus-visible { outline: 2px solid var(--accent); outline-offse
 .top-list .tl-l small, .top-list .tl-v small { font-size: 12px; }
 .top-list .tl-v { display: flex; flex-direction: column; align-items: flex-end; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 @media (max-width: 700px) { .rep-card .card-head { flex-wrap: wrap; gap: 4px 12px; } }
+.top-list .tl-l small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.table-view tr.sel td { background: var(--surface-2, rgba(0,0,0,.05)); font-weight: 650; }
