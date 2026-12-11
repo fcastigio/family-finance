@@ -452,6 +452,8 @@ export function accountBalance(acc, asOf = todayISO()) {
       }
       continue;
     }
+    // Poupança com destino nesta conta: entra aqui (e sai da conta de origem, abaixo).
+    if (tx.type === 'expense' && tx.accountId !== acc.id && savingsDest(tx) === acc.id) { bal += conv(tx.amount, tx.currency, tx.fx); count++; continue; }
     if (tx.accountId !== acc.id) continue;
     const v = conv(tx.amount, tx.currency, tx.fx);
     bal += tx.type === 'income' ? v : -v;
@@ -658,10 +660,47 @@ export function unitsTimeline(inv) {
   return { points, qty, cost: round2(cost), realized: round2(realized), price: last, priceDate: lastDate, priceSource: lastSource };
 }
 
-/** Linha do tempo de saldos { date, value, flow, fx } — para os dois tipos de investimento. */
+/**
+ * Para onde foi o dinheiro de um lançamento de poupança (categoria marcada como poupança):
+ * id de um investimento ou de uma conta, ou '' (fora do app). Sem escolha no lançamento, vale o destino
+ * padrão da categoria.
+ */
+export function savingsDest(tx) {
+  if (!tx || tx.type !== 'expense') return '';
+  const c = store.get('categories', tx.categoryId);
+  if (!c?.savings) return '';
+  return tx.destId != null ? tx.destId : (c.destId || '');
+}
+
+/** Aportes lançados como poupança com destino neste investimento/conta. */
+export function savingsInto(id) {
+  return store.list('transactions').filter((tx) => tx.type === 'expense' && savingsDest(tx) === id);
+}
+
+/**
+ * Linha do tempo de saldos { date, value, flow, fx } — para os dois tipos de investimento.
+ * Investimento por saldo: os aportes lançados como poupança com destino nele somam ao último saldo
+ * informado; o próximo saldo informado (extrato) prevalece.
+ */
 export function invTimeline(inv) {
   if (inv.mode === 'units') return unitsTimeline(inv).points;
-  return invEntriesOf(inv.id).filter((e) => e.kind !== 'trade' && e.kind !== 'price');
+  const real = invEntriesOf(inv.id).filter((e) => e.kind !== 'trade' && e.kind !== 'price');
+  const flows = savingsInto(inv.id);
+  if (!flows.length) return real;
+  const cur = inv.currency || base();
+  const pts = [...real.map((e) => ({ e, date: e.date, ord: 1 })), ...flows.map((tx) => ({ tx, date: tx.date, ord: 0 }))]
+    .sort((a, b) => a.date.localeCompare(b.date) || a.ord - b.ord || ((a.e || a.tx).createdAt || 0) - ((b.e || b.tx).createdAt || 0));
+  const out = [];
+  let value = 0;
+  for (const p of pts) {
+    if (p.e) { value = Number(p.e.value) || 0; out.push(p.e); continue; }
+    const tx = p.tx;
+    const amt = (tx.currency || base()) === cur ? Number(tx.amount) || 0 : round2(baseAmount(tx) * rateFor(cur));
+    value = round2(value + amt);
+    out.push({ id: `tx:${tx.id}`, virtual: true, txId: tx.id, investmentId: inv.id, date: tx.date, value, flow: round2(amt),
+      fx: cur === base() ? 1 : rateFor(cur), note: tx.desc || '', createdAt: tx.createdAt });
+  }
+  return out;
 }
 
 export function invLatest(inv, upto = '9999-12-31') {

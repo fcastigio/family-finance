@@ -10,7 +10,7 @@ import {
   categoriesSorted, groupsOf, txOfMonth, budgetFor, monthSummary, recurringDueIn,
   guessCategory, ruleFor, ruleKey, recentCategories, newTxDefaults, CURRENCIES, INV_CLASSES, invEntriesOf, invStats,
   netWorthAt, toBase, MARKETS, MARKET_CURRENCY, MARKET_CLASS, quoteKey, unitsTimeline, invTimeline,
-  ensureTemplateCategory, fxTransferCost, accountBalance, netWorthBreakdown, invLatest,
+  ensureTemplateCategory, fxTransferCost, accountBalance, netWorthBreakdown, invLatest, savingsDest,
 } from './store.js';
 import { estimate, quarterlyPlan, taxParams, parsePaystub } from './tax.js';
 import { cashForecast, cardPayFrom, addDays, billDueOn } from './forecast.js';
@@ -45,7 +45,7 @@ const S = {
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
 };
 
-const APP_VERSION = '5.15';
+const APP_VERSION = '5.16';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -950,14 +950,27 @@ function personBreakdown(s) {
       <span class="hb-val">${fm0(e.v)} <small class="muted">${pct(e.v / tot)}</small></span></li>`).join('')}</ul>`;
 }
 
+/**
+ * Valor guardado numa meta. Ligada a uma categoria de poupança: o último valor informado
+ * mais os lançamentos dessa categoria feitos depois dele.
+ */
+function goalCurrent(g) {
+  const cur = Number(g.current) || 0;
+  if (!g.catId) return cur;
+  const since = g.sinceAt || 0;
+  return round2(cur + store.list('transactions')
+    .filter((tx) => tx.type === 'expense' && tx.categoryId === g.catId && (tx.createdAt || 0) > since)
+    .reduce((a, tx) => a + baseAmount(tx), 0));
+}
+
 function goalsMini() {
   const goals = store.list('goals');
   if (!goals.length) return '';
   return `<div class="card-head sub"><h2>${t('Metas')}</h2><a href="#/metas" class="link">${t('Ver')}</a></div>
     <ul class="hbars">${goals.map((g) => `
       <li><span class="hb-name">${esc(g.icon || '◎')} ${esc(g.name)}</span>
-      <span class="hb-track"><i class="goal" style="width:${Math.min(100, (g.current / g.target) * 100 || 0)}%"></i></span>
-      <span class="hb-val">${pct(g.current / g.target)}</span></li>`).join('')}</ul>`;
+      <span class="hb-track"><i class="goal" style="width:${Math.min(100, (goalCurrent(g) / g.target) * 100 || 0)}%"></i></span>
+      <span class="hb-val">${pct(goalCurrent(g) / g.target)}</span></li>`).join('')}</ul>`;
 }
 
 // ---------------------------------------------------------------------
@@ -1379,8 +1392,9 @@ function viewGoals() {
   const goals = store.list('goals').sort((a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999'));
   return `${pageHeader(t('Metas'), { month: false, actions: `<button class="btn primary sm" data-act="editGoal">+ ${t('Nova meta')}</button>` })}
   ${goals.length ? `<div class="goals">${goals.map((g) => {
-    const r = g.target ? g.current / g.target : 0;
-    const left = Math.max(0, g.target - g.current);
+    const curV = goalCurrent(g);
+    const r = g.target ? curV / g.target : 0;
+    const left = Math.max(0, g.target - curV);
     let monthsLeft = null;
     if (g.deadline) {
       const [y, m] = g.deadline.split('-').map(Number);
@@ -1389,10 +1403,11 @@ function viewGoals() {
     }
     return `<section class="card goal">
       <div class="card-head"><h2>${esc(g.icon || '◎')} ${esc(g.name)}</h2><button class="btn ghost sm" data-act="editGoal" data-id="${g.id}">${t('Editar')}</button></div>
-      <div class="goal-nums"><b>${fm0(g.current)}</b><span>${t('de')} ${fm0(g.target)}</span><em>${pct(r)}</em></div>
-      ${progressBar(g.current, g.target)}
+      <div class="goal-nums"><b>${fm0(curV)}</b><span>${t('de')} ${fm0(g.target)}</span><em>${pct(r)}</em></div>
+      ${progressBar(curV, g.target)}
       <p class="muted small">${left ? t('Faltam {v}', { v: fm0(left) }) : t('Meta atingida 🎉')}${g.deadline ? ` · ${t('prazo {m}', { m: monthLabel(g.deadline) })}` : ''}${
         left && monthsLeft > 0 ? ` · ${t('{v}/mês para chegar lá', { v: fm0(left / monthsLeft) })}` : left && monthsLeft !== null && monthsLeft <= 0 ? ` · ${t('prazo vencido')}` : ''}</p>
+      ${g.catId ? `<p class="muted small">${t('Soma sozinha os lançamentos de {c}', { c: `${esc(cat(g.catId).icon)} ${esc(cname(cat(g.catId)))}` })}${cat(g.catId).destId ? ` → ${esc(destName(cat(g.catId).destId))}` : ''}</p>` : ''}
       ${g.notes ? `<p class="small">${esc(g.notes)}</p>` : ''}
       <button class="btn sm" data-act="goalAdd" data-id="${g.id}">${t('Atualizar saldo')}</button>
     </section>`;
@@ -2480,6 +2495,8 @@ function openTx(tx) {
       <select name="categoryId" aria-label="${t('Categoria')}"></select>
       <small class="cat-hint muted"></small>
     </div>
+    <label class="dest-field" hidden>${t('Para onde foi o dinheiro')}<select name="destId" ${tr.destId != null ? 'data-touched="1"' : ''}>${destOptions(savingsDest(tr) || tr.destId || '')}</select>
+      <small class="muted">${t('O valor sai da conta e entra aqui: o patrimônio não muda e o saldo do destino sobe até o próximo extrato.')}</small></label>
     <label>${t('Data')}<input type="date" name="date" value="${tr.date}" required></label>
     <details class="more-opts" ${tr.notes || tr.receipt?.path || tr.taxTag ? 'open' : ''}><summary>${t('Mais opções')}${tr.notes ? ' · ✎' : ''}${tr.receipt?.path ? ' · 📎' : ''}${tr.taxTag ? ' · 🧾' : ''}</summary>
     <label>${t('Observações')}<input name="notes" value="${esc(tr.notes || '')}" placeholder="${t('opcional')}"></label>
@@ -2511,6 +2528,27 @@ function openTx(tx) {
   });
 }
 
+/** Opções de destino de uma poupança: investimentos por saldo e contas bancárias (não cartões). */
+function destOptions(selected, excludeAcc = '') {
+  const invs = store.list('investments').filter((i) => i.mode !== 'units' && (!i.archived || i.id === selected)).sort((a, b) => a.name.localeCompare(b.name));
+  const accs = store.list('accounts').filter((a) => a.kind !== 'card' && a.id !== excludeAcc).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+  const opt = (id, label) => `<option value="${id}" ${id === selected ? 'selected' : ''}>${esc(label)}</option>`;
+  return `<option value="" ${!selected ? 'selected' : ''}>${t('Fora do app (não acompanho o saldo)')}</option>`
+    + (invs.length ? `<optgroup label="${t('Investimentos')}">${invs.map((i) => opt(i.id, i.name)).join('')}</optgroup>` : '')
+    + (accs.length ? `<optgroup label="${t('Contas')}">${accs.map((a) => opt(a.id, a.name)).join('')}</optgroup>` : '');
+}
+const destName = (id) => store.get('investments', id)?.name || store.get('accounts', id)?.name || '';
+
+/** Lançamento de poupança: mostra "Para onde foi" (padrão da categoria, até a pessoa escolher outro). */
+function updateDest(f) {
+  const box = f.querySelector('.dest-field');
+  if (!box) return;
+  const c = store.get('categories', f.categoryId.value);
+  const show = f.type.value === 'expense' && !!c?.savings;
+  box.hidden = !show;
+  if (show && !f.destId.dataset.touched) f.destId.value = c.destId || '';
+}
+
 function fillCategories(f, selected) {
   const type = f.type.value;
   const sel = f.categoryId;
@@ -2531,6 +2569,7 @@ function showCatHint(f) {
   if (!el) return;
   const c = store.get('categories', f.categoryId.value);
   el.textContent = c ? catHint(c) : '';
+  updateDest(f);
 }
 
 function updateFx(f) {
@@ -2566,6 +2605,8 @@ function saveTx(f, again) {
     notes: f.notes.value.trim(),
     taxTag: f.taxTag?.value || null,
   };
+  const destBox = f.querySelector('.dest-field');
+  rec.destId = destBox && !destBox.hidden ? f.destId.value : null;
   const toAmount = round2(Math.abs(parseAmount(f.toAmount?.value) || 0));
   if (isTransfer && f.toCurrency?.value && toAmount) {
     Object.assign(rec, { toAmount, toCurrency: f.toCurrency.value, toFx: f._toFxValue || (f.toCurrency.value === base() ? 1 : rateFor(f.toCurrency.value)) });
@@ -2645,8 +2686,10 @@ function openGoal(id) {
       <label>${t('Nome')}<input name="name" value="${esc(g.name || '')}" placeholder="${t('ex.: Entrada da casa')}" required></label></div>
     <div class="row2">
       <label>${t('Valor alvo ({c})', { c: base() })}<input name="target" inputmode="decimal" value="${g.target ?? ''}" required></label>
-      <label>${t('Já guardado ({c})', { c: base() })}<input name="current" inputmode="decimal" value="${g.current ?? 0}"></label>
+      <label>${t('Já guardado ({c})', { c: base() })}<input name="current" inputmode="decimal" value="${id ? goalCurrent(g) : 0}"></label>
     </div>
+    <label>${t('Somar sozinha os lançamentos de')}<select name="catId"><option value="">${t('— atualizo à mão —')}</option>
+      ${store.list('categories').filter((c) => c.savings).map((c) => `<option value="${c.id}" ${g.catId === c.id ? 'selected' : ''}>${esc(c.icon)} ${esc(cname(c))}</option>`).join('')}</select></label>
     <label>${t('Prazo')}<input type="month" name="deadline" value="${g.deadline || ''}"></label>
     <label>${t('Observações')}<input name="notes" value="${esc(g.notes || '')}"></label>
     <div class="modal-actions">${id ? `<button type="button" class="btn ghost danger" data-act="deleteGoal">${t('Excluir')}</button>` : ''}
@@ -2658,7 +2701,7 @@ function openGoalAdd(id) {
   const g = store.get('goals', id);
   openModal(`<form data-form="goalAdd" class="form" data-id="${id}">
     ${modalHead(`${esc(g.icon || '')} ${esc(g.name)}`)}
-    <p>${t('Saldo atual:')} <b>${fm(g.current)}</b></p>
+    <p>${t('Saldo atual:')} <b>${fm(goalCurrent(g))}</b></p>
     <div class="seg small">
       <label class="on"><input type="radio" name="mode" value="add" checked>${t('Somar aporte')}</label>
       <label><input type="radio" name="mode" value="set">${t('Informar novo saldo')}</label></div>
@@ -2752,7 +2795,9 @@ function openInvDetail(id) {
     return `<tr><td class="nowrap">${shortDate(e.date)}</td>${units ? `<td>${what}</td>` : ''}<td class="r nowrap">${fmc(e.value, inv.currency)}</td>
       <td class="r nowrap">${e.flow ? (e.flow > 0 ? '+' : '') + fmc(e.flow, inv.currency) : ''}</td>
       <td class="r nowrap ${res < 0 ? 'neg' : res > 0 ? 'pos' : ''}">${res != null ? (res > 0 ? '+' : '') + fmc(res, inv.currency) : '—'}</td>
-      <td class="nowrap"><button class="icon-btn xs edit" data-act="invEditEntry" data-id="${e.id}" data-inv="${id}" aria-label="${t('Editar')}" title="${t('Editar')}">✎</button><button class="icon-btn xs" data-act="invDelEntry" data-id="${e.id}" data-inv="${id}" aria-label="${t('Excluir')}" title="${t('Excluir')}">✕</button></td></tr>`;
+      <td class="nowrap">${e.virtual
+        ? `<button class="icon-btn xs edit" data-act="editTx" data-id="${e.txId}" aria-label="${t('Abrir lançamento')}" title="${esc(`${t('Aporte lançado')}: ${e.note}`)}">↗</button>`
+        : `<button class="icon-btn xs edit" data-act="invEditEntry" data-id="${e.id}" data-inv="${id}" aria-label="${t('Editar')}" title="${t('Editar')}">✎</button><button class="icon-btn xs" data-act="invDelEntry" data-id="${e.id}" data-inv="${id}" aria-label="${t('Excluir')}" title="${t('Excluir')}">✕</button>`}</td></tr>`;
   }).join('');
   openModal(`<div class="form">
     ${modalHead(`${esc(invIcon(inv))} ${esc(inv.name)}`)}
@@ -3084,6 +3129,7 @@ function openCategory(id) {
     </div>
     <label class="new-group" hidden>${t('Nome do novo grupo')}<input name="newGroup"></label>
     <label class="check"><input type="checkbox" name="savings" ${c.savings ? 'checked' : ''}> ${t('É poupança/investimento (não conta como gasto)')}</label>
+    <label class="cat-dest" ${c.savings ? '' : 'hidden'}>${t('Para onde vai o dinheiro (padrão)')}<select name="destId">${destOptions(c.destId || '')}</select></label>
     <label>${t('Orçamento mensal padrão ({c})', { c: base() })}<input name="budget" inputmode="decimal" value="${c.budget || ''}"></label>
     ${used ? `<p class="muted small">${plural(used, '{n} lançamento usa esta categoria.', '{n} lançamentos usam esta categoria.')}</p>` : ''}
     <div class="modal-actions">${id ? `<button type="button" class="btn ghost danger" data-act="deleteCategory">${t('Excluir')}</button>` : ''}
@@ -4059,9 +4105,15 @@ const FORMS = {
   goal: (f) => {
     const target = round2(parseAmount(f.target.value));
     if (!(target > 0)) { toast(t('Informe o valor alvo'), 'err'); return; }
+    const prev = f.dataset.id ? store.get('goals', f.dataset.id) : null;
+    const catId = f.catId.value || '';
+    const entered = round2(parseAmount(f.current.value) || 0);
+    // Se o valor guardado não mudou, mantém a base (valor informado + lançamentos depois dele).
+    const keep = prev && (prev.catId || '') === catId && Math.abs(entered - goalCurrent(prev)) < 0.005;
     store.upsert('goals', {
       id: f.dataset.id || undefined, name: f.name.value.trim(), icon: f.icon.value.trim(), target,
-      current: round2(parseAmount(f.current.value) || 0), deadline: f.deadline.value || '', notes: f.notes.value.trim(),
+      current: keep ? prev.current : entered, sinceAt: keep ? prev.sinceAt || 0 : Date.now(), catId,
+      deadline: f.deadline.value || '', notes: f.notes.value.trim(),
     }, `${t('Meta')} ${f.name.value.trim()}`);
     closeModal();
   },
@@ -4069,8 +4121,8 @@ const FORMS = {
     const g = store.get('goals', f.dataset.id);
     const v = round2(parseAmount(f.value.value));
     if (!Number.isFinite(v)) { toast(t('Valor inválido'), 'err'); return; }
-    const current = f.mode.value === 'add' ? round2(g.current + v) : v;
-    store.upsert('goals', { id: g.id, current }, `${t('Meta')} ${g.name}: ${fm0(current)}`);
+    const current = f.mode.value === 'add' ? round2(goalCurrent(g) + v) : v;
+    store.upsert('goals', { id: g.id, current, sinceAt: Date.now() }, `${t('Meta')} ${g.name}: ${fm0(current)}`);
     closeModal();
   },
   investment: async (f) => {
@@ -4182,6 +4234,7 @@ const FORMS = {
       nameEn: nameEn === def.en ? '' : nameEn,
       hintEn: hintEn === defH.hen ? '' : hintEn,
       icon: f.icon.value.trim() || '📦', group, type: f.type.value, savings: f.savings.checked,
+      destId: f.savings.checked ? f.destId.value || '' : '',
       budget: round2(parseAmount(f.budget.value) || 0),
       ...(f.dataset.id ? {} : { order: 500 + store.list('categories').length }),
     }, `${t('Categoria')} ${name}`);
@@ -4326,6 +4379,7 @@ function bindGlobalEvents() {
     const el = e.target;
     if (el.dataset?.change && CHANGES[el.dataset.change]) CHANGES[el.dataset.change](el, e);
     const f = el.form;
+    if (el.name === 'savings' && f?.dataset.form === 'category') f.querySelector('.cat-dest').hidden = !el.checked;
     if (f?.dataset.form === 'tx' || f?.dataset.form === 'recurring') {
       if (el.name === 'type') {
         $$('.type-seg label', f).forEach((l) => l.classList.toggle('on', l.contains(f.querySelector('[name=type]:checked'))));
@@ -4338,9 +4392,11 @@ function bindGlobalEvents() {
           out.hidden = !tr;
           if (!tr && f.fromOut.value === '1') { f.fromOut.value = ''; out.classList.remove('on'); }
           updateXfer(f);
+          updateDest(f);
         }
         if (!tr) fillCategories(f, '');
       }
+      if (el.name === 'destId') el.dataset.touched = '1';
       if (el.name === 'categoryId') {
         $$('.chips.quick .chip', f).forEach((c) => c.classList.toggle('on', c.dataset.id === el.value));
         showCatHint(f);
