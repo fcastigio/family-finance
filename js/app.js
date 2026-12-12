@@ -43,9 +43,11 @@ const S = {
   instQ: '',
   instTab: 'US',
   hideEmpty: (() => { try { return !!localStorage.getItem('ff.hideEmpty'); } catch { return false; } })(),
+  // Mês em resumo: 'mtd' = só o que já está lançado até hoje; 'proj' = como o mês deve fechar (inclui contas fixas a lançar)
+  mView: (() => { try { return localStorage.getItem('ff.mView') === 'mtd' ? 'mtd' : 'proj'; } catch { return 'proj'; } })(),
 };
 
-const APP_VERSION = '5.16';
+const APP_VERSION = '5.17';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -427,22 +429,29 @@ const paceOf = (c, mk, prog, fixed) => (c.type !== 'expense' || c.savings || fix
 
 function viewDashboard() {
   const mk = S.month;
-  const s = monthSummary(mk);
+  const isCurM = mk === currentMonth();
+  const mtd = isCurM && S.mView === 'mtd';
+  const s = monthSummary(mk, mtd ? todayISO() : '');
   const prog = monthProgress(mk);
   const expCats = categoriesSorted('expense');
   const fixed = fixedCats(mk);
+  const due = recurringDueIn(mk);
+  const pending = mtd ? [] : due.filter((d) => !d.posted);
+  // Projetado: o lançado mais as contas fixas ainda não lançadas, por categoria
+  const pendBy = {};
+  for (const d of pending) pendBy[d.rec.categoryId] = (pendBy[d.rec.categoryId] || 0) + baseAmount({ amount: d.rec.amount, currency: d.rec.currency });
 
   let budTotal = 0, budSpent = 0, fixedBud = 0;
   const alerts = [];
   for (const c of expCats) {
     if (c.savings) continue;
     const b = budgetFor(c.id, mk);
-    const sp = s.byCat[c.id] || 0;
+    const sp = (s.byCat[c.id] || 0) + (pendBy[c.id] || 0);
     budTotal += b;
     budSpent += sp;
     if (fixed.has(c.id)) fixedBud += b;
     if (b > 0 && sp > b) alerts.push({ c, sp, b, kind: 'over' });
-    else if (b > 0 && !fixed.has(c.id) && prog < 1 && sp / b > prog + 0.15 && sp / b > 0.5) alerts.push({ c, sp, b, kind: 'pace' });
+    else if (mtd && b > 0 && !fixed.has(c.id) && prog < 1 && sp / b > prog + 0.15 && sp / b > 0.5) alerts.push({ c, sp, b, kind: 'pace' });
     else if (!b && sp > 0) alerts.push({ c, sp, b, kind: 'nobudget' });
   }
   const prio = { over: 0, pace: 1, nobudget: 2 };
@@ -451,8 +460,6 @@ function viewDashboard() {
   const paceAmt = fixedBud + (budTotal - fixedBud) * prog;
   const paceTotal = budTotal ? paceAmt / budTotal : prog;
 
-  const due = recurringDueIn(mk);
-  const pending = due.filter((d) => !d.posted);
   const pendingExp = pending.filter((d) => d.rec.type !== 'income')
     .reduce((acc, d) => acc + baseAmount({ amount: d.rec.amount, currency: d.rec.currency }), 0);
 
@@ -463,10 +470,12 @@ function viewDashboard() {
   const rateProj = incProj > 0 ? netProj / incProj : null;
   const isCur = mk === currentMonth();
   const fc = isCur ? cashForecast(30) : [];
-  const drillKpi = (label, val, type) => `<button type="button" class="mk drill" data-act="monthDrill" data-v="${type}" data-m="${mk}" aria-label="${t('Ver as transações de {k}', { k: label })}">
+  const drillKpi = (label, val, type) => `<button type="button" class="mk drill" data-act="monthDrill" data-v="${type}" data-m="${mk}" data-mode="${mtd ? 'mtd' : 'proj'}" aria-label="${t('Ver as transações de {k}', { k: label })}">
     <span><i class="dot ${type === 'income' ? 'inc' : 'exp'}"></i>${label} <i class="drill-ic">›</i></span><b>${fm0(val)}</b></button>`;
   const scale = Math.max(incProj, expProj, 1);
-  const paceTxt = prog < 1 && prog > 0
+  const paceTxt = !mtd && isCurM
+    ? (budSpent <= budTotal ? `<span class="muted">${t('deve sobrar {v}', { v: fm0(budTotal - budSpent) })}</span>` : `<span class="neg">${t('deve estourar {v}', { v: fm0(budSpent - budTotal) })}</span>`)
+    : prog < 1 && prog > 0
     ? (budSpent <= paceAmt + 1 ? `<span class="muted">${t('dentro do ritmo')}</span>` : `<span class="neg">${t('{v} acima do ritmo', { v: fm0(budSpent - paceAmt) })}</span>`)
     : budSpent <= budTotal ? `<span class="muted">${t('Sobrou {v}', { v: fm0(budTotal - budSpent) })}</span>` : `<span class="neg">${t('Estourou {v}', { v: fm0(budSpent - budTotal) })}</span>`;
   const budAlerts = alerts.filter((a) => a.kind !== 'nobudget');
@@ -474,7 +483,10 @@ function viewDashboard() {
   return `${pageHeader(t('Painel'))}
   ${attentionSection(mk, due, fc)}
   <section class="card month-card">
-    <div class="card-head"><h2>${t('Mês em resumo')}</h2><a href="#/relatorios" class="link">${t('Relatórios')}</a></div>
+    <div class="card-head"><h2>${t('Mês em resumo')}</h2>${isCurM ? `<div class="seg mini" role="tablist" aria-label="${t('Mostrar')}">
+      <button type="button" role="tab" aria-selected="${mtd}" class="${mtd ? 'on' : ''}" data-act="mView" data-v="mtd" title="${t('Só o que já está lançado, com data até hoje')}">${t('Até hoje')}</button>
+      <button type="button" role="tab" aria-selected="${!mtd}" class="${mtd ? '' : 'on'}" data-act="mView" data-v="proj" title="${t('Como o mês deve fechar: o lançado mais as contas fixas a lançar')}">${t('Mês projetado')}</button></div>`
+      : `<a href="#/relatorios" class="link">${t('Relatórios')}</a>`}</div>
     <div class="mk3">
       ${drillKpi(t('Receitas'), incProj, 'income')}
       ${drillKpi(t('Despesas'), expProj, 'expense')}
@@ -485,11 +497,11 @@ function viewDashboard() {
     </div>
     ${budTotal ? `<div class="big-progress">
       <div class="bp-nums"><b>${t('Orçamento')}</b> ${fm0(budSpent)} ${t('de')} ${fm0(budTotal)} · ${paceTxt}<a href="#/orcamento" class="link">${t('Ver')}</a></div>
-      ${progressBar(budSpent, budTotal, paceTotal)}
+      ${progressBar(budSpent, budTotal, !mtd && isCurM ? undefined : paceTotal)}
       ${budAlerts.length ? `<ul class="alerts">${budAlerts.slice(0, 3).map((a) => `
         <li class="${a.kind}"><span class="a-ic">${a.kind === 'over' ? '▲' : '◆'}</span>
           <span class="a-name">${esc(a.c.icon)} ${esc(cname(a.c))}</span>
-          <span class="a-txt">${a.kind === 'over' ? t('estourou {v}', { v: fm0(a.sp - a.b) }) : t('{p} usado', { p: pct(a.sp / a.b) })}</span></li>`).join('')}</ul>` : ''}
+          <span class="a-txt">${a.kind === 'over' ? (!mtd && isCurM ? t('deve estourar {v}', { v: fm0(a.sp - a.b) }) : t('estourou {v}', { v: fm0(a.sp - a.b) })) : t('{p} usado', { p: pct(a.sp / a.b) })}</span></li>`).join('')}</ul>` : ''}
     </div>` : ''}
   </section>
 
@@ -642,16 +654,20 @@ function netWorthCard(mk) {
 }
 
 // ---------- Detalhe de Receitas / Despesas do mês (toque no "Mês em resumo") ----------
-function openMonthDrill(type, mk) {
+function openMonthDrill(type, mk, mode = 'proj') {
   const isInc = type === 'income';
   const pm = addMonths(mk, -1);
+  const mtd = mode === 'mtd' && mk === currentMonth();
+  S.drillMode = mode;
+  const day = todayISO().slice(8, 10);
   const isSav = (tx) => !!store.get('categories', tx.categoryId)?.savings;
-  const pick = (m) => txOfMonth(m).filter((tx) => tx.type === type && (isInc || !isSav(tx)));
+  // Até hoje: só datas até hoje, comparando com os mesmos dias do mês anterior
+  const pick = (m) => txOfMonth(m).filter((tx) => tx.type === type && (isInc || !isSav(tx)) && (!mtd || tx.date.slice(8, 10) <= day));
   const txs = pick(mk).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : baseAmount(b) - baseAmount(a)));
   const prevBy = {};
   for (const tx of pick(pm)) prevBy[tx.categoryId] = (prevBy[tx.categoryId] || 0) + baseAmount(tx);
   const prevTotal = Object.values(prevBy).reduce((a, v) => a + v, 0);
-  const pending = recurringDueIn(mk).filter((d) => !d.posted && (isInc ? d.rec.type === 'income' : d.rec.type !== 'income' && !store.get('categories', d.rec.categoryId)?.savings));
+  const pending = mtd ? [] : recurringDueIn(mk).filter((d) => !d.posted && (isInc ? d.rec.type === 'income' : d.rec.type !== 'income' && !store.get('categories', d.rec.categoryId)?.savings));
   const pendAmt = (d) => baseAmount({ amount: d.rec.amount, currency: d.rec.currency });
   const real = txs.reduce((a, tx) => a + baseAmount(tx), 0);
   const pend = pending.reduce((a, d) => a + pendAmt(d), 0);
@@ -677,12 +693,12 @@ function openMonthDrill(type, mk) {
       <span class="dr-d">${shortDate(dayOf(r)).slice(0, 5)}</span>
       <span class="dr-l"><b>${esc(r.desc)}</b><small class="muted">${t('conta fixa ainda não lançada')}${r.variable ? ` · ${t('valor estimado')}` : ''}</small></span>
       <span class="dr-v">${fm(baseAmount({ amount: r.amount, currency: r.currency }))}<button class="btn sm" data-act="drillPost" data-id="${r.id}" data-type="${type}" data-m="${mk}">${isInc ? t('Receber') : t('Lançar')}</button></span></li>`;
-  const html = `${modalHead(`${isInc ? t('Receitas') : t('Despesas')} · ${monthLabel(mk)}`)}
+  const html = `${modalHead(`${isInc ? t('Receitas') : t('Despesas')} · ${monthLabel(mk)}${mtd ? ` · ${t('até hoje')}` : ''}`)}
     <div class="drill">
       <div class="dr-sum">
         <div><span>${t('Lançado')}</span><b>${fm0(real)}</b><small>${plural(txs.length, '{n} lançamento', '{n} lançamentos')}</small></div>
         ${pend ? `<div><span>${t('A lançar')}</span><b>${fm0(pend)}</b><small>${plural(pending.length, '{n} conta fixa', '{n} contas fixas')}</small></div>` : ''}
-        <div class="tot"><span>${pend ? t('Previsto') : t('Total')}</span><b>${fm0(total)}</b>${prevTotal ? varLine(t('vs. {m}', { m: monthLabel(pm, true) }), total, prevTotal, { inverse: !isInc }) : ''}</div>
+        <div class="tot"><span>${pend ? t('Previsto') : t('Total')}</span><b>${fm0(total)}</b>${prevTotal ? varLine(mtd ? t('vs. mesmos dias de {m}', { m: monthLabel(pm, true) }) : t('vs. {m}', { m: monthLabel(pm, true) }), total, prevTotal, { inverse: !isInc }) : ''}</div>
       </div>
       ${!list.length ? `<p class="empty">${t('Nada lançado neste mês.')}</p>` : `<ul class="dr-groups">${list.map((x) => {
         const c = cat(x.cid);
@@ -3418,20 +3434,21 @@ async function impDo() {
 // =====================================================================
 const formOf = () => $('#modal-root form');
 const ACTIONS = {
-  monthDrill: (el) => { S.drillOpen = {}; openMonthDrill(el.dataset.v, el.dataset.m); },
+  monthDrill: (el) => { S.drillOpen = {}; openMonthDrill(el.dataset.v, el.dataset.m, el.dataset.mode); },
+  mView: (el) => { S.mView = el.dataset.v; try { localStorage.setItem('ff.mView', S.mView); } catch { /* */ } render(); },
   drillToggle: (el) => {
     S.drillOpen = S.drillOpen || {};
     const k = el.dataset.k;
     S.drillOpen[k] = !el.closest('.dr-g').classList.contains('open');
     const scroll = $('#modal-root .modal')?.scrollTop || 0;
-    openMonthDrill(el.dataset.type, el.dataset.m);
+    openMonthDrill(el.dataset.type, el.dataset.m, S.drillMode);
     const m = $('#modal-root .modal'); if (m) m.scrollTop = scroll;
   },
   drillEdit: (el) => { const tx = store.get('transactions', el.dataset.id); if (tx) { closeModal(); openTx(tx); } },
   drillPost: (el) => {
     const r = store.get('recurring', el.dataset.id);
     if (!r) return;
-    if (postRecurring(r, el.dataset.m)) { toast(t('{d} lançado', { d: r.desc })); openMonthDrill(el.dataset.type, el.dataset.m); }
+    if (postRecurring(r, el.dataset.m)) { toast(t('{d} lançado', { d: r.desc })); openMonthDrill(el.dataset.type, el.dataset.m, S.drillMode); }
   },
   drillToList: (el) => {
     S.month = el.dataset.m;

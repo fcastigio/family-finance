@@ -484,8 +484,9 @@ export function budgetFor(catId, mk) {
   return Number(store.get('categories', catId)?.budget) || 0;
 }
 
-export function monthSummary(mk) {
-  const txs = txOfMonth(mk);
+/** Resumo do mês; com `until` (AAAA-MM-DD), só o que tem data até esse dia. */
+export function monthSummary(mk, until = '') {
+  const txs = until ? txOfMonth(mk).filter((t) => t.date <= until) : txOfMonth(mk);
   const byCat = {};
   const byPerson = {};
   let income = 0, expense = 0, savings = 0;

@@ -44,3 +44,12 @@ test('destino em conta, ou fora do app escolhido no lançamento', () => {
   assert.equal(savingsDest(store.get('transactions', 'a3')), '');
   assert.equal(invTimeline(store.get('investments', 'mm')).length, 1);
 });
+
+test('resumo até hoje: só o que tem data até o dia', () => {
+  setup();
+  store.upsert('transactions', { id: 'x1', type: 'expense', date: '2026-12-03', amount: 100, currency: 'USD', fx: 1, accountId: 'chk', categoryId: 'c-mercado' });
+  store.upsert('transactions', { id: 'x2', type: 'income', date: '2026-12-20', amount: 900, currency: 'USD', fx: 1, accountId: 'chk', categoryId: 'c-salario' });
+  const all = monthSummary('2026-12'), mtd = monthSummary('2026-12', '2026-12-12');
+  assert.deepEqual([all.income, all.expense], [900, 100]);
+  assert.deepEqual([mtd.income, mtd.expense], [0, 100]);
+});
