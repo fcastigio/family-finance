@@ -36,6 +36,7 @@ const RAW = [
   ['cb-amazon', 'Amazon (cartão)', 'amazon.com', 'CB', 'card', 'prime visa chase store card synchrony'],
   ['cb-apple', 'Apple Card', 'apple.com', 'CB', 'card', 'goldman'],
   ['cb-costco', 'Costco (cartão)', 'costco.com', 'CB', 'card', 'citi'],
+  ['cb-tjx', 'TJX Rewards (cartão)', 'tjx.com', 'CB', 'card', 'tj maxx tjmaxx marshalls homegoods sierra homesense synchrony'],
   // --- Brasil: 10 maiores bancos de varejo
   ['br-itau', 'Itaú', 'itau.com.br', 'BR', 'bank', 'itau unibanco personnalite'],
   ['br-bb', 'Banco do Brasil', 'bb.com.br', 'BR', 'bank', 'bb ourocard'],
