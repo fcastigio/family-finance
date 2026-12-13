@@ -10,7 +10,7 @@ import { uid, monthOf, todayISO, round2, normDesc } from './util.js';
 export const SCHEMA = 1;
 export const CAT_VERSION = 2;
 export const COLLECTIONS = ['categories', 'accounts', 'transactions', 'budgets', 'recurring', 'goals', 'investments', 'invEntries', 'rules',
-  'paystubs', 'taxDocs', 'taxYears'];
+  'paystubs', 'taxDocs', 'taxYears', 'dupMarks'];
 const LS_DATA = 'ff.data.v1';
 const LS_DEVICE = 'ff.device.v1';
 
@@ -171,7 +171,7 @@ export function emptyData() {
       createdAt: Date.now(),
     },
     categories: {}, accounts: {}, transactions: {}, budgets: {}, recurring: {}, goals: {}, investments: {}, invEntries: {}, rules: {},
-    paystubs: {}, taxDocs: {}, taxYears: {},
+    paystubs: {}, taxDocs: {}, taxYears: {}, dupMarks: {},
   };
 }
 

@@ -11,7 +11,7 @@ Controle de orçamento familiar compartilhado para celular, computador e tablet,
 | Tela | Para que serve |
 |---|---|
 | **Painel** | Receitas, despesas, saldo e taxa de poupança do mês. Mostra o consumo do orçamento com marcador de ritmo (contas fixas contam inteiras, o resto é proporcional aos dias), alertas, contas fixas a lançar, gráfico de 12 meses, gastos por grupo e por pessoa, e metas. |
-| **Lançamentos** | Lista por dia, com busca em todos os meses e filtros. Importa extratos CSV (Chase, Amex, BofA, Citi, Nubank, Itaú…) e exporta. |
+| **Lançamentos** | Lista por dia, com busca em todos os meses e filtros. Importa extratos CSV (Chase, Amex, BofA, Citi, Nubank, Itaú…) e exporta. Aponta **possíveis duplicados** para você conferir. |
 | **Orçamento** | Orçamento padrão mensal ou ajustado para um mês específico, previsto × realizado e **saldo a alocar** (orçamento base zero). O botão "Sugerir pela média de 3 meses" preenche os valores. A **visão anual** cruza 12 meses × categorias, com variação. |
 | **Investimentos** | Posições nos EUA e no Brasil (401(k), corretora, Tesouro, previdência…). Mostra patrimônio, variação no mês, **rendimento no ano já descontados aportes e resgates**, evolução em 12 meses e alocação por classe, moeda e titular. **Atualizar todos** faz o fechamento mensal de uma vez. |
 | **Contas fixas** | Aluguel, escola, internet, salários… lançados com um toque. Contas de valor variável pedem confirmação do valor. |
@@ -132,6 +132,7 @@ Para instalar como app:
 - **+** (ou a tecla **N** no computador) abre um novo lançamento. A categoria é sugerida pela descrição e a dica do que entra em cada categoria aparece abaixo dela.
 - **Início do mês:** no Painel, lance as contas fixas.
 - **Semanal ou mensal:** importe o extrato do cartão (Lançamentos › Importar extrato). Duplicados e pagamentos de fatura vêm desmarcados.
+- **Possíveis duplicados:** o Painel avisa e Lançamentos mostra a lista quando aparecem dois lançamentos de mesmo valor na mesma conta com poucos dias de diferença: lançado à mão e também importado (até 5 dias), o mesmo extrato importado duas vezes (até 3 dias) ou a mesma cobrança duas vezes no extrato (até 3 dias, a partir de US$ 25, sem números de referência diferentes). Transferências entre contas próprias ficam de fora. Você apaga um ou toca em **Manter os dois**; o app não apaga nada sozinho e não mostra de novo um par mantido.
 - **Fim do mês:** em Investimentos › **Atualizar todos**, informe os saldos e, se houver, os aportes ou resgates.
 
 ## Como a sincronização funciona
@@ -154,6 +155,7 @@ js/app.js               telas e interações
 js/store.js             modelo de dados, categorias, migração, cálculos
 js/fx.js                câmbio oficial (PTAX/BCB, reserva BCE)
 js/institutions.js      catálogo de bancos/cartões, ícones, fatura
+js/dupes.js             possíveis lançamentos duplicados
 repo-dados/             robô de cotações (vai no repositório PRIVADO de dados)
 js/i18n.js, i18n-en.js  idioma (português/inglês)
 js/github.js            leitura/gravação no GitHub

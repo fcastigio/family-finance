@@ -628,6 +628,21 @@ ul.plain { margin: 0; padding-left: 18px; font-size: 13px; display: flex; flex-d
 .rv-rule { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-top: 8px; padding: 8px; border-radius: 8px; background: var(--surface-2, rgba(0,0,0,.04)); font-size: 13px; }
 .rv-rule .rule-key { flex: 1; min-width: 120px; min-height: 36px; }
 .rv-rule[hidden] { display: none; }
+/* Possíveis duplicados */
+.dup-card .count { display: inline-block; min-width: 22px; padding: 0 6px; border-radius: 11px; background: #c98a00; color: #fff; font-size: 12px; text-align: center; vertical-align: 2px; }
+.dup-list, .dup-list ul { list-style: none; margin: 0; padding: 0; }
+.dup-group { padding: 10px 0; border-top: 1px solid var(--line); }
+.dup-why { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--text-2, inherit); }
+.dup-tx { display: flex; gap: 8px; align-items: center; padding: 4px 0; }
+.dup-open { flex: 1; min-width: 0; display: flex; justify-content: space-between; gap: 8px; align-items: center; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: none; font: inherit; color: var(--text); text-align: left; cursor: pointer; }
+.dup-open:hover { background: var(--surface-2, rgba(0,0,0,.03)); }
+.dup-d { min-width: 0; display: flex; flex-direction: column; }
+.dup-d b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 550; }
+.dup-d small { font-size: 12px; }
+.dup-tx .btn { min-height: 40px; }
+.dup-act { display: flex; justify-content: flex-end; margin-top: 6px; }
+.dup-act .btn { min-height: 40px; }
+
 .rule-list { list-style: none; padding: 0; margin: 6px 0 0; }
 .rule-list li { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-top: 1px solid var(--line); font-size: 14px; }
 

@@ -15,6 +15,7 @@ import {
 import { estimate, quarterlyPlan, taxParams, parsePaystub } from './tax.js';
 import { cashForecast, cardPayFrom, addDays, billDueOn } from './forecast.js';
 import { classifyTransfer } from './importxfer.js';
+import { findDuplicates, manualMatch } from './dupes.js';
 import { GitHubStore, makeInvite, parseInvite, serialize } from './github.js';
 import { parseCSV, guessMapping, rowsToTx, toCSV } from './csv.js';
 import { ratesOn, rateFromBRL, fxTable } from './fx.js';
@@ -47,7 +48,7 @@ const S = {
   mView: (() => { try { return localStorage.getItem('ff.mView') === 'mtd' ? 'mtd' : 'proj'; } catch { return 'proj'; } })(),
 };
 
-const APP_VERSION = '5.17';
+const APP_VERSION = '5.18';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -518,6 +519,8 @@ function attentionSection(mk, due, fc) {
     items.push(`<a class="at neg" href="#/ajustes"><span class="at-ic">🔑</span><span class="at-t">${n < 0 ? t('O token do GitHub deste aparelho venceu') : t('O token do GitHub deste aparelho vence em {n} dias', { n })}</span><span class="at-go">${t('Renovar')} ›</span></a>`);
   }
   const rv = reviewList().length;
+  const nd = dupGroups().length;
+  if (nd) items.push(`<a class="at warn" href="#/lancamentos" data-act="goDupes"><span class="at-ic">⧉</span><span class="at-t">${plural(nd, '{n} possível lançamento duplicado', '{n} possíveis lançamentos duplicados')}</span><span class="at-go">${t('Conferir')} ›</span></a>`);
   if (rv) items.push(`<a class="at warn" href="#/lancamentos" data-act="goReview"><span class="at-ic"><b class="rb-n">${rv}</b></span><span class="at-t">${plural(rv, 'lançamento para revisar', 'lançamentos para revisar')}</span><span class="at-go">›</span></a>`);
   if (mk === currentMonth()) {
     for (const r of fc) {
@@ -896,6 +899,43 @@ function tokenDaysLeft() {
   if (!d || !store.device.sync) return null;
   return Math.ceil((new Date(`${d}T23:59:59`) - new Date()) / 864e5);
 }
+// ---- Possíveis duplicados --------------------------------------------------------------------
+// Só mostra: nada é apagado sem a pessoa tocar em "Apagar". "Manter" grava o par em dupMarks
+// (sincroniza como os outros registros) para não aparecer de novo.
+function dupGroups() {
+  const kept = new Set(store.list('dupMarks').map((m) => m.id));
+  return findDuplicates(store.list('transactions'), { kept, toBase: baseAmount });
+}
+const DUP_WHY = {
+  manual: 'Lançado à mão e também importado do extrato?',
+  import: 'O mesmo extrato foi importado duas vezes?',
+  charge: 'O extrato traz a mesma cobrança duas vezes. Pagamento em dobro?',
+};
+function dupesSection() {
+  const groups = dupGroups();
+  if (!groups.length) return '';
+  const row = (tx) => {
+    const a = account(tx.accountId);
+    const src = tx.source === 'csv' || tx.source === 'extrato' ? t('extrato') : t('lançado à mão');
+    return `<li class="dup-tx">
+      <button type="button" class="dup-open" data-act="editTx" data-id="${tx.id}">
+        <span class="dup-d"><b>${esc(tx.desc || cname(cat(tx.categoryId)))}</b>
+          <small class="muted">${esc(dayLabel(tx.date))}${a ? ` · ${esc(a.name)}` : ''} · ${src}${tx.createdBy ? ` · ${esc(personName(tx.createdBy))}` : ''}${tx.receipt?.path ? ' · 📎' : ''}</small></span>
+        <span class="amt-line ${tx.type === 'income' ? 'pos' : ''}">${flag(tx.currency)}${tx.type === 'income' ? '+' : '−'} ${fmc(tx.amount, tx.currency || base())}</span>
+      </button>
+      <button type="button" class="btn ghost sm danger" data-act="dupDelete" data-id="${tx.id}">${t('Apagar')}</button></li>`;
+  };
+  return `<section class="card dup-card" id="duplicados">
+    <div class="card-head"><h2>${t('Possíveis duplicados')} <span class="count">${groups.length}</span></h2></div>
+    <p class="muted small">${t('Mesmo valor e mesma conta, com poucos dias de diferença. Apague o que estiver repetido ou toque em "Manter" se forem gastos diferentes. Nada é apagado sem você.')}</p>
+    <ul class="dup-list">${groups.map((g) => `<li class="dup-group">
+      <p class="dup-why">${t(DUP_WHY[g.kind])}</p>
+      <ul>${g.txs.map(row).join('')}</ul>
+      <div class="dup-act"><button type="button" class="btn sm" data-act="dupKeep" data-keys="${esc(g.pairs.join(','))}">${g.txs.length > 2 ? t('Manter todos') : t('Manter os dois')}</button></div>
+    </li>`).join('')}</ul>
+  </section>`;
+}
+
 // ---- Fila "Para revisar" ----------------------------------------------------------------------
 const reviewList = () => store.list('transactions').filter((tx) => tx.review && tx.type !== 'transfer').sort((a, b) => b.date.localeCompare(a.date));
 function reviewSection() {
@@ -1022,6 +1062,7 @@ function viewTransactions() {
     actions: `<button class="btn ghost sm" data-act="openImport">${t('Importar extrato')}</button>
       <button class="btn ghost sm" data-act="exportCsv">${t('Exportar')}</button>`,
   })}
+  ${dupesSection()}
   ${reviewSection()}
   <section class="filters">
     <input id="q" type="search" placeholder="${t('Buscar em todos os meses…')}" value="${esc(S.q)}" data-input="q" autocomplete="off">
@@ -3387,7 +3428,8 @@ function impBuildRows() {
   const ctx = { accounts: store.list('accounts'), transactions: existing, payFrom: cardPayFrom, billDue: billDueOn };
   st.rows = parsed.map((p) => {
     const dup = existing.some((tx) => tx.date === p.date && Math.abs(Number(tx.amount) - p.amount) < 0.005
-      && (normDesc(tx.desc) === normDesc(p.desc) || (st.accountId && tx.accountId === st.accountId)));
+      && (normDesc(tx.desc) === normDesc(p.desc) || (st.accountId && tx.accountId === st.accountId)))
+      || !!manualMatch(p, st.accountId, existing); // lançado à mão alguns dias antes do cartão registrar
     const xf = p.catName ? null : classifyTransfer(p, st.accountId, ctx);
     let categoryId = findCategory(p.catName, p.type) || guessCategory(p.desc, p.type);
     let review = !categoryId || /verificar|check/i.test(p.notes || '');
@@ -3433,6 +3475,14 @@ async function impDo() {
 // Eventos
 // =====================================================================
 const formOf = () => $('#modal-root form');
+/** Pergunta e exclui um lançamento (com os vinculados de IOF/câmbio e o comprovante). */
+function confirmDeleteTx(tx) {
+  if (!tx || !confirm(t('Excluir "{d}" ({v})?', { d: tx.desc || cname(cat(tx.categoryId)), v: fm(baseAmount(tx)) }))) return false;
+  store.remove('transactions', tx.id, `${t('Excluiu')} ${tx.desc || cname(cat(tx.categoryId))} ${fmc(tx.amount, tx.currency)}`);
+  for (const k of ['iof', 'fx']) { const l = linkedOf(tx.id, k); if (l) store.remove('transactions', l.id); }
+  if (tx.receipt?.path) deleteReceiptFile(tx.receipt.path);
+  return true;
+}
 const ACTIONS = {
   monthDrill: (el) => { S.drillOpen = {}; openMonthDrill(el.dataset.v, el.dataset.m, el.dataset.mode); },
   mView: (el) => { S.mView = el.dataset.v; try { localStorage.setItem('ff.mView', S.mView); } catch { /* */ } render(); },
@@ -3610,11 +3660,21 @@ const ACTIONS = {
   editTx: (el) => openTx(store.get('transactions', el.dataset.id)),
   deleteTx: () => {
     const tx = store.get('transactions', formOf().dataset.id);
-    if (!confirm(t('Excluir "{d}" ({v})?', { d: tx.desc || cname(cat(tx.categoryId)), v: fm(baseAmount(tx)) }))) return;
-    store.remove('transactions', tx.id, `${t('Excluiu')} ${tx.desc || cname(cat(tx.categoryId))} ${fmc(tx.amount, tx.currency)}`);
-    for (const k of ['iof', 'fx']) { const l = linkedOf(tx.id, k); if (l) store.remove('transactions', l.id); }
-    if (tx.receipt?.path) deleteReceiptFile(tx.receipt.path);
+    if (!confirmDeleteTx(tx)) return;
     closeModal(); toast(t('Lançamento excluído'));
+  },
+  goDupes: () => { location.hash = '#/lancamentos'; setTimeout(() => document.getElementById('duplicados')?.scrollIntoView({ behavior: 'smooth' }), 80); },
+  dupDelete: (el) => {
+    const tx = store.get('transactions', el.dataset.id);
+    if (!tx || !confirmDeleteTx(tx)) return;
+    render(); toast(t('Lançamento excluído'));
+  },
+  dupKeep: (el) => {
+    const keys = (el.dataset.keys || '').split(',').filter(Boolean);
+    if (!keys.length) return;
+    const first = store.get('transactions', keys[0].split('|')[0]);
+    store.upsertMany('dupMarks', keys.map((id) => ({ id, by: store.device.me })), `${t('Não é duplicado')}: ${first?.desc || ''}`);
+    render(); toast(t('Mantidos. Esse par não aparece mais.'));
   },
   duplicateTx: () => {
     const tx = store.get('transactions', formOf().dataset.id);
