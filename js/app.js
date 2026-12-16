@@ -11,6 +11,7 @@ import {
   guessCategory, ruleFor, ruleKey, recentCategories, newTxDefaults, CURRENCIES, INV_CLASSES, invEntriesOf, invStats,
   netWorthAt, toBase, MARKETS, MARKET_CURRENCY, MARKET_CLASS, quoteKey, unitsTimeline, invTimeline,
   ensureTemplateCategory, fxTransferCost, accountBalance, netWorthBreakdown, invLatest, savingsDest,
+  txParts, isSplit, txHasCategory, byCategoryRows, normalizeSplits,
 } from './store.js';
 import { estimate, quarterlyPlan, taxParams, parsePaystub } from './tax.js';
 import { cashForecast, cardPayFrom, addDays, billDueOn } from './forecast.js';
@@ -48,7 +49,7 @@ const S = {
   mView: (() => { try { return localStorage.getItem('ff.mView') === 'mtd' ? 'mtd' : 'proj'; } catch { return 'proj'; } })(),
 };
 
-const APP_VERSION = '5.19';
+const APP_VERSION = '5.20';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -665,7 +666,7 @@ function openMonthDrill(type, mk, mode = 'proj') {
   const day = todayISO().slice(8, 10);
   const isSav = (tx) => !!store.get('categories', tx.categoryId)?.savings;
   // Até hoje: só datas até hoje, comparando com os mesmos dias do mês anterior
-  const pick = (m) => txOfMonth(m).filter((tx) => tx.type === type && (isInc || !isSav(tx)) && (!mtd || tx.date.slice(8, 10) <= day));
+  const pick = (m) => byCategoryRows(txOfMonth(m)).filter((tx) => tx.type === type && (isInc || !isSav(tx)) && (!mtd || tx.date.slice(8, 10) <= day));
   const txs = pick(mk).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : baseAmount(b) - baseAmount(a)));
   const prevBy = {};
   for (const tx of pick(pm)) prevBy[tx.categoryId] = (prevBy[tx.categoryId] || 0) + baseAmount(tx);
@@ -675,7 +676,7 @@ function openMonthDrill(type, mk, mode = 'proj') {
   const real = txs.reduce((a, tx) => a + baseAmount(tx), 0);
   const pend = pending.reduce((a, d) => a + pendAmt(d), 0);
   const total = real + pend;
-  const savingsOut = isInc ? [] : txOfMonth(mk).filter((tx) => tx.type === 'expense' && isSav(tx));
+  const savingsOut = isInc ? [] : byCategoryRows(txOfMonth(mk)).filter((tx) => tx.type === 'expense' && isSav(tx));
   // Agrupa por categoria (lançado + a lançar), maior primeiro
   const groups = {};
   const g = (cid) => (groups[cid || ''] ||= { cid: cid || '', real: 0, pend: 0, txs: [], recs: [] });
@@ -689,7 +690,7 @@ function openMonthDrill(type, mk, mode = 'proj') {
     const foreign = (tx.currency || base()) !== base();
     return `<li class="dr-tx" data-act="drillEdit" data-id="${tx.id}">
       <span class="dr-d">${shortDate(tx.date).slice(0, 5)}</span>
-      <span class="dr-l"><b>${esc(tx.desc || cname(cat(tx.categoryId)))}</b>${a ? `<small class="muted">${esc(a.name)}${tx.receipt?.path ? ' · 📎' : ''}${tx.review ? ` · ${t('para revisar')}` : ''}</small>` : ''}</span>
+      <span class="dr-l"><b>${esc(tx.desc || cname(cat(tx.categoryId)))}</b>${a || tx.part ? `<small class="muted">${tx.part ? `✂️ ${t('parte de {v}', { v: fmc(tx.part.total, tx.currency || base()) })}${a ? ' · ' : ''}` : ''}${a ? esc(a.name) : ''}${tx.receipt?.path ? ' · 📎' : ''}${tx.review ? ` · ${t('para revisar')}` : ''}</small>` : ''}</span>
       <span class="dr-v">${fm(baseAmount(tx))}${foreign ? `<small class="muted">${flag(tx.currency)}${fmc(tx.amount, tx.currency)}</small>` : ''}</span></li>`;
   };
   const recRow = (r) => `<li class="dr-tx pend">
@@ -951,7 +952,7 @@ function reviewSection() {
     <ul class="review-list">${list.map((tx) => `<li data-id="${tx.id}">
       <div class="rv-top"><b>${esc(tx.desc || '—')}</b><span class="amt-line ${tx.type === 'income' ? 'pos' : ''}">${flag(tx.currency)}${tx.type === 'income' ? '+' : '−'} ${fmc(tx.amount, tx.currency || base())}</span></div>
       <small class="muted">${esc(dayLabel(tx.date))}${account(tx.accountId) ? ` · ${esc(account(tx.accountId).name)}` : ''}${tx.notes ? ` · ${esc(tx.notes)}` : ''}</small>
-      <div class="rv-act"><select data-change="reviewCat" data-id="${tx.id}" aria-label="${t('Categoria')}">${opts(tx)}</select>
+      <div class="rv-act">${isSplit(tx) ? `<button type="button" class="link small" data-act="editTx" data-id="${tx.id}">✂️ ${esc(txParts(tx).map((x) => cname(cat(x.categoryId))).join(' + '))}</button>` : `<select data-change="reviewCat" data-id="${tx.id}" aria-label="${t('Categoria')}">${opts(tx)}</select>`}
         <button class="btn sm primary" data-act="reviewOk" data-id="${tx.id}" aria-label="${t('Confirmar')}">✓</button></div>
       ${S.ruleFor === tx.id && rulePrompt(tx) ? `<div class="rv-rule">${rulePrompt(tx)}</div>` : ''}</li>`).join('')}</ul>
     ${all.length > list.length ? `<p class="muted small">${t('Mostrando 25 de {n}.', { n: all.length })}</p>` : ''}
@@ -959,6 +960,7 @@ function reviewSection() {
 }
 /** Linha "Criar regra?" depois de trocar a categoria de um lançamento. */
 function rulePrompt(tx) {
+  if (isSplit(tx)) return '';
   const key = ruleKey(tx.desc);
   if (!key || ruleFor(tx.desc, tx.type)?.categoryId === tx.categoryId) return '';
   const same = store.list('transactions').filter((x) => x.id !== tx.id && x.type === tx.type && x.categoryId !== tx.categoryId
@@ -971,7 +973,7 @@ function rulePrompt(tx) {
 }
 
 function topExpenses(mk) {
-  const list = txOfMonth(mk).filter((tx) => tx.type === 'expense' && !cat(tx.categoryId).savings)
+  const list = byCategoryRows(txOfMonth(mk)).filter((tx) => tx.type === 'expense' && !cat(tx.categoryId).savings)
     .sort((a, b) => baseAmount(b) - baseAmount(a)).slice(0, 6);
   if (!list.length) return `<p class="empty">${t('Sem despesas neste mês.')}</p>`;
   const tot = monthSummary(mk).expense;
@@ -980,7 +982,7 @@ function topExpenses(mk) {
     const v = baseAmount(tx);
     return `<li><button type="button" data-act="editTx" data-id="${tx.id}">
       <span class="tl-ic">${esc(c.icon || '•')}</span>
-      <span class="tl-l"><b>${esc(tx.desc || cname(c))}</b><small class="muted">${shortDate(tx.date).slice(0, 5)} · ${esc(cname(c))}</small></span>
+      <span class="tl-l"><b>${esc(tx.desc || cname(c))}</b><small class="muted">${shortDate(tx.date).slice(0, 5)} · ${esc(cname(c))}${tx.part ? ` · ✂️ ${t('parte de {v}', { v: fmc(tx.part.total, tx.currency || base()) })}` : ''}</small></span>
       <span class="tl-v">${fm0(v)}<small class="muted">${tot ? pct(v / tot) : ''}</small></span></button></li>`;
   }).join('')}</ul>`;
 }
@@ -1038,11 +1040,11 @@ function filteredTx() {
   let list = qRaw ? store.list('transactions') : txOfMonth(S.month);
   if (qRaw) {
     list = list.filter((tx) => normDesc(tx.desc).includes(q) || (tx.desc || '').toLowerCase().includes(qRaw)
-      || (tx.notes || '').toLowerCase().includes(qRaw) || cname(cat(tx.categoryId)).toLowerCase().includes(qRaw)
+      || (tx.notes || '').toLowerCase().includes(qRaw) || txParts(tx).some((x) => cname(cat(x.categoryId)).toLowerCase().includes(qRaw))
       || String(tx.amount).includes(qRaw));
   }
   const { cat: fc, person, account: fa, type } = S.f;
-  if (fc) list = list.filter((tx) => (fc.startsWith('g:') ? cat(tx.categoryId).group === fc.slice(2) : tx.categoryId === fc));
+  if (fc) list = list.filter((tx) => (fc.startsWith('g:') ? txParts(tx).some((x) => cat(x.categoryId).group === fc.slice(2)) : txHasCategory(tx, fc)));
   if (person) list = list.filter((tx) => (tx.createdBy || '') === person);
   if (fa) list = list.filter((tx) => (tx.accountId || '') === fa || (tx.type === 'transfer' && fa && tx.toAccountId === fa));
   if (type) list = list.filter((tx) => tx.type === type);
@@ -1108,12 +1110,17 @@ function txRow(tx) {
   const to = isT ? account(tx.toAccountId) : null;
   const foreign = tx.currency && tx.currency !== base();
   const side = (x) => (x ? `${acctLogo(x, 'xs')}${esc(x.name)}` : esc(t('fora do app')));
+  const parts = isT ? [] : txParts(tx);
+  const split = parts.length > 1;
+  const cur = tx.currency || base();
   const meta1 = isT
     ? `${esc(t('Transferência'))} · ${side(a)} → ${side(to)}`
-    : [cname(c)].filter(Boolean).map(esc).join(' · ') + (a ? ` · ${acctLogo(a, 'xs')}${esc(a.name)}` : '');
+    : split
+      ? parts.map((x) => `${esc(cname(cat(x.categoryId)))} ${fmc(x.amount, cur)}`).join(' + ') + (a ? ` · ${acctLogo(a, 'xs')}${esc(a.name)}` : '')
+      : [cname(c)].filter(Boolean).map(esc).join(' · ') + (a ? ` · ${acctLogo(a, 'xs')}${esc(a.name)}` : '');
   return `<li><button class="tx" data-act="editTx" data-id="${tx.id}">
-    <span class="tx-ic">${esc(c.icon)}</span>
-    <span class="tx-main"><b>${esc(tx.desc || (isT ? t('Transferência') : cname(c)))}</b><small>${tx.createdBy ? `<i class="by" title="${esc(t('Lançado por {n}', { n: personName(tx.createdBy) }))}">${esc(initial(tx.createdBy))}</i>` : ''}${meta1}${tx.recurringId ? ' · ↻' : ''}${tx.notes ? ' · ✎' : ''}${tx.receipt?.path ? ' · 📎' : ''}</small></span>
+    <span class="tx-ic">${split ? '✂️' : esc(c.icon)}</span>
+    <span class="tx-main"><b>${esc(tx.desc || (isT ? t('Transferência') : cname(c)))}</b><small ${split ? `title="${esc(parts.map((x) => `${cname(cat(x.categoryId))}: ${fmc(x.amount, cur)}`).join(' · '))}"` : ''}>${tx.createdBy ? `<i class="by" title="${esc(t('Lançado por {n}', { n: personName(tx.createdBy) }))}">${esc(initial(tx.createdBy))}</i>` : ''}${meta1}${tx.recurringId ? ' · ↻' : ''}${tx.notes ? ' · ✎' : ''}${tx.receipt?.path ? ' · 📎' : ''}</small></span>
     <span class="tx-amt ${tx.type === 'income' ? 'pos' : isT ? 'xfer' : ''}"><span class="amt-line">${flag(tx.currency)}${tx.type === 'income' ? '+' : isT ? '⇄' : '−'} ${fmc(tx.amount, tx.currency || base())}</span>
       ${isT && tx.toAmount ? `<small>→ ${fmc(tx.toAmount, tx.toCurrency)}</small>` : foreign ? `<small>≈ ${fm(baseAmount(tx))}</small>` : ''}</span>
   </button></li>`;
@@ -2551,6 +2558,13 @@ function openTx(tx) {
       <div class="chips quick"></div>
       <select name="categoryId" aria-label="${t('Categoria')}"></select>
       <small class="cat-hint muted"></small>
+      <button type="button" class="link small split-start" data-act="splitStart">✂️ ${t('Dividir entre categorias')}</button>
+      <div class="split-box" hidden>
+        <div class="split-head"><b>✂️ ${t('Dividido entre categorias')}</b><button type="button" class="link small" data-act="splitCancel">${t('Não dividir')}</button></div>
+        <div class="split-rows"></div>
+        <div class="split-foot"><button type="button" class="btn ghost sm" data-act="splitAdd">+ ${t('Parte')}</button><small class="split-status muted"></small></div>
+        <small class="muted">${t('Deixe um valor em branco para ele ficar com o restante.')}</small>
+      </div>
     </div>
     <label class="dest-field" hidden>${t('Para onde foi o dinheiro')}<select name="destId" ${tr.destId != null ? 'data-touched="1"' : ''}>${destOptions(savingsDest(tr) || tr.destId || '')}</select>
       <small class="muted">${t('O valor sai da conta e entra aqui: o patrimônio não muda e o saldo do destino sobe até o próximo extrato.')}</small></label>
@@ -2577,6 +2591,7 @@ function openTx(tx) {
     onMount: (m) => {
       const f = m.querySelector('form');
       fillCategories(f, tr.categoryId);
+      if (tr.type !== 'transfer' && isSplit(tr)) splitOpen(f, txParts(tr));
       updateFx(f);
       if (cur !== base()) fillFxForDate(f);
       updateXfer(f);
@@ -2629,6 +2644,73 @@ function showCatHint(f) {
   updateDest(f);
 }
 
+// ---- Dividir um lançamento entre categorias ----
+// Só categorias de receita ou despesa comuns (poupança fica fora: o valor iria para um destino).
+const splitCats = (type) => categoriesSorted(type).filter((c) => !c.savings);
+function splitRowHtml(type, part = {}) {
+  const opts = groupsOf(type).map((g) => {
+    const cs = splitCats(type).filter((c) => c.group === g);
+    return cs.length ? `<optgroup label="${esc(groupName(g))}">${cs.map((c) => `<option value="${c.id}" ${c.id === part.categoryId ? 'selected' : ''}>${esc(c.icon)} ${esc(cname(c))}</option>`).join('')}</optgroup>` : '';
+  }).join('');
+  return `<div class="split-row">
+    <select class="sp-cat" aria-label="${t('Categoria')}"><option value="">${t('Categoria…')}</option>${opts}</select>
+    <input class="sp-amt" inputmode="decimal" placeholder="0.00" value="${part.amount != null && part.amount !== '' ? Number(part.amount).toFixed(2) : ''}" autocomplete="off" aria-label="${t('Valor')}">
+    <button type="button" class="btn ghost sm sp-del" data-act="splitDel" aria-label="${t('Remover')}">×</button></div>`;
+}
+const SPLIT_HIDE = ['.chips.quick', 'select[name=categoryId]', '.cat-hint', '.split-start'];
+const splitOn = (f) => !!f.querySelector('.split-box') && !f.querySelector('.split-box').hidden;
+function splitOpen(f, parts) {
+  const box = f.querySelector('.split-box');
+  if (!box) return;
+  box.querySelector('.split-rows').innerHTML = parts.map((x) => splitRowHtml(f.type.value, x)).join('');
+  box.hidden = false;
+  for (const sel of SPLIT_HIDE) { const el = f.querySelector(sel); if (el) el.hidden = true; }
+  f.querySelector('.dest-field').hidden = true;
+  updateSplit(f);
+}
+function splitClose(f) {
+  const box = f.querySelector('.split-box');
+  if (!box) return;
+  box.hidden = true;
+  box.querySelector('.split-rows').innerHTML = '';
+  for (const sel of SPLIT_HIDE) { const el = f.querySelector(sel); if (el) el.hidden = false; }
+  showCatHint(f);
+}
+function splitRows(f) {
+  return $$('.split-row', f).map((r) => ({ categoryId: r.querySelector('.sp-cat').value, raw: r.querySelector('.sp-amt').value.trim(), el: r }));
+}
+/** Mostra quanto falta distribuir; o valor em branco (se houver um só) fica com o restante. */
+function updateSplit(f) {
+  if (!splitOn(f)) return;
+  const total = round2(Math.abs(parseAmount(f.amount.value)) || 0);
+  const cur = f.currency.value;
+  const rows = splitRows(f);
+  const typed = rows.filter((r) => r.raw);
+  const sum = round2(typed.reduce((a, r) => a + (Math.abs(parseAmount(r.raw)) || 0), 0));
+  const rest = round2(total - sum);
+  const blanks = rows.filter((r) => !r.raw);
+  for (const r of rows) r.el.querySelector('.sp-amt').placeholder = !r.raw && blanks.length === 1 && rest > 0 ? rest.toFixed(2) : '0.00';
+  const st = f.querySelector('.split-status');
+  st.classList.remove('neg', 'pos');
+  if (!total) { st.textContent = t('Informe o valor total'); return; }
+  if (blanks.length === 1 && rest > 0) { st.textContent = t('{v} fica na parte em branco', { v: fmc(rest, cur) }); st.classList.add('pos'); return; }
+  if (Math.abs(rest) < 0.005) { st.textContent = t('A soma confere com o total'); st.classList.add('pos'); return; }
+  st.textContent = rest > 0 ? t('Falta distribuir {v}', { v: fmc(rest, cur) }) : t('As partes passam do total em {v}', { v: fmc(-rest, cur) });
+  st.classList.add('neg');
+}
+/** Lê as partes do formulário. Devolve { splits, categoryId } ou { error }. */
+function readSplit(f, total) {
+  const rows = splitRows(f).filter((r) => r.categoryId || r.raw);
+  const blanks = rows.filter((r) => !r.raw);
+  if (blanks.length > 1) return { error: t('Informe o valor de cada parte (só uma pode ficar em branco)') };
+  const typedSum = round2(rows.filter((r) => r.raw).reduce((a, r) => a + (Math.abs(parseAmount(r.raw)) || 0), 0));
+  const parts = rows.map((r) => ({ categoryId: r.categoryId, amount: r.raw ? round2(Math.abs(parseAmount(r.raw)) || 0) : round2(total - typedSum) }));
+  const out = normalizeSplits(parts, total);
+  if (out.error === 'sum') return { error: t('As partes somam {s}; o total é {v}', { s: fmc(out.sum, f.currency.value), v: fmc(total, f.currency.value) }) };
+  if (out.error) return { error: t('Cada parte precisa de categoria e valor') };
+  return out;
+}
+
 function updateFx(f) {
   const cur = f.currency.value;
   const row = f.querySelector('.fx-row');
@@ -2645,7 +2727,9 @@ function saveTx(f, again) {
   const amount = round2(Math.abs(parseAmount(f.amount.value)));
   if (!amount) { toast(t('Informe o valor'), 'err'); f.amount.focus(); return; }
   const isTransfer = f.type.value === 'transfer';
-  if (!isTransfer && !f.categoryId.value) { toast(t('Escolha a categoria'), 'err'); return; }
+  const split = !isTransfer && splitOn(f) ? readSplit(f, amount) : null;
+  if (split?.error) { toast(split.error, 'err'); return; }
+  if (!isTransfer && !split && !f.categoryId.value) { toast(t('Escolha a categoria'), 'err'); return; }
   if (isTransfer && !f.accountId.value && f.fromOut.value !== '1') { toast(t('Escolha a conta de origem'), 'err'); return; }
   if (isTransfer && !f.accountId.value && !f.toAccountId.value) { toast(t('Uma das duas contas precisa ser do app'), 'err'); return; }
   const currency = f.currency.value;
@@ -2655,7 +2739,8 @@ function saveTx(f, again) {
     amount, currency,
     fx: currency === base() ? 1 : (parseAmount(f.fx.value) || rateFor(currency)),
     desc: f.desc.value.trim(),
-    categoryId: isTransfer ? '' : f.categoryId.value,
+    categoryId: isTransfer ? '' : split ? split.categoryId : f.categoryId.value,
+    splits: split?.splits || null,
     toAccountId: isTransfer ? f.toAccountId.value : '',
     date: f.date.value || todayISO(),
     accountId: f.accountId.value,
@@ -2663,7 +2748,7 @@ function saveTx(f, again) {
     taxTag: f.taxTag?.value || null,
   };
   const destBox = f.querySelector('.dest-field');
-  rec.destId = destBox && !destBox.hidden ? f.destId.value : null;
+  rec.destId = destBox && !destBox.hidden && !rec.splits ? f.destId.value : null;
   const toAmount = round2(Math.abs(parseAmount(f.toAmount?.value) || 0));
   if (isTransfer && f.toCurrency?.value && toAmount) {
     Object.assign(rec, { toAmount, toCurrency: f.toCurrency.value, toFx: f._toFxValue || (f.toCurrency.value === base() ? 1 : rateFor(f.toCurrency.value)) });
@@ -3169,7 +3254,7 @@ async function invImpDo(btn) {
 function openCategory(id) {
   const c = id ? store.get('categories', id) : { type: 'expense', icon: '📦', group: '' };
   const groups = [...new Set(store.list('categories').map((x) => x.group))];
-  const used = id ? store.list('transactions').filter((tx) => tx.categoryId === id).length : 0;
+  const used = id ? store.list('transactions').filter((tx) => txHasCategory(tx, id)).length : 0;
   openModal(`<form data-form="category" class="form" data-id="${c.id || ''}">
     ${modalHead(id ? t('Editar categoria') : t('Nova categoria'))}
     <div class="row2 icon-name"><label>${t('Ícone')}<input name="icon" value="${esc(c.icon || '')}" maxlength="4"></label>
@@ -3747,6 +3832,28 @@ const ACTIONS = {
     f.color.value = el.dataset.v;
     $$('.swatch', f).forEach((x) => x.classList.toggle('on', x === el));
   },
+  splitStart: (el) => {
+    const f = el.closest('form');
+    const c = store.get('categories', f.categoryId.value);
+    splitOpen(f, [{ categoryId: c && !c.savings ? c.id : '' }, {}]);
+  },
+  splitAdd: (el) => {
+    const f = el.closest('form');
+    f.querySelector('.split-rows').insertAdjacentHTML('beforeend', splitRowHtml(f.type.value));
+    updateSplit(f);
+  },
+  splitDel: (el) => {
+    const f = el.closest('form');
+    const row = el.closest('.split-row');
+    row.parentNode.removeChild(row);
+    if (!$$('.split-row', f).length) splitClose(f); else updateSplit(f);
+  },
+  splitCancel: (el) => {
+    const f = el.closest('form');
+    const first = splitRows(f).find((r) => r.categoryId);
+    splitClose(f);
+    if (first) fillCategories(f, first.categoryId);
+  },
   pickCat: (el) => {
     const f = el.closest('form');
     f.categoryId.value = el.dataset.id;
@@ -3877,7 +3984,7 @@ const ACTIONS = {
   editCategory: (el) => openCategory(el.dataset.id),
   deleteCategory: () => {
     const c = store.get('categories', formOf().dataset.id);
-    const used = store.list('transactions').filter((tx) => tx.categoryId === c.id).length;
+    const used = store.list('transactions').filter((tx) => txHasCategory(tx, c.id)).length;
     if (!confirm(used ? t('{n} lançamento(s) usam "{d}" e ficarão como "Sem categoria". Excluir mesmo assim?', { n: used, d: cname(c) }) : t('Excluir a categoria "{d}"?', { d: cname(c) }))) return;
     store.remove('categories', c.id, `${t('Excluiu categoria')} ${cname(c)}`); closeModal();
   },
@@ -3923,10 +4030,12 @@ const ACTIONS = {
 
 function exportCsv(list, tag) {
   const rows = [[t('Data'), t('Tipo'), t('Descrição'), t('Categoria'), t('Grupo'), t('Lançado por'), t('Conta'), t('Moeda'), t('Valor'), t('Câmbio'), `${t('Valor')} ${base()}`, t('Observações')]];
-  for (const tx of list) {
+  // Lançamento dividido: uma linha por parte (a soma por categoria fica certa na planilha).
+  for (const tx of byCategoryRows(list)) {
     const c = cat(tx.categoryId);
+    const note = [tx.part ? t('parte {i} de {n} · total {v}', { i: tx.part.i + 1, n: tx.part.n, v: fmc(tx.part.total, tx.currency || base()) }) : '', tx.notes || ''].filter(Boolean).join(' · ');
     rows.push([tx.date, tx.type === 'income' ? t('Receita') : tx.type === 'transfer' ? t('Transferência') : t('Despesa'), tx.desc, cname(c), groupName(c.group), personName(tx.createdBy),
-      account(tx.accountId)?.name || '', tx.currency || base(), tx.amount, tx.fx || 1, baseAmount(tx), tx.notes || '']);
+      account(tx.accountId)?.name || '', tx.currency || base(), tx.amount, tx.fx || 1, baseAmount(tx), note]);
   }
   download(`lancamentos-${tag}.csv`, '﻿' + toCSV(rows), 'text/csv');
 }
@@ -3984,7 +4093,7 @@ const CHANGES = {
   tokenExpiry: (el) => { store.device.tokenExpiry = el.value || ''; store.saveDevice(); render(); },
   reviewCat: (el) => {
     const tx = store.get('transactions', el.dataset.id);
-    if (!tx || el.value === tx.categoryId) return;
+    if (!tx || el.value === tx.categoryId || isSplit(tx)) return;
     S.ruleFor = tx.id;
     store.upsert('transactions', { id: tx.id, categoryId: el.value, updatedBy: store.device.me }, `${t('Revisou')} ${tx.desc}`);
     render();
@@ -4472,6 +4581,7 @@ function bindGlobalEvents() {
           updateDest(f);
         }
         if (!tr) fillCategories(f, '');
+        if (f.dataset.form === 'tx' && splitOn(f)) { if (tr) splitClose(f); else splitOpen(f, [{}, {}]); }
       }
       if (el.name === 'destId') el.dataset.touched = '1';
       if (el.name === 'categoryId') {
@@ -4532,6 +4642,7 @@ function bindGlobalEvents() {
     if (el.form?.dataset.form === 'tx') {
       if (el.name === 'fx') { el.dataset.manual = '1'; const n = el.form.querySelector('.fx-src'); if (n) n.textContent = t('informado manualmente'); }
       if (el.name === 'amount' || el.name === 'fx') updateFx(el.form);
+      if (el.name === 'amount' || el.classList.contains('sp-amt')) updateSplit(el.form);
       if (['amount', 'fx', 'toAmount', 'fees'].includes(el.name)) updateXfer(el.form);
     }
   });

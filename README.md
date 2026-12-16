@@ -130,6 +130,7 @@ Para instalar como app:
 ## Uso no dia a dia
 
 - **+** (ou a tecla **N** no computador) abre um novo lançamento. A categoria é sugerida pela descrição e a dica do que entra em cada categoria aparece abaixo dela.
+- **Uma nota em mais de uma categoria** (ex.: presentes e roupas na mesma compra): no lançamento, toque em **✂️ Dividir entre categorias** e informe a categoria e o valor de cada parte. Deixe um valor em branco e ele fica com o restante. Painel, orçamento, visão anual, filtros e exportação contam cada parte na sua categoria; o saldo da conta e os possíveis duplicados usam o valor total. Categorias de poupança ficam fora da divisão.
 - **Início do mês:** no Painel, lance as contas fixas.
 - **Semanal ou mensal:** importe o extrato do cartão (Lançamentos › Importar extrato). Duplicados e pagamentos de fatura vêm desmarcados.
 - **Possíveis duplicados:** o Painel avisa e Lançamentos mostra a lista quando aparecem dois lançamentos de mesmo valor na mesma conta com poucos dias de diferença: lançado à mão e também importado (até 5 dias), o mesmo extrato importado duas vezes (até 3 dias) ou a mesma cobrança duas vezes no extrato (até 3 dias, a partir de US$ 25, sem números de referência diferentes). Transferências entre contas próprias ficam de fora. Você apaga um ou toca em **Manter os dois**; o app não apaga nada sozinho e não mostra de novo um par mantido.

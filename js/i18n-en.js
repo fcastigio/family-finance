@@ -1046,5 +1046,20 @@ export const EN = {
  "— atualizo à mão —": "— I update it by hand —",
  "— não entra na declaração —": "— not for the tax return —",
  "…dos quais qualificados": "…of which qualified",
- "📎 A foto será guardada como comprovante ({k} KB).": "📎 The photo will be saved as the receipt ({k} KB)."
+ "📎 A foto será guardada como comprovante ({k} KB).": "📎 The photo will be saved as the receipt ({k} KB).",
+ "parte de {v}": "part of {v}",
+ "parte {i} de {n} · total {v}": "part {i} of {n} · total {v}",
+ "Dividir entre categorias": "Split across categories",
+ "Dividido entre categorias": "Split across categories",
+ "Não dividir": "Don't split",
+ "Parte": "Part",
+ "Deixe um valor em branco para ele ficar com o restante.": "Leave one amount blank and it takes the rest.",
+ "Informe o valor total": "Enter the total amount",
+ "{v} fica na parte em branco": "{v} goes to the blank part",
+ "A soma confere com o total": "The parts add up to the total",
+ "Falta distribuir {v}": "{v} left to split",
+ "As partes passam do total em {v}": "The parts exceed the total by {v}",
+ "Informe o valor de cada parte (só uma pode ficar em branco)": "Enter each part's amount (only one can be blank)",
+ "As partes somam {s}; o total é {v}": "The parts add up to {s}; the total is {v}",
+ "Cada parte precisa de categoria e valor": "Each part needs a category and an amount"
 };

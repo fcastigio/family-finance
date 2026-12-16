@@ -474,6 +474,72 @@ export function groupsOf(type = 'expense') {
   return g;
 }
 
+// =====================================================================
+// Lançamento dividido entre categorias (ex.: uma nota com presentes e roupas).
+// `splits`: [{ categoryId, amount }] na moeda do lançamento, somando o valor total.
+// `categoryId` continua sendo a categoria da maior parte (versões antigas do app e
+// regras de categoria seguem funcionando com ela).
+// =====================================================================
+
+/** Partes de um lançamento por categoria. Sem divisão: uma parte com o valor inteiro.
+ *  Se a soma das partes não bater com o valor (ex.: valor editado num aparelho com versão
+ *  antiga), a diferença fica na categoria principal. */
+export function txParts(tx) {
+  const amount = Number(tx?.amount) || 0;
+  const sp = tx && tx.type !== 'transfer' && Array.isArray(tx.splits)
+    ? tx.splits.filter((x) => x && x.categoryId && Number(x.amount)) : [];
+  if (sp.length < 2) return [{ categoryId: tx?.categoryId || '', amount }];
+  const parts = sp.map((x) => ({ categoryId: x.categoryId, amount: round2(Number(x.amount)) }));
+  const diff = round2(amount - parts.reduce((a, x) => a + x.amount, 0));
+  if (Math.abs(diff) >= 0.005) {
+    const p = parts.find((x) => x.categoryId === tx.categoryId) || parts[0];
+    p.amount = round2(p.amount + diff);
+  }
+  return parts;
+}
+
+export const isSplit = (tx) => txParts(tx).length > 1;
+
+/** Ids das categorias de um lançamento (todas as partes). */
+export const txCategoryIds = (tx) => [...new Set(txParts(tx).map((x) => x.categoryId))];
+
+/** O lançamento (ou uma das suas partes) está nesta categoria? */
+export const txHasCategory = (tx, id) => txParts(tx).some((x) => x.categoryId === id);
+
+/**
+ * Lista "por categoria": cada parte de um lançamento dividido vira uma cópia com a categoria
+ * e o valor da parte (mesmo id, com `part` = {i, n, total}). Os demais passam como estão.
+ */
+export function byCategoryRows(txs) {
+  const out = [];
+  for (const tx of txs) {
+    const parts = txParts(tx);
+    if (parts.length < 2) { out.push(tx); continue; }
+    parts.forEach((x, i) => out.push({ ...tx, categoryId: x.categoryId, amount: x.amount, part: { i, n: parts.length, total: Number(tx.amount) || 0 } }));
+  }
+  return out;
+}
+
+/**
+ * Valida e normaliza as partes informadas no formulário: junta partes da mesma categoria,
+ * exige soma igual ao total. Devolve { splits, categoryId } (splits null se sobrar uma parte só)
+ * ou { error, sum }.
+ */
+export function normalizeSplits(rows, total) {
+  const by = new Map();
+  for (const r of rows) {
+    const a = round2(Number(r.amount) || 0);
+    if (!r.categoryId || !(a > 0)) return { error: 'part' };
+    by.set(r.categoryId, round2((by.get(r.categoryId) || 0) + a));
+  }
+  const parts = [...by].map(([categoryId, amount]) => ({ categoryId, amount }));
+  if (!parts.length) return { error: 'part' };
+  const sum = round2(parts.reduce((a, x) => a + x.amount, 0));
+  if (Math.abs(sum - round2(total)) >= 0.005) return { error: 'sum', sum };
+  const main = parts.reduce((b, x) => (x.amount > b.amount ? x : b), parts[0]);
+  return parts.length < 2 ? { splits: null, categoryId: parts[0].categoryId } : { splits: parts, categoryId: main.categoryId };
+}
+
 export function txOfMonth(mk) {
   return store.list('transactions').filter((t) => monthOf(t.date) === mk);
 }
@@ -490,7 +556,7 @@ export function monthSummary(mk, until = '') {
   const byCat = {};
   const byPerson = {};
   let income = 0, expense = 0, savings = 0;
-  for (const t of txs) {
+  for (const t of byCategoryRows(txs)) {
     if (t.type === 'transfer') continue; // transferências não são receita nem despesa
     const v = baseAmount(t);
     const cat = store.get('categories', t.categoryId);
@@ -667,7 +733,7 @@ export function unitsTimeline(inv) {
  * padrão da categoria.
  */
 export function savingsDest(tx) {
-  if (!tx || tx.type !== 'expense') return '';
+  if (!tx || tx.type !== 'expense' || isSplit(tx)) return '';
   const c = store.get('categories', tx.categoryId);
   if (!c?.savings) return '';
   return tx.destId != null ? tx.destId : (c.destId || '');
