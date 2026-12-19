@@ -1,7 +1,7 @@
 // Service worker: o app abre offline. Rede primeiro (para sempre pegar a versão
 // nova publicada no GitHub Pages) e cache como reserva. A API do GitHub nunca é
 // cacheada — os dados financeiros ficam só no localStorage do aparelho.
-const CACHE = 'financas-v5-21';
+const CACHE = 'financas-v5-22';
 const ICONS = 'financas-icons-v1';
 const OCR = 'financas-ocr-v1'; // leitor de recibos (~8 MB), baixado só quando usado
 const ICON_HOSTS = ['www.google.com', 't0.gstatic.com', 't1.gstatic.com', 't2.gstatic.com', 't3.gstatic.com', 'icons.duckduckgo.com'];
@@ -43,16 +43,20 @@ self.addEventListener('fetch', (e) => {
     }))));
     return;
   }
+  // Rede primeiro. Com sinal fraco (a resposta demora mais de 4 s), abre com a cópia guardada
+  // e a resposta da rede, quando chegar, atualiza o cache para a próxima vez.
+  const net = fetch(e.request).then((res) => {
+    if (res.ok) {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copy));
+    }
+    return res;
+  });
+  const cached = () => caches.match(e.request, { ignoreSearch: true });
+  const slow = new Promise((resolve) => setTimeout(resolve, 4000)).then(cached);
+  e.waitUntil(net.catch(() => {}));
   e.respondWith(
-    fetch(e.request)
-      .then((res) => {
-        if (res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
-        }
-        return res;
-      })
-      .catch(() => caches.match(e.request, { ignoreSearch: true })
-        .then((r) => r || caches.match('./index.html'))),
+    Promise.race([net, slow.then((r) => r || net)])
+      .catch(() => cached().then((r) => r || caches.match('./index.html'))),
   );
 });

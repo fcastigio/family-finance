@@ -49,7 +49,7 @@ const S = {
   mView: (() => { try { return localStorage.getItem('ff.mView') === 'mtd' ? 'mtd' : 'proj'; } catch { return 'proj'; } })(),
 };
 
-const APP_VERSION = '5.21';
+const APP_VERSION = '5.22';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -147,6 +147,7 @@ function init() {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
   bindGlobalEvents();
+  trackViewport();
   store.subscribe((kind) => {
     scheduleRender(kind);
     if (kind === 'local') scheduleSync();
@@ -164,6 +165,22 @@ function init() {
     if (document.visibilityState === 'visible') syncNow({ silent: true });
   });
   window.addEventListener('online', () => (gh ? syncNow({ silent: true }) : autoFx()));
+}
+
+/** Área visível da tela em variáveis CSS. No iPhone o teclado não encolhe a página, então a janela
+ *  (modal) usa estes valores para ficar acima do teclado, com o botão Salvar à vista. */
+function trackViewport() {
+  const vv = window.visualViewport;
+  if (!vv) return;
+  const root = document.documentElement.style;
+  const set = () => {
+    if (Math.abs(vv.scale - 1) > 0.01) return; // com zoom de pinça, mantém o último valor
+    root.setProperty('--vv-h', vv.height + 'px');
+    root.setProperty('--vv-top', vv.offsetTop + 'px');
+  };
+  vv.addEventListener('resize', set);
+  vv.addEventListener('scroll', set);
+  set();
 }
 
 function readHash() {
@@ -2792,7 +2809,7 @@ function openRecurring(id) {
     </div>
     <label class="check"><input type="checkbox" name="variable" ${r.variable ? 'checked' : ''}> ${t('Valor variável (confirmar o valor a cada mês)')}</label>
     <div class="cat-pick"><div class="chips quick"></div><select name="categoryId" required></select><small class="cat-hint muted"></small></div>
-    <label>${t('Dia do mês')}<input type="number" name="day" min="1" max="31" value="${r.day || 1}" required></label>
+    <label>${t('Dia do mês')}<input type="number" inputmode="numeric" name="day" min="1" max="31" value="${r.day || 1}" required></label>
     <label>${t('Conta / cartão')}<select name="accountId"><option value="">—</option>${accounts.map((a) => `<option value="${a.id}" ${r.accountId === a.id ? 'selected' : ''}>${esc(a.name)}</option>`).join('')}</select></label>
     <div class="row2">
       <label>${t('A partir de')}<input type="month" name="startMonth" value="${r.startMonth || currentMonth()}"></label>
@@ -3333,8 +3350,8 @@ function openAccount(id, kindHint) {
       <div class="row3">
         <label>${t('Bandeira')}<select name="network"><option value="">—</option>${Object.entries(NETWORKS).map(([k, v]) => `<option value="${k}" ${a.network === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
         <label>${t('Final do cartão')}<input name="last4" value="${esc(a.last4 || '')}" inputmode="numeric" maxlength="4" pattern="[0-9]{0,4}" placeholder="1234"></label>
-        <label>${t('Dia de fechamento')}<input name="closingDay" type="number" min="1" max="31" value="${a.closingDay || ''}"></label>
-        <label>${t('Dia de vencimento')}<input name="dueDay" type="number" min="1" max="31" value="${a.dueDay || ''}"></label>
+        <label>${t('Dia de fechamento')}<input name="closingDay" type="number" inputmode="numeric" min="1" max="31" value="${a.closingDay || ''}"></label>
+        <label>${t('Dia de vencimento')}<input name="dueDay" type="number" inputmode="numeric" min="1" max="31" value="${a.dueDay || ''}"></label>
       </div>
       <label>${t('Fatura paga pela conta')}<select name="payFrom">
         <option value="">${(() => { const auto = a.id ? store.get('accounts', cardPayFrom({ ...a, payFrom: '' })) : null; return auto ? t('Automático ({n})', { n: esc(auto.name) }) : t('Automático (pela última fatura paga)'); })()}</option>
@@ -4686,6 +4703,7 @@ function bindGlobalEvents() {
     tip.style.left = Math.max(8, Math.min(window.innerWidth - tw - 8, r.left + r.width / 2 - tw / 2)) + 'px';
     tip.style.top = Math.max(8, r.top - tip.offsetHeight - 8) + 'px';
   };
+  document.addEventListener('touchstart', () => {}, { passive: true }); // liga o :active (resposta ao toque) no iOS
   document.addEventListener('pointerover', show);
   document.addEventListener('pointerdown', show);
   document.addEventListener('scroll', () => { tip.hidden = true; }, { passive: true, capture: true });
