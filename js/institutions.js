@@ -32,6 +32,9 @@ const RAW = [
   ['us-td', 'TD Bank', 'td.com', 'US', 'bank', ''],
   ['us-citizens', 'Citizens', 'citizensbank.com', 'US', 'bank', ''],
   ['us-webster', 'Webster Bank', 'websterbank.com', 'US', 'bank', 'connecticut'],
+  // --- EUA: carteiras digitais
+  ['us-paypal', 'PayPal', 'paypal.com', 'US', 'wallet', 'pay pal carteira digital wallet'],
+  ['us-venmo', 'Venmo', 'venmo.com', 'US', 'wallet', 'carteira digital wallet paypal'],
   // --- Cartões co-branded (o banco emissor fica nas observações do cartão)
   ['cb-amazon', 'Amazon (cartão)', 'amazon.com', 'CB', 'card', 'prime visa chase store card synchrony'],
   ['cb-apple', 'Apple Card', 'apple.com', 'CB', 'card', 'goldman'],
