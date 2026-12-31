@@ -49,7 +49,7 @@ const S = {
   mView: (() => { try { return localStorage.getItem('ff.mView') === 'mtd' ? 'mtd' : 'proj'; } catch { return 'proj'; } })(),
 };
 
-const APP_VERSION = '5.22';
+const APP_VERSION = '5.23';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -1389,7 +1389,6 @@ function viewInvestments() {
       <div class="card-head"><h2>${t('Alocação')}</h2></div>
       <h3 class="mini">${t('Por classe')}</h3>${alloc((r) => r.inv.class || 'other', className)}
       <h3 class="mini">${t('Por moeda')}</h3>${alloc((r) => r.inv.currency, (k) => k, flag)}
-      <h3 class="mini">${t('Por titular')}</h3>${alloc((r) => r.inv.personId || 'fam', personName)}
     </section>
   </div>
   ${INV_CLASSES.map((k) => {
@@ -1400,7 +1399,7 @@ function viewInvestments() {
       <h3><span>${esc(className(k))}</span><span>${fm0(sub)}</span></h3>
       <ul class="tx-list">${list.map(({ inv, st, baseNow }) => `<li class="${inv.archived ? 'off' : ''}"><button class="tx inv" data-act="invDetail" data-id="${inv.id}">
         <span class="tx-ic">${esc(invIcon(inv))}</span>
-        <span class="tx-main"><b>${esc(inv.name)}${inv.mode === 'units' && inv.symbol && !inv.name.toLowerCase().includes(inv.symbol.toLowerCase()) ? ` <em class="tag">${esc(inv.symbol)}</em>` : ''}</b><small>${[inv.institution, personName(inv.personId), inv.currency].filter(Boolean).map(esc).join(' · ')}
+        <span class="tx-main"><b>${esc(inv.name)}${inv.mode === 'units' && inv.symbol && !inv.name.toLowerCase().includes(inv.symbol.toLowerCase()) ? ` <em class="tag">${esc(inv.symbol)}</em>` : ''}</b><small>${[inv.institution, inv.currency].filter(Boolean).map(esc).join(' · ')}
           · ${inv.mode === 'units' && waitingIds.has(inv.id) ? `<em class="tag warn">${t('aguardando cotação')}</em>` : st.last ? (st.daysSince > 45 ? `<em class="tag warn">${t('atualizado há {n} dias', { n: st.daysSince })}</em>` : t('atualizado em {d}', { d: shortDate(st.last.date) })) : t('sem saldo')}${inv.archived ? ` · ${t('encerrado')}` : ''}</small></span>
         <span class="tx-amt"><span class="amt-line">${flag(inv.currency)}${fmc0(st.value, inv.currency)}</span>
           ${inv.mode === 'units' ? `<small>${fmtQty(unitsTimeline(inv).qty)} × ${fmc(unitsTimeline(inv).price || 0, inv.currency)}</small>` : ''}
@@ -2881,7 +2880,7 @@ const MARKET_HINT = {
 };
 
 function openInvestment(id) {
-  const inv = id ? store.get('investments', id) : { class: 'stocks', currency: base(), personId: 'fam', icon: '', mode: 'units', market: 'US' };
+  const inv = id ? store.get('investments', id) : { class: 'stocks', currency: base(), icon: '', mode: 'units', market: 'US' };
   const mode = inv.mode || 'balance';
   const tdList = store.device.quotesInfo?.available?.TD || [];
   openModal(`<form data-form="investment" class="form" data-id="${inv.id || ''}">
@@ -2900,13 +2899,10 @@ function openInvestment(id) {
     </div>
     <div class="row2 icon-name"><label>${t('Ícone')}<input name="icon" value="${esc(inv.icon || '')}" placeholder="${t('auto')}" maxlength="4"></label>
       <label>${t('Nome')}<input name="name" value="${esc(inv.name || '')}" placeholder="${t('ex.: 401(k), Tesouro IPCA, Corretora')}" required></label></div>
+    <label>${t('Instituição')}<input name="institution" value="${esc(inv.institution || '')}" placeholder="${t('ex.: Fidelity, XP, Itaú')}"></label>
     <div class="row2">
-      <label>${t('Instituição')}<input name="institution" value="${esc(inv.institution || '')}" placeholder="${t('ex.: Fidelity, XP, Itaú')}"></label>
       <label>${t('Classe')}<select name="class">${INV_CLASSES.map((k) => `<option value="${k}" ${inv.class === k ? 'selected' : ''}>${esc(className(k))}</option>`).join('')}</select></label>
-    </div>
-    <div class="row2">
       <label>${t('Moeda')}${curSelect('currency', inv.currency || base())}</label>
-      <label>${t('Titular')}<select name="personId">${personOptions(inv.personId || 'fam')}</select></label>
     </div>
     ${!id ? `<div class="units-fields" ${mode === 'units' ? '' : 'hidden'}>
       <div class="row3">
@@ -2960,7 +2956,7 @@ function openInvDetail(id) {
   }).join('');
   openModal(`<div class="form">
     ${modalHead(`${esc(invIcon(inv))} ${esc(inv.name)}`)}
-    <p class="muted small amt-line">${flag(inv.currency)}${[inv.currency, units && inv.symbol ? `${inv.symbol} · ${t(MARKET_LABEL[inv.market] || '')}` : '', inv.institution, className(inv.class || 'other'), personName(inv.personId)].filter(Boolean).map(esc).join(' · ')}</p>
+    <p class="muted small amt-line">${flag(inv.currency)}${[inv.currency, units && inv.symbol ? `${inv.symbol} · ${t(MARKET_LABEL[inv.market] || '')}` : '', inv.institution, className(inv.class || 'other')].filter(Boolean).map(esc).join(' · ')}</p>
     ${head}
     <div class="row">
       ${units ? `<button class="btn primary" data-act="invTrade" data-id="${id}" data-side="buy">${t('Comprar')}</button>
@@ -3142,7 +3138,7 @@ async function applyQuotes(p) {
 
 // ---------- Importação de investimentos (CSV padrão ou export da Merrill) ----------
 function openInvImport() {
-  S.invImp = { step: 1, date: '', personId: 'fam', institution: '' };
+  S.invImp = { step: 1, date: '', institution: '' };
   renderInvImport();
 }
 
@@ -3185,10 +3181,9 @@ function renderInvImport() {
   const ACT = { create: t('Criar'), update: t('Atualizar saldo'), same: t('Já existe — igual'), adjust: t('Ajustar quantidade') };
   let body;
   if (st.step === 1) {
-    body = `<p class="muted">${t('Aceita o export de posições da Merrill (Positions, Quantity, Price…) ou a planilha padrão do app (Nome, Código, Mercado, Quantidade, Custo total, Data, Instituição, Classe, Moeda, Titular, Saldo). Posições que já existem são ignoradas; contas de saldo ganham o saldo novo.')}</p>
-      <div class="row3">
+    body = `<p class="muted">${t('Aceita o export de posições da Merrill (Positions, Quantity, Price…) ou a planilha padrão do app (Nome, Código, Mercado, Quantidade, Custo total, Data, Instituição, Classe, Moeda, Saldo). Posições que já existem são ignoradas; contas de saldo ganham o saldo novo.')}</p>
+      <div class="row2">
         <label>${t('Data da compra (posições novas)')}<input type="date" data-change="invImpField" data-k="date" value="${st.date}"></label>
-        <label>${t('Titular')}<select data-change="invImpField" data-k="personId">${personOptions(st.personId)}</select></label>
         <label>${t('Instituição (se o arquivo não tiver)')}<input data-change="invImpField" data-k="institution" value="${esc(st.institution)}"></label>
       </div>
       <small class="muted">${t('Sem data da compra, as posições novas entram na data do arquivo. Dá para editar depois no histórico de cada investimento.')}</small>
@@ -3224,7 +3219,7 @@ async function invImpDo(btn) {
   for (const p of st.plan.filter((x) => x.include)) {
     const r = p.r;
     const cur = r.currency || (r.kind === 'units' ? MARKET_CURRENCY[r.market] || 'USD' : base());
-    const personId = findPerson(r.person) || st.personId;
+    const personId = findPerson(r.person) || 'fam'; // o titular fica só nos dados, não aparece no app
     if (p.action === 'create') {
       const id = uid() + Math.random().toString(36).slice(2, 4);
       const inv = { id, name: r.name, institution: r.institution || '', currency: cur, personId, notes: r.notes || '', extId: r.extId || '' };
@@ -4335,7 +4330,7 @@ const FORMS = {
     const rec = {
       id: f.dataset.id || undefined, mode, name: f.name.value.trim(), icon: f.icon.value.trim(),
       institution: f.institution.value.trim(), class: f.class.value, currency: f.currency.value,
-      personId: f.personId.value, notes: f.notes.value.trim(),
+      personId: prev?.personId || 'fam', notes: f.notes.value.trim(),
     };
     if (mode === 'units') {
       rec.market = f.market.value;
