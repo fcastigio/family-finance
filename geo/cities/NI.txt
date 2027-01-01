@@ -1,0 +1,161 @@
+Managua||12.133|-86.250
+León||12.438|-86.878
+Masaya||11.974|-86.094
+Chinandega||12.629|-87.131
+Matagalpa||12.926|-85.917
+Estelí||13.092|-86.354
+Granada||11.930|-85.956
+Jinotega||13.091|-86.002
+El Viejo||12.663|-87.167
+Nueva Guinea||11.688|-84.456
+Tipitapa||12.197|-86.097
+Juigalpa||12.106|-85.365
+Ciudad Sandino||12.159|-86.344
+Bluefields||12.014|-83.764
+Diriamba||11.858|-86.239
+Ocotal||13.632|-86.475
+Puerto Cabezas||14.035|-83.389
+Chichigalpa||12.578|-87.027
+Rivas||11.437|-85.826
+San Rafael del Sur||11.849|-86.438
+Jinotepe||11.850|-86.199
+Boaco||12.472|-85.659
+Nagarote||12.266|-86.565
+Jalapa||13.922|-86.123
+La Paz Centro||12.340|-86.675
+San Marcos||11.909|-86.204
+Masatepe||11.914|-86.145
+Nandaime||11.757|-86.053
+El Rama||12.160|-84.220
+Somoto||13.481|-86.582
+Corinto||12.482|-87.173
+Río Blanco||12.934|-85.224
+Camoapa||12.384|-85.513
+El Crucero||11.990|-86.310
+Siuna||13.733|-84.777
+Somotillo||13.044|-86.905
+Santo Tomás||12.069|-85.091
+Quilalí||13.567|-86.026
+San Carlos||11.124|-84.778
+Ciudad Darío||12.731|-86.124
+Ticuantepe||12.023|-86.205
+El Sauce||12.887|-86.539
+Condega||13.365|-86.398
+Acoyapa||11.970|-85.171
+Matiguás||12.837|-85.462
+Diriomo||11.876|-86.052
+Telica||12.522|-86.859
+San Lorenzo||12.378|-85.666
+Corn Island||12.176|-83.061
+Bocana de Paiwas||12.786|-85.123
+Las Praderas||13.170|-85.850
+Villa Sandino||12.048|-84.994
+San Juan del Sur||11.253|-85.870
+Niquinohomo||11.905|-86.094
+Larreynaga||12.677|-86.572
+Puerto Morazán||12.850|-87.172
+San Jorge||11.456|-85.803
+Nindirí||12.004|-86.121
+Dolores||11.857|-86.216
+Wiwilí||13.627|-85.825
+La Concepción||11.937|-86.190
+Nandasmo||11.924|-86.121
+Laguna de Perlas||12.343|-83.671
+Waslala||13.233|-85.383
+Waspán||14.742|-83.972
+Posoltega||12.544|-86.980
+Bonanza||14.029|-84.591
+El Realejo||12.543|-87.165
+Santo Domingo||12.264|-85.082
+Santa Teresa||11.743|-86.214
+San Rafael del Norte||13.212|-86.111
+Belén||11.503|-85.889
+El Ayote||12.190|-85.287
+Potosí||11.494|-85.857
+Villa El Carmen||11.980|-86.506
+Tisma||12.082|-86.017
+Masachapa||11.787|-86.514
+San Juan de Limay||13.176|-86.612
+Muy Muy||12.762|-85.629
+Pueblo Nuevo||13.380|-86.481
+San Sebastián de Yalí||13.305|-86.186
+Teustepe||12.420|-85.798
+San Miguelito||11.403|-84.900
+Jiquilillo||12.746|-87.452
+Moyogalpa||11.540|-85.698
+San Dionisio||12.760|-85.850
+Diriá||11.884|-86.055
+San Fernando||13.678|-86.315
+San Juan de Río Coco||13.545|-86.165
+Palacagüina||13.456|-86.406
+Muelle de los Bueyes||12.070|-84.535
+Achuapa||13.054|-86.590
+La Libertad||12.216|-85.166
+El Rosario||11.778|-86.374
+Santa Rosa del Peñón||12.801|-86.370
+San Ramón||12.923|-85.839
+Altagracia||11.566|-85.578
+El Almendro||11.679|-84.703
+Tola||11.439|-85.939
+La Paz de Carazo||11.823|-86.128
+Cuapa||12.269|-85.382
+San José de Bocay||13.542|-85.539
+Mozonte||13.660|-86.438
+Catarina||11.912|-86.074
+Yalagüina||13.484|-86.493
+Totogalpa||13.563|-86.493
+La Concordia||13.195|-86.167
+Valle San Francisco||12.517|-86.283
+San José de los Remates||12.598|-85.762
+San Juan de Oriente||11.906|-86.073
+Telpaneca||13.532|-86.287
+Quezalguaque||12.507|-86.903
+Terrabona||12.730|-85.965
+Santa Lucía||12.533|-85.711
+Ciudad Antigua||13.641|-86.308
+Buenos Aires||11.469|-85.817
+La Cruz de Río Grande||13.113|-84.186
+LLano de La Cruz||13.124|-86.008
+El Jicaral||12.727|-86.381
+San José de Cusmapa||13.288|-86.655
+Morrito||11.621|-85.081
+El Tortuguero||12.822|-84.196
+Comalapa||12.283|-85.511
+Las Sabanas||13.343|-86.622
+Cárdenas||11.196|-85.509
+Murra||13.758|-86.018
+La Conquista||11.734|-86.193
+San Lucas||13.414|-86.611
+Cinco Pinos||13.230|-86.868
+Santa María||13.747|-86.709
+Greytown||10.947|-83.735
+Santo Tomás del Norte||13.186|-86.923
+Dipilto||13.721|-86.506
+Prinzapolka||13.407|-83.565
+Macuelizo||13.653|-86.613
+Villanueva||12.964|-86.815
+Tonalá||12.767|-87.133
+Sébaco||12.853|-86.096
+San Pedro de Lóvago||12.129|-85.115
+San Pedro del Norte||13.276|-86.878
+San Nicolás||12.932|-86.348
+San Isidro||12.930|-86.195
+San Francisco Libre||12.505|-86.299
+San Francisco del Norte||13.199|-86.771
+El Cuá||13.368|-85.673
+Mulukukú||13.176|-84.955
+Mateare||12.235|-86.428
+Malpaisillo||12.594|-86.680
+La Trinidad||12.969|-86.235
+Kukrahill||12.241|-83.745
+Karawala||12.931|-83.577
+Esquipulas||12.664|-85.787
+El Jícaro||13.723|-86.139
+Bocay||14.297|-85.152
+Boca de Sábalos||11.050|-84.467
+Santa Maía de Pantasma||13.348|-85.945
+Wiwilí de Jinotega||13.615|-85.817
+Wiwili||13.619|-85.825
+El Coral||11.918|-84.648
+La Dalia||13.137|-85.737
+Rancho Grande||13.237|-85.558

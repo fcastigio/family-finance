@@ -1,0 +1,1197 @@
+Lima||-12.043|-77.028
+Arequipa||-16.399|-71.535
+Callao||-12.057|-77.118
+Trujillo||-8.116|-79.030
+Chiclayo||-6.771|-79.841
+Iquitos||-3.749|-73.254
+Huancayo||-12.065|-75.205
+Piura||-5.194|-80.633
+Chimbote||-9.085|-78.578
+Cusco||-13.523|-71.967
+Pucallpa||-8.379|-74.554
+Tacna||-18.015|-70.254
+Santiago de Surco||-12.136|-77.007
+Ica||-14.068|-75.729
+Juliaca||-15.500|-70.133
+Sullana||-4.904|-80.685
+Chincha Alta||-13.410|-76.132
+Huánuco||-9.931|-76.242
+Ayacucho||-13.159|-74.223
+Cajamarca||-7.164|-78.500
+Puno||-15.842|-70.020
+Tumbes||-3.567|-80.452
+Talara||-4.577|-81.272
+Chosica||-11.943|-76.709
+Huaraz||-9.528|-77.528
+Cerro de Pasco||-10.667|-76.257
+Chulucanas||-5.093|-80.162
+San Isidro||-12.117|-77.050
+Huaral||-11.495|-77.208
+Pisco||-13.710|-76.205
+Catacaos||-5.267|-80.683
+Paita||-5.089|-81.114
+Abancay||-13.634|-72.881
+Huacho||-11.107|-77.605
+Moquegua||-17.198|-70.936
+Ilo||-17.632|-71.341
+Tingo María||-9.295|-75.996
+Jaén||-5.707|-78.808
+Tarma||-11.419|-75.690
+Barranca||-10.750|-77.767
+Moyobamba||-6.034|-76.972
+Lambayeque||-6.701|-79.906
+Picsi||-6.718|-79.770
+Chepén||-7.224|-79.425
+Yurimaguas||-5.902|-76.122
+Huancavelica||-12.783|-74.973
+Saña||-6.919|-79.582
+Tambopata||-12.672|-69.355
+Juanjuí||-7.177|-76.728
+Puerto Maldonado||-12.593|-69.189
+La Unión||-5.402|-80.742
+Ferreñafe||-6.639|-79.789
+Sicuani||-14.269|-71.226
+La Oroya||-11.519|-75.899
+Chocope||-7.791|-79.222
+Nuevo Imperial||-13.075|-76.317
+Imperial||-13.059|-76.353
+Tambo Grande||-4.927|-80.345
+La Rinconada||-14.631|-69.446
+Pacasmayo||-7.401|-79.571
+Tocache||-8.188|-76.520
+Mollendo||-17.023|-72.015
+Chaupimarca||-10.407|-76.462
+Paramonga||-10.667|-77.833
+La Peca||-5.611|-78.435
+Chancay||-11.571|-77.267
+Hualmay||-11.096|-77.614
+Monsefú||-6.874|-79.869
+Marcavelica||-4.878|-80.705
+San Vicente de Cañete||-13.076|-76.385
+Querecotillo||-4.838|-80.646
+Guadalupe||-7.250|-79.483
+Santa Ana||-12.867|-72.717
+Rioja||-6.057|-77.167
+Laredo||-8.090|-78.960
+Nazca||-14.831|-74.939
+Yanacancha||-10.241|-76.646
+Sechura||-5.557|-80.822
+Moche||-8.171|-79.009
+Santiago de Cao||-7.959|-79.239
+Huamachuco||-7.800|-78.067
+Paiján||-7.733|-79.302
+Jauja||-11.776|-75.497
+Virú||-8.416|-78.752
+Huaura||-11.070|-77.599
+Bagua Grande||-5.756|-78.441
+Chachapoyas||-6.232|-77.869
+Ayaviri||-14.886|-70.589
+Huanta||-12.933|-74.250
+Uchiza||-8.459|-76.463
+La Breita||-4.257|-80.886
+Andahuaylas||-13.656|-73.387
+Mala||-12.658|-76.631
+Zarumilla||-3.503|-80.273
+Camaná||-16.624|-72.711
+San Pedro de Lloc||-7.429|-79.504
+Huarmey||-10.068|-78.152
+Yunguyo||-16.250|-69.083
+Chongoyape||-6.641|-79.389
+Ilave||-16.083|-69.667
+San Clemente||-13.667|-76.150
+Pimentel||-6.837|-79.934
+Satipo||-11.252|-74.639
+Minas de Marcona||-15.212|-75.110
+Junín||-11.159|-75.993
+Bellavista||-7.056|-76.591
+Coishco||-9.023|-78.616
+Chicama||-7.845|-79.147
+Saposoa||-6.934|-76.772
+Santa María||-12.005|-76.893
+Tabalosos||-6.350|-76.683
+San Ramón||-11.124|-75.357
+Celendín||-6.866|-78.146
+Chota||-6.550|-78.650
+Salinera Colán||-5.033|-81.067
+Puerto Santa||-8.988|-78.647
+Ascope||-7.714|-79.108
+Contamana||-7.333|-75.017
+Supe||-10.797|-77.713
+Lamas||-6.417|-76.533
+Eten||-6.908|-79.864
+Motupe||-6.152|-79.714
+Pativilca||-10.700|-77.783
+Cajabamba||-7.617|-78.050
+Bambamarca||-6.683|-78.533
+Azángaro||-14.908|-70.196
+Vice||-5.417|-80.783
+Chilca||-12.521|-76.737
+Atuncolla||-15.683|-70.150
+Pueblo Nuevo||-5.717|-79.883
+Morropón||-5.187|-79.971
+Zorritos||-3.680|-80.678
+Oxapampa||-10.578|-75.402
+Puerto Supe||-10.801|-77.743
+Concepción||-11.918|-75.314
+Villa Tupac Amaru||-13.711|-76.150
+Carás||-9.047|-77.809
+Soritor||-6.139|-77.104
+Santa Rosa||-6.758|-79.827
+Puquio||-14.700|-74.133
+Santiago||-14.185|-75.711
+Otuzco||-7.900|-78.583
+Salaverry||-8.221|-78.977
+Chupaca||-12.067|-75.283
+Reque||-6.866|-79.818
+Olmos||-5.985|-79.745
+Ilabaya||-17.421|-70.513
+Sisa||-6.611|-76.693
+Las Lomas||-4.653|-80.247
+El Alto||-4.269|-81.217
+Quiruvilca||-7.967|-78.200
+Lagunas||-5.227|-75.675
+Calca||-13.333|-71.950
+Carhuamayo||-10.917|-76.033
+Aguas Verdes||-3.481|-80.245
+Máncora||-4.108|-81.047
+Subtanjalla||-14.019|-75.758
+Yauya||-8.983|-77.300
+Campoverde||-8.475|-74.807
+San Luis||-12.077|-76.994
+Cocachacra||-17.088|-71.757
+San Jerónimo||-11.956|-75.284
+Pacanga||-7.167|-79.500
+Huancabamba||-5.239|-79.451
+La Huaca||-4.912|-80.960
+San Miguel||-13.012|-73.981
+Pilcomay||-12.047|-75.249
+Putina||-15.476|-69.433
+Chazuta||-6.571|-76.138
+San Antonio del Estrecho||-2.450|-72.669
+Buenos Aires||-5.261|-79.964
+San Ignacio||-5.146|-79.001
+Morococha||-11.600|-76.141
+Los Aquijes||-14.097|-75.691
+Hacienda Huancane||-15.823|-70.885
+Pacocha||-17.646|-71.345
+Urubamba||-13.305|-72.116
+Mochumí||-6.544|-79.862
+Villa Rica||-10.739|-75.270
+San José||-6.738|-79.828
+Coracora||-15.033|-73.783
+Talavera||-13.653|-73.429
+Juli||-16.217|-69.450
+Cajaruro||-5.736|-78.426
+Jepelacio||-6.117|-76.950
+Torata||-17.077|-70.843
+Túcume||-6.506|-79.857
+San Juan Bautista||-14.011|-75.736
+Ambo||-10.131|-76.205
+Perené||-10.945|-75.224
+Sicaya||-12.033|-75.283
+Mazamari||-11.326|-74.531
+Acolla||-11.732|-75.546
+Santiago de Chuco||-8.141|-78.173
+Huicungo||-7.319|-76.776
+Picota||-6.920|-76.331
+Mórrope||-6.535|-80.011
+Pangoa||-12.117|-73.000
+Quilmaná||-12.949|-76.381
+Punta de Bombón||-17.172|-71.792
+Oyotún||-6.844|-79.301
+Oyón||-10.668|-76.772
+Végueta||-11.023|-77.644
+Sayán||-11.133|-77.195
+Jayanca||-6.391|-79.822
+Macusani||-14.083|-70.433
+San Agustin||-11.972|-75.256
+Lluta||-16.015|-72.014
+Yanahuanca||-10.517|-76.499
+Bernal||-5.450|-80.750
+Palpa||-14.534|-75.186
+Anta||-13.471|-72.148
+Huayucachi||-12.133|-75.233
+Asentamiento Humano Nicolas de Pierola||-11.936|-76.706
+San Pedro de Cajas||-11.251|-75.861
+San Bartolo||-12.383|-76.783
+Yura||-16.252|-71.680
+Orcopampa||-15.266|-72.342
+Pampas||-12.395|-74.867
+Caleta de Carquín||-11.092|-77.627
+Ramón Castilla||-4.261|-69.957
+Papayal||-4.078|-80.737
+Urcos||-13.686|-71.623
+Salitral||-4.857|-80.681
+Desaguadero||-16.566|-69.042
+San Miguel de Cauri||-10.138|-76.623
+Ayabaca||-4.640|-79.715
+Yungay||-9.138|-77.744
+Huasahuasi||-11.265|-75.647
+Tinyahuarco||-10.768|-76.275
+Carhuaz||-9.282|-77.645
+Tambo||-14.798|-73.924
+Urb. Santo Domingo||-11.877|-77.033
+Ricardo Palma||-11.920|-76.656
+Lampa||-15.350|-70.367
+Llongasora||-15.640|-71.299
+Río Grande||-14.516|-75.199
+Huarancante||-15.768|-71.460
+Ayna||-12.650|-73.917
+Llata||-9.417|-76.783
+Chivay||-15.638|-71.601
+Matucana||-11.850|-76.400
+Pomabamba||-8.833|-77.467
+Mosoc Cancha||-14.285|-71.088
+Acarí||-15.424|-74.614
+Huarichancara||-15.640|-71.061
+Paucartambo||-10.773|-75.811
+Vizcachane||-15.809|-71.201
+Iberia||-11.350|-69.583
+Saquena||-4.667|-73.517
+Jatun Orcochiri||-15.750|-71.346
+Pucara||-15.980|-71.460
+Santa Lucía||-15.698|-70.606
+Cascas||-7.483|-78.817
+Huayna Alcalde||-14.270|-71.096
+Ñuñoa||-14.478|-70.636
+Jayune||-15.563|-71.303
+Chuquitira||-17.289|-70.044
+Orcotuna||-11.969|-75.308
+Santo Tomas||-14.446|-72.084
+Pujocucho||-17.158|-70.352
+Ccaquiracunca||-14.277|-71.450
+Callanca||-14.181|-71.141
+Oropesa||-13.593|-71.772
+Independencia||-11.990|-77.046
+Layo||-14.494|-71.155
+Conchopata||-14.470|-71.198
+Langui||-14.432|-71.273
+Cahuanuyo||-14.341|-71.463
+Yanaoca||-14.218|-71.432
+Chignayhua||-14.246|-71.444
+Ccolo||-15.506|-71.492
+Pampamarca||-14.146|-71.459
+Checca||-14.473|-71.394
+Mosoc Llacta||-14.120|-71.473
+Tungasuca||-14.164|-71.477
+Maranganí||-14.357|-71.169
+Cullcuyre||-14.093|-71.331
+Jayobamba||-14.094|-71.339
+Lima Pampa||-14.090|-71.337
+Ccuntuma||-14.125|-71.412
+Queromarca||-14.184|-71.383
+San Pablo||-14.203|-71.316
+Qquea||-14.054|-71.386
+Combapata||-14.101|-71.429
+Tinta||-14.145|-71.407
+Checacupe||-14.027|-71.453
+Candarave||-17.268|-70.249
+Quilahuani||-17.318|-70.258
+Tarata||-17.474|-70.033
+Taquile||-15.767|-69.683
+Pisac||-13.422|-71.847
+Ollantaytambo||-13.257|-72.263
+Totoral||-17.406|-70.365
+Chipispaya||-17.498|-70.217
+Paracas||-13.867|-76.267
+Calana||-17.942|-70.187
+Salvación||-12.836|-71.365
+Yuracyacu||-5.931|-77.227
+Yungar||-9.378|-77.593
+Yorongos||-6.140|-77.144
+Yanas||-9.714|-76.748
+Yanama||-9.033|-77.483
+Yanac||-8.617|-77.867
+Yambrasbamba||-5.750|-77.900
+Yamango||-5.178|-79.750
+Vista Alegre||-6.151|-77.301
+Uticyacu||-6.633|-78.800
+Usquil||-7.817|-78.417
+Ucuncha||-7.133|-77.883
+Uco||-9.188|-76.928
+Tunal||-5.209|-79.675
+Trompeteros||-3.814|-75.058
+Trinidad||-7.350|-79.033
+Tres Unidos||-6.807|-76.229
+Tournavista||-8.929|-74.708
+Totora||-6.492|-77.473
+Tocmoche||-6.412|-79.362
+Tingo||-6.372|-77.912
+Tinco||-9.270|-77.679
+Ticapampa||-9.750|-77.450
+Tembladera||-7.267|-79.150
+Tayabamba||-8.277|-77.296
+Taurija||-8.309|-77.422
+Tauca||-8.483|-78.050
+Tarica||-9.394|-77.575
+Tarapoto||-6.501|-76.366
+Tantamayo||-9.391|-76.723
+Tamarindo||-4.877|-80.973
+Tamanco||-5.850|-74.317
+Tacabamba||-6.383|-78.617
+Tabaconas||-5.315|-79.283
+Suyo||-4.514|-80.003
+Sucre||-8.950|-77.850
+Succha||-9.833|-77.650
+Sorochuco||-6.911|-78.255
+Sondorillo||-5.339|-79.430
+Sondor||-5.312|-79.406
+Soloco||-6.262|-77.744
+Sojo||-4.901|-80.816
+Socota||-6.300|-78.733
+Sitabamba||-8.033|-77.733
+Sinsicap||-7.833|-78.767
+Singa||-9.387|-76.813
+Sinchao||-5.417|-80.667
+Simbal||-7.976|-78.814
+Sillapata||-9.758|-76.774
+Sihuas||-8.567|-77.617
+Shupluy||-9.218|-77.694
+Shunqui||-9.734|-76.787
+Shucushuyacu||-6.017|-75.850
+Shirac||-7.350|-78.050
+Shilla||-9.231|-77.625
+Shapaja||-6.580|-76.263
+Shamboyacu||-7.023|-76.133
+Sexi||-6.564|-79.051
+Sayapullo||-7.600|-78.467
+Sauce||-6.691|-76.215
+Sartimbamba||-7.699|-77.744
+Sapillica||-4.778|-79.983
+Sapalache||-5.151|-79.435
+Santo Domingo||-5.026|-79.874
+Santa Isabel||-5.767|-74.517
+Santa Elena||-6.033|-74.083
+Santa Cruz||-5.550|-75.800
+Santa||-8.989|-78.612
+San Rafael||-7.030|-76.475
+San Marcos||-9.525|-77.157
+San Lorenzo||-4.817|-76.600
+San Juan||-7.300|-78.500
+San Jacinto||-4.843|-80.876
+San Gregorio||-7.050|-79.100
+San Felipe||-5.768|-79.312
+San Carlos||-5.967|-77.933
+San Bernardino||-7.183|-78.833
+San Benito||-7.433|-78.933
+San Antonio||-6.367|-76.350
+Samanco||-9.262|-78.496
+Salpo||-8.000|-78.617
+Sallique||-5.655|-79.313
+Guadalupito||-8.950|-78.623
+Salas||-6.275|-79.604
+Sacanche||-7.069|-76.715
+Roque||-6.400|-76.800
+Rondos||-9.984|-76.688
+Requena||-5.061|-73.850
+Recuay||-9.722|-77.456
+Ranrahirca||-9.171|-77.722
+Quivilla||-9.599|-76.725
+Quinuabamba||-8.733|-77.367
+Quinjalca||-6.092|-77.678
+Quillo||-9.329|-78.041
+Quiches||-8.395|-77.491
+Querocoto||-6.359|-79.036
+Querocotillo||-6.274|-79.038
+Puños||-9.497|-76.885
+Punchao||-9.462|-76.820
+Puerto Rico||-6.992|-76.419
+Puerto Inca||-9.377|-74.966
+Puerto Galilea||-4.057|-77.758
+Puerto Casma||-9.464|-78.382
+Chao||-8.543|-78.679
+Pucacaca||-6.852|-76.342
+Posic||-6.014|-77.164
+Poroto||-8.011|-78.768
+Pomalca||-6.768|-79.777
+Pomahuaca||-5.929|-79.226
+Piscoyacu||-6.980|-76.768
+Pira||-9.567|-77.717
+Pilluana||-6.777|-76.291
+Pelejo||-6.217|-75.817
+Pebas||-3.329|-71.855
+Paucas||-9.152|-76.899
+Paltashaco||-5.100|-79.883
+Parinari||-4.567|-74.433
+Pantoja||-0.967|-75.167
+Panao||-9.898|-75.993
+Pamparomas||-9.074|-77.981
+Pampa Hermosa||-7.200|-75.300
+Pallasca||-8.250|-78.017
+Paimas||-4.627|-79.945
+Pacora||-6.429|-79.839
+Paclas||-6.062|-77.977
+Pachas||-9.707|-76.771
+Paccha||-6.498|-78.418
+Pacaipampa||-4.995|-79.668
+Oxamarca||-7.033|-78.067
+Orellana||-6.900|-75.167
+Omia||-6.469|-77.394
+Olto||-6.103|-77.959
+Olleros||-9.633|-77.483
+Obas||-9.795|-76.666
+Nueva Arica||-6.873|-79.343
+Niepos||-6.927|-79.129
+Nepeña||-9.172|-78.359
+Negritos||-4.654|-81.305
+Navarro||-6.333|-75.750
+Nauta||-4.533|-73.550
+Nanchoc||-6.960|-79.242
+Namora||-7.200|-78.333
+Namballe||-5.004|-79.089
+Moro||-9.139|-78.182
+Montevideo||-6.616|-77.802
+Montero||-4.631|-79.829
+Mollepata||-8.200|-77.950
+Mocupe||-6.989|-79.619
+Miraflores||-9.494|-76.819
+Miracosta||-6.404|-79.284
+Milpuc||-6.494|-77.435
+Mendoza||-6.394|-77.482
+Matapalo||-3.683|-80.199
+Masisea||-8.605|-74.305
+Marcara District||-9.322|-77.604
+Marcabal||-7.700|-78.033
+Mancos||-9.191|-77.713
+Malvas||-9.917|-77.683
+Maino||-6.337|-77.880
+Magdalena||-7.250|-78.667
+Mache||-8.033|-78.533
+Macate||-8.767|-78.083
+Luya||-6.164|-77.945
+Lucmapampa||-6.950|-78.100
+Lucma||-8.917|-77.417
+Los Organos||-4.178|-81.125
+Lonya Grande||-6.095|-78.421
+Lonya Chico||-6.231|-77.956
+Longuita||-6.414|-77.969
+Longotea||-7.067|-77.917
+Lobitos||-4.457|-81.285
+Lluchubamba||-7.522|-77.971
+Llapa||-6.983|-78.817
+Llama||-8.883|-77.300
+Llacanora||-7.200|-78.433
+Licupis||-6.424|-79.242
+Levanto||-6.308|-77.899
+Las Palmas||-9.384|-76.005
+La Pampa||-8.650|-77.900
+Lamud||-6.137|-77.954
+La Merced||-9.735|-77.617
+Lajas||-6.567|-78.733
+La Jalca||-6.486|-77.815
+La Grama||-7.467|-78.133
+La Esperanza||-8.076|-79.044
+La Cuesta||-7.917|-78.717
+Lacabamba||-8.267|-77.900
+La Arena||-5.333|-80.733
+Juan Guerra||-6.583|-76.330
+Jilili||-4.583|-79.797
+Jeberos||-5.283|-76.283
+Jangas||-9.402|-77.576
+Jamalca||-5.867|-78.262
+Iparia||-9.300|-74.533
+Inguilpata||-6.241|-77.957
+Incahuasi||-6.236|-79.317
+Inahuaya||-7.150|-75.283
+Huaylillas||-8.187|-77.343
+Huata||-9.016|-77.861
+Huarmaca||-5.566|-79.522
+Huaripampa||-8.950|-77.833
+Huari||-9.333|-77.233
+Huaranchal||-7.683|-78.450
+Huandoval||-8.333|-77.983
+Huanchay||-9.733|-77.833
+Huanchaco||-8.083|-79.117
+Huancas||-6.174|-77.865
+Huambos||-6.467|-78.967
+Huallanca||-9.898|-76.941
+Hualgayoc||-6.767|-78.617
+Huacrachuco||-8.650|-77.083
+Huachis||-9.417|-77.117
+Huacchis||-9.200|-76.788
+Huacaybamba||-9.038|-76.953
+Huacaschuque||-8.300|-78.000
+Huacapampa||-6.933|-78.133
+Huacachi||-9.317|-76.940
+Honoria||-8.769|-74.710
+Habana||-6.082|-77.091
+Guzmango||-7.383|-78.900
+Granada||-6.099|-77.627
+Frias||-4.930|-79.948
+La Florida||-6.870|-79.121
+Encañada||-7.083|-78.350
+El Prado||-7.033|-79.000
+El Porvenir||-8.083|-79.000
+El Parco District||-5.624|-78.476
+Dos Pueblos||-5.450|-80.767
+Cutervo||-6.367|-78.850
+Curgos||-7.860|-77.943
+Cumba||-5.933|-78.663
+La Caleta Culebras||-9.949|-78.225
+Cujillo||-6.117|-78.533
+Cuispes||-5.917|-77.933
+Corongo||-8.583|-77.917
+Coris||-9.833|-77.750
+Concordia||-4.567|-74.783
+Conchucos||-8.267|-77.850
+Colcamar||-6.301|-77.972
+Colcabamba||-9.583|-77.817
+Colasay||-5.975|-79.066
+Cochabamba||-9.494|-77.859
+Cocabamba||-6.600|-78.017
+Churuja||-6.014|-77.953
+Churubamba||-9.826|-76.133
+Chuquis||-9.677|-76.704
+Chuquibamba||-6.934|-77.852
+Chumuch||-6.600|-78.217
+Chugur||-6.667|-78.750
+Chugay||-7.782|-77.868
+Choros||-5.901|-78.694
+Chisquilla||-5.883|-77.733
+Chirinos||-5.305|-78.898
+Chiriaco||-5.160|-78.289
+Chingas||-9.120|-76.991
+Chillia||-8.100|-77.483
+Chilete||-7.233|-78.850
+Chiguirip||-6.417|-78.733
+Chetilla||-7.150|-78.667
+Chavinillo||-9.858|-76.609
+Charat||-7.833|-78.450
+Chalaco||-5.039|-79.794
+Chaglla||-9.844|-75.903
+Chacas||-9.233|-77.383
+Cauday||-7.583|-78.083
+Catache||-6.675|-79.033
+Catac||-9.800|-77.433
+Caspisapa||-6.957|-76.418
+Casma||-9.475|-78.302
+Cascapara||-9.226|-77.716
+Casa Grande||-7.744|-79.186
+Carabamba||-8.117|-78.617
+Canchaque||-5.373|-79.600
+Cancas||-3.947|-80.942
+Cañaveral||-3.942|-80.651
+Cañaris||-6.046|-79.265
+Calzada||-6.032|-77.066
+Caleta Cruz||-3.638|-80.592
+Cajamarquilla||-9.633|-77.750
+Cahuac||-9.853|-76.630
+Cachachi||-7.450|-78.283
+Cabana||-8.400|-78.033
+Caballococha||-3.906|-70.516
+Breu||-9.483|-72.717
+Bretaña||-5.267|-74.283
+Bolognesi||-8.350|-78.067
+Barranquita||-6.267|-76.017
+Bambas||-8.600|-78.000
+Balsas||-6.833|-78.017
+Bagua||-5.633|-78.534
+Aucayacu||-8.931|-76.113
+Aricapampa||-7.806|-77.717
+Arenal||-4.883|-81.028
+Arancay||-9.172|-76.749
+Aramango||-5.416|-78.436
+Angasmarca||-8.133|-78.067
+Amotape||-4.882|-81.016
+Amashca||-9.239|-77.646
+Aija||-9.781|-77.609
+Agua Blanca||-6.723|-76.696
+Agallpampa||-7.983|-78.550
+Aczo||-9.152|-76.989
+Acopampa||-9.297|-77.618
+Acomayo||-9.801|-76.072
+Aco||-8.533|-77.883
+Puerto Callao||-8.358|-74.574
+Nueva Requena||-8.311|-74.862
+La Coipa||-5.434|-78.864
+La Sacilia||-5.952|-78.727
+Alianza Cristiana||-3.475|-76.434
+Utco||-6.917|-78.050
+Las Pirias||-5.627|-78.853
+Zapatero||-6.530|-76.493
+Cuñumbuqui||-6.511|-76.480
+Utcurarca||-6.663|-76.287
+Manuel Antonio Mesones Muro||-6.644|-79.738
+Zurite||-13.455|-72.256
+Zepita||-16.500|-69.100
+Yunga||-16.200|-70.683
+Yucay||-13.321|-72.082
+Yauyos||-12.459|-75.917
+Yaurisque||-13.667|-71.921
+Yauli||-11.714|-75.475
+Yauca||-15.661|-74.527
+Yarabamba||-16.547|-71.477
+Yanque||-15.649|-71.658
+Yangas||-11.695|-76.846
+Yanaquihua||-15.774|-72.877
+Yanahuaya||-14.267|-69.200
+Yanaca||-14.218|-73.141
+Vitis||-12.224|-75.806
+Vitarte||-12.033|-76.933
+Vischongo||-13.589|-73.994
+Viraco||-15.657|-72.525
+Vinchos||-13.241|-74.353
+Viñac||-12.931|-75.779
+Vilque Chico||-15.217|-69.683
+Vilque||-15.767|-70.250
+Vilcanchos||-13.612|-74.532
+Vilcabamba||-14.076|-72.626
+Vilca||-12.483|-75.183
+Vilavila||-15.187|-70.660
+Ventanilla||-11.875|-77.118
+Velinga||-15.273|-73.022
+Velille||-14.509|-71.885
+Usicayos||-14.125|-69.966
+Uripa||-13.533|-73.677
+Urasqui||-16.029|-73.171
+Upahuacho||-14.902|-73.401
+Uñon||-15.729|-72.430
+Umachiri||-14.857|-70.756
+Uchumayo||-16.425|-71.672
+Ubinas||-16.400|-70.867
+Tuti||-15.533|-71.551
+Turpo||-13.785|-73.474
+Turpay||-14.219|-72.624
+Tupe||-12.741|-75.808
+Totos||-13.567|-74.524
+Toro||-15.264|-72.929
+Toraya||-14.051|-73.297
+Tomepampa||-15.173|-72.831
+Tomay Kichwa||-10.077|-76.212
+Tomas||-12.239|-75.745
+Tocota||-15.659|-74.091
+Tibillo||-14.093|-75.172
+Tisco||-15.346|-71.448
+Tirapata||-14.950|-70.400
+Tiquillaca||-15.817|-70.200
+Tintay||-13.959|-73.186
+Ticrapo||-13.350|-75.417
+Ticllos||-10.254|-77.191
+Ticllas||-13.133|-74.333
+Ticaco||-17.446|-70.047
+Tiabaya||-16.450|-71.590
+Taurisma||-15.175|-72.850
+Tauripampa||-12.583|-76.117
+Tauria||-15.356|-73.233
+Tarucani||-16.183|-71.067
+Tarucachi||-17.525|-70.028
+Taraco||-15.300|-69.967
+Tapo||-11.391|-75.564
+Tapay||-15.578|-71.939
+Tapairihua||-14.140|-73.143
+Tapacocha||-10.017|-77.583
+Tanta||-12.117|-76.017
+Tamburco||-13.617|-72.871
+Tambo Quemado||-14.733|-74.683
+Tambobamba||-13.945|-72.171
+Tambillo||-13.192|-74.111
+Susapaya||-17.353|-70.132
+Surcubamba||-12.133|-74.683
+Surco||-11.885|-76.440
+Sunampe||-13.427|-76.164
+Sumbilca||-11.408|-76.820
+Suitucancha||-11.787|-75.936
+Soraya||-14.163|-73.312
+Soras||-14.115|-73.604
+Socos||-13.215|-74.289
+Socabaya||-16.470|-71.528
+Sitajara||-17.376|-70.132
+Sincos||-11.891|-75.387
+Sina||-14.500|-69.283
+Sibayo||-15.487|-71.458
+Sepahua||-11.146|-73.043
+Saylla||-13.561|-71.849
+Saurama||-13.694|-73.759
+Sarhua||-13.674|-74.320
+Sapallanga||-12.150|-75.183
+Santa Teresa||-13.132|-72.591
+Santa Eulalia||-11.901|-76.663
+San Salvador||-13.494|-71.774
+San Pedro||-14.767|-74.100
+San Mateo||-11.759|-76.301
+San Juan de Marcona||-15.365|-75.162
+Sangallaya||-12.167|-76.267
+San Francisco||-12.600|-73.817
+Sandia||-14.233|-69.433
+San Buenaventura||-11.489|-76.662
+Sañayca||-14.207|-73.336
+Samegua||-17.179|-70.899
+Sama Grande||-17.793|-70.495
+Salcabamba||-12.200|-74.783
+Sacsamarca||-13.946|-74.311
+Sabandia||-16.467|-71.500
+Rosaspata||-15.217|-69.533
+Ranracancha||-13.534|-73.605
+Quito-Arma||-13.533|-75.333
+Quiquijana||-13.823|-71.539
+Quinua||-13.049|-74.139
+Quiñota||-14.308|-72.136
+Quinocay||-12.367|-76.233
+Quinistaquillas||-16.750|-70.883
+Quince Mil||-13.231|-70.754
+Quillabamba||-12.863|-72.693
+Quilcata||-15.248|-73.454
+Quilca||-16.714|-72.435
+Quicacha||-15.626|-73.798
+Quiaca||-14.433|-69.350
+Queropalca||-10.181|-76.804
+Querobamba||-14.013|-73.840
+Quequeña||-16.558|-71.451
+Quellouno||-12.637|-72.559
+Quehue||-14.380|-71.455
+Quebrada Honda||-12.767|-72.233
+Pusi||-15.433|-69.933
+Puquina||-16.624|-71.184
+Punta Hermosa||-12.333|-76.817
+Pullo||-15.217|-73.817
+Puyca||-15.060|-72.691
+Puerto Ocopa||-11.147|-74.306
+Pucyura||-13.479|-72.112
+Pucusana||-12.483|-76.800
+Pozuzo||-10.067|-75.533
+Potoni||-14.383|-70.083
+Poroy||-13.495|-72.043
+Pomata||-16.267|-69.300
+Pomacocha||-14.084|-73.589
+Pomacanchi||-14.027|-71.567
+Pomacancha||-11.738|-75.624
+Pocsi||-16.516|-71.388
+Pocollay||-17.992|-70.213
+Pocohuanca||-14.217|-73.083
+Pitumarca||-13.972|-71.410
+Pirca||-11.234|-76.656
+Pilpichaca||-13.326|-74.998
+Pillpinto||-13.954|-71.760
+Pillcopata||-13.067|-71.167
+Pilcuyo||-16.100|-69.567
+Pilchaca||-12.400|-75.100
+Pichirhua||-13.861|-73.074
+Pichigua||-14.681|-71.417
+Pichari||-12.500|-73.817
+Phara||-14.152|-69.663
+Pazos||-12.267|-75.100
+Pausa||-15.280|-73.346
+Paucarcolla||-15.733|-70.050
+Paucarbamba||-12.550|-74.550
+Paucar||-10.371|-76.444
+Pataypampa||-14.175|-72.674
+Patambuco||-14.360|-69.619
+Paruro||-13.763|-71.849
+Parco||-11.800|-75.546
+Paratia||-15.453|-70.599
+Pancan||-11.749|-75.486
+Pampas Chico||-10.115|-77.398
+Pampacolca||-15.713|-72.574
+Pampachiri||-14.187|-73.544
+Pampa Cangallo||-13.559|-74.195
+Palpacachi||-13.870|-72.504
+Pallanchacra||-10.415|-76.236
+Palcamayo||-11.295|-75.774
+Palca||-17.775|-69.960
+Paico||-14.038|-73.644
+Pacucha||-13.609|-73.344
+Pacobamba||-13.616|-73.086
+Pachaconas||-14.223|-73.026
+Paccho||-10.957|-76.932
+Paccaritambo||-13.759|-71.955
+Pacaycasa||-13.057|-74.214
+Pacaraos||-11.186|-76.647
+Pacapausa||-14.951|-73.368
+Paca||-11.715|-75.516
+Oyolo||-15.180|-73.186
+Otoca||-14.483|-74.700
+Orurillo||-14.730|-70.513
+Ongoy||-13.404|-73.670
+Ondores||-11.087|-76.148
+Omate||-16.683|-70.983
+Omas||-12.517|-76.283
+Omacha||-14.071|-71.740
+Ollachea||-13.817|-70.483
+Ocuviri||-15.111|-70.908
+Ocucaje||-14.349|-75.669
+Ocros||-13.391|-73.915
+Ocoyo||-14.008|-75.022
+Ocoruro||-15.053|-71.129
+Ocongate||-13.627|-71.385
+Ocoña||-16.433|-73.108
+Ocobamba||-13.482|-73.561
+Ocaña||-14.383|-74.817
+Ninacaca||-10.850|-76.117
+Nicasio||-15.233|-70.250
+Muquiyauyo||-11.814|-75.455
+Muqui||-11.834|-75.435
+Mungui||-15.183|-72.906
+Muñani||-14.767|-69.950
+Mosca||-10.343|-76.292
+Morcolla||-14.111|-73.871
+Mollepampa||-13.300|-75.400
+Mollebamba||-14.421|-72.912
+Molinos||-11.736|-75.444
+Moho||-15.350|-69.500
+Mazo Cruz||-16.750|-69.733
+Mayocc||-12.783|-74.400
+Matalaque||-16.483|-70.817
+Mariposa||-11.402|-74.751
+Mariatana||-12.250|-76.333
+Margos||-10.006|-76.522
+Marco||-11.741|-75.563
+Marcas||-12.883|-74.383
+Marcapomacocha||-11.407|-76.336
+Marcapata||-13.590|-70.972
+Marcabamba||-15.151|-73.342
+Marca||-10.088|-77.474
+Maray||-10.936|-76.834
+Maras||-13.335|-72.157
+Maranura||-12.963|-72.665
+Mara||-14.085|-72.108
+Mangas||-10.374|-77.102
+Mañazo||-15.800|-70.333
+Mamara||-14.229|-72.586
+Madrigal||-15.608|-71.808
+Madean||-12.944|-75.777
+Macari||-14.769|-70.902
+Macachacra||-12.983|-74.200
+Maca||-15.642|-71.769
+Luricocha||-12.850|-74.267
+Lucre||-13.949|-73.226
+Lucanas||-14.600|-74.250
+Locumba||-17.613|-70.763
+Locroja||-12.683|-74.433
+Llusco||-14.331|-72.115
+Lloque||-16.333|-70.733
+Llocllapampa||-11.818|-75.624
+Llipata||-14.564|-75.208
+Llipa||-10.382|-77.206
+Llauta||-14.267|-74.917
+Llalli||-14.933|-70.883
+Llacllin||-10.067|-77.617
+Llaclla||-10.299|-77.145
+Livitaca||-14.302|-71.687
+Lircay||-13.000|-74.717
+Lincha||-12.799|-75.665
+Limbani||-14.148|-69.689
+Limatambo||-13.479|-72.442
+Leticia||-11.380|-75.754
+La Tinguiña||-14.036|-75.700
+Las Yaras||-17.864|-70.563
+Lari||-15.622|-71.769
+Lares||-13.103|-72.044
+Laraqueri||-16.133|-70.050
+Laraos||-12.347|-75.786
+Laramate||-14.250|-74.867
+Lanlacuni Bajo||-13.483|-70.417
+Lampian||-11.238|-76.840
+La Molina||-12.083|-76.950
+Lambrama||-13.867|-72.767
+Lamay||-13.364|-71.924
+Lahuaytambo||-12.100|-76.400
+La Esmeralda||-12.633|-74.600
+La Curva||-17.147|-71.822
+Lachaqui||-11.553|-76.623
+La Capilla||-16.757|-71.179
+Kishuara||-13.694|-73.116
+Julcan||-11.760|-75.436
+Julcamarca||-13.013|-74.442
+Jivia||-10.024|-76.679
+Jarpa||-12.117|-75.467
+Jucul||-10.949|-76.745
+Izcuchaca||-12.483|-75.017
+Iray||-15.856|-72.626
+Iquipi||-15.940|-73.130
+Ingenio||-11.889|-75.266
+Incuyo||-15.250|-73.583
+Inchupalla||-15.000|-69.683
+Iñapari||-10.950|-69.583
+Ihuari||-11.189|-76.951
+Ichupampa||-15.650|-71.688
+Ichuña||-16.150|-70.567
+Humay||-13.717|-75.900
+Umamarca||-14.053|-73.566
+Huayrapata||-15.300|-69.333
+Huayllay||-11.004|-76.365
+Huayllapampa||-10.050|-77.533
+Huayllahuara||-12.400|-75.167
+Huayllabamba||-13.338|-72.065
+Huayana||-14.048|-73.610
+Huayacundo Arma||-13.536|-75.305
+Huasta||-10.124|-77.157
+Huaros||-11.406|-76.577
+Huarocondo||-13.413|-72.206
+Huaro||-13.688|-71.636
+Huaribamba||-12.267|-74.950
+Huariaca||-10.442|-76.190
+Huaquirca||-14.331|-72.890
+Huanza||-11.657|-76.503
+Huanuara||-17.314|-70.322
+Huanoquite||-13.683|-72.017
+Huanipaca||-13.500|-72.933
+Huangascar||-12.899|-75.831
+Huancaya||-12.203|-75.798
+Huancarqui||-16.096|-72.473
+Huancaray||-13.759|-73.528
+Huancarama||-13.645|-73.086
+Huancapi||-13.757|-74.067
+Huancano||-13.600|-75.617
+Huampara||-12.350|-76.183
+Huambo||-15.731|-72.108
+Huambalpa||-13.750|-73.931
+Huamatambo||-13.117|-75.683
+Huamantanga||-11.499|-76.749
+Huamanquiquia||-13.730|-74.273
+Huamanguilla||-13.011|-74.178
+Huamali||-11.807|-75.424
+Huacrapuquio||-12.183|-75.217
+Huachos||-13.200|-75.517
+Huachocolpa||-13.028|-74.946
+Huacar||-10.160|-76.237
+Huacaña||-14.174|-73.886
+Hongos||-12.811|-75.765
+Haquira||-14.213|-72.190
+Goyllarisquizga||-10.474|-76.409
+Gorgor||-10.583|-77.033
+Estique||-17.542|-70.019
+El Tambo||-12.067|-75.217
+Progreso||-14.072|-72.473
+El Ingenio||-14.645|-75.058
+El Descanso||-14.533|-71.306
+El Carmen||-13.497|-76.057
+El Cardo||-16.603|-72.726
+Cuyocuyo||-14.471|-69.537
+Cusipata||-13.908|-71.499
+Curibaya||-17.383|-70.335
+Curahuasi||-13.550|-72.700
+Cupi||-14.906|-70.874
+Cullhuas||-12.233|-75.167
+Cuenca||-12.433|-75.033
+Cuchumbaya||-16.750|-70.683
+Cruz Blanca||-11.097|-77.593
+Crucero||-14.350|-70.000
+Coyllurqui||-13.836|-72.431
+Coya||-13.388|-71.900
+Cotaruse||-14.416|-73.208
+Cotaparaco||-10.000|-77.600
+Cotahuasi||-15.213|-72.889
+Cotabambas||-13.746|-72.357
+Corpanqui||-10.285|-77.199
+Corire||-16.224|-72.471
+Corculla||-15.262|-73.201
+Corani||-13.871|-70.607
+Coporaque||-15.627|-71.646
+Copa||-10.388|-77.080
+Conima||-15.433|-69.433
+Congas||-10.337|-77.442
+Condoroma||-15.240|-71.082
+Concho||-11.725|-75.571
+Conchamarca||-10.038|-76.215
+Comas||-11.717|-75.081
+Colta||-15.162|-73.295
+Colquepata||-13.356|-71.670
+Colquemarca||-14.282|-72.042
+Colpas||-10.269|-76.414
+Colonia||-12.633|-75.891
+Colcha||-13.852|-71.803
+Colca||-13.715|-74.033
+Cojata||-15.017|-69.367
+Cochas||-11.657|-75.101
+Cocharcas||-13.610|-73.740
+Cocas||-13.267|-75.367
+Coayllo||-12.733|-76.467
+Coata||-15.567|-69.950
+Coasa||-14.000|-69.967
+Coalaque||-16.651|-71.021
+Circa||-13.874|-72.873
+Cieneguilla||-12.133|-76.817
+Chuschi||-13.586|-74.351
+Churcampa||-12.700|-74.400
+Chuquibambilla||-14.102|-72.707
+Chupamarca||-13.033|-75.600
+Chupa||-15.100|-69.983
+Chungui||-13.219|-73.619
+Chumpi||-15.100|-73.767
+Chucatamani||-17.481|-70.123
+Chontabamba||-10.583|-75.483
+Chojata||-16.400|-70.733
+Chocos||-12.914|-75.863
+Choco||-15.576|-72.130
+Chipao||-14.366|-73.877
+Chincho||-12.967|-74.367
+Chincheros||-13.518|-73.722
+Chinchero||-13.392|-72.048
+Chinchaypujio||-13.630|-72.233
+Chincha Baja||-13.459|-76.163
+Chilcas||-13.171|-73.907
+Chiguata||-16.400|-71.400
+Chicla||-11.706|-76.268
+Chichas||-15.547|-72.919
+Chicche||-12.300|-75.283
+Chiara||-13.868|-73.667
+Chaviña||-14.983|-73.833
+Chasquitambo||-10.300|-77.600
+Charcana||-15.241|-73.071
+Characato||-16.467|-71.483
+Chapimarca||-13.975|-73.065
+Changuillo||-14.664|-75.223
+Chambara||-12.017|-75.383
+Chamaca||-14.308|-71.843
+Challhuahuacho||-14.117|-72.250
+Challabamba||-13.204|-71.654
+Chalhuanca||-14.301|-73.231
+Chalcos||-13.848|-73.753
+Chala||-15.866|-74.247
+Chaclacayo||-11.983|-76.767
+Chaccrampa||-13.960|-73.609
+Chacapampa||-12.350|-75.250
+Chacapalpa||-11.733|-75.756
+Ccorca||-13.585|-72.060
+Ccapi||-13.853|-72.079
+Cayna||-10.272|-76.389
+Cayarani||-14.672|-72.022
+Cayara||-13.795|-73.989
+Cauri||-10.142|-76.625
+Ccatca||-13.605|-71.559
+Catahuasi||-12.799|-75.892
+Castrovirreyna||-13.267|-75.317
+Carumas||-16.817|-70.717
+Carmen Alto||-13.182|-74.225
+Carhuanca||-13.742|-73.788
+Carapo||-13.839|-74.312
+Carania||-12.344|-75.868
+Carampoma||-11.661|-76.514
+Caracoto||-15.567|-70.100
+Carac||-11.192|-76.780
+Carabayllo||-11.853|-77.038
+Capaya||-14.119|-73.318
+Capacmarca||-14.008|-71.998
+Capachica||-15.633|-69.817
+Canta||-11.467|-76.624
+Canis||-10.339|-77.169
+Cangallo||-13.629|-74.144
+Canchayllo||-11.806|-75.716
+Canaria||-13.921|-73.905
+Caminaca||-15.317|-70.067
+Camilaca||-17.268|-70.378
+Callanmarca||-12.867|-74.633
+Callalli||-15.508|-71.446
+Callahuanca||-11.828|-76.616
+Calapuja||-15.317|-70.217
+Calango||-12.526|-76.543
+Calacoa||-16.750|-70.700
+Cajacay||-10.155|-77.440
+Caja||-12.883|-74.467
+Cairani||-17.286|-70.364
+Caicay||-13.595|-71.699
+Cahuacho||-15.506|-73.479
+Cacra||-12.813|-75.783
+Cachora||-13.513|-72.810
+Cachimayo||-13.476|-72.072
+Cabanilla||-15.617|-70.350
+Cabanaconde||-15.621|-71.979
+Baños||-10.077|-76.735
+Ayrampuni||-15.050|-69.883
+Ayo||-15.682|-72.274
+Aucallama||-11.558|-77.181
+Atiquipa||-15.796|-74.364
+Atico||-16.209|-73.622
+Ataura||-11.801|-75.440
+Asquipata||-14.055|-73.910
+Asillo||-14.783|-70.350
+Asia||-12.783|-76.567
+Arma||-13.117|-75.533
+Arapa||-15.133|-70.117
+Arahuay||-11.622|-76.669
+Aquia||-10.074|-77.144
+Apongo||-14.015|-73.933
+Aplao||-16.076|-72.494
+Apata||-11.855|-75.353
+Antauta||-14.400|-70.367
+Antaparco||-13.074|-74.412
+Antabamba||-14.361|-72.876
+Aniso||-14.809|-73.291
+Andaray||-15.797|-72.861
+Andarapa||-13.526|-73.366
+Andamarca||-14.387|-73.961
+Andajes||-10.792|-76.909
+Andahuaylillas||-13.672|-71.679
+Anchonga||-12.883|-74.700
+Ancahuasi||-13.443|-72.311
+Ananea||-14.700|-69.550
+Ambar||-10.733|-77.267
+Alis||-12.279|-75.787
+El Algarrobal||-17.623|-71.268
+Alca||-15.135|-72.765
+Ajoyani||-14.100|-70.200
+Ayrihuanca||-14.105|-72.612
+Ahuac||-12.067|-75.350
+Acos||-13.951|-71.737
+Acoria||-12.617|-74.883
+Acocro||-13.218|-74.043
+Acobambilla||-12.650|-75.383
+Acobamba||-12.867|-74.567
+Accocunca||-14.769|-71.254
+Achoma||-15.661|-71.701
+Achaya||-15.267|-70.150
+Achanizo||-15.806|-73.967
+Accomarca||-13.800|-73.903
+Accha||-13.974|-71.827
+Acas||-10.458|-77.327
+Taray||-13.428|-71.868
+Huayllati||-13.928|-72.484
+Sabaino||-14.309|-72.947
+Ayahuay||-14.208|-73.066
+Huayllo||-14.133|-73.269
+Caraybamba||-14.377|-73.161
+Curpahuasi||-14.062|-72.670
+Aucara||-14.281|-73.976
+Caujul||-10.805|-76.979
+Bajo Pichanaqui||-10.928|-74.874
+Huaccana||-13.387|-73.690
+Echarate||-12.735|-72.616
+Genaro Herrera||-4.907|-73.668
+Coviriali||-11.293|-74.627
+Kelluyo||-16.724|-69.256
+Providencia||-6.298|-78.240
+Chalamarca||-6.491|-78.469
+Choropampa||-6.438|-78.350
+Collonce||-6.281|-78.213
+Santa Catalina||-6.112|-78.061
+Duraznopampa||-6.593|-77.808
+Matacoto||-9.178|-77.749
+Carhuac||-9.262|-77.693
+Cheto||-6.256|-77.700
+Daguas||-6.227|-77.741
+Longar||-6.383|-77.545
+Cochamal||-6.406|-77.583
+Parcoy||-8.034|-77.479
+Urpay||-8.347|-77.389
+Ullulluco||-8.456|-77.427
+Challas||-8.438|-77.321
+Huancaspata||-8.457|-77.298
+Naranjos||-5.743|-77.497
+Bajo Naranjillo||-5.815|-77.383
+Nueva Cajamarca||-5.941|-77.308
+Saramiriza||-4.566|-77.416
+Nuevo Progreso||-8.453|-76.324
+Huabal||-5.616|-78.923
+Yuyapichis||-9.627|-74.977
+Jacas Grande||-9.540|-76.736
+Cayhuayna||-9.959|-76.249
+Huancapallac||-9.894|-76.415
+El Rosario||-11.785|-75.674
+Masma Chicche||-11.786|-75.378
+Sausa||-11.793|-75.484
+Huertas||-11.768|-75.474
+Mucllo||-11.616|-75.091
+Masma||-11.785|-75.426
+Matahuasi||-11.892|-75.344
+Hualhuas||-11.971|-75.251
+Saño||-11.957|-75.257
+Quilcas||-11.936|-75.260
+Quichuay||-11.890|-75.286
+Rapayan||-9.203|-76.760
+Anra||-9.233|-76.923
+San Pedro De Cachora||-13.633|-72.883
+Ledoy||-7.128|-76.650
+Pajarillo||-7.183|-76.693
+Shatoja||-6.528|-76.718
+Indiana||-3.500|-73.051
+Bolívar||-7.154|-77.703

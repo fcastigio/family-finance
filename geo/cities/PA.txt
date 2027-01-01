@@ -1,0 +1,563 @@
+Panamá||8.994|-79.520
+San Miguelito||9.050|-79.471
+Juan Díaz||9.050|-79.450
+David||8.427|-82.431
+Arraiján||8.952|-79.660
+Colón||9.355|-79.900
+Las Cumbres||9.089|-79.528
+La Chorrera||8.880|-79.783
+Pedregal||9.067|-79.433
+Tocumen||9.089|-79.383
+Santiago de Veraguas||8.100|-80.983
+Parque Lefevre||9.017|-79.483
+Chilibre||9.151|-79.621
+Cativá||9.362|-79.832
+Río Abajo||9.017|-79.500
+Nuevo Belén||9.079|-79.396
+Ancón||8.960|-79.551
+Alcalde Díaz||9.120|-79.556
+El Chorrillo||8.950|-79.547
+Changuinola||9.430|-82.520
+La Cabima||9.119|-79.537
+La Concepción||8.512|-82.619
+Veracruz||8.890|-79.626
+Curundú||8.971|-79.546
+Penonomé||8.519|-80.357
+Sabanitas||9.343|-79.810
+Nuevo Arraiján||8.925|-79.720
+Villa Unida||9.189|-79.625
+San Vicente||9.114|-79.598
+Chepo||9.170|-79.101
+Puerto Escondido||9.193|-80.088
+Pocrí||8.258|-80.550
+El Coco||8.870|-79.804
+San Juan Bautista||7.961|-80.413
+Puerto Armuelles||8.278|-82.862
+Las Lomas||8.429|-82.387
+El Empalme||9.417|-82.517
+Monagrillo||7.982|-80.438
+Volcán||8.773|-82.638
+Llano Bonito||7.976|-80.416
+Unión Chocó||8.084|-77.535
+Nueva Esperanza||9.102|-79.334
+Chitré||7.961|-80.429
+Las Tablas||7.765|-80.275
+Puerto Pilón||9.363|-79.793
+Almirante||9.301|-82.402
+Vista Alegre||8.928|-79.703
+Aguadulce||8.242|-80.546
+Altos de San Francisco||8.862|-79.790
+Canto del Llano||8.125|-80.964
+Gonzalillo||9.092|-79.519
+La Pesa||8.851|-79.824
+Soná||8.012|-81.322
+La Arena||7.968|-80.465
+Pacora||9.079|-79.290
+Antón||8.397|-80.261
+Guadalupe||8.855|-79.814
+La Herradura||8.848|-79.804
+Boquete||8.780|-82.441
+San Pablo Viejo Abajo||8.453|-82.502
+Los Santos||7.933|-80.417
+La Mitra||8.841|-79.786
+Río Hato||8.379|-80.166
+Natá||8.332|-80.520
+Bocas del Toro||9.340|-82.242
+Alto Boquete||8.735|-82.432
+Vista Hermosa||9.112|-79.361
+Gatuncillo||9.243|-79.649
+El Palmar||8.301|-82.853
+El Progreso||9.267|-79.117
+Lídice||8.749|-79.910
+Puerto Caimito||8.870|-79.714
+Las Margaritas||9.184|-79.087
+Los Algarrobos||8.496|-82.424
+Buena Vista||9.274|-79.696
+Potrero Grande||8.881|-79.828
+San José||8.933|-79.733
+Ocú||7.941|-80.779
+Bejuco||8.600|-79.890
+Villa Rosario||8.774|-79.875
+Algarrobos Arriba||8.515|-82.423
+Alto del Espino||8.842|-79.846
+Nueva Gorgona||8.550|-79.875
+Gualaca||8.530|-82.300
+Capira||8.756|-79.880
+Las Lajas||8.550|-79.935
+Bugaba||8.483|-82.620
+San Felipe||8.951|-79.537
+Guararé||7.815|-80.283
+Cañazas||8.320|-81.212
+Río Alejandro||9.371|-79.788
+Quebrada Canoa||8.433|-81.783
+Chigoré||8.530|-80.351
+Parita||7.994|-80.521
+Tolé||8.240|-81.672
+Atalaya||8.042|-80.925
+Sioguí Abajo||8.487|-82.665
+Pesé||7.909|-80.614
+Ustupo||9.131|-77.926
+Divalá||8.411|-82.713
+Chiriquí||8.393|-82.320
+El Espino||8.838|-79.849
+Cristóbal||9.352|-79.904
+Chame||8.578|-79.886
+Metetí||8.499|-77.979
+Bajo Boquete||8.771|-82.433
+Capellanía||8.299|-80.555
+Quebrada Bonita Adentro||9.297|-79.706
+Macaracas||7.732|-80.554
+La Peña||8.128|-81.027
+Progreso||8.447|-82.839
+Nuevo Vigía||9.243|-79.608
+La Mesa||8.147|-81.181
+Playón Chico||9.311|-78.233
+El Silencio||9.372|-82.529
+Nuevo Emperador||9.003|-79.731
+Guabito||9.490|-82.613
+Farallón||8.357|-80.137
+Santa Rita Arriba||9.330|-79.794
+Santa Marta||8.514|-82.699
+Montijo||7.989|-81.056
+Pedasí||7.530|-80.027
+La Pintada||8.593|-80.443
+San Francisco||8.067|-81.367
+La Esperanza||8.403|-82.792
+Aserrío de Gariché||8.483|-82.791
+Escobal||9.144|-79.964
+San Vicente de Bique||8.911|-79.674
+Santo Domingo||7.746|-80.242
+Llano Marín||8.477|-80.325
+Achutupo||9.198|-77.987
+La Palma||8.406|-78.140
+Nuevo San Carlitos||8.457|-82.437
+Sortova||8.546|-82.652
+Yaviza||8.158|-77.693
+Santa María||8.111|-80.666
+Boquerón||8.505|-82.570
+Calzada Larga||9.173|-79.562
+Dolega District||8.567|-82.414
+Ailigandí||9.228|-78.028
+El Roble||8.168|-80.659
+San Isidro||8.530|-82.827
+Tortí||8.921|-78.405
+Guarumal||8.345|-82.532
+Cerro Punta||8.850|-82.573
+Gatún||9.289|-79.772
+La Loma||8.167|-80.637
+Chiriquí Grande||8.946|-82.118
+El Giral||9.245|-79.693
+Churuquita Grande||8.594|-80.272
+Isla Bastimentos||9.300|-82.133
+Santa Fé||8.655|-78.161
+Nuevo San Juan||9.222|-79.666
+Tonosí||7.407|-80.442
+Jaqué||7.518|-78.163
+Las Colinas||8.550|-80.083
+San Antonio||9.173|-79.547
+San Ignacio de Tupile||9.289|-78.152
+Los Pollos||8.399|-80.157
+Cabra Número Uno||9.109|-79.337
+Santa Clara||9.029|-79.754
+Kusapín||9.178|-81.885
+Barranco||9.520|-82.704
+Portobelo||9.553|-79.657
+Bisira||8.896|-81.854
+Boca de Parita||8.008|-80.453
+Río Duque||9.257|-79.679
+Alanje||8.398|-82.559
+Río Sereno||8.817|-82.857
+Plaza de Caisán||8.737|-82.820
+Punta de Burica||8.033|-82.867
+Barranco Adentro||9.528|-82.733
+Caimitillo||9.156|-79.540
+El Rincón||8.119|-80.617
+Palmas Bellas||9.228|-80.085
+Quinteño||8.471|-82.394
+Los Lotes||9.124|-79.289
+Mulatupo||8.947|-77.751
+Coclé||8.456|-80.429
+Llano Largo||8.835|-79.808
+Manaca Norte||8.334|-82.810
+Las Palmas||8.136|-81.457
+Cerro Azul||9.157|-79.421
+Cerro Cama||9.028|-79.907
+Gómez||8.561|-82.741
+Hato Montaña||8.919|-79.739
+El Espavé||8.662|-79.876
+Río Rita||9.303|-79.792
+Howard||8.939|-79.591
+Manaca Civil||8.325|-82.816
+Kankintú||8.843|-81.815
+La Colorada||8.013|-80.986
+Garachiné||8.067|-78.364
+Punta Peña||8.917|-82.185
+Potrerillos Abajo||8.640|-82.486
+El Copé||8.620|-80.584
+La Espigadilla||7.884|-80.390
+Valle del Risco||9.231|-82.427
+El Cortezo||8.346|-80.587
+San Andrés||8.603|-82.726
+La Tiza||7.751|-80.292
+Tijeras||8.475|-82.561
+María Chiquita||9.440|-79.755
+Palmira||8.734|-82.459
+Churuquita Chiquita||8.576|-80.272
+El Caño||8.402|-80.518
+El Ejido||7.916|-80.387
+El Espino de Santa Rosa||8.093|-80.824
+Sioguí Arriba||8.539|-82.686
+Los Anastacios||8.530|-82.423
+Pueblo Nuevo||8.881|-82.224
+La Enea||7.833|-80.274
+Bella Vista||7.750|-80.233
+Narganá||9.444|-78.587
+Paso Canoas Arriba||8.565|-82.822
+Celmira||8.540|-82.800
+El Valle de la Unión||9.236|-79.660
+Alto de La Estancia||8.588|-80.184
+Bugabita Arriba||8.521|-82.636
+Potrerillos Arriba||8.685|-82.491
+Río Grande||8.427|-80.485
+Caimito||8.542|-82.419
+Finca Blanco||8.380|-82.874
+Tubualá||9.517|-79.033
+Río de Jesús||7.979|-81.162
+Llano de Piedra||7.660|-80.563
+Aguas Blancas||8.504|-80.312
+San Félix||8.291|-81.867
+Mata del Nance||8.451|-82.401
+Cartí Sugdup||9.465|-78.959
+Entradero||8.569|-80.207
+Villa Carmen||8.798|-79.869
+Pueblo Viejo||8.251|-81.663
+El Uvito||8.116|-80.985
+Chichica||8.359|-81.666
+Santa Ana Arriba||7.933|-80.364
+San Lorenzo||8.306|-82.101
+Barrio Guadalupe||8.865|-82.565
+Agua Buena||7.835|-80.394
+Unión de Azuero||9.153|-79.170
+El Cristo||8.251|-80.621
+Santa Rita||8.857|-79.880
+San Miguel||8.457|-78.937
+Los Canelos||8.117|-80.708
+Cermeño||8.741|-79.853
+El Cocal||7.737|-80.280
+Palmira Centro||8.740|-82.452
+Bágala||8.464|-82.526
+Tinajas||8.553|-82.460
+Río Congo||8.967|-79.761
+París||8.051|-80.554
+Las Minas||7.796|-80.746
+Veladero||8.231|-81.654
+La Estrella||8.516|-82.672
+Querévalo||8.372|-82.527
+Horconcitos||8.311|-82.151
+Boca de Cupé||8.030|-77.590
+Nombre de Dios||9.579|-79.471
+San Carlos||8.473|-79.961
+Guaca Arriba||8.537|-82.493
+Remedios||8.224|-81.827
+Cañaveral||8.517|-80.429
+Las Cruces||7.823|-80.430
+Las Palmitas||7.765|-80.293
+Peña Blanca||7.719|-80.284
+Potuga||8.063|-80.623
+Calobre||8.319|-80.841
+Chimán||8.691|-78.636
+Sesteadero||7.739|-80.249
+La Raya de Santa María||8.164|-80.821
+Bastimentos||9.347|-82.209
+Mendoza||9.015|-79.851
+Tres Quebradas||7.840|-80.407
+Monte Lirio||8.789|-82.829
+Cabuya||8.575|-79.927
+Rincón||8.464|-82.280
+El Porvenir||8.229|-81.833
+Santo Tomás||8.390|-82.651
+Hato Chami||8.443|-81.772
+Chupampa||8.076|-80.777
+El Cacao||8.761|-80.013
+Cañita||9.222|-78.895
+Los Olivos||7.916|-80.489
+Lajero Arriba||8.291|-81.770
+Paritilla||7.628|-80.172
+Tobobe||9.121|-81.825
+Toabré||8.651|-80.320
+Sorá||8.632|-80.009
+Sabana Grande||7.880|-80.638
+Mortí||8.842|-77.975
+El Higo||8.447|-80.036
+La Pasera||7.798|-80.303
+Playa Leona||8.784|-79.775
+San Pedro del Espino||8.140|-81.087
+El Potrero||8.521|-80.517
+Cucunatí||8.575|-78.257
+Oma||8.350|-81.802
+Puerto Obaldía||8.666|-77.419
+Los Cerritos||7.797|-80.611
+El Chirú||8.399|-80.187
+La Esmeralda||8.268|-78.925
+Camarón Arriba||8.383|-81.993
+Piedras Gordas||8.638|-80.510
+Los Castillos||8.023|-81.119
+Ponuga||7.882|-80.979
+Chiguirí Arriba||8.672|-80.190
+Los Pozos||7.783|-80.645
+Puerto Vidal||8.048|-81.605
+Portobelillo||8.017|-80.595
+Buenos Aires||8.631|-79.948
+Plan de Chorcha||8.462|-82.159
+Cerro Banco||8.458|-82.031
+Las Uvas||8.459|-80.001
+Bayamón||7.968|-78.216
+Quebrada de Piedra||8.094|-81.679
+Los Naranjos||8.792|-82.447
+El Pedregoso||7.936|-80.638
+Las Huacas del Quije||8.467|-80.751
+El Retiro||8.480|-80.154
+Cordillera||8.707|-82.603
+Flores||7.482|-80.407
+Llano Grande||8.638|-80.438
+San Pablo Nuevo Abajo||8.426|-82.502
+Cochea Abajo||8.505|-82.359
+Chumical||7.845|-80.726
+Los Asientos||7.517|-80.135
+La Ermita||8.456|-80.068
+Guayabito||8.539|-81.482
+Las Guías Abajo||8.195|-80.755
+Unión Santeña||8.835|-78.651
+Nuevo Chagres||9.240|-80.083
+Villa Lourdes||7.811|-80.470
+Rovira Arriba||8.638|-82.500
+San Juan de Dios||8.551|-80.226
+Coclé del Norte||9.075|-80.572
+Viento Frío||9.583|-79.407
+Santa Cruz||8.232|-81.913
+Olá||8.418|-80.651
+La Laja||7.731|-80.253
+Bahía Azul||9.142|-81.894
+Zapotillo||8.005|-81.507
+Cañas Gordas||8.743|-82.913
+Cambutal||7.265|-80.491
+Lolá||8.093|-81.472
+El Manantial||7.782|-80.247
+Alto de Jesús||8.262|-81.484
+Rincón Hondo||7.844|-80.604
+El Guabo||9.078|-80.083
+Peñas Chatas||8.015|-80.804
+Púcuro||7.979|-77.488
+Palenque||9.570|-79.363
+Caldera||8.649|-82.381
+Boca del Monte||8.353|-82.114
+Guararé Arriba||7.800|-80.360
+Miramar||8.995|-82.241
+El Carate||7.731|-80.297
+Los Ángeles||7.884|-80.358
+Lajas Adentro||8.250|-81.878
+Lajamina||7.586|-80.132
+Boró||8.169|-81.301
+Cerro Caña||8.352|-81.611
+Arenosa||9.040|-79.951
+Cañas||7.447|-80.265
+Limones||8.100|-82.867
+Utirá||7.972|-81.218
+La Laguna||9.044|-79.842
+Corozal||8.201|-77.596
+Llano Abajo||7.786|-80.411
+Boca de Balsa||8.530|-82.031
+Hato Corotú||8.335|-81.970
+Llano Ñopo||8.420|-81.619
+El Nancito||8.238|-81.732
+Nueva Arenosa||8.869|-79.995
+Quebrada Tula||8.840|-81.996
+El Tejar||8.430|-82.573
+Bijagual||8.515|-82.334
+Santa Isabel||9.539|-79.196
+Chepillo||8.954|-79.129
+El Peñón||8.350|-80.976
+Toza||8.345|-80.640
+Cerro Viejo||8.253|-81.577
+Contadora||8.625|-79.037
+La Montañuela||8.025|-80.863
+Cirí de Los Sotos||8.972|-80.092
+Sitio Prado||8.372|-81.581
+Paraíso||8.658|-82.586
+Brujas||8.585|-78.530
+Nuestro Amo||8.445|-80.589
+Lajas de Tolé||8.170|-81.697
+La Raya de Calobre||8.216|-80.827
+Perales||7.775|-80.325
+Breñón||8.625|-82.813
+Guzman||8.520|-80.584
+Calidonia||7.958|-81.386
+Bayano||7.630|-80.382
+Guayabal||8.622|-82.579
+Boca Chica||8.219|-82.216
+El Barrito||7.961|-80.948
+Santa Rosa||8.600|-82.685
+Paredón Arriba||8.460|-81.196
+El Marañón||8.036|-81.215
+El Hato||7.793|-80.383
+Vallerriquito||7.622|-80.320
+San Juan||8.303|-81.016
+Las Guabas||7.815|-80.502
+Bajo Corral||7.605|-80.260
+Tebario||7.714|-80.978
+Llano de La Cruz||7.952|-80.642
+Pitaloza Arriba||7.642|-80.668
+El Líbano||8.617|-79.835
+Las Huacas||7.902|-81.141
+El Guásimo||7.806|-80.530
+Camogantí||8.042|-77.887
+Valle Rico||7.620|-80.351
+El Toro||7.751|-80.869
+Yape||8.098|-77.598
+El Cedro||7.686|-80.659
+Cerro Largo||7.834|-80.832
+El Picador||8.378|-81.256
+Cerro Plata||8.477|-81.546
+El Muñoz||7.676|-80.321
+San Bartolo||8.211|-81.276
+Paja de Sombrero||8.683|-82.319
+Las Trancas||7.734|-80.374
+Punta Róbalo||9.036|-82.250
+Guabal||8.575|-82.537
+Monjarás||8.369|-80.867
+Los Llanitos||8.598|-80.095
+El Cañafístulo||7.618|-80.233
+Bisvalles||8.183|-81.221
+Rodeo Viejo||8.112|-81.317
+El Calabacito||7.718|-80.598
+Bahía Honda||7.705|-80.453
+Los Higos||8.206|-80.860
+Arosemena||8.971|-79.966
+El Capurí||7.726|-80.643
+La Trinidad||7.915|-80.703
+Quebrada del Rosario||7.712|-80.742
+La Yeguada||8.431|-80.858
+Ave María||7.325|-80.454
+Oria Arriba||7.505|-80.206
+Calovébora||8.787|-81.211
+Caballero||8.543|-80.198
+El Pájaro||7.953|-81.122
+Viguí||8.339|-81.498
+Playa Chiquita||9.566|-79.292
+La Miel||7.560|-80.327
+Calabacito||8.248|-81.082
+Arenas||7.369|-80.863
+La Ensenada||8.366|-78.846
+Cedro Arriba||7.781|-80.531
+Nuario||7.530|-80.327
+El Pantano||8.538|-81.069
+Las Sabanas||8.581|-80.680
+El María||8.029|-81.444
+La Garceana||7.937|-81.016
+El Alto||8.512|-81.036
+La Guinea||8.342|-78.934
+Mogollón||7.643|-80.460
+La Tronosa||7.436|-80.587
+Pásiga||8.936|-78.909
+Río Hondo||7.712|-80.359
+Barnizal||8.405|-80.778
+Quebrada de Oro||8.035|-81.387
+Leones Arriba||7.766|-80.845
+Las Marias||8.888|-80.219
+Punta Laurel||9.141|-82.127
+San Marcelo||8.273|-81.160
+Los Cerros de Paja||7.718|-80.673
+Limón de Tijeras||7.818|-80.913
+Barranco Colorado||8.389|-80.635
+Cauchero||9.152|-82.264
+El Macano||7.685|-80.403
+El Coclá||8.321|-80.921
+Loma Yuca||8.718|-81.405
+Zangüengas||8.956|-79.870
+Tucutí||7.928|-77.946
+Sardinilla||9.298|-79.640
+Santa Rosa Número Uno||8.865|-80.099
+Santa Catalina||8.782|-81.328
+Salud||9.198|-80.132
+Panama City||9.334|-79.892
+Quebrada de Loro||8.359|-81.927
+Potrero de Caña||8.293|-81.699
+Pinogana||8.113|-77.689
+Piedra Roja||8.570|-81.747
+Paya||7.901|-77.390
+Palo Grande||8.347|-82.606
+Nueva Providencia||9.263|-79.816
+Miguel de La Borda||9.145|-80.301
+Mariabé||7.583|-80.066
+Maraca||8.373|-81.727
+Los Valles||8.449|-81.199
+Los Corotúes||8.420|-81.104
+Buabidi||8.475|-81.698
+Las Ollas Arriba||8.807|-79.913
+La Soledad||7.879|-81.276
+Las Cabras||7.876|-80.549
+La Punta||7.557|-81.191
+Lagarterita||9.079|-79.914
+La Encantada||9.087|-80.192
+La Carrillo||7.970|-80.884
+Boca del Guásimo||9.051|-80.329
+Juay||8.284|-81.946
+Jaramillo Arriba||8.798|-82.424
+Hato Pilón||8.398|-81.865
+Hato Juli||8.350|-81.845
+Hato Jobo||8.392|-81.886
+Hato Culantro||8.468|-81.857
+Gonzalo Vásquez||8.415|-78.456
+Gobea||9.159|-80.251
+Gatú||8.538|-80.951
+El Prado||8.237|-81.504
+El Piro||8.209|-81.527
+El Pilón||7.954|-81.076
+Salto Dupí||8.351|-81.887
+El Limón||8.058|-80.773
+El Espino Amarillo||7.676|-80.439
+El Espinal||7.867|-80.319
+Bongo Arriba||8.589|-82.623
+El Bebedero||7.410|-80.456
+El Barrero||7.933|-80.514
+El Bale||8.357|-81.361
+Dos Ríos Abajo||8.528|-82.387
+Cuipo||9.069|-80.049
+Cuango||9.567|-79.317
+Coclecito||8.808|-80.556
+Chupá||7.800|-80.575
+Chepigana||8.286|-78.052
+Chacarero||8.489|-82.598
+Cerro Venado||8.228|-81.574
+Cerro de Plata||8.288|-81.368
+Cerro Iglesias||8.285|-81.798
+Cascabel||8.527|-81.874
+Cacique||9.609|-79.617
+Soloy||8.490|-82.071
+Boca de Río Indio||9.183|-80.191
+Boca del Río Chiriquí||8.845|-81.573
+Bajos de Güera||7.544|-80.625
+Altos de Güera||7.530|-80.621
+Alto Caballero||8.290|-81.673
+Agua de Salud||8.505|-81.464
+Achiote||9.211|-80.013
+Jingurudó||7.880|-78.077
+Lajas Blancas||8.415|-77.812
+Barriales||8.584|-78.388
+Platanilla||8.828|-78.384
+Setegantí||8.294|-78.100
+Agua Fría Número Uno||8.858|-78.198
+Norteño||9.003|-82.315
+Sieyic||9.383|-82.652
+Rámbala||8.920|-82.181
+Valle de La Mina||8.664|-82.232
+Cuoronte||8.675|-81.786
+Cabecera de Cerro Puerco||8.319|-81.760
+Santa Lucia||8.231|-81.826
+El Puerto||8.212|-81.808
+Mirones||8.558|-81.726
+Bajo Solis||8.348|-81.529
+Cerro Pelado||8.162|-81.539
+Río Luís||8.684|-81.216
+Güibale||8.512|-81.363
+Ciricito Abajo||8.800|-80.077

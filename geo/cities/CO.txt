@@ -1,0 +1,1040 @@
+Bogotá||4.610|-74.082
+Cali||3.437|-76.522
+Medellín||6.252|-75.564
+Barranquilla||10.969|-74.781
+Cartagena||10.400|-75.514
+Cúcuta||7.894|-72.508
+Bucaramanga||7.125|-73.120
+Pereira||4.813|-75.696
+Santa Marta||11.241|-74.199
+Ibagué||4.439|-75.232
+Bello||6.337|-75.558
+Pasto||1.214|-77.281
+Manizales||5.069|-75.517
+Neiva||2.927|-75.282
+Soledad||10.918|-74.765
+Villavicencio||4.142|-73.627
+Armenia||4.534|-75.681
+Soacha||4.579|-74.217
+Valledupar||10.463|-73.253
+Itagüí||6.185|-75.599
+Montería||8.748|-75.881
+Sincelejo||9.305|-75.398
+Popayán||2.438|-76.613
+Floridablanca||7.062|-73.086
+Palmira||3.539|-76.304
+Buenaventura||3.880|-77.031
+Barrancabermeja||7.065|-73.855
+Dosquebradas||4.839|-75.667
+Tuluá||4.085|-76.195
+Envigado||6.176|-75.592
+Cartago||4.746|-75.912
+Maicao||11.378|-72.240
+Florencia||1.614|-75.606
+Girardot City||4.301|-74.808
+Sogamoso||5.714|-72.934
+Guadalajara de Buga||3.901|-76.298
+Tunja||5.535|-73.368
+Girón||7.068|-73.170
+Malambo||10.860|-74.774
+Magangué||9.242|-74.755
+Facatativá||4.814|-74.355
+Riohacha||11.544|-72.907
+Duitama||5.824|-73.034
+Zipaquirá||5.022|-74.005
+Fusagasugá||4.336|-74.364
+Ciénaga||11.007|-74.248
+Tumaco||1.791|-78.793
+Apartadó||7.883|-76.626
+Piedecuesta||6.988|-73.050
+Montelíbano||7.979|-75.420
+Ocaña||8.238|-73.356
+La Dorada||5.448|-74.663
+Ipiales||0.825|-77.640
+Quibdó||5.692|-76.658
+Aguachica||8.308|-73.617
+Yumbo||3.582|-76.491
+Arauca||7.085|-70.759
+Sabanalarga||10.631|-74.922
+Chinchiná||4.982|-75.604
+Caldas||6.091|-75.636
+Villa del Rosario||7.834|-72.474
+Chía||4.859|-74.059
+Rionegro||6.155|-75.374
+Calarcá||4.529|-75.641
+Yopal||5.338|-72.396
+Sahagún||8.946|-75.443
+Fundación||10.521|-74.185
+Los Patios||7.838|-72.504
+San Andrés||12.583|-81.706
+Caucasia||7.987|-75.193
+Santa Rosa de Cabal||4.868|-75.621
+Espinal||4.149|-74.884
+Turbaco||10.329|-75.411
+Cereté||8.885|-75.791
+El Banco||9.001|-73.976
+Funza||4.716|-74.212
+Pitalito||1.854|-76.051
+Puerto Tejada||3.231|-76.417
+Pamplona||7.376|-72.648
+Agustín Codazzi||10.037|-73.236
+Turbo||8.093|-76.728
+Madrid||4.732|-74.264
+Arjona||10.254|-75.344
+La Estrella||6.158|-75.643
+Copacabana||6.346|-75.509
+Plato||9.790|-74.782
+Chigorodó||7.666|-76.681
+El Carmen de Bolívar||9.717|-75.120
+Florida||3.322|-76.235
+Chiquinquirá||5.616|-73.817
+Jamundí||3.261|-76.535
+Pradera||3.421|-76.245
+Baranoa||10.794|-74.916
+Piendamo||2.639|-76.531
+Sevilla||4.264|-75.931
+Santander de Quilichao||3.009|-76.485
+El Bagre||7.603|-74.810
+Acacías||3.987|-73.758
+Lorica||9.236|-75.814
+Segovia||7.080|-74.699
+Corozal||9.318|-75.293
+El Cerrito||3.685|-76.314
+Payandé||4.298|-75.097
+Planeta Rica||8.412|-75.585
+La Ceja||6.031|-75.433
+San Marcos||8.660|-75.128
+Montenegro||4.566|-75.751
+Villamaría||5.046|-75.515
+Sabaneta||6.152|-75.617
+Puerto Berrío||6.492|-74.403
+La Virginia||4.900|-75.882
+San Gil||6.560|-73.136
+Pivijay||10.462|-74.616
+San Onofre||9.736|-75.526
+Caicedonia||4.332|-75.827
+Granada||3.546|-73.707
+Belalcázar||2.646|-75.973
+Quimbaya||4.623|-75.763
+Mompós||9.242|-74.427
+San Luis de Sincé||9.244|-75.147
+Puerto Asís||0.505|-76.496
+Leticia||-4.215|-69.941
+San Juan Nepomuceno||9.952|-75.082
+Morales||2.754|-76.628
+Garzón||2.196|-75.628
+Tame||6.461|-71.736
+Zarzal||4.395|-76.072
+El Charco||2.479|-78.110
+Líbano||4.922|-75.062
+Honda||5.209|-74.736
+Palmar de Varela||10.741|-74.754
+Aracataca||10.592|-74.190
+Roldanillo||4.413|-76.155
+Santiago de Tolú||9.524|-75.581
+Puerto Boyacá||5.976|-74.585
+La Tebaida||4.453|-75.787
+Mosquera||4.706|-74.230
+San Juan del Cesar||10.771|-73.003
+La Mesa||5.267|-73.917
+Ariguaní||10.250|-74.000
+Tierralta||8.174|-76.059
+Puerto Colombia||10.988|-74.955
+Melgar||4.205|-74.641
+Santo Tomás||10.758|-74.755
+Anaime||4.396|-75.445
+Anserma||5.333|-75.791
+Cajicá||4.919|-74.028
+Sabanagrande||10.791|-74.761
+San Carlos||8.796|-75.699
+Marinilla||6.174|-75.336
+Cumaribo||4.446|-69.799
+Candelaria||3.407|-76.348
+Fonseca||10.886|-72.849
+La Unión||4.533|-76.103
+María la Baja||9.983|-75.302
+Sucre||8.811|-74.721
+Sibaté||4.492|-74.260
+San Sebastián de Mariquita||5.199|-74.893
+Campo de la Cruz||10.378|-74.884
+Ayapel||8.314|-75.140
+Campoalegre||2.685|-75.323
+Yarumal||6.963|-75.417
+San José del Guaviare||2.573|-72.646
+Curumaní||9.200|-73.543
+Mocoa||1.153|-76.652
+Sampués||9.184|-75.382
+Carmen de Viboral||6.082|-75.335
+Flandes||4.290|-74.816
+Patía||2.069|-77.053
+Villeta||5.009|-74.472
+Carepa||7.758|-76.653
+Villa de San Diego de Ubaté||5.309|-73.816
+Barbosa||5.932|-73.615
+San Jacinto||9.828|-75.122
+Túquerres||1.086|-77.619
+Circasia||4.619|-75.636
+Lérida||4.862|-74.910
+Villanueva||5.283|-71.967
+Chaparral||3.723|-75.483
+Galapa||10.897|-74.886
+Aguadas||5.612|-75.456
+Guacarí||3.764|-76.333
+Chinú||9.106|-75.398
+Padua||5.134|-75.140
+La Plata||2.393|-75.892
+Riosucio||5.422|-75.703
+Urrao||6.317|-76.134
+Zaragoza||7.490|-74.869
+Málaga||6.699|-72.732
+Repelón||10.495|-75.124
+La Jagua de Ibirico||9.562|-73.334
+San Benito Abad||8.929|-75.027
+El Copey||10.150|-73.961
+Salamina||5.407|-75.487
+Socorro||6.468|-73.260
+Santuario||6.138|-75.264
+Fresno||5.153|-75.036
+Ciénaga de Oro||8.874|-75.620
+Andalucía||4.171|-76.166
+Barrancas||10.957|-72.795
+Sonsón||5.711|-75.311
+Chimichagua||9.258|-73.812
+Pacho||5.133|-74.160
+Puerto López||4.099|-72.956
+Corinto||3.173|-76.263
+Andes||5.656|-75.879
+Manzanares||5.254|-75.154
+Puerto Santander||8.364|-72.406
+San Martín||3.696|-73.700
+Ciudad Bolívar||5.854|-76.025
+El Retén||10.611|-74.268
+Darien||3.931|-76.485
+Santa Lucía||10.324|-74.960
+Belén de Umbría||5.201|-75.869
+Aguazul||5.173|-72.547
+Viterbo||5.062|-75.872
+Chiriguaná||9.362|-73.603
+Guamo||4.031|-74.970
+Chicoral||4.215|-74.982
+Guaduas||5.067|-74.595
+Los Palmitos||9.379|-75.268
+Guarne||6.280|-75.444
+Manatí||10.446|-74.959
+San Pablo||10.052|-75.268
+Santa Ana||9.321|-74.568
+Guapí||2.571|-77.885
+Istmina||5.161|-76.684
+Toro||4.612|-76.081
+Orito||0.667|-76.873
+Puerto Wilches||7.348|-73.896
+Tibú||8.639|-72.736
+Paipa||5.780|-73.117
+Puebloviejo||10.994|-74.284
+El Zulia||7.932|-72.601
+Samaniego||1.338|-77.596
+Ovejas||9.527|-75.229
+La Paz||10.384|-73.173
+Luruaco||10.617|-75.151
+Miranda||3.253|-76.229
+El Doncello||1.678|-75.285
+Supía||5.453|-75.651
+Santa Bárbara||5.875|-75.567
+San Estanislao||10.398|-75.151
+Bugalagrande||4.212|-76.156
+Ansermanuevo||4.797|-75.995
+Dagua||3.657|-76.689
+Puerto Rico||1.910|-75.159
+Amagá||6.040|-75.703
+El Bordo||2.117|-76.982
+Santa Fe de Antioquia||6.557|-75.828
+Sitionuevo||10.777|-74.720
+Neira||5.167|-75.520
+Polonuevo||10.777|-74.853
+Armero-Guyabal||4.967|-74.903
+San Antero||9.374|-75.759
+Dabeiba||7.000|-76.269
+San Pedro||9.396|-75.065
+Chivolo||10.025|-74.623
+Venadillo||4.719|-74.929
+Pelaya||8.688|-73.665
+Sabana de Torres||7.391|-73.496
+Cimitarra||6.314|-73.950
+San Vicente de Chucurí||6.881|-73.410
+Cumaral||4.271|-73.487
+Ponedera||10.643|-74.754
+Natagaima||3.621|-75.094
+Marsella||4.937|-75.738
+Junín||4.783|-75.017
+Majagual||8.541|-74.629
+Garagoa||5.082|-73.363
+San Pedro de Urabá||8.275|-76.376
+La Victoria||4.525|-76.039
+Gaitania||3.150|-75.817
+Soatá||6.334|-72.683
+Vélez||6.013|-73.674
+Quinchía||5.340|-75.730
+Agua de Dios||4.376|-74.670
+Purificación||3.859|-74.931
+Necoclí||8.426|-76.789
+San Juan de Urabá||8.759|-76.530
+Ábrego||8.081|-73.221
+Algeciras||2.524|-75.317
+Ituango||7.171|-75.764
+Valencia||8.258|-76.149
+San Alberto||7.761|-73.392
+Santa Rosa||10.445|-75.370
+Pailitas||8.957|-73.625
+Sandoná||1.286|-77.469
+Suan||10.333|-74.880
+Turbaná||10.272|-75.442
+Tocaima||4.458|-74.634
+Puerto Carreño||6.189|-67.486
+Santa Rosa de Osos||6.647|-75.460
+La Calera||4.721|-73.969
+Tadó||5.266|-76.565
+Algarrobo||10.187|-74.575
+Donmatías||6.486|-75.395
+Suárez||2.954|-76.696
+Valle del Guamuez||0.453|-76.919
+Arauquita||7.029|-71.428
+Condoto||5.094|-76.650
+Palermo||2.892|-75.438
+Coello||4.403|-75.294
+Puerto Salgar||5.463|-74.654
+Gigante||2.387|-75.547
+Olaya Herrera||1.248|-77.491
+Moniquirá||5.876|-73.573
+Amalfi||6.910|-75.078
+Planadas||3.197|-75.645
+Manaure||11.775|-72.444
+Chinácota||7.607|-72.601
+Vegachí||6.761|-74.795
+Zambrano||9.747|-74.816
+Restrepo||3.822|-76.522
+Curillo||1.033|-75.919
+San Agustín||1.879|-76.267
+Galeras||9.161|-75.048
+Sibundoy||1.203|-76.923
+Aranzazu||5.271|-75.490
+Concordia||6.046|-75.907
+Cajamarca||4.442|-75.429
+Saldaña||3.929|-75.015
+Riofrío||4.157|-76.289
+Mahates||10.233|-75.190
+Calamar||10.253|-74.916
+Usiacurí||10.743|-74.976
+Alcalá||4.675|-75.782
+Puerto Leguízamo||-0.193|-74.782
+San Juan de Betulia||9.273|-75.241
+Pueblo Nuevo||8.241|-74.958
+Villa Rica||2.514|-76.849
+Guamal||9.143|-74.224
+Becerril||9.704|-73.279
+Astrea||9.498|-73.976
+San Bernardo del Viento||9.353|-75.952
+Fredonia||5.926|-75.671
+Lebrija||7.113|-73.218
+Santa Rosa del Sur||7.964|-74.054
+Clemencia||10.566|-75.325
+La Cruz||1.602|-76.971
+Juan de Acosta||10.829|-75.033
+Frontino||6.771|-76.133
+Urumita||10.559|-73.012
+San Antonio||9.933|-74.693
+Achí||8.569|-74.557
+Sopó||4.907|-73.938
+Arboletes||8.851|-76.427
+Yotoco||3.860|-76.384
+Remolino||10.702|-74.716
+Tolú Viejo||9.451|-75.439
+Silvania||4.404|-74.387
+Pácora||5.527|-75.459
+Cisneros||6.538|-75.089
+Timaná||1.971|-75.931
+Tubará||10.876|-74.979
+Pensilvania||5.383|-75.161
+Soplaviento||10.393|-75.141
+Rivera||2.777|-75.256
+San Diego||10.336|-73.182
+Muzo||5.535|-74.108
+Aipe||3.222|-75.237
+Cáqueza||4.406|-73.947
+Manaure Balcón del Cesar||10.393|-73.032
+El Dovio||4.508|-76.236
+Retiro||6.059|-75.503
+Sardinata||8.083|-72.801
+Palestina||5.016|-75.629
+Monterrey||4.878|-72.896
+Jericó||5.792|-75.786
+Jardín||5.599|-75.820
+Cicuco||9.278|-74.643
+Barbacoas||1.672|-78.140
+El Paujíl||1.570|-75.329
+Cota||4.809|-74.098
+Chocontá||5.145|-73.686
+Cartagena del Chairá||1.335|-74.843
+Cumbal||0.909|-77.791
+Uribia||11.715|-72.266
+Yondó||7.006|-73.910
+El Piñón||10.403|-74.824
+Silvia||2.616|-76.383
+Abejorral||5.789|-75.427
+Gamarra||8.323|-73.743
+Inírida||3.865|-67.924
+Obando||4.576|-75.974
+El Tambo||1.408|-77.392
+San Rafael||6.294|-75.026
+Génova||4.317|-75.767
+La Chamba||4.026|-74.868
+Guateque||5.006|-73.473
+Cerro de San Antonio||10.326|-74.869
+Purísima de la Concepción||9.237|-75.722
+Maní||4.816|-72.279
+Villagarzón||1.038|-76.627
+Río Viejo||8.587|-73.839
+Rovira||4.239|-75.240
+Apía||5.107|-75.942
+Santa Rosa de Viterbo||5.874|-72.982
+Ortega||3.936|-75.222
+Filandia||4.675|-75.658
+La Gloria||8.619|-73.803
+Pupiales||0.871|-77.640
+Nechí||8.094|-74.776
+Simití||7.958|-73.944
+Córdoba||9.586|-74.827
+San Zenón||9.242|-74.500
+Caloto||3.036|-76.408
+Momil||9.238|-75.675
+Salgar||5.965|-75.965
+Remedios||7.028|-74.694
+Támesis||5.665|-75.713
+Santa Isabel||3.349|-74.981
+El Paso||9.657|-73.747
+Albania||11.161|-72.592
+Guaitarilla||1.131|-77.548
+Balboa||2.042|-77.216
+Timbiquí||2.772|-77.665
+Mistrató||5.296|-75.884
+Marquetalia||5.297|-75.055
+Pinillos||8.919|-74.468
+Talaigua Viejo||9.312|-74.585
+Rioblanco||3.530|-75.645
+Pizarro||4.953|-77.366
+Río de Oro||8.292|-73.385
+Salahonda||2.041|-78.659
+Ginebra||3.725|-76.267
+Santa Catalina||10.604|-75.288
+Zapatoca||6.815|-73.268
+Yolombó||6.598|-75.011
+Tocancipá||4.965|-73.913
+Cañasgordas||6.750|-76.025
+Norcasia||5.575|-74.888
+Barranco de Loba||8.946|-74.106
+Puerto Gaitán||4.313|-72.082
+Mitú||1.258|-70.235
+Toledo||7.310|-72.483
+Villapinzón||5.216|-73.595
+Trujillo||4.212|-76.319
+Ancuya||1.263|-77.514
+Viotá||4.437|-74.522
+Puente Nacional||5.877|-73.678
+Yaguará||2.664|-75.518
+Aquitania||5.519|-72.884
+La Vega||5.002|-74.342
+Pijao||4.333|-75.705
+Carmen de Apicalá||4.147|-74.720
+San Pelayo||8.958|-75.836
+González||8.389|-73.380
+Montecristo||8.297|-74.473
+Anolaima||4.834|-74.499
+San Roque||6.485|-75.020
+El Rosal||4.853|-74.260
+Nemocón||5.068|-73.878
+Venecia||5.963|-75.738
+Risaralda||5.166|-75.766
+Belén||5.989|-72.913
+Pijiño del Carmen||9.329|-74.453
+Guatapé||6.234|-75.163
+Fómeque||4.488|-73.897
+Moñitos||8.250|-76.050
+Playarrica||4.057|-75.410
+Arenal||8.459|-73.943
+Palmito||9.332|-75.542
+La Pintada||5.749|-75.606
+Guayabal||5.031|-74.887
+El Playón||7.471|-73.203
+Pueblorrico||5.792|-75.841
+El Carmen||8.511|-73.448
+El Molino||10.653|-72.925
+Cocorná||6.057|-75.185
+Arbeláez||4.273|-74.415
+Falan||5.124|-74.952
+Altos del Rosario||8.792|-74.166
+Betulia||6.113|-75.984
+Isnos||1.936|-76.241
+Lejanías||3.528|-74.023
+Pesca||5.550|-73.050
+Villa de Leyva||5.634|-73.524
+Puerto Lleras||3.022|-73.404
+Filadelfia||5.296|-75.561
+Buenavista||9.050|-76.003
+Ramiriquí||5.400|-73.335
+Puerto Yuca||2.938|-73.208
+San Vicente||6.285|-75.334
+Cáceres||7.581|-75.348
+Tamalameque||8.852|-73.812
+Anapoima||4.551|-74.535
+Morroa||9.333|-75.305
+La Celia||5.003|-76.004
+Chachagüí||1.359|-77.284
+Ambalema||4.784|-74.763
+Cotorra||9.039|-75.790
+Suesca||5.103|-73.798
+Iscuandé||2.451|-77.980
+Tello||3.067|-75.138
+Miraflores||1.337|-71.951
+Acandí||8.512|-77.277
+Sotomayor||1.495|-77.521
+Mutatá||7.244|-76.436
+Tauramena||5.018|-72.747
+La Argentina||2.198|-75.980
+Cravo Norte||6.302|-70.204
+Simijaca||5.503|-73.852
+Cruces de Anorí||7.183|-75.067
+Guadalupe||2.025|-75.756
+Cogua||5.061|-73.979
+Trinidad||5.408|-71.662
+Distracción||10.898|-72.887
+San Cristóbal||9.878|-75.252
+El Guamo||10.032|-74.976
+Victoria||5.316|-74.911
+Mercaderes||1.802|-77.170
+Cantagallo||7.379|-73.915
+Vigía del Fuerte||6.589|-76.896
+Fortul||6.793|-71.776
+Bagadó||5.412|-76.415
+Agrado||2.257|-75.771
+Caparrapí||5.346|-74.491
+Padilla||3.220|-76.314
+Acevedo||1.805|-75.890
+Hobo||2.583|-75.450
+Dibulla||11.273|-73.309
+Baraya||3.153|-75.053
+Bojacá||4.732|-74.341
+Guática||5.316|-75.798
+San Francisco||1.176|-76.878
+Puerto Concordia||2.622|-72.757
+Vistahermosa||3.124|-73.752
+Choachí||4.529|-73.923
+Argelia||2.256|-77.249
+Cachipay||5.267|-74.567
+Tiquisio||8.557|-74.264
+Guachetá||5.384|-73.686
+El Peñón||8.987|-73.947
+San Luis||4.133|-75.095
+Tabio||4.917|-74.094
+Unguía||8.044|-77.091
+Buesaco||1.384|-77.156
+Pueblo Rico||5.223|-76.030
+Bolívar||4.339|-76.183
+Mesetas||3.385|-74.044
+Villahermosa||5.031|-75.116
+Barichara||6.636|-73.223
+Tarqui||2.112|-75.824
+Salento||4.638|-75.570
+Pore||5.728|-71.993
+Ataco||3.591|-75.382
+Gómez Plata||6.682|-75.219
+Puerto Guzmán||0.970|-76.586
+Subachoque||4.926|-74.173
+Gachetá||4.819|-73.637
+Apulo||4.520|-74.593
+Vijes||3.699|-76.442
+Puerto Triunfo||5.873|-74.641
+Guachucal||0.961|-77.732
+Tesalia||2.486|-75.729
+Potosí||0.807|-77.572
+Oiba||6.264|-73.299
+Pital||2.267|-75.804
+Toca||5.564|-73.184
+Íquira||2.649|-75.635
+Belén de los Andaquíes||1.418|-75.878
+Teruel||2.742|-75.567
+La Primavera||5.491|-70.409
+Roncesvalles||4.011|-75.605
+Toribío||2.955|-76.268
+Yalí||6.675|-74.834
+Coyaima||3.799|-75.195
+Chitagá||7.138|-72.665
+Tenjo||4.873|-74.144
+La Merced||5.402|-75.885
+Puerres||1.194|-77.267
+Betania||5.746|-75.978
+Capitanejo||6.529|-72.696
+Titiribí||6.063|-75.794
+La Tola||2.399|-78.189
+Valparaíso||1.194|-75.707
+Colosó||9.495|-75.353
+Boavita||6.330|-72.585
+Puerto Rondón||6.280|-71.100
+López||2.433|-76.800
+Samacá||5.493|-73.485
+Pedraza||10.187|-74.915
+Leiva||1.935|-77.306
+Hatillo de Loba||8.956|-74.078
+Angostura||6.885|-75.335
+Arroyohondo||10.252|-75.020
+Fuente de Oro||3.463|-73.622
+Otanche||5.657|-74.182
+Gramalote||7.888|-72.797
+Quípama||5.519|-74.178
+Prado||3.751|-74.930
+Ragonvalia||7.577|-72.476
+Versalles||4.575|-76.198
+Icononzo||4.177|-74.533
+Guasca||4.866|-73.877
+Tibasosa||5.750|-73.000
+Palocabildo||5.117|-75.017
+Caldono||2.797|-76.483
+Linares||1.351|-77.523
+Contratación||6.290|-73.474
+Herveo||5.080|-75.176
+Landázuri||6.218|-73.811
+Durania||7.713|-72.658
+La Macarena||2.183|-73.787
+Entrerríos||6.565|-75.517
+Mogotes||6.476|-72.970
+Curití||6.605|-73.068
+Valdivia||7.294|-75.392
+Piojó||10.748|-75.108
+Regidor||8.666|-73.822
+Cajibío||2.623|-76.570
+El Retorno||2.330|-72.628
+Nobsa||5.770|-72.941
+San Jerónimo||6.443|-75.728
+Socha Viejo||5.982|-72.715
+Tangua||1.095|-77.395
+El Tarra||8.576|-73.095
+Providencia||1.570|-77.464
+El Roble||9.102|-75.195
+La Montañita||1.480|-75.437
+El Cantón de San Pablo||5.339|-76.731
+Colón||1.190|-76.974
+El Cairo||4.763|-76.221
+Pie de Pató||5.516|-76.974
+Une||4.403|-74.025
+Yacopí||5.459|-74.338
+Nariño||5.609|-75.177
+Pasca||4.307|-74.301
+Carolina||6.724|-75.282
+Caracolí||6.409|-74.757
+Almaguer||1.915|-76.855
+Gachancipá||4.991|-73.872
+Santiago Pérez||3.398|-75.605
+Maceo||6.552|-74.787
+Tarapacá||-2.892|-69.742
+Medina||4.510|-73.350
+Villarrica||3.935|-74.600
+Bahía Solano||6.226|-77.404
+Caramanta||5.548|-75.644
+Puerto Escondido||9.018|-76.264
+San Bernardo||1.515|-77.047
+Solano||0.699|-75.254
+Inzá||2.555|-76.067
+Sasaima||4.967|-74.435
+Útica||5.187|-74.481
+Caimito||8.790|-75.117
+Taminango||1.570|-77.280
+Chita||6.191|-72.476
+Turmequé||5.324|-73.491
+Chalán||9.548|-75.311
+Payán||1.766|-78.183
+La Florida||1.299|-77.406
+Santo Domingo||6.473|-75.165
+Guayatá||4.964|-73.487
+Cértegui||5.371|-76.604
+Orocué||4.790|-71.339
+San José de la Montaña||6.850|-75.683
+Doima||4.427|-74.975
+Chimá||9.149|-75.628
+Santa María||2.950|-75.650
+Ospina||1.060|-77.566
+La Llanada||1.473|-77.580
+Nuquí||5.713|-77.271
+Villavieja||3.221|-75.219
+El Águila||4.913|-76.040
+La Esperanza||8.210|-72.464
+Santiago||1.148|-77.004
+Nueva Granada||9.802|-74.393
+Chipaque||4.442|-74.044
+El Cocuy||6.412|-72.449
+Arboledas||7.642|-72.799
+Tarso||5.865|-75.822
+Suaita||6.101|-73.440
+Ricaurte||4.281|-74.765
+Pauna||5.659|-73.983
+Lloró||5.496|-76.549
+Yacuanquer||1.116|-77.402
+Municipio Hato Corozal||6.157|-71.764
+San Juan de Arama||3.370|-73.873
+Sapuyes||1.037|-77.621
+Ulloa||4.704|-75.740
+Canalete||8.676|-76.204
+Milán||1.290|-75.508
+El Rosario||1.744|-77.335
+Ebéjico||6.326|-75.768
+El Castillo||3.564|-73.795
+San Luis de Gaceno||4.821|-73.169
+Lenguazaque||5.307|-73.712
+Valle de San José||6.447|-73.144
+Concepción||6.766|-72.694
+Bochalema||7.611|-72.648
+Gualmatán||0.920|-77.567
+Funes||1.001|-77.449
+Suaza||1.976|-75.795
+Nocaima||5.067|-74.384
+Güepsa||6.025|-73.573
+Santacruz||1.521|-77.262
+Hispania||5.799|-75.907
+Cerrito||6.843|-72.694
+La Cumbre||3.723|-76.021
+Mountain||13.367|-81.367
+Heliconia||6.208|-75.736
+San Lorenzo||1.503|-77.215
+San José del Palmar||4.896|-76.234
+Colombia||3.376|-74.802
+Buriticá||6.719|-75.907
+Policarpa||1.628|-77.460
+Liborina||6.678|-75.812
+El Tablón||1.427|-77.097
+Murindó||6.981|-76.821
+Juradó||7.104|-77.762
+Mongua||5.751|-72.803
+Oporapa||2.024|-75.996
+Monguí||5.722|-72.849
+El Peñol||1.454|-77.440
+Uramita||6.899|-76.174
+Cubarral||3.795|-73.841
+Vergara||5.118|-74.345
+Morelia||1.487|-75.726
+Consacá||1.208|-77.465
+Nátaga||2.544|-75.809
+Anzoátegui||4.631|-75.095
+Briceño||7.111|-75.552
+Socotá||6.040|-72.635
+Simacota||6.443|-73.337
+Buenos Aires||3.014|-76.646
+Firavitoba||5.669|-72.993
+La Sierra||2.178|-76.763
+Altamira||2.063|-75.787
+Ráquira||5.538|-73.632
+Puerto Nariño||-3.789|-70.356
+Güicán||6.466|-72.415
+Aratoca||6.694|-73.019
+Cáchira||7.741|-73.048
+Santana||6.058|-73.481
+Cunday||4.060|-74.692
+San Calixto||8.402|-73.207
+Alvarado||4.568|-74.952
+San Luis de Palenque||5.421|-71.732
+Paratebueno||4.376|-73.215
+Guayabetal||4.215|-73.817
+Carlosama||0.863|-77.727
+Támara||5.830|-72.163
+Montebello||5.948|-75.528
+Los Córdobas||8.894|-76.355
+Barrio San Luis||4.668|-74.022
+Mapiripán||2.891|-72.133
+Jambaló||2.778|-76.324
+Aldana||0.883|-77.701
+Cucutilla||7.539|-72.772
+Margarita||9.156|-74.266
+Carmen de Carupa||5.349|-73.902
+Guatavita||4.937|-73.833
+Angelópolis||6.111|-75.709
+Laureles||4.259|-75.323
+Supatá||5.061|-74.237
+Nóvita||4.955|-76.605
+Quipile||4.745|-74.534
+Totoró||2.511|-76.402
+Ubalá||4.748|-72.537
+Iles||0.970|-77.521
+Sesquilé||5.045|-73.797
+Campamento||6.979|-75.297
+Murillo||4.874|-75.172
+Rosas||2.261|-76.740
+Tasco||5.910|-72.780
+Tibaná||5.317|-73.397
+Peque||7.021|-75.909
+Piedrancha||1.141|-77.865
+Sáchica||5.585|-73.542
+San José||1.697|-78.245
+Machetá||5.082|-73.608
+Imués||1.055|-77.497
+Arboleda||1.498|-77.136
+La Uvita||6.321|-72.563
+Cucunubá||5.250|-73.766
+Gámeza||5.803|-72.806
+Albán||4.877|-74.438
+Paicol||2.450|-75.775
+Ventaquemada||5.368|-73.521
+Matanza||7.322|-73.015
+La Peña||5.198|-74.394
+Saladoblanco||1.992|-76.043
+Gachalá||4.692|-73.520
+La Belleza||5.864|-73.962
+Herrán||7.506|-72.483
+Tuta||5.690|-73.228
+Guaca||6.876|-72.856
+San Mateo||6.402|-72.553
+Chivor||4.886|-73.369
+Caicedo||6.405|-75.983
+San Fernando||9.280|-74.534
+Susa||5.452|-73.814
+San Carlos de Guaroa||3.712|-73.243
+Contadero||0.908|-77.548
+El Carmen de Chucurí||6.697|-73.511
+Casabianca||5.080|-75.121
+Vianí||4.874|-74.562
+Arcabuco||5.755|-73.437
+Corrales||5.830|-72.843
+Castilla La Nueva||3.827|-73.688
+San Pablo de Borbur||5.651|-74.070
+Hacarí||8.323|-73.149
+Lourdes||7.944|-72.833
+Cerinza||5.956|-72.948
+Valle de San Juan||4.199|-75.117
+Zipacón||4.759|-74.380
+Cubará||7.006|-72.106
+Giraldo||6.680|-75.953
+Marmato||5.475|-75.600
+Fosca||4.339|-73.939
+Puerto Parra||6.651|-74.057
+Santa Genoveva de Docordó||4.259|-77.365
+Sutamarchán||5.615|-73.617
+San Cayetano||7.877|-72.624
+Cucaita||5.544|-73.454
+Cácota||7.268|-72.642
+Manta||5.009|-73.541
+Cabrera||3.986|-74.483
+Bellavista||6.556|-76.884
+Onzaga||6.344|-72.817
+Paispamba||2.255|-76.611
+Belmira||6.605|-75.666
+Siachoque||5.512|-73.244
+Saboyá||5.696|-73.769
+La Capilla||5.705|-73.475
+Quetame||4.332|-73.861
+Santa Rosalia||5.134|-70.862
+Chiscas||6.556|-72.504
+Sotaquirá||5.765|-73.248
+Pandi||4.191|-74.487
+Sutatausa||5.248|-73.852
+El Espino||6.483|-72.497
+Tenza||5.077|-73.421
+Los Santos||7.170|-73.093
+Silos||7.205|-72.756
+Úmbita||5.220|-73.457
+Nunchía||5.636|-72.195
+Abriaquí||6.631|-76.064
+Pajarito||5.293|-72.703
+Marulanda||5.284|-75.260
+Florián||5.805|-73.970
+Páez||5.101|-73.051
+La Playa||8.213|-73.238
+Frías||5.030|-75.009
+Vetas||7.309|-72.871
+Susacón||6.230|-72.690
+Molagavita||6.673|-72.809
+Puerto Bogotá||5.200|-74.727
+Jenesano||5.385|-73.364
+Tres Esquinas||3.865|-74.709
+Barranca de Upía||4.570|-72.967
+Piedras||4.543|-74.878
+Ciénega||5.409|-73.296
+Maripí||5.552|-74.009
+Cabuyaro||4.282|-72.794
+Guataquí||4.516|-74.789
+Floresta||5.859|-72.919
+Galán||6.638|-73.289
+Nilo||4.306|-74.621
+Elías||2.012|-75.940
+Chinavita||5.167|-73.368
+Chaguaní||4.948|-74.594
+Topaipí||5.335|-74.303
+San José de Miranda||6.659|-72.733
+Cumbitara||1.648|-77.578
+Santa Sofía||5.709|-73.604
+Campo Alegre||3.189|-75.704
+Guayabal de Síquima||4.877|-74.467
+Zetaquira||5.282|-73.169
+Tipacoque||6.420|-72.692
+Combita||5.633|-73.317
+Somondoco||4.985|-73.432
+Tibacuy||4.351|-72.456
+San Antonio del Tequendama||4.616|-74.352
+Tópaga||5.760|-72.826
+El Dorado||2.774|-72.868
+Coromoro||6.295|-73.040
+Ubaque||4.487|-73.937
+Pachavita||5.140|-73.397
+Chámeza||5.214|-72.869
+Guavatá||5.955|-73.700
+San José de Pare||6.017|-73.547
+Pamplonita||7.436|-72.638
+San Sebastián||1.839|-76.772
+Tibirita||5.052|-73.505
+Mutiscua||7.301|-72.747
+Labranzagrande||5.562|-72.575
+Tausa||5.199|-73.891
+La Jagua del Pilar||10.511|-73.072
+Ocamonte||6.340|-73.122
+Chipatá||6.062|-73.637
+Nuevo Colón||5.354|-73.457
+Carcasí||6.627|-72.626
+San Joaquín||6.430|-72.868
+Páramo||6.416|-73.170
+Togüí||5.935|-73.513
+Sutatenza||5.023|-73.452
+Soracá||5.501|-73.333
+Jesús María||5.877|-73.781
+Coper||5.477|-74.044
+Suratá||7.366|-72.984
+Paime||5.371|-74.152
+Sativanorte||6.132|-72.709
+Chima||6.344|-73.374
+Bucarasica||8.041|-72.865
+Villagómez||5.274|-74.196
+Tota||5.558|-72.988
+Gutiérrez||4.255|-74.002
+Guacamayas||6.462|-72.505
+Almeida||4.971|-73.380
+Quebradanegra||5.117|-74.479
+Iza||5.612|-72.979
+Sácama||6.099|-72.249
+Gámbita||5.946|-73.344
+Macanal||4.972|-73.320
+Boyacá||5.454|-73.362
+Chíquiza||5.604|-73.485
+Olaya||6.628|-75.813
+Enciso||6.668|-72.700
+Jerusalén||4.563|-74.695
+Tena||4.660|-74.393
+Campohermoso||5.031|-73.103
+Pinchote||6.532|-73.173
+Panqueba||6.445|-72.463
+Chivatá||5.558|-73.282
+Palmas del Socorro||6.408|-73.288
+Charta||7.280|-72.968
+San Miguel de Sema||5.518|-73.722
+Tona||7.202|-72.965
+San Miguel||6.576|-72.646
+Nimaima||5.126|-74.385
+Hato||6.543|-73.308
+Pulí||4.681|-74.714
+Covarachía||6.506|-72.733
+Gama||4.763|-73.611
+Sativasur||6.090|-72.724
+California||7.348|-72.946
+Guapotá||6.308|-73.320
+Fúquene||5.404|-73.796
+El Calvario||4.353|-73.711
+Viracachá||5.436|-73.296
+Macaravita||6.506|-72.593
+Gachantivá||5.757|-73.540
+San Eduardo||5.224|-73.077
+Sora||5.565|-73.450
+Rondón||5.356|-73.209
+Bituima||4.873|-74.539
+Confines||6.356|-73.241
+El Guacamayo||6.245|-73.497
+Encino||6.137|-73.098
+Tinjacá||5.579|-73.645
+Motavita||5.577|-73.367
+Cepitá||6.754|-72.974
+Betéitiva||5.911|-72.809
+Palmar||6.538|-73.292
+Paya||5.625|-72.423
+Sipí||4.654|-76.644
+Oicatá||5.595|-73.308
+Pisba||5.724|-72.486
+Beltrán||4.802|-74.742
+Tutazá||6.032|-72.856
+Berbeo||5.227|-73.126
+Cuítiva||5.580|-72.967
+Recetor||5.229|-72.761
+Tununguá||5.730|-73.941
+Busbanzá||5.830|-72.884
+Jordán||6.733|-73.096
+Yuto||5.532|-76.635
+Villa Caro||7.914|-72.971
+Uribe||3.241|-74.355
+San José de Uré||7.786|-75.534
+Tuchín||9.187|-75.555
+Timbío||2.350|-76.683
+Teorama||8.436|-73.290
+Tenerife||9.901|-74.860
+Tarazá||7.584|-75.401
+Talaigua Nuevo||9.303|-74.565
+Prado-Sevilla||10.763|-74.139
+Saravena||6.963|-71.882
+San Vicente del Caguán||2.122|-74.766
+Santa Rita||5.183|-76.483
+San Sebastián de Buenavista||9.238|-74.352
+San Juanito||4.461|-73.680
+San Juan de Rioseco||4.848|-74.621
+San Jacinto del Cauca||8.250|-74.721
+San Benito||6.133|-73.491
+San Ángel||10.030|-74.215
+San Andrés de Sotavento||9.145|-75.509
+Punta de Piedras||10.169|-74.717
+Puerto Meluk||5.221|-76.937
+Pueblo Bello||10.417|-73.580
+Santa Bárbara de Pinto||9.433|-74.704
+Paz de Río||5.985|-72.751
+Paz de Ariporo||5.881|-71.892
+Paimadó||5.483|-76.741
+Norosí||8.527|-74.037
+Managrú||5.337|-76.728
+Ánimas||5.278|-76.631
+La Salina||6.132|-72.338
+La Palma||5.359|-74.390
+Guaranda||8.467|-74.536
+Guachené||3.133|-76.393
+Guachavés||1.222|-77.678
+Girardota||6.377|-75.449
+El Difícil||9.850|-74.236
+Coveñas||9.403|-75.680
+Convención||8.469|-73.338
+Cómbita||5.633|-73.324
+Coconuco||2.342|-76.496
+Charalá||6.286|-73.147
+Calimita||3.917|-76.500
+Bosconia||9.971|-73.888
+Bocas de Satinga||2.348|-78.326
+Curbaradó||7.158|-76.971
+Beté||5.995|-76.781
+Anzá||6.303|-75.854
+Anorí||7.073|-75.148
+Alejandría||6.377|-75.141
+Labateca||7.299|-72.495
+La Hormiga||0.426|-76.906
+Santa Helena del Opón||6.340|-73.617
+Carurú||1.014|-71.296
+Aguada||6.162|-73.522
+San José del Fragua||1.332|-75.974
+Puerto Caicedo||0.684|-76.604
+Solita||0.875|-75.619
+Samaná||5.413|-74.992
+Piamonte||1.120|-76.321
+Alpujarra||3.392|-74.933
+Dolores||3.539|-74.898
+Sopetrán||6.502|-75.743
+Socha||5.997|-72.691
+Chitaraque||6.028|-73.447
+San Martín de Loba||8.936|-74.040
+El Carmen de Atrato||5.899|-76.142
+Puerto Libertador||7.889|-75.670
+La Apartada||8.049|-75.337
+El Colegio||4.581|-74.443

@@ -1,0 +1,927 @@
+Buenos Aires||-34.613|-58.377
+Córdoba||-31.413|-64.181
+Rosario||-32.947|-60.639
+Mendoza||-32.891|-68.827
+San Miguel de Tucumán||-26.824|-65.223
+La Plata||-34.921|-57.955
+Mar del Plata||-38.000|-57.556
+Salta||-24.786|-65.412
+Santa Fe||-31.649|-60.709
+San Juan||-31.538|-68.536
+Resistencia||-27.461|-58.984
+Santiago del Estero||-27.795|-64.261
+Corrientes||-27.468|-58.834
+Posadas||-27.367|-55.896
+Morón||-34.651|-58.620
+San Salvador de Jujuy||-24.195|-65.297
+Bahía Blanca||-38.720|-62.272
+Paraná||-31.733|-60.529
+Merlo||-34.666|-58.729
+Neuquén||-38.952|-68.059
+José C. Paz||-34.515|-58.768
+Quilmes||-34.729|-58.264
+Pilar||-34.459|-58.914
+Formosa||-26.185|-58.173
+San Fernando del Valle de Catamarca||-28.470|-65.785
+San Luis||-33.295|-66.336
+Berazategui||-34.765|-58.213
+La Rioja||-29.411|-66.851
+San Miguel||-34.543|-58.712
+Río Cuarto||-33.131|-64.350
+Balvanera||-34.610|-58.398
+Concordia||-31.393|-58.021
+Comodoro Rivadavia||-45.864|-67.497
+Belgrano||-34.563|-58.458
+San Nicolás de los Arroyos||-33.334|-60.211
+Villa Lugano||-34.679|-58.473
+Santa Rosa||-36.617|-64.283
+San Rafael||-34.618|-68.330
+Tandil||-37.322|-59.133
+Villa Mercedes||-33.676|-65.458
+San Carlos de Bariloche||-41.146|-71.308
+Trelew||-43.249|-65.305
+Villa María||-32.408|-63.240
+Reconquista||-29.150|-59.650
+Zárate||-34.098|-59.029
+Rafaela||-31.250|-61.487
+Pergamino||-33.890|-60.574
+Olavarría||-36.893|-60.323
+Río Gallegos||-51.623|-69.218
+Junín||-34.584|-60.943
+San Martín||-33.081|-68.468
+Presidencia Roque Sáenz Peña||-26.785|-60.439
+Luján||-34.570|-59.105
+Campana||-34.163|-58.959
+Necochea||-38.554|-58.740
+Gualeguaychú||-33.009|-58.517
+Barracas||-34.650|-58.383
+Cipolletti||-38.934|-67.990
+Gobernador Gálvez||-33.030|-60.640
+San Ramón de la Nueva Orán||-23.137|-64.324
+Chimbas||-31.483|-68.533
+General Roca||-39.033|-67.583
+Venado Tuerto||-33.746|-61.969
+Goya||-29.140|-59.263
+Villa Carlos Paz||-31.424|-64.498
+Concepción del Uruguay||-32.485|-58.232
+Don Torcuato||-34.495|-58.627
+Puerto Madryn||-42.769|-65.039
+Tartagal||-22.516|-63.801
+Hurlingham||-34.590|-58.629
+Santo Tomé||-31.663|-60.765
+San Francisco||-31.428|-62.083
+San Pedro de Jujuy||-24.231|-64.866
+Ushuaia||-54.811|-68.316
+Punta Alta||-38.876|-62.074
+General Pico||-35.657|-63.757
+Colegiales||-34.574|-58.449
+Oberá||-27.487|-55.120
+Chivilcoy||-34.896|-60.017
+Puerto Eldorado||-26.408|-54.695
+Azul||-36.777|-59.859
+Río Tercero||-32.173|-64.114
+Los Polvorines||-34.503|-58.706
+Mercedes||-34.651|-59.431
+Río Grande||-53.788|-67.709
+Barranqueras||-27.481|-58.939
+Yerba Buena||-26.817|-65.317
+Libertador General San Martín||-23.806|-64.788
+Viedma||-40.813|-62.997
+Tafí Viejo||-26.732|-65.259
+Boedo||-34.633|-58.417
+Palpalá||-24.256|-65.212
+San Lorenzo||-28.133|-58.767
+San Pedro||-33.679|-59.666
+Cutral-Có||-38.934|-69.231
+Tres Arroyos||-38.374|-60.280
+San Isidro||-34.472|-58.527
+Villa Constitución||-33.228|-60.330
+Paso de los Libres||-29.713|-57.088
+Santa Lucía||-31.540|-68.495
+Villa Ángela||-27.574|-60.715
+Villa de Mayo||-34.511|-58.681
+General Pacheco||-34.453|-58.643
+Chilecito||-29.162|-67.497
+Lincoln||-34.866|-61.530
+Tortuguitas||-34.475|-58.754
+Pocito||-31.683|-68.583
+Alta Gracia||-31.653|-64.428
+Balcarce||-37.846|-58.255
+Retiro||-34.583|-58.383
+Ingeniero Pablo Nogués||-34.478|-58.707
+Alderetes||-26.817|-65.133
+San Vicente||-26.617|-54.133
+Castelli||-25.947|-60.619
+Curuzú Cuatiá||-29.792|-58.055
+Caleta Olivia||-46.439|-67.528
+Cañada de Gómez||-32.816|-61.395
+Esperanza||-31.449|-60.932
+Bell Ville||-32.626|-62.689
+Nueve de Julio||-35.444|-60.883
+Chacabuco||-34.642|-60.474
+Villa Santa Rita||-34.611|-58.481
+Caucete||-31.652|-68.281
+Pontevedra||-34.748|-58.701
+Gualeguay||-33.142|-59.310
+Aguilares||-27.434|-65.614
+Granadero Baigorria||-32.857|-60.718
+Quitilipi||-26.869|-60.217
+Puerto Iguazú||-25.599|-54.574
+Villaguay||-31.865|-59.027
+Casilda||-33.044|-61.168
+General José de San Martín||-26.537|-59.342
+Zapala||-38.899|-70.054
+Villa Regina||-39.100|-67.067
+Tigre||-34.426|-58.580
+Famaillá||-27.054|-65.403
+Chajarí||-30.750|-57.980
+Centenario||-38.830|-68.132
+Garupá||-27.482|-55.829
+Gobernador Virasora||-28.050|-56.033
+Esquel||-42.911|-71.319
+Adrogué||-34.800|-58.384
+Cruz del Eje||-30.726|-64.804
+Machagai||-26.926|-60.050
+Villa Dolores||-31.946|-65.190
+Termas de Río Hondo||-27.494|-64.860
+Charata||-27.214|-61.188
+Capitán Bermúdez||-32.823|-60.719
+Coronel Suárez||-37.455|-61.933
+Las Breñas||-27.090|-61.082
+Jesús María||-30.982|-64.094
+Fontana||-27.418|-59.024
+Esquina||-30.015|-59.529
+Rawson||-43.300|-65.102
+Muñiz||-34.556|-58.707
+Allen||-38.977|-67.827
+Dolores||-36.313|-57.679
+Plottier||-38.967|-68.233
+Victoria||-32.618|-60.155
+Jardín América||-27.043|-55.227
+La Calera||-31.344|-64.335
+Tres Isletas||-26.341|-60.432
+La Paz||-30.742|-59.645
+Monte Caseros||-30.254|-57.636
+Veinticinco de Mayo||-35.432|-60.173
+Pérez||-32.998|-60.768
+Marcos Juárez||-32.698|-62.107
+Embarcación||-23.210|-64.100
+Monteros||-27.167|-65.498
+San Martín de los Andes||-40.158|-71.353
+Villa Gesell||-37.264|-56.973
+Avellaneda||-29.118|-59.658
+Villa Ortúzar||-34.580|-58.468
+Montecarlo||-26.566|-54.757
+San Justo||-30.789|-60.592
+Villa Allende||-31.295|-64.295
+San José de Jáchal||-30.241|-68.747
+Aristóbulo del Valle||-27.096|-54.896
+Albardón||-31.437|-68.526
+Añatuya||-28.461|-62.835
+Deán Funes||-30.420|-64.350
+Arroyo Seco||-33.155|-60.509
+Laboulaye||-34.127|-63.391
+Cinco Saltos||-38.822|-68.063
+General Enrique Mosconi||-22.596|-63.813
+Vera||-29.459|-60.213
+Arroyito||-31.420|-63.050
+El Soberbio||-27.298|-54.199
+Diamante||-32.066|-60.638
+Joaquín V. González||-25.114|-64.126
+Pirané||-25.732|-59.109
+Villa Ocampo||-28.488|-59.355
+Villa Paula de Sarmiento||-31.493|-68.538
+Cosquín||-31.245|-64.466
+Sunchales||-30.944|-61.561
+Santa Elena||-30.944|-59.788
+Gálvez||-32.029|-61.221
+Rufino||-34.268|-62.713
+Saladas||-28.254|-58.626
+Crespo||-32.029|-60.307
+Firmat||-33.459|-61.483
+Río Segundo||-31.653|-63.910
+Puerto Rico||-26.796|-55.024
+Coronda||-31.973|-60.920
+San Antonio Oeste||-40.732|-64.948
+San Jorge||-31.896|-61.860
+Villa Nueva||-32.433|-63.248
+Río Ceballos||-31.165|-64.322
+Federal||-30.955|-58.783
+General Villegas||-35.033|-63.013
+Embalse||-32.180|-64.418
+General Pinedo||-27.317|-61.283
+Carcarañá||-32.857|-61.153
+San Javier||-30.578|-59.932
+Puerto Esperanza||-26.023|-54.614
+El Bolsón||-41.961|-71.533
+Wanda||-25.969|-54.563
+Unquillo||-31.231|-64.316
+San Luis del Palmar||-27.508|-58.555
+Catriel||-37.879|-67.796
+Morteros||-30.712|-61.999
+Bella Vista||-27.034|-65.302
+La Falda||-31.088|-64.490
+Clorinda||-25.285|-57.719
+La Punta||-33.184|-66.313
+Pico Truncado||-46.795|-67.957
+La Quiaca||-22.102|-65.593
+Funes||-32.916|-60.810
+Las Varillas||-31.872|-62.719
+Dos de Mayo||-27.023|-54.687
+Tinogasta||-28.063|-67.565
+Fray Luis A. Beltrán||-32.791|-60.728
+San Cristóbal||-30.311|-61.237
+Recreo||-29.282|-65.061
+Andalgalá||-27.582|-66.316
+Tostado||-29.232|-61.769
+Rosario del Tala||-32.303|-59.145
+Federación||-31.006|-57.900
+Arauco||-28.581|-66.793
+Fraile Pintado||-23.941|-64.799
+Chamical||-30.360|-66.314
+Ceres||-29.881|-61.945
+Las Rosas||-32.477|-61.580
+El Colorado||-26.308|-59.373
+Oncativo||-31.914|-63.682
+General Acha||-37.377|-64.604
+Roldán||-32.898|-60.907
+Plaza Huincul||-38.926|-69.209
+Laguna Paiva||-31.304|-60.659
+Presidencia de la Plaza||-27.001|-59.842
+Campo Grande||-27.208|-54.980
+Villa Berthet||-27.292|-60.413
+Las Toscas||-28.353|-59.258
+Cafayate||-26.073|-65.978
+Chos Malal||-37.378|-70.271
+Coronel Dorrego||-38.719|-61.287
+Oliva||-32.042|-63.570
+San Salvador||-31.625|-58.505
+Pampa del Indio||-26.050|-59.937
+La Carlota||-33.420|-63.298
+Humahuaca||-23.205|-65.350
+Las Parejas||-32.685|-61.516
+San Clemente del Tuyú||-36.357|-56.724
+San José de Feliciano||-30.385|-58.752
+San Bernardo||-27.288|-60.713
+Candelaria||-27.459|-55.745
+Quimilí||-27.646|-62.417
+Bernardo de Irigoyen||-26.255|-53.646
+El Trébol||-32.201|-61.701
+Campo Largo||-26.801|-60.842
+Junín de los Andes||-39.950|-71.069
+Almafuerte||-32.193|-64.256
+Hernando||-32.427|-63.733
+Corzuela||-26.954|-60.969
+San Carlos Centro||-31.729|-61.092
+Armstrong||-32.782|-61.602
+Ingeniero Guillermo N. Juárez||-23.900|-61.850
+Las Lomitas||-24.710|-60.593
+General Cabrera||-32.813|-63.872
+El Quebrachal||-25.283|-64.067
+Puerto Deseado||-47.750|-65.894
+Calchaquí||-29.888|-60.287
+Campo Ramón||-27.455|-55.021
+La Leonesa||-27.038|-58.703
+Leones||-32.662|-62.297
+Corral de Bustos||-33.282|-62.185
+Eduardo Castex||-35.915|-64.294
+Choele Choel||-39.289|-65.661
+El Carril||-25.074|-65.492
+Puerto Tirol||-27.372|-59.082
+Justo Daract||-33.859|-65.183
+Totoras||-32.584|-61.169
+Santa Rosa de Calamuchita||-32.069|-64.536
+Abra Pampa||-22.720|-65.697
+Malagueño||-31.465|-64.358
+Villa Elisa||-32.163|-58.401
+Villa Cañás||-34.006|-61.608
+Las Heras||-46.542|-68.936
+Campo Viera||-27.333|-55.057
+Las Lajitas||-24.728|-64.193
+Coronel Du Graty||-27.680|-60.915
+Capilla del Monte||-30.861|-64.525
+Clodomira||-27.574|-64.131
+Santa Sylvina||-27.833|-61.137
+Mburucuyá||-28.045|-58.228
+Vicuña Mackenna||-33.920|-64.392
+Viale||-31.868|-60.007
+Ibarreta||-25.214|-59.859
+Huinca Renancó||-34.840|-64.376
+Malvinas Argentinas||-31.382|-64.055
+General Ramírez||-32.176|-60.201
+Apolinario Saravia||-24.433|-63.995
+La Cruz||-29.174|-56.643
+Puerto Piray||-26.469|-54.707
+Taco Pozo||-25.616|-63.267
+Chicoana||-25.105|-65.535
+Puerto Vilelas||-27.514|-58.939
+Colonia Aurora||-27.474|-54.525
+El Galpón||-25.381|-64.653
+Canals||-33.565|-62.889
+Sarmiento||-45.588|-69.070
+Garuhapé||-26.818|-54.957
+Brinkmann||-30.866|-62.037
+Pampa del Infierno||-26.505|-61.174
+Calingasta||-31.334|-69.421
+Coronel Moldes||-33.623|-64.597
+Fiambalá||-27.672|-67.619
+El Calafate||-50.341|-72.277
+Urdinarrain||-32.686|-58.893
+Bovril||-31.343|-59.445
+Simoca||-27.263|-65.356
+Alvear||-29.097|-56.550
+Itatí||-27.270|-58.245
+Lamarque||-39.423|-65.702
+Huillapima||-28.725|-65.979
+Yuto||-23.643|-64.472
+Nuestra Señora del Rosario de Caa Catí||-27.751|-57.621
+Villa La Angostura||-40.762|-71.646
+Hermoso Campo||-27.608|-61.344
+Justiniano Posse||-32.884|-62.678
+Concepción de la Sierra||-27.983|-55.520
+Villa de Soto||-30.855|-64.999
+Sampacho||-33.384|-64.722
+La Cumbre||-30.982|-64.491
+Realicó||-35.037|-64.245
+Laguna Larga||-31.777|-63.801
+Villa del Totoral||-30.817|-63.717
+Villa María Grande||-31.666|-59.902
+La Cocha||-27.769|-65.587
+Malabrigo||-29.346|-59.970
+Intendente Alvear||-35.234|-63.592
+Sierra Grande||-41.606|-65.356
+Arias||-33.644|-62.403
+Monte Maíz||-33.205|-62.601
+Monte Cristo||-31.343|-63.944
+San Agustín de Valle Fértil||-30.634|-67.468
+Cruz Alta||-33.009|-61.807
+Icaño||-28.919|-65.328
+Mina Clavero||-31.721|-65.006
+Aviá Terai||-26.685|-60.729
+General Fernández Oro||-38.953|-67.925
+Santa Rosa de Río Primero||-31.152|-63.402
+San Benito||-31.784|-60.442
+La Toma||-33.053|-65.624
+Trancas||-26.231|-65.281
+Alba Posse||-27.570|-54.683
+Yacimiento Río Turbio||-51.573|-72.351
+Río Turbio||-51.536|-72.337
+Los Frentones||-26.408|-61.414
+Victorica||-36.215|-65.436
+Ingeniero Luis A. Huergo||-39.071|-67.238
+San José||-27.770|-55.783
+Berrotarán||-32.451|-64.389
+Adelia María||-33.632|-64.021
+Los Altos||-28.048|-65.499
+Salsipuedes||-31.137|-64.296
+Fray Luis Beltrán||-39.314|-65.760
+Trevelin||-43.086|-71.464
+Senillosa||-39.014|-68.433
+Capayán||-28.774|-66.047
+Gobernador Roca||-27.186|-55.464
+Rada Tilly||-45.925|-67.554
+Larroque||-33.036|-59.001
+Puerto Libertad||-25.920|-54.582
+San Julián||-49.306|-67.727
+Mocoretá||-30.619|-57.963
+Suncho Corral||-27.934|-63.429
+Panambí||-27.724|-54.915
+Villa General Belgrano||-31.978|-64.556
+Capioví||-26.930|-55.061
+Villa Ojo de Agua||-29.500|-63.694
+Concepción del Bermejo||-26.599|-60.946
+Paso de la Patria||-27.317|-58.572
+Maciá||-32.172|-59.399
+Ingeniero Jacobacci||-41.329|-69.550
+Gaimán||-43.290|-65.493
+Perugorría||-29.341|-58.611
+Comandante Fontana||-25.335|-59.682
+Despeñaderos||-31.816|-64.290
+Tilcara||-23.578|-65.395
+Chañar Ladeado||-33.325|-62.038
+Huerta Grande||-31.075|-64.491
+Devoto||-31.404|-62.306
+General Conesa||-40.104|-64.456
+Balnearia||-31.009|-62.667
+Margarita Belén||-27.262|-58.972
+Sastre||-31.768|-61.829
+Monte Buey||-32.916|-62.457
+Laborde||-33.153|-62.857
+General Levalle||-34.015|-63.924
+Valle Hermoso||-31.117|-64.481
+Tilisarao||-32.733|-65.291
+Campo Gallo||-26.583|-62.850
+Santo Pipó||-27.141|-55.409
+Pozo del Molle||-32.019|-62.920
+Caimancito||-23.741|-64.594
+Villa Hernandarias||-31.231|-59.985
+Palo Santo||-25.563|-59.338
+Cerro Azul||-27.633|-55.496
+Beltrán||-27.829|-64.061
+Palma Sola||-23.978|-64.303
+Las Higueras||-33.092|-64.289
+Guatraché||-37.668|-63.530
+Graneros||-27.649|-65.438
+Tancacha||-32.243|-63.981
+Calilegua||-23.774|-64.770
+Cervantes||-39.054|-67.394
+Villa Huidobro||-34.838|-64.587
+El Alcázar||-26.715|-54.815
+Ingenio La Esperanza||-24.226|-64.839
+Campo Quijano||-24.910|-65.637
+Villa Berna||-31.914|-64.732
+Makallé||-27.207|-59.287
+Presidencia Roca||-26.141|-59.595
+Camilo Aldao||-33.127|-62.095
+Santa Clara||-24.309|-64.663
+Sumampa||-29.385|-63.469
+Concepción||-28.392|-57.888
+Macachín||-37.136|-63.666
+Ucacha||-33.032|-63.507
+Alejandro Roca||-33.354|-63.718
+Villa Cura Brochero||-31.706|-65.018
+28 de Noviembre||-51.584|-72.214
+Villa Giardino||-31.033|-64.483
+Las Lajas||-38.523|-70.367
+Ingeniero Luiggi||-35.386|-64.465
+Porteña||-31.014|-62.066
+Las Perdices||-32.698|-63.706
+Colonia Elisa||-26.930|-59.519
+James Craik||-32.161|-63.467
+Quilino||-30.214|-64.501
+Guaraní||-27.523|-55.161
+Concarán||-32.560|-65.243
+Noetinger||-32.366|-62.311
+La Tigra||-27.110|-60.587
+Santa Rosa del Conlara||-32.343|-65.203
+Puerto Ibicuy||-33.753|-59.178
+Lucas González||-32.384|-59.530
+San Cosme||-27.371|-58.512
+Hasenkamp||-31.512|-59.835
+Pampa de los Guanacos||-26.230|-61.838
+San Francisco de Laishí||-26.243|-58.630
+Loncopué||-38.073|-70.616
+Castro Barros||-30.580|-65.727
+San Antonio||-28.010|-65.709
+Isla Verde||-33.241|-62.403
+Las Garcitas||-26.618|-59.801
+Mendiolaza||-31.267|-64.301
+Comandante Luis Piedra Buena||-49.985|-68.915
+General Galarza||-32.720|-59.396
+Itá Ibaté||-27.426|-57.338
+Colonias Unidas||-26.698|-59.632
+Chichinales||-39.115|-66.927
+Santa Magdalena||-34.518|-63.944
+Estanislao del Campo||-25.055|-60.092
+Lago Puelo||-42.067|-71.604
+Villa Basilio Nievas||-31.550|-68.733
+Tafí del Valle||-26.853|-65.710
+San Antonio de los Cobres||-24.218|-66.319
+Villa General Guemes||-24.755|-59.489
+Villa Paranacito||-33.714|-58.658
+Pueblo Libertador||-30.221|-59.390
+La Escondida||-27.107|-59.448
+Pozo del Tigre||-24.897|-60.324
+Chimpay||-39.165|-66.142
+Tintina||-27.027|-62.706
+Quemú Quemú||-36.055|-63.564
+General Enrique Godoy||-39.079|-67.158
+La Eduvigis||-26.836|-59.062
+La Mendieta||-24.312|-64.964
+Etruria||-32.940|-63.247
+El Maitén||-42.049|-71.167
+Inriville||-32.944|-62.230
+Catriló||-36.406|-63.422
+Gancedo||-27.490|-61.676
+Aluminé||-39.237|-70.920
+Rancul||-35.069|-64.681
+Riachuelo||-27.582|-58.745
+El Aguilar||-23.216|-65.680
+Basail||-27.885|-59.282
+Seguí||-31.956|-60.125
+La Clotilde||-27.133|-60.667
+Los Helechos||-27.551|-55.079
+Villa General Mitre||-29.143|-62.652
+Valcheta||-40.680|-66.163
+Perito Moreno||-46.590|-70.930
+Colonia Benítez||-27.331|-58.946
+Riacho Eh-Eh||-25.362|-58.278
+Gobernador Juan E. Martínez||-28.912|-58.936
+General Vedia||-26.934|-58.660
+La Francia||-31.407|-62.634
+Villa del Rosario||-30.796|-57.913
+Azara||-28.062|-55.678
+Trenel||-35.698|-64.132
+Los Charrúas||-31.175|-58.188
+Puerto Santa Cruz||-50.019|-68.523
+Pomán||-28.395|-66.221
+Ruiz de Montoya||-26.983|-55.050
+Piedra del Águila||-40.048|-70.074
+San Carlos||-27.746|-55.897
+Colonia Barón||-36.152|-63.854
+Alejo Ledesma||-33.606|-62.623
+San Francisco del Monte de Oro||-32.598|-66.125
+Caraguatay||-26.606|-54.781
+San José de la Dormida||-30.354|-63.949
+Morrison||-32.595|-62.835
+Picún Leufú||-39.516|-69.288
+Los Juríes||-28.465|-62.109
+Cuesta Blanca||-31.487|-64.572
+Naschel||-32.917|-65.375
+Del Campillo||-34.377|-64.495
+Ancasti||-28.812|-65.501
+Dos Arroyos||-27.699|-55.252
+Tacuarendí||-28.413|-59.260
+Napenay||-26.733|-60.617
+Toledo||-31.556|-64.009
+La Para||-30.894|-63.001
+Hersilia||-30.004|-61.841
+Tolhuin||-54.511|-67.195
+La Verde||-27.126|-59.374
+Tres Algarrobos||-35.195|-62.774
+General Campos||-31.523|-58.405
+Villa Trinidad||-30.213|-61.876
+Río Mayo||-45.686|-70.258
+Dolavón||-43.307|-65.707
+Winifreda||-36.226|-64.234
+Sauce de Luna||-31.238|-59.219
+San Basilio||-33.498|-64.315
+San Agustín||-31.977|-64.374
+Vista Alegre||-38.750|-68.183
+Loreto||-27.768|-57.275
+General San Martín||-37.979|-63.604
+Vinchina||-28.760|-68.207
+Villa del Dique||-32.177|-64.455
+Elena||-32.572|-64.395
+Los Surgentes||-32.985|-62.022
+Sacanta||-31.663|-63.045
+Villa Mugueta||-33.311|-61.055
+Contraalmirante Cordero||-38.724|-68.153
+Jacinto Arauz||-38.086|-63.432
+Laguna Yema||-24.254|-61.245
+Arroyo Cabral||-32.491|-63.401
+Los Cóndores||-32.320|-64.278
+Los Menucos||-40.844|-68.087
+Villa Atamisqui||-28.496|-63.816
+Serrano||-34.470|-63.538
+Mainque||-39.067|-67.300
+Londres||-27.714|-67.133
+Andacollo||-37.179|-70.669
+Pascanas||-33.126|-63.041
+Oro Verde||-31.825|-60.517
+Charadai||-27.655|-59.863
+Villa Las Rosas||-31.950|-65.054
+Buena Esperanza||-34.756|-65.254
+Villa Valeria||-34.341|-64.920
+Guatimozín||-33.461|-62.438
+Hoyo de Epuyén||-42.072|-71.508
+Santa Isabel||-36.227|-66.942
+Maimará||-23.624|-65.408
+La Granja||-31.009|-64.269
+Colonia Dora||-28.600|-62.950
+Caleufú||-35.596|-64.558
+Miguel Riglos||-36.854|-63.688
+Tío Pujio||-32.288|-63.356
+La Playosa||-32.100|-63.031
+Santiago Temple||-31.387|-63.418
+Unión||-35.153|-65.946
+Chavarría||-28.955|-58.573
+Ubajay||-31.794|-58.313
+Herradura||-26.487|-58.312
+Puerto Leoni||-26.988|-55.166
+Ordóñez||-32.841|-62.866
+Saturnino M. Laspiur||-31.703|-62.482
+Hualfín||-27.229|-66.831
+Serrezuela||-30.638|-65.387
+Gobernador Mansilla||-32.545|-59.355
+Picada Gobernador López||-27.671|-55.246
+Parera||-35.146|-64.501
+Mojón Grande||-27.712|-55.156
+Mariano Moreno||-38.750|-70.024
+Samuhú||-27.521|-60.392
+Buta Ranquil||-37.052|-69.877
+Maquinchao||-41.249|-68.703
+Arrufó||-30.233|-61.729
+Cachí||-25.120|-66.165
+Gobernador Costa||-44.050|-70.598
+Santa Eufemia||-33.177|-63.283
+Bonpland||-27.482|-55.478
+Achiras||-33.175|-64.993
+Villa Bustos||-29.286|-67.021
+El Hoyo||-27.029|-63.232
+Arroyo del Medio||-27.697|-55.404
+Alpachiri||-37.377|-63.774
+General Baldissera||-33.122|-62.306
+Yapeyú||-29.469|-56.818
+Capitán Solari||-26.802|-59.561
+Las Acequias||-33.282|-63.976
+Laguna Naick-Neck||-25.248|-58.094
+Yataity Calle||-29.019|-58.908
+Caseros||-32.463|-58.479
+Saldán||-31.303|-64.307
+Villa Ascasubi||-32.164|-63.892
+San Francisco del Chañar||-29.788|-63.944
+Santa Ana||-30.900|-57.932
+Pedro R. Fernández||-28.751|-58.656
+Los Antiguos||-46.550|-71.631
+Sebastián Elcano||-30.161|-63.594
+Burruyacú||-26.499|-64.742
+Los Telares||-28.985|-63.449
+Mariano I. Loza||-29.377|-58.194
+Santa Rosa de Tastil||-24.452|-65.975
+La Adela||-38.983|-64.083
+Florentino Ameghino||-27.567|-55.133
+Miramar||-30.919|-62.678
+Anguil||-36.526|-64.010
+Felipe Yofré||-29.102|-58.338
+Domínguez||-31.987|-58.962
+Villa Rumipal||-32.188|-64.480
+Obispo Trejo||-30.781|-63.413
+Los Varela||-27.930|-65.872
+Ticino||-32.694|-63.436
+Corralito||-32.025|-64.192
+Doblas||-37.150|-64.012
+La Criolla||-31.269|-58.106
+Coronel Belisle||-39.187|-65.954
+Puerto Bermejo||-26.927|-58.509
+Hernández||-32.337|-60.022
+Bernasconi||-37.905|-63.742
+Cruz de los Milagros||-28.836|-59.005
+Marull||-30.995|-62.826
+Buchardo||-34.723|-63.509
+Pampa Almirón||-26.700|-59.123
+Añelo||-38.354|-68.788
+Piedras Blancas||-31.186|-59.952
+Mattaldi||-34.482|-64.173
+Alto Río Senguer||-45.041|-70.820
+Santa María||-27.935|-55.407
+Palmar Grande||-27.942|-57.901
+Lonquimay||-36.465|-63.624
+Coté-Lai||-27.500|-59.600
+Puerta de Corral Quemado||-27.230|-66.936
+Colonia Elía||-32.671|-58.325
+Bernardo Larroudé||-35.024|-63.583
+Santa Catalina - Dique Lujan||-34.384|-58.707
+Viamonte||-33.746|-63.098
+Laguna Limpia||-26.496|-59.681
+Herrera||-32.434|-58.632
+Villa Concepción del Tío||-31.323|-62.814
+Aranguren||-32.243|-60.161
+Carnerillo||-32.914|-64.022
+Idiazábal||-32.814|-63.033
+Villa Urquiza||-31.648|-60.375
+Agua de Oro||-31.067|-64.300
+Cariló||-37.165|-56.891
+Wenceslao Escalante||-33.173|-62.771
+Telén||-36.264|-65.510
+Puerto Yeruá||-31.537|-58.015
+Las Junturas||-31.831|-63.450
+Villa Mantero||-32.397|-58.746
+Carrilobo||-31.873|-63.117
+Los Laureles||-29.368|-59.736
+Altos de Chipión||-30.956|-62.337
+El Tío||-31.384|-62.829
+Juan Pujol||-30.419|-57.856
+Alta Italia||-35.334|-64.115
+Villa Reducción||-33.201|-63.862
+Pilcaniyeu||-41.123|-70.722
+Conscripto Bernardi||-31.048|-59.084
+José de San Martín||-44.050|-70.470
+Lapachito||-27.160|-59.386
+Chorotis||-27.916|-61.400
+Libertad||-30.043|-57.820
+General Alvear||-27.426|-55.169
+Lomas de Vallejos||-27.735|-57.919
+Gato Colorado||-28.022|-61.187
+Ceibas||-33.433|-58.750
+El Huecú||-37.645|-70.580
+El Arañado||-31.741|-62.893
+La Maruja||-35.674|-64.940
+Río Pico||-44.179|-71.368
+Sierra Colorada||-40.585|-67.757
+Dalmacio Vélez Sársfield||-32.611|-63.580
+Coronel Baigorria||-32.848|-64.361
+Tabossi||-31.801|-59.935
+Las Ovejas||-36.989|-70.750
+San Gustavo||-30.690|-59.398
+Comallo||-41.030|-70.268
+Pronunciamiento||-32.345|-58.443
+Embajador Martini||-35.386|-64.281
+Costa Sacate||-31.648|-63.759
+Villa Escolar||-26.622|-58.671
+Santa Anita||-32.175|-58.786
+San Antonio de Litín||-32.214|-62.632
+Tres Capones||-28.006|-55.605
+Los Conquistadores||-30.591|-58.468
+Mutquín||-28.321|-66.143
+Salsacate||-31.318|-65.090
+Arata||-35.639|-64.356
+Uriburu||-36.507|-63.862
+Piquillín||-31.302|-63.758
+Herlitzka||-27.565|-58.256
+Villa Tulumba||-30.396|-64.122
+Cerro Corá||-27.513|-55.609
+Garruchos||-28.172|-55.654
+Cavanagh||-33.476|-62.339
+La Cesira||-33.951|-62.972
+Italó||-34.792|-63.782
+Colonia La Tordilla||-31.237|-63.061
+Mártires||-27.423|-55.377
+Aldea San Antonio||-32.623|-58.705
+Colonia San Bartolomé||-31.528|-62.724
+Bella Italia||-31.282|-61.411
+Barrancas||-36.823|-69.916
+El Rodeo||-28.215|-65.874
+Camarones||-44.797|-65.710
+La Puerta de San José||-27.550|-67.017
+Pasco||-32.747|-63.342
+Ciervo Petiso||-26.580|-59.631
+Cintra||-32.307|-62.652
+Cañada de Luque||-30.733|-63.724
+Darwin||-39.203|-65.740
+Los Cocos||-30.925|-64.502
+Huanchillas||-33.667|-63.637
+Las Varas||-31.803|-62.617
+General Manuel J. Campos||-37.460|-63.585
+Chazón||-33.079|-63.277
+Charras||-33.024|-64.047
+Antofagasta de la Sierra||-26.059|-67.406
+Villa General Roca||-32.665|-66.451
+Verónica||-35.388|-57.337
+Suipacha||-34.770|-59.688
+Sauce||-30.087|-58.788
+San Roque||-28.575|-58.708
+San Miguel del Monte||-35.440|-58.807
+San Ignacio||-27.256|-55.534
+San Cayetano||-38.347|-59.610
+San Antonio de Areco||-34.250|-59.472
+San Andrés de Giles||-34.447|-59.445
+Saladillo||-35.637|-59.778
+Roque Pérez||-35.398|-59.333
+Rauch||-36.775|-59.090
+Ranchos||-35.516|-58.319
+Pinamar||-37.108|-56.861
+Pila||-36.001|-58.144
+Olivos||-34.507|-58.487
+Nogoyá||-32.394|-59.790
+Navarro||-35.006|-59.278
+Mar del Tuyú||-36.575|-56.689
+Marcos Paz||-34.782|-58.838
+Maipú||-36.863|-57.881
+Magdalena||-35.081|-57.513
+Lomas de Zamora||-34.761|-58.406
+Lobos||-35.185|-59.098
+Lobería||-38.156|-58.791
+Leandro N. Alem||-27.603|-55.325
+Las Flores||-36.014|-59.100
+Lanús||-34.703|-58.395
+Ituzaingó||-34.658|-58.663
+General Rodríguez||-34.608|-58.953
+General Lavalle||-36.406|-56.943
+General Las Heras||-34.927|-58.947
+General Juan Madariaga||-36.997|-57.140
+General Guido||-36.641|-57.792
+General Belgrano||-35.770|-58.493
+Florencio Varela||-34.827|-58.396
+José María Ezeiza||-34.848|-58.529
+Espinillo||-24.981|-58.552
+Ensenada||-34.862|-57.911
+Empedrado||-27.952|-58.806
+Eldorado||-26.405|-54.625
+Coronel Vidal||-37.446|-57.729
+Colón||-32.223|-58.144
+Chascomús||-35.573|-58.008
+Carmen de Areco||-34.377|-59.824
+Capitán Sarmiento||-34.172|-59.790
+Capilla del Señor||-34.292|-59.102
+Cañuelas||-35.054|-58.762
+Brandsen||-35.168|-58.234
+Berón de Astrada||-27.551|-57.535
+Berisso||-34.873|-57.883
+Benito Juárez||-37.672|-59.807
+Belén de Escobar||-34.348|-58.793
+Baradero||-33.811|-59.508
+Ayacucho||-37.152|-58.487
+Apóstoles||-27.914|-55.754
+Guernica||-34.916|-58.381
+Villa Unión||-29.413|-62.788
+Villa Santa Rosa||-31.744|-68.314
+Villa Media Agua||-31.983|-68.424
+Villa Krause||-31.567|-68.533
+Villa de María||-29.902|-63.723
+Villa del Salvador||-31.442|-68.397
+Villa Castelli||-29.014|-68.223
+Villa Aberastain||-31.650|-68.583
+Vedia||-34.496|-61.541
+Valle Grande||-23.476|-64.948
+Ulapes||-31.574|-66.237
+Tupungato||-33.371|-69.148
+Tunuyán||-33.577|-69.015
+Tumbaya||-23.858|-65.467
+Tres Lomas||-36.457|-62.860
+Trenque Lauquen||-35.970|-62.734
+Tornquist||-38.101|-62.223
+Toay||-36.673|-64.379
+Telsen||-42.436|-66.941
+Tecka||-43.495|-70.810
+Tapalqué||-36.355|-60.026
+Tamberías||-31.459|-69.422
+Tama||-30.508|-66.530
+Susques||-23.399|-66.367
+Selva||-29.768|-62.048
+Saujil||-28.174|-66.212
+Santa Victoria||-22.251|-64.965
+Santa Catalina||-21.945|-66.052
+Sañogasta||-29.095|-67.116
+San Carlos de Bolívar||-36.231|-61.116
+San Blas de los Sauces||-28.411|-67.093
+Salto||-34.293|-60.255
+Salliqueló||-36.752|-62.961
+Rosario de Lerma||-24.982|-65.579
+Rosario de la Frontera||-25.797|-64.971
+Rojas||-34.195|-60.735
+Rodeo||-30.212|-69.137
+Rivadavia||-33.191|-68.461
+Río Colorado||-38.994|-64.093
+Rinconada||-22.441|-66.168
+Ramallo||-33.485|-60.006
+Puelches||-38.146|-65.914
+Puan||-37.546|-62.767
+Pozo Hondo||-27.166|-64.490
+Pigüé||-37.605|-62.403
+Pellegrini||-36.266|-63.166
+Pehuajó||-35.811|-61.897
+Patquía||-30.047|-66.882
+Paso de Indios||-43.862|-69.046
+Olta||-30.631|-66.263
+Nueva Esperanza||-26.199|-64.238
+Ñorquinco||-41.851|-70.902
+Monte Quemado||-25.806|-62.830
+Monte Hermoso||-38.983|-61.295
+Molinos||-25.439|-66.294
+Milagro||-31.008|-65.991
+Metán||-25.499|-64.974
+Melincué||-33.658|-61.455
+Médanos||-38.828|-62.694
+Malargüe||-35.475|-69.584
+Malanzán||-30.804|-66.609
+San Isidro de Lules||-26.928|-65.339
+Luján de Cuyo||-33.035|-68.878
+Limay Mahuida||-37.160|-66.674
+Leleque||-42.412|-71.068
+La Viña||-25.466|-65.566
+Las Plumas||-43.721|-67.283
+Las Coloradas||-39.555|-70.595
+La Puerta||-28.170|-65.790
+Laprida||-37.544|-60.800
+La Poma||-24.722|-66.201
+La Merced||-28.152|-65.660
+La Consulta||-33.736|-69.122
+La Candelaria||-26.127|-65.050
+La Cañada||-27.708|-63.774
+La Caldera||-24.605|-65.382
+La Banda||-27.733|-64.243
+Iruya||-22.792|-65.217
+Henderson||-36.300|-61.717
+Helvecia||-31.098|-60.088
+Guaminí||-37.014|-62.419
+Guachipas||-25.520|-65.509
+Godoy Cruz||-32.929|-68.835
+Gobernador Gregores||-48.751|-70.247
+General Viamonte||-35.000|-61.035
+General Pinto||-34.765|-61.891
+General Martín Miguel de Güemes||-24.670|-65.048
+General La Madrid||-37.248|-61.263
+General Arenales||-34.303|-61.305
+Gastre||-42.262|-69.221
+Garza||-28.153|-63.539
+Frías||-28.636|-65.131
+Fernández||-27.920|-63.893
+Famatina||-28.923|-67.520
+El Simbolar||-27.972|-64.895
+El Cuy||-39.927|-68.342
+El Carmen||-24.387|-65.262
+El Alto||-28.311|-65.364
+Daireaux||-36.600|-61.750
+Cuchillo Có||-38.333|-64.643
+Coronel Pringles||-37.983|-61.356
+Chumbicha||-28.854|-66.235
+Chepes||-31.344|-66.589
+Cerrillos||-24.898|-65.487
+Carmen de Patagones||-40.798|-62.981
+Carlos Tejedor||-35.393|-62.421
+Carlos Casares||-35.622|-61.362
+Carhué||-37.177|-62.758
+Brea Pozo||-28.244|-63.951
+Bragado||-35.119|-60.490
+Belén||-27.651|-67.029
+Bandera||-28.888|-62.266
+Banda del Río Salí||-26.833|-65.167
+Bañado de Ovanta||-28.106|-65.319
+Arrecifes||-34.064|-60.104
+Arraga||-28.050|-64.223
+Aminga||-28.848|-66.930
+Algarrobo del Águila||-36.400|-67.145
+Alberti||-35.027|-60.276
+Aimogasta||-28.561|-66.806
+Rincón de Los Sauces||-37.398|-68.929

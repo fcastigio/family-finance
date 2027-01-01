@@ -1,0 +1,121 @@
+Guayaquil||-2.196|-79.886
+Quito||-0.230|-78.525
+Cuenca||-2.901|-79.005
+Santo Domingo de los Colorados||-0.253|-79.175
+Machala||-3.259|-79.961
+Manta||-0.962|-80.713
+Portoviejo||-1.055|-80.454
+Eloy Alfaro||-2.176|-79.855
+Esmeraldas||0.959|-79.654
+Ambato||-1.249|-78.617
+Tutamandahostel||-0.197|-78.498
+Milagro||-2.134|-79.594
+Ibarra||0.352|-78.122
+Riobamba||-1.671|-78.647
+Quevedo||-1.029|-79.464
+Loja||-3.993|-79.204
+Tulcán||0.812|-77.717
+Babahoyo||-1.802|-79.534
+La Libertad||-2.233|-80.910
+Latacunga||-0.935|-78.616
+Velasco Ibarra||-1.044|-79.638
+Puerto Francisco de Orellana||-0.466|-76.987
+Ventanas||-1.442|-79.459
+Pasaje||-3.326|-79.807
+Chone||-0.698|-80.094
+Salinas||-2.215|-80.952
+Santa Elena||-2.226|-80.859
+Rosa Zarate||0.328|-79.474
+Santa Rosa||-3.449|-79.960
+Balzar||-1.365|-79.905
+Huaquillas||-3.475|-80.231
+Bahía de Caráquez||-0.598|-80.424
+La Troncal||-2.424|-79.340
+Jipijapa||-1.349|-80.579
+Azogues||-2.740|-78.849
+Naranjito||-2.167|-79.465
+Vinces||-1.556|-79.752
+Otavalo||0.235|-78.262
+El Triunfo||-1.933|-79.967
+Naranjal||-2.674|-79.618
+Playas||-2.632|-80.388
+Yaguachi Nuevo||-2.097|-79.695
+Cayambe||0.041|-78.145
+Machachi||-0.510|-78.567
+Puyo||-1.484|-78.003
+Nueva Loja||0.086|-76.895
+Samborondón||-1.963|-79.724
+Macas||-2.309|-78.111
+Pedro Carbo||-1.816|-80.233
+Guaranda||-1.593|-79.001
+Boca Suno||-0.698|-77.141
+San Lorenzo de Esmeraldas||1.286|-78.835
+Catamayo||-3.987|-79.359
+Montecristi||-1.046|-80.659
+Atuntaqui||0.332|-78.214
+Calceta||-0.846|-80.164
+Tena||-0.994|-77.813
+Gualaceo||-2.893|-78.778
+Piñas||-3.681|-79.681
+Cariamanga||-4.328|-79.556
+Pelileo||-1.330|-78.543
+La Maná||-0.941|-79.225
+Pujilí||-0.958|-78.696
+Montalvo||-1.790|-79.288
+Sucre||-1.280|-80.419
+Zamora||-4.067|-78.955
+San Gabriel||0.593|-77.831
+Tosagua||-0.787|-80.235
+Alausí||-2.203|-78.847
+Muisne||0.611|-80.019
+Macará||-4.382|-79.944
+Santa Ana||-1.207|-80.371
+Guano||-1.608|-78.631
+Alfredo Baquerizo Moreno||-1.917|-79.517
+San Miguel||-1.709|-79.043
+Santa Lucía||-2.183|-80.000
+Zaruma||-3.691|-79.612
+Baláo||-2.911|-79.814
+Valdez||1.249|-78.983
+Catacocha||-4.050|-79.649
+San Miguel de Salcedo||-1.045|-78.591
+Rocafuerte||-0.924|-80.449
+Yantzaza||-3.833|-78.761
+Cañar||-2.561|-78.939
+Catarama||-1.575|-79.460
+Portovelo||-3.721|-79.622
+Baños||-1.397|-78.423
+Colimes||-1.546|-80.012
+Palestina||-1.937|-79.714
+Paján||-1.552|-80.430
+Junín||-0.928|-80.206
+Palenque||-1.438|-79.756
+Puerto Ayora||-0.740|-90.314
+Puerto Bolívar||-3.266|-79.997
+Cotacachi||0.301|-78.264
+Lomas de Sargentillo||-1.883|-80.083
+Píllaro||-1.174|-78.547
+Sucúa||-2.459|-78.172
+Pimampiro||0.391|-77.941
+Archidona||-0.909|-77.808
+Coronel Marcelino Maridueña||-2.209|-79.432
+Palora||-1.701|-77.965
+Pedernales||0.072|-80.052
+Celica||-4.103|-79.957
+Sangolquí||-0.334|-78.452
+Gualaquiza||-3.404|-78.582
+Nulti||-2.917|-78.850
+Llacao||-2.867|-78.883
+Puerto Baquerizo Moreno||-0.902|-89.610
+El Ángel||0.623|-77.940
+Saquisilí||-0.840|-78.667
+Puerto Villamil||-0.955|-90.967
+La Unión||-2.850|-78.783
+Pampanal de Bolívar||1.353|-78.894
+Taisha||-2.340|-77.460
+San Vicente||-0.590|-80.408
+Santa Clara||-1.264|-77.887
+Quero||-1.381|-78.608
+Cube||0.574|-79.644
+Gonzalo Pizarro||0.017|-77.379
+Wilfrido Loor Moreira||-0.353|-79.660

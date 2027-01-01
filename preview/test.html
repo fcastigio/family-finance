@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>Teste com dados inventados</title><style>body{margin:0;background:#999}iframe{border:0;background:#fff;display:block}</style></head><body><div id="h"></div>
+<script type="module">
+import { newHousehold } from '/family-finance/preview/js/store.js';
+
+const q = new URLSearchParams(location.search);
+const d = newHousehold({ household: 'Família Teste', people: [{ name: 'Ana' }, { name: 'Beto' }], fxBRL: 5 });
+d.accounts['cc'] = { id: 'cc', name: 'Cartão Teste', kind: 'card', currency: 'USD', order: 0, updatedAt: 1 };
+const P = (city, region, country, lat, lon, src = 'doc') => ({ city, region, country, lat, lon, src });
+const den = P('Denver', 'CO', 'US', 39.739, -104.985), bou = P('Boulder', 'CO', 'US', 40.015, -105.271), aur = P('Aurora', 'CO', 'US', 39.729, -104.832), lak = P('Lakewood', 'CO', 'US', 39.705, -105.081), lou = P('Louisville', 'CO', 'US', 39.978, -105.132), chi = P('Chicago', 'IL', 'US', 41.85, -87.65), sea = P('Seattle', 'WA', 'US', 47.606, -122.332), mia = P('Miami', 'FL', 'US', 25.774, -80.194), aus = P('Austin', 'TX', 'US', 30.267, -97.743, 'guess');
+const lon = P('Londrina', 'PR', 'BR', -23.31, -51.163), mar = P('Maringá', 'PR', 'BR', -23.425, -51.939), sal = P('Salvador', 'BA', 'BR', -12.971, -38.511), poa = P('Porto Alegre', 'RS', 'BR', -30.033, -51.23, 'guess'), lis = P('Lisbon', '', 'PT', 38.717, -9.133), inv = P('Vila Inventada', '', 'BR', null, null, 'user'), zur = P('Zürich', '', 'CH', 47.367, 8.55);
+const rows = [[den, 2100, 'Mercado Alfa'], [bou, 1450, 'Loja Beta'], [aur, 320, 'Posto Gama'], [lak, 210, 'Padaria Delta'], [lou, 95, 'Café Épsilon'], [chi, 640, 'Hotel Zeta'], [sea, 180, 'Museu Eta'], [mia, 410, 'Restaurante Teta'], [aus, 75, 'Táxi Iota'], [lon, 800, 'Mercado Capa'], [mar, 260, 'Farmácia Lambda'], [sal, 530, 'Pousada Mi'], [poa, 120, 'Churrascaria Ni'], [inv, 60, 'Feira Csi'], [lis, 390, 'Hotel Ômicron'], [zur, 45, 'Café Pi'], [{ online: true, src: 'doc' }, 900, 'Loja Online Rô'], [null, 3000, 'Aluguel Teste'], [null, 150, 'Serviço Sigma'], [null, 35, 'Serviço Sigma'], [{ city: '', region: '', country: 'US', src: 'guess' }, 88, 'Loja sem cidade']];
+rows.forEach(([place, amount, desc], i) => { const id = 't' + i; d.transactions[id] = { id, type: 'expense', date: `2026-1${i % 3}-1${i % 9}`, amount, currency: 'USD', fx: 1, desc, categoryId: i % 2 ? 'c-mercado' : 'c-viagens', accountId: 'cc', notes: '', createdBy: 'p1', createdAt: 1, updatedAt: 1, ...(place ? { place } : {}) }; });
+localStorage.setItem('ff.data.v1', JSON.stringify(d));
+localStorage.setItem('ff.device.v1', JSON.stringify({ me: 'p1', lang: q.get('lang') || 'pt', theme: q.get('theme') || 'light', numberLocale: 'en-US' }));
+document.getElementById('h').innerHTML = `<iframe id="f" title="app" width="${q.get('w') || 375}" height="${q.get('h') || 800}" src="/family-finance/preview/index.html#/${q.get('v') || 'relatorios'}"></iframe>`;
+</script></body></html>

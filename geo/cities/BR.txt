@@ -1,0 +1,2029 @@
+São Paulo|SP|-23.547|-46.636
+Rio de Janeiro|RJ|-22.906|-43.182
+Salvador|BA|-12.971|-38.511
+Fortaleza|CE|-3.717|-38.543
+Belo Horizonte|MG|-19.921|-43.938
+Brasília|DF|-15.780|-47.930
+Curitiba|PR|-25.428|-49.273
+Manaus|AM|-3.102|-60.025
+Recife|PE|-8.054|-34.881
+Belém|PA|-1.456|-48.504
+Porto Alegre|RS|-30.033|-51.230
+Goiânia|GO|-16.679|-49.254
+Guarulhos|SP|-23.463|-46.533
+Campinas|SP|-22.906|-47.061
+Nova Iguaçu|RJ|-22.759|-43.451
+Maceió|AL|-9.666|-35.735
+São Luís|MA|-2.530|-44.303
+Duque de Caxias|RJ|-22.786|-43.312
+Natal|RN|-5.795|-35.209
+Teresina|PI|-5.089|-42.802
+São Bernardo do Campo|SP|-23.694|-46.565
+Campo Grande|MS|-20.443|-54.646
+Jaboatão|PE|-8.180|-35.001
+Osasco|SP|-23.532|-46.792
+Santo André|SP|-23.664|-46.538
+João Pessoa|PB|-7.115|-34.863
+Jaboatão dos Guararapes|PE|-8.113|-35.015
+Contagem|MG|-19.932|-44.054
+Ribeirão Preto|SP|-21.177|-47.810
+São José dos Campos|SP|-23.179|-45.887
+Uberlândia|MG|-18.919|-48.277
+Sorocaba|SP|-23.502|-47.458
+Cuiabá|MT|-15.596|-56.097
+Aparecida de Goiânia|GO|-16.823|-49.244
+Aracaju|SE|-10.911|-37.072
+Feira de Santana|BA|-12.267|-38.967
+Londrina|PR|-23.310|-51.163
+Juiz de Fora|MG|-21.764|-43.350
+Belford Roxo|RJ|-22.764|-43.399
+Joinville|SC|-26.304|-48.846
+Niterói|RJ|-22.883|-43.104
+São João de Meriti|RJ|-22.804|-43.372
+Ananindeua|PA|-1.366|-48.372
+Florianópolis|SC|-27.597|-48.549
+Santos|SP|-23.961|-46.334
+Ribeirão das Neves|MG|-19.767|-44.087
+Vila Velha|ES|-20.330|-40.292
+Serra|ES|-20.129|-40.308
+Diadema|SP|-23.686|-46.623
+Campos dos Goytacazes|RJ|-21.752|-41.330
+Mauá|SP|-23.668|-46.461
+Betim|MG|-19.968|-44.198
+Caxias do Sul|RS|-29.168|-51.179
+São José do Rio Preto|SP|-20.820|-49.379
+Olinda|PE|-8.009|-34.855
+Carapicuíba|SP|-23.523|-46.835
+Campina Grande|PB|-7.231|-35.881
+Piracicaba|SP|-22.725|-47.649
+Macapá|AP|0.039|-51.066
+Itaquaquecetuba|SP|-23.486|-46.348
+Bauru|SP|-22.315|-49.061
+Montes Claros|MG|-16.735|-43.862
+Canoas|RS|-29.918|-51.184
+Mogi das Cruzes|SP|-23.523|-46.188
+São Vicente|SP|-23.963|-46.392
+Jundiaí|SP|-23.186|-46.884
+Pelotas|RS|-31.770|-52.341
+Anápolis|GO|-16.327|-48.953
+Vitória|ES|-20.319|-40.338
+Maringá|PR|-23.425|-51.939
+Guarujá|SP|-23.993|-46.256
+Porto Velho|RO|-8.762|-63.904
+Franca|SP|-20.539|-47.401
+Blumenau|SC|-26.919|-49.066
+Foz do Iguaçu|PR|-25.548|-54.588
+Ponta Grossa|PR|-25.095|-50.162
+Paulista|PE|-7.941|-34.873
+Limeira|SP|-22.565|-47.402
+Viamão|RS|-30.081|-51.023
+Suzano|SP|-23.543|-46.311
+Caucaia|CE|-3.736|-38.653
+Petrópolis|RJ|-22.505|-43.179
+Uberaba|MG|-19.748|-47.932
+Rio Branco|AC|-9.975|-67.810
+Cascavel|PR|-24.956|-53.455
+Novo Hamburgo|RS|-29.678|-51.131
+Vitória da Conquista|BA|-14.866|-40.839
+Barueri|SP|-23.511|-46.876
+Taubaté|SP|-23.026|-45.555
+Governador Valadares|MG|-18.851|-41.949
+Praia Grande|SP|-24.006|-46.403
+Várzea Grande|MT|-15.647|-56.133
+Volta Redonda|RJ|-22.523|-44.104
+Santa Maria|RS|-29.684|-53.807
+Santa Luzia|MG|-19.770|-43.851
+Gravataí|RS|-29.942|-50.993
+Caruaru|PE|-8.283|-35.976
+Boa Vista|RR|2.820|-60.673
+Rio Verde|GO|-17.798|-50.928
+Ipatinga|MG|-19.468|-42.537
+Sumaré|SP|-22.822|-47.267
+Juazeiro do Norte|CE|-7.213|-39.315
+Embu|SP|-23.649|-46.852
+Imperatriz|MA|-5.526|-47.492
+Colombo|PR|-25.292|-49.224
+Taboão da Serra|SP|-23.626|-46.792
+Jacareí|SP|-23.305|-45.966
+Marília|SP|-22.214|-49.946
+Presidente Prudente|SP|-22.126|-51.389
+São Leopoldo|RS|-29.760|-51.147
+Itabuna|BA|-14.786|-39.280
+São Carlos|SP|-22.017|-47.891
+Hortolândia|SP|-22.858|-47.220
+Mossoró|RN|-5.188|-37.344
+Itapevi|SP|-23.549|-46.934
+Sete Lagoas|MG|-19.466|-44.247
+São José|SC|-28.212|-49.163
+Palmas|TO|-10.167|-48.328
+Parauapebas|PA|-6.067|-49.902
+Americana|SP|-22.739|-47.331
+Petrolina|PE|-9.399|-40.501
+Divinópolis|MG|-20.144|-44.891
+Maracanaú|CE|-3.877|-38.626
+Planaltina|DF|-15.618|-47.649
+Santarém|PA|-2.443|-54.708
+Camaçari|BA|-12.697|-38.324
+Santa Bárbara d'Oeste|SP|-22.754|-47.414
+Rio Grande|RS|-32.035|-52.099
+Cachoeiro de Itapemirim|ES|-20.849|-41.113
+Itaboraí|RJ|-22.744|-42.859
+Rio Claro|SP|-22.411|-47.561
+Indaiatuba|SP|-23.088|-47.212
+Passo Fundo|RS|-28.263|-52.407
+Cotia|SP|-23.604|-46.919
+Francisco Morato|SP|-23.282|-46.745
+Araçatuba|SP|-21.209|-50.433
+Araraquara|SP|-21.794|-48.176
+Ferraz de Vasconcelos|SP|-23.541|-46.369
+Arapiraca|AL|-9.752|-36.661
+Lages|SC|-27.816|-50.326
+Barra Mansa|RJ|-22.544|-44.171
+Nossa Senhora do Socorro|SE|-10.855|-37.126
+Dourados|MS|-22.221|-54.806
+Criciúma|SC|-28.677|-49.370
+Chapecó|SC|-27.096|-52.618
+Barreiras|BA|-12.153|-44.990
+Sobral|CE|-3.686|-40.350
+Itajaí|SC|-26.908|-48.662
+Ilhéus|BA|-14.794|-39.039
+Angra dos Reis|RJ|-23.007|-44.318
+Nova Friburgo|RJ|-22.282|-42.531
+Rondonópolis|MT|-16.471|-54.636
+Itapecerica da Serra|SP|-23.717|-46.849
+Guarapuava|PR|-25.390|-51.465
+Parnamirim|RN|-5.916|-35.263
+Caxias|MA|-4.859|-43.356
+Nilópolis|RJ|-22.808|-43.414
+Poços de Caldas|MG|-21.788|-46.561
+Marabá|PA|-5.381|-49.132
+Luziânia|GO|-16.253|-47.950
+Cabo|PE|-8.283|-35.033
+Macaé|RJ|-22.385|-41.783
+Ibirité|MG|-20.022|-44.059
+Lauro de Freitas|BA|-12.894|-38.327
+Paranaguá|PR|-25.516|-48.525
+Parnaíba|PI|-2.905|-41.777
+Itu|SP|-23.264|-47.299
+Castanhal|PA|-1.294|-47.926
+São Caetano do Sul|SP|-23.623|-46.551
+Queimados|RJ|-22.716|-43.555
+Pindamonhangaba|SP|-22.924|-45.462
+Sapucaia|RS|-29.833|-51.150
+Jaraguá do Sul|SC|-26.486|-49.067
+Mogi Guaçu|SP|-22.368|-46.946
+Jequié|BA|-13.859|-40.085
+Itapetininga|SP|-23.592|-48.053
+Patos de Minas|MG|-18.579|-46.518
+Bragança Paulista|SP|-22.953|-46.544
+Timon|MA|-5.094|-42.837
+São José dos Pinhais|PR|-25.530|-49.208
+Teresópolis|RJ|-22.417|-42.978
+Uruguaiana|RS|-29.755|-57.088
+Porto Seguro|BA|-16.450|-39.065
+Alagoinhas|BA|-12.136|-38.419
+Palhoça|SC|-27.645|-48.668
+Barbacena|MG|-21.226|-43.774
+Cachoeirinha|RS|-29.951|-51.094
+Santa Rita|PB|-7.114|-34.978
+Toledo|PR|-24.714|-53.743
+Jaú|SP|-22.296|-48.558
+Cubatão|SP|-23.895|-46.425
+Pinhais|PR|-25.445|-49.193
+Simões Filho|BA|-12.784|-38.404
+Varginha|MG|-21.551|-45.430
+Sinop|MT|-11.864|-55.502
+Pouso Alegre|MG|-22.230|-45.936
+Eunápolis|BA|-16.378|-39.580
+Botucatu|SP|-22.886|-48.445
+Jandira|SP|-23.527|-46.903
+Ribeirão Pires|SP|-23.711|-46.413
+Conselheiro Lafaiete|MG|-20.660|-43.786
+Resende|RJ|-22.469|-44.447
+Araucária|PR|-25.593|-49.410
+Atibaia|SP|-23.117|-46.550
+Várzea Paulista|SP|-23.211|-46.828
+Garanhuns|PE|-8.882|-36.502
+Araruama|RJ|-22.873|-42.343
+Catanduva|SP|-21.138|-48.973
+Franco da Rocha|SP|-23.322|-46.727
+Cabo Frio|RJ|-22.887|-42.026
+Ji Paraná|RO|-10.885|-61.952
+Araras|SP|-22.357|-47.384
+Poá|SP|-23.528|-46.345
+Vitória de Santo Antão|PE|-8.118|-35.291
+Umuarama|PR|-23.766|-53.325
+Apucarana|PR|-23.551|-51.461
+Santa Cruz do Sul|RS|-29.718|-52.426
+Guaratinguetá|SP|-22.816|-45.193
+Linhares|ES|-19.391|-40.072
+Araguaína|TO|-7.191|-48.207
+Esmeraldas|MG|-19.762|-44.314
+Birigui|SP|-21.289|-50.340
+Assis|SP|-22.662|-50.412
+Barretos|SP|-20.557|-48.568
+Colatina|ES|-19.539|-40.631
+Teófilo Otoni|MG|-17.858|-41.505
+Guaíba|RS|-30.114|-51.325
+Guarapari|ES|-20.672|-40.502
+Coronel Fabriciano|MG|-19.519|-42.629
+Itaguaí|RJ|-22.852|-43.775
+Rio das Ostras|RJ|-22.527|-41.945
+Itabira|MG|-19.619|-43.227
+Votorantim|SP|-23.547|-47.438
+Sertãozinho|SP|-21.138|-47.990
+Santana de Parnaíba|SP|-23.444|-46.918
+Bagé|RS|-31.331|-54.107
+Passos|MG|-20.719|-46.610
+Salto|SP|-23.201|-47.287
+Ubá|MG|-21.120|-42.943
+Ourinhos|SP|-22.979|-49.871
+Trindade|GO|-16.649|-49.489
+Arapongas|PR|-23.419|-51.424
+Araguari|MG|-18.647|-48.187
+Corumbá|MS|-19.009|-57.653
+Erechim|RS|-27.635|-52.275
+Japeri|RJ|-22.643|-43.653
+Vespasiano|MG|-19.692|-43.923
+Campo Largo|PR|-25.460|-49.530
+Tatuí|SP|-23.356|-47.857
+Patos|PB|-7.024|-37.280
+Timóteo|MG|-19.581|-42.650
+Muriaé|MG|-21.131|-42.366
+Cambé|PR|-23.276|-51.278
+Bayeux|PB|-7.125|-34.932
+Bento Gonçalves|RS|-29.171|-51.519
+Caraguatatuba|SP|-23.620|-45.413
+Itanhaém|SP|-24.183|-46.789
+Santana do Livramento|RS|-30.891|-55.533
+Almirante Tamandaré|PR|-25.325|-49.310
+Planaltina|GO|-15.453|-47.614
+Crato|CE|-7.234|-39.409
+Valinhos|SP|-22.971|-46.996
+São Lourenço da Mata|PE|-8.002|-35.018
+Nova Lima|MG|-19.986|-43.847
+Brusque|SC|-27.098|-48.913
+Barra do Piraí|RJ|-22.470|-43.826
+Alegrete|RS|-29.783|-55.792
+Caieiras|SP|-23.364|-46.741
+Barra do Corda|MA|-5.506|-45.243
+Igarassu|PE|-7.834|-34.906
+Paulo Afonso|BA|-9.406|-38.215
+Ituiutaba|MG|-18.974|-49.462
+Esteio|RS|-29.861|-51.179
+Sarandi|PR|-23.444|-51.874
+Itaperuna|RJ|-21.205|-41.888
+Santana|AP|-0.058|-51.182
+Jardim Paulista|SP|-23.567|-46.664
+Codó|MA|-4.455|-43.886
+Araxá|MG|-19.593|-46.941
+Redenção|PA|-8.029|-50.031
+Abreu e Lima|PE|-7.912|-34.903
+Itajubá|MG|-22.426|-45.453
+Lavras|MG|-21.245|-45.000
+Avaré|SP|-23.099|-48.926
+Formosa|GO|-15.537|-47.334
+Leme|SP|-22.186|-47.390
+Cruzeiro do Sul|AC|-7.628|-72.678
+Itumbiara|GO|-18.419|-49.215
+Maricá|RJ|-22.919|-42.819
+Ubatuba|SP|-23.434|-45.071
+Três Lagoas|MS|-20.788|-51.703
+São João del Rei|MG|-21.136|-44.262
+Mogi Mirim|SP|-22.432|-46.958
+Abaetetuba|PA|-1.718|-48.883
+São Bento do Sul|SC|-26.250|-49.379
+Itaúna|MG|-20.075|-44.576
+São Mateus|ES|-18.720|-39.859
+Jataí|GO|-17.879|-51.722
+São João da Boa Vista|SP|-21.969|-46.798
+Lorena|SP|-22.731|-45.125
+Santa Cruz do Capibaribe|PE|-7.957|-36.205
+São Sebastião|SP|-23.760|-45.410
+Tucuruí|PA|-3.766|-49.679
+Embu Guaçu|SP|-23.832|-46.811
+Sapiranga|RS|-29.638|-51.007
+Pará de Minas|MG|-19.860|-44.608
+Campo Mourão|PR|-24.043|-52.379
+Cachoeira do Sul|RS|-30.039|-52.894
+Santo Antônio de Jesus|BA|-12.969|-39.261
+Paranavaí|PR|-23.073|-52.465
+João Monlevade|MG|-19.810|-43.174
+Matão|SP|-21.603|-48.366
+Bacabal|MA|-4.292|-44.792
+Caçapava|SP|-23.101|-45.707
+Arujá|SP|-23.396|-46.321
+Cruzeiro|SP|-22.573|-44.971
+Patrocínio|MG|-18.944|-46.992
+Três Rios|RJ|-22.117|-43.209
+Bebedouro|SP|-20.949|-48.479
+São Cristóvão|SE|-11.015|-37.206
+Alfenas|MG|-21.429|-45.947
+Ijuí|RS|-28.388|-53.915
+Altamira|PA|-3.203|-52.206
+Paracatu|MG|-17.222|-46.875
+Carpina|PE|-7.851|-35.255
+Iguatu|CE|-6.359|-39.299
+Votuporanga|SP|-20.423|-49.973
+Paragominas|PA|-2.967|-47.483
+Lins|SP|-21.679|-49.742
+Jaboticabal|SP|-21.255|-48.322
+Viçosa|MG|-20.754|-42.882
+São Sebastião do Paraíso|MG|-20.917|-46.991
+Balsas|MA|-7.532|-46.036
+Itatiba|SP|-23.006|-46.839
+Santa Inês|MA|-3.667|-45.380
+Tubarão|SC|-28.467|-49.007
+Pato Branco|PR|-26.229|-52.671
+Paulínia|SP|-22.761|-47.154
+Lajeado|RS|-29.467|-51.961
+Cruz Alta|RS|-28.644|-53.606
+Aquiraz|CE|-3.901|-38.391
+Itacoatiara|AM|-3.143|-58.444
+Gurupi|TO|-11.729|-49.069
+Itaituba|PA|-4.276|-55.984
+Santo Ângelo|RS|-28.299|-54.263
+Parintins|AM|-2.628|-56.736
+Curvelo|MG|-18.756|-44.431
+Itabaiana|SE|-10.685|-37.425
+Caçador|SC|-26.775|-51.015
+Ouro Preto|MG|-20.395|-43.505
+Caldas Novas|GO|-17.744|-48.628
+Irecê|BA|-11.304|-41.856
+Catalão|GO|-18.166|-47.946
+Três Corações|MG|-21.697|-45.253
+Rio Largo|AL|-9.478|-35.853
+Valença|BA|-13.370|-39.073
+Vilhena|RO|-12.741|-60.146
+Peruíbe|SP|-24.320|-46.998
+Itapeva|SP|-23.982|-48.876
+Cataguases|MG|-21.389|-42.697
+Saquarema|RJ|-22.920|-42.510
+Tupã|SP|-21.935|-50.514
+Fernandópolis|SP|-20.284|-50.246
+Senador Canedo|GO|-16.708|-49.093
+Itapira|SP|-22.436|-46.822
+Gravatá|PE|-8.201|-35.565
+Valença|RJ|-22.246|-43.700
+Pirassununga|SP|-21.996|-47.426
+Unaí|MG|-16.358|-46.906
+Caratinga|MG|-19.790|-42.139
+Itapetinga|BA|-15.249|-40.248
+Mococa|SP|-21.468|-47.005
+São Borja|RS|-28.661|-56.004
+Carazinho|RS|-28.284|-52.786
+Santa Rosa|RS|-27.871|-54.481
+Telêmaco Borba|PR|-24.324|-50.616
+Guanambi|BA|-14.223|-42.781
+Aracruz|ES|-19.820|-40.273
+Ariquemes|RO|-9.913|-63.041
+Farroupilha|RS|-29.225|-51.348
+Francisco Beltrão|PR|-26.081|-53.055
+Picos|PI|-7.077|-41.467
+Lençóis Paulista|SP|-22.599|-48.800
+Bragança|PA|-1.054|-46.766
+Arcoverde|PE|-8.419|-37.054
+Vacaria|RS|-28.512|-50.934
+Cajamar|SP|-23.356|-46.877
+Janaúba|MG|-15.803|-43.309
+Vinhedo|SP|-23.030|-46.975
+Formiga|MG|-20.464|-45.426
+Cianorte|PR|-23.663|-52.605
+Itapipoca|CE|-3.494|-39.579
+Ponta Porã|MS|-22.536|-55.726
+Estância|SE|-11.268|-37.438
+Cacoal|RO|-11.439|-61.447
+São Gabriel|RS|-30.336|-54.320
+Concórdia|SC|-27.234|-52.028
+Pacatuba|CE|-3.984|-38.620
+Viana|ES|-20.390|-40.496
+São Pedro da Aldeia|RJ|-22.839|-42.103
+Caicó|RN|-6.458|-37.098
+Seropédica|RJ|-22.744|-43.708
+Cabedelo|PB|-6.981|-34.834
+Manhuaçu|MG|-20.258|-42.034
+Penápolis|SP|-21.420|-50.078
+Mairiporã|SP|-23.319|-46.587
+Montenegro|RS|-29.689|-51.461
+Ipojuca|PE|-8.399|-35.064
+Campos do Jordão|SP|-22.739|-45.591
+Camaquã|RS|-30.851|-51.812
+Crateús|CE|-5.178|-40.678
+Manacapuru|AM|-3.300|-60.621
+Andradina|SP|-20.896|-51.379
+Barra do Garças|MT|-15.890|-52.257
+Cascavel|CE|-4.133|-38.242
+Biguaçu|SC|-27.494|-48.656
+Batatais|SP|-20.891|-47.585
+Rio do Sul|SC|-27.214|-49.643
+Pirapora|MG|-17.345|-44.942
+Içara|SC|-28.713|-49.300
+Bezerros|PE|-8.233|-35.797
+Serra Talhada|PE|-7.992|-38.298
+Horizonte|CE|-4.100|-38.483
+Rolândia|PR|-23.310|-51.369
+Marechal Deodoro|AL|-9.710|-35.895
+São Roque|SP|-23.529|-47.135
+Coari|AM|-4.085|-63.141
+Taquaritinga|SP|-21.406|-48.505
+Belo Jardim|PE|-8.336|-36.424
+Benevides|PA|-1.361|-48.245
+Nova Odessa|SP|-22.777|-47.296
+Quixadá|CE|-4.971|-39.015
+Pedro Leopoldo|MG|-19.618|-44.043
+Porto Ferreira|SP|-21.854|-47.479
+Balneário Camboriú|SC|-26.991|-48.635
+Serrinha|BA|-11.664|-39.008
+Ibitinga|SP|-21.758|-48.829
+Congonhas|MG|-20.505|-43.859
+Boituva|SP|-23.283|-47.672
+União da Vitória|PR|-26.230|-51.086
+Floriano|PI|-6.767|-43.023
+Parobé|RS|-29.629|-50.835
+Cornélio Procópio|PR|-23.181|-50.647
+Senhor do Bonfim|BA|-10.461|-40.189
+Ponte Nova|MG|-20.416|-42.909
+Escada|PE|-8.359|-35.224
+Taquara|RS|-29.651|-50.781
+Sousa|PB|-6.759|-38.228
+Guaxupé|MG|-21.305|-46.713
+Goianésia|GO|-15.318|-49.117
+Cruz das Almas|BA|-12.670|-39.102
+Navegantes|SC|-26.899|-48.654
+Cosmópolis|SP|-22.646|-47.196
+Capanema|PA|-1.196|-47.181
+Jacobina|BA|-11.181|-40.514
+Itamaraju|BA|-17.039|-39.531
+Campo Belo|MG|-20.897|-45.277
+Itaberaba|BA|-12.527|-40.307
+São José do Rio Pardo|SP|-21.596|-46.889
+Santo Amaro|BA|-12.547|-38.712
+Leopoldina|MG|-21.532|-42.643
+Santiago|RS|-29.192|-54.867
+Breves|PA|-1.682|-50.480
+Cachoeiras de Macacu|RJ|-22.462|-42.653
+Mongaguá|SP|-24.093|-46.621
+Irati|PR|-25.467|-50.651
+Registro|SP|-24.488|-47.844
+Tianguá|CE|-3.732|-40.992
+Lagarto|SE|-10.917|-37.650
+Moreno|PE|-8.119|-35.092
+Mariana|MG|-20.378|-43.416
+Cametá|PA|-2.244|-49.496
+Olímpia|SP|-20.737|-48.915
+Timbaúba|PE|-7.505|-35.318
+Tefé|AM|-3.368|-64.721
+Piripiri|PI|-4.273|-41.777
+Itararé|SP|-24.113|-49.332
+Ibiporã|PR|-23.269|-51.048
+Orlândia|SP|-20.720|-47.887
+Camocim|CE|-2.902|-40.841
+Mairinque|SP|-23.546|-47.183
+Indaial|SC|-26.898|-49.232
+Aracati|CE|-4.562|-37.770
+Inhumas|GO|-16.358|-49.496
+Monte Carmelo|MG|-18.725|-47.499
+Goiana|PE|-7.561|-35.002
+Cajazeiras|PB|-6.890|-38.555
+Jales|SP|-20.269|-50.546
+Guarabira|PB|-6.855|-35.490
+Três Pontas|MG|-21.367|-45.513
+Xinguara|PA|-7.098|-49.944
+Imbituba|SC|-28.240|-48.670
+Araranguá|SC|-28.936|-49.495
+Lagoa da Prata|MG|-20.023|-45.544
+Marechal Cândido Rondon|PR|-24.556|-54.057
+Canindé|CE|-4.359|-39.312
+São Joaquim da Barra|SP|-20.581|-47.855
+Videira|SC|-27.008|-51.152
+Limoeiro|PE|-7.875|-35.450
+Salgueiro|PE|-8.074|-39.119
+Penedo|AL|-10.290|-36.586
+Castro|PR|-24.789|-50.012
+Brumado|BA|-14.204|-41.665
+Rio Negrinho|SC|-26.254|-49.518
+Pesqueira|PE|-8.358|-36.696
+Monte Alto|SP|-21.261|-48.496
+Palmares|PE|-8.683|-35.592
+Santos Dumont|MG|-21.457|-43.553
+Pacajus|CE|-4.173|-38.461
+Jaguaquara|BA|-13.531|-39.971
+Amparo|SP|-22.701|-46.764
+Garça|SP|-22.211|-49.656
+União dos Palmares|AL|-9.163|-36.032
+Piraquara|PR|-25.442|-49.068
+São Lourenço|MG|-22.116|-45.054
+Porto Feliz|SP|-23.215|-47.524
+Salinópolis|PA|-0.614|-47.356
+Frutal|MG|-20.025|-48.941
+São Miguel dos Campos|AL|-9.781|-36.094
+Sirinhaém|PE|-8.591|-35.116
+Chapadinha|MA|-3.742|-43.360
+Bom Jesus da Lapa|BA|-13.255|-43.418
+Venâncio Aires|RS|-29.606|-52.192
+Artur Nogueira|SP|-22.573|-47.172
+Estância Velha|RS|-29.648|-51.174
+Bom Despacho|MG|-19.736|-45.252
+Monte Mor|SP|-22.947|-47.316
+Mafra|SC|-26.111|-49.805
+Macaíba|RN|-5.858|-35.354
+Catu|BA|-12.353|-38.379
+Serrana|SP|-21.211|-47.596
+Laguna|SC|-28.483|-48.781
+Russas|CE|-4.940|-37.976
+Itabirito|MG|-20.253|-43.801
+Pedreira|SP|-22.742|-46.901
+Palmas|PR|-26.484|-51.991
+Paraguaçu Paulista|SP|-22.413|-50.576
+Mineiros|GO|-17.569|-52.551
+Pinheiro|MA|-2.521|-45.083
+Canoinhas|SC|-26.177|-50.390
+Ipiaú|BA|-14.134|-39.739
+Presidente Epitácio|SP|-21.763|-52.116
+Cabreúva|SP|-23.308|-47.133
+Araripina|PE|-7.576|-40.498
+Tucumã|PA|-6.747|-51.161
+Lagoa Santa|MG|-19.630|-43.901
+Mandaguari|PR|-23.547|-51.671
+Rio Grande da Serra|SP|-23.744|-46.398
+Pederneiras|SP|-22.352|-48.775
+Pôsto Fiscal Rolim de Moura|RO|-13.083|-62.277
+Nanuque|MG|-17.839|-40.354
+Espírito Santo do Pinhal|SP|-22.116|-46.683
+Morada Nova|CE|-5.107|-38.373
+Diamantina|MG|-18.247|-43.603
+Santa Cruz do Rio Pardo|SP|-22.899|-49.633
+Eusébio|CE|-3.890|-38.451
+Barra Bonita|SP|-22.495|-48.558
+Capâo Bonito|SP|-24.006|-48.349
+Beberibe|CE|-4.180|-38.131
+Ituverava|SP|-20.339|-47.781
+Dom Pedrito|RS|-30.983|-54.673
+Itapema|SC|-27.090|-48.611
+Rosário do Sul|RS|-30.258|-54.914
+Cristalina|GO|-16.768|-47.615
+Naviraí|MS|-23.065|-54.191
+São Francisco do Sul|SC|-26.243|-48.638
+Vargem Grande do Sul|SP|-21.832|-46.894
+Coelho Neto|MA|-4.257|-43.013
+Açu|RN|-5.577|-36.909
+Paracambi|RJ|-22.608|-43.708
+Rio Bonito|RJ|-22.709|-42.610
+Capão da Canoa|RS|-29.746|-50.010
+Bertioga|SP|-23.854|-46.139
+Oriximiná|PA|-1.766|-55.866
+Barreiros|PE|-8.818|-35.186
+Currais Novos|RN|-6.261|-36.518
+Capivari|SP|-22.995|-47.508
+Paraíba do Sul|RJ|-22.158|-43.293
+Xique Xique|BA|-10.823|-42.728
+Cerquilho|SP|-23.165|-47.744
+Aquidauana|MS|-20.471|-55.787
+Santo Antônio da Platina|PR|-23.295|-50.077
+Delmiro Gouveia|AL|-9.389|-37.999
+Poções|BA|-14.530|-40.365
+Conceição do Coité|BA|-11.564|-39.283
+Jacarezinho|PR|-23.161|-49.969
+Itapecuru Mirim|MA|-3.393|-44.359
+Januária|MG|-15.489|-44.360
+Tramandaí|RS|-29.985|-50.134
+Jardinópolis|SP|-21.018|-47.764
+Oliveira|MG|-20.696|-44.827
+Itaqui|RS|-29.125|-56.553
+Osório|RS|-29.887|-50.270
+Surubim|PE|-7.833|-35.755
+Itápolis|SP|-21.596|-48.813
+Paiçandu|PR|-23.457|-52.049
+Américo Brasiliense|SP|-21.724|-48.102
+Quixeramobim|CE|-5.199|-39.293
+Santa Helena de Goiás|GO|-17.814|-50.597
+Aparecida|SP|-22.847|-45.230
+São Gotardo|MG|-19.311|-46.049
+Morrinhos|GO|-17.731|-49.099
+Coroatá|MA|-4.130|-44.124
+Guajará Mirim|RO|-10.784|-65.336
+Guaíra|SP|-20.318|-48.311
+Medianeira|PR|-25.295|-54.094
+Tomé Açu|PA|-2.419|-48.152
+Presidente Venceslau|SP|-21.876|-51.844
+Barbalha|CE|-7.311|-39.304
+Além Paraíba|MG|-21.888|-42.704
+Boa Esperança|MG|-21.090|-45.566
+Timbó|SC|-26.823|-49.272
+Santa Isabel|SP|-23.316|-46.221
+Gaspar|SC|-26.931|-48.959
+São Manuel|SP|-22.731|-48.571
+Canela|RS|-29.356|-50.814
+Arcos|MG|-20.282|-45.539
+Caeté|MG|-19.880|-43.670
+Santo Antônio de Pádua|RJ|-21.539|-42.180
+São Francisco|MG|-15.949|-44.864
+Machado|MG|-21.675|-45.920
+Xanxerê|SC|-26.877|-52.404
+Ilhabela|SP|-23.778|-45.358
+Torres|RS|-29.335|-49.727
+Porangatu|GO|-13.441|-49.149
+Capitão Poço|PA|-1.746|-47.059
+Cravinhos|SP|-21.340|-47.729
+Ceará Mirim|RN|-5.634|-35.426
+Pontal|SP|-21.023|-48.037
+Coaraci|BA|-14.641|-39.551
+Salto de Pirapora|SP|-23.649|-47.573
+Paranaíba|MS|-19.677|-51.191
+Curitibanos|SC|-27.283|-50.584
+Bocaiúva|MG|-17.108|-43.815
+Quirinópolis|GO|-18.448|-50.452
+Charqueadas|RS|-29.955|-51.625
+Tietê|SP|-23.102|-47.715
+Itapagé|CE|-3.687|-39.586
+Ourilândia do Norte|PA|-6.755|-51.084
+São Luiz Gonzaga|RS|-28.408|-54.961
+Campo Maior|PI|-4.828|-42.169
+Tremembé|SP|-22.958|-45.549
+Jaguariúna|SP|-22.706|-46.986
+Coruripe|AL|-10.126|-36.176
+Barra do Bugres|MT|-15.072|-57.181
+Humaitá|AM|-7.517|-63.031
+Tucano|BA|-10.958|-38.791
+Guapimirim|RJ|-22.537|-42.982
+Campina Grande do Sul|PR|-25.306|-49.055
+Louveira|SP|-23.086|-46.951
+Adamantina|SP|-21.685|-51.072
+São Sebastião do Passé|BA|-12.512|-38.495
+Minaçu|GO|-13.533|-48.220
+Palmeira das Missões|RS|-27.899|-53.314
+Itaitinga|CE|-3.969|-38.528
+Matozinhos|MG|-19.558|-44.081
+Bom Jesus do Itabapoana|RJ|-21.134|-41.680
+Agudos|SP|-22.469|-48.987
+Jaguariaíva|PR|-24.244|-49.709
+Pilar|AL|-9.597|-35.957
+Vera Cruz|BA|-12.633|-41.033
+Guariba|SP|-21.360|-48.228
+Jaraguá|GO|-15.757|-49.334
+Panambi|RS|-28.293|-53.502
+Garibaldi|RS|-29.256|-51.534
+Presidente Dutra|MA|-5.290|-44.490
+Grajaú|MA|-5.819|-46.139
+Coxim|MS|-18.507|-54.760
+Candelária|RS|-29.669|-52.789
+Novo Horizonte|SP|-21.468|-49.221
+Uruaçu|GO|-14.525|-49.141
+Barcarena|PA|-1.506|-48.626
+Ribeirão|PE|-8.514|-35.378
+Iturama|MG|-19.728|-50.196
+Tobias Barreto|SE|-11.184|-37.998
+Euclides da Cunha|BA|-10.508|-39.016
+Jaguarão|RS|-32.566|-53.376
+Ibaté|SP|-21.955|-47.997
+Bandeirantes|PR|-23.110|-50.367
+Limoeiro do Norte|CE|-5.146|-38.098
+Pontes e Lacerda|MT|-15.226|-59.335
+Almenara|MG|-16.184|-40.694
+Ouricuri|PE|-7.883|-40.082
+Vigia|PA|-0.858|-48.142
+São João dos Inhamuns|CE|-6.000|-40.283
+Igarapava|SP|-20.038|-47.747
+Visconde do Rio Branco|MG|-21.010|-42.841
+Porto União|SC|-26.238|-51.078
+Bariri|SP|-22.074|-48.740
+Altos|PI|-5.038|-42.460
+Santa Rita do Sapucaí|MG|-22.252|-45.703
+Várzea da Palma|MG|-17.598|-44.734
+Igrejinha|RS|-29.574|-50.790
+Barra dos Coqueiros|SE|-10.909|-37.039
+Pitangueiras|SP|-21.009|-48.222
+Acaraú|CE|-2.886|-40.120
+Ubaitaba|BA|-14.312|-39.323
+Nova Venécia|ES|-18.711|-40.401
+Icó|CE|-6.401|-38.862
+São Miguel do Guamá|PA|-1.627|-47.483
+Iporá|GO|-16.442|-51.118
+Ribeira do Pombal|BA|-10.834|-38.536
+São Mateus do Maranhão|MA|-4.042|-44.475
+Tabatinga|AM|-4.231|-69.939
+Cândido Mota|SP|-22.746|-50.387
+João Pinheiro|MG|-17.742|-46.172
+Jaru|RO|-10.439|-62.466
+Piedade|SP|-23.712|-47.428
+José Bonifácio|SP|-21.053|-49.688
+Bom Conselho|PE|-9.170|-36.680
+São Fidélis|RJ|-21.646|-41.747
+São José de Ribamar|MA|-2.562|-44.054
+Santa Cruz|RN|-6.229|-36.023
+Santa Vitória do Palmar|RS|-33.519|-53.368
+Lucas|MT|-16.333|-55.933
+Mamanguape|PB|-6.839|-35.126
+Cajati|SP|-24.736|-48.123
+Brumadinho|MG|-20.143|-44.200
+Guararapes|SP|-21.261|-50.643
+Niquelândia|GO|-14.474|-48.460
+Aguaí|SP|-22.059|-46.979
+Entre Rios|BA|-11.942|-38.084
+Brejo Santo|CE|-7.493|-38.987
+Brejo da Madre de Deus|PE|-8.146|-36.371
+Piuí|MG|-20.465|-45.958
+Santo Estêvão|BA|-12.430|-39.251
+Ipirá|BA|-12.158|-39.737
+Caetité|BA|-14.069|-42.475
+Conceição do Araguaia|PA|-8.264|-49.270
+Taquari|RS|-29.800|-51.864
+São Pedro|SP|-22.549|-47.914
+Promissão|SP|-21.537|-49.858
+Mangaratiba|RJ|-22.960|-44.041
+Rio Pardo|RS|-29.990|-52.378
+Aripuanã|MT|-9.167|-60.633
+Barrinha|SP|-21.194|-48.164
+Marau|RS|-28.449|-52.200
+Igarapé Miri|PA|-1.975|-48.960
+Mucuri|BA|-18.086|-39.551
+Andradas|MG|-22.068|-46.569
+Viana|MA|-3.220|-45.004
+Ouro Branco|MG|-20.523|-43.695
+Miracema|RJ|-21.412|-42.197
+Ouro Preto do Oeste|RO|-10.748|-62.216
+Mata de São João|BA|-12.530|-38.299
+Ipu|CE|-4.322|-40.711
+Itaperuçu|PR|-25.220|-49.348
+Carmo do Paranaíba|MG|-19.001|-46.316
+Nazaré da Mata|PE|-7.742|-35.228
+Biritiba Mirim|SP|-23.573|-46.039
+Rio Branco do Sul|PR|-25.190|-49.314
+Canavieiras|BA|-15.675|-38.947
+Alenquer|PA|-1.942|-54.738
+Arraial do Cabo|RJ|-22.966|-42.028
+Santana do Ipanema|AL|-9.378|-37.245
+Descalvado|SP|-21.904|-47.619
+Piracaia|SP|-23.054|-46.358
+Marialva|PR|-23.485|-51.792
+Lago da Pedra|MA|-4.287|-45.238
+Goiatuba|GO|-18.012|-49.355
+Granja|CE|-3.120|-40.826
+Santa Fé do Sul|SP|-20.211|-50.926
+Santa Cruz das Palmeiras|SP|-21.827|-47.249
+Ibaiti|PR|-23.849|-50.188
+Pimenta Bueno|RO|-11.672|-61.194
+Salinas|MG|-16.170|-42.290
+Osvaldo Cruz|SP|-21.797|-50.879
+Cordeirópolis|SP|-22.482|-47.457
+Lapa|PR|-25.770|-49.716
+Nazaré|BA|-13.035|-39.014
+Rancharia|SP|-22.229|-50.893
+Santana do Paraíso|MG|-19.364|-42.569
+Marataizes|ES|-21.043|-40.824
+São Lourenço do Sul|RS|-31.365|-51.978
+Carangola|MG|-20.733|-42.029
+Pompéu|MG|-19.224|-44.935
+Piraju|SP|-23.194|-49.384
+Morro Agudo|SP|-20.731|-48.058
+Lajedo|PE|-8.664|-36.320
+Colinas|MA|-6.026|-44.249
+Buritizeiro|MG|-17.351|-44.962
+Afogados da Ingazeira|PE|-7.751|-37.639
+Ilha Solteira|SP|-20.433|-51.343
+Óbidos|PA|-1.917|-55.518
+São Mateus do Sul|PR|-25.874|-50.383
+Mateus Leme|MG|-19.986|-44.428
+Pires do Rio|GO|-17.300|-48.279
+Soledade|RS|-28.818|-52.510
+São Bento|PB|-6.283|-37.750
+Santaluz|BA|-11.256|-39.375
+Boa Viagem|CE|-5.128|-39.732
+São Francisco do Conde|BA|-12.627|-38.680
+Santa Rita do Passa Quatro|SP|-21.710|-47.478
+Acopiara|CE|-6.095|-39.453
+Juatuba|MG|-19.952|-44.343
+Lagoa Vermelha|RS|-28.209|-51.526
+Uruçuca|BA|-14.593|-39.284
+Tupaciguara|MG|-18.592|-48.705
+Santa Quitéria|CE|-4.332|-40.157
+Taiobeiras|MG|-15.808|-42.233
+Rio Preto da Eva|AM|-2.698|-59.702
+Socorro|SP|-22.591|-46.529
+Estrela|RS|-28.061|-50.938
+Igarapé Açu|PA|-1.129|-47.620
+Rio Real|BA|-11.485|-37.933
+Toritama|PE|-8.007|-36.057
+Campo Formoso|BA|-10.508|-40.321
+Miguel Pereira|RJ|-22.454|-43.469
+Capinzal|SC|-27.344|-51.612
+Propriá|SE|-10.211|-36.840
+Iguape|SP|-24.708|-47.555
+Jardim|MS|-21.480|-56.138
+Tanguá|RJ|-22.730|-42.714
+Guanhães|MG|-18.775|-42.932
+Rio das Pedras|SP|-22.843|-47.606
+São Luís de Montes Belos|GO|-16.525|-50.372
+São Gonçalo do Amarante|CE|-3.607|-38.968
+Guararema|SP|-23.415|-46.035
+Itambé|BA|-15.245|-40.624
+Joaçaba|SC|-27.178|-51.505
+Santa Maria da Vitória|BA|-13.388|-44.199
+Armação de Búzios|RJ|-22.747|-41.882
+Mirandopólis|SP|-21.134|-51.102
+Catende|PE|-8.667|-35.717
+Laranjeiras|SE|-10.806|-37.170
+Quaraí|RS|-30.387|-56.451
+Nova Cruz|RN|-6.478|-35.434
+São João Nepomuceno|MG|-21.540|-43.011
+Trairi|CE|-3.278|-39.269
+Jaguaribe|CE|-5.891|-38.622
+Palotina|PR|-24.284|-53.840
+Rio Negro|PR|-26.106|-49.797
+Forquilhinha|SC|-28.747|-49.472
+Pindaré Mirim|MA|-3.608|-45.343
+Santa Luzia|MA|-7.643|-47.217
+Ibiúna|SP|-23.656|-47.222
+Monte Alegre|PA|-2.001|-54.081
+Goianira|GO|-16.496|-49.426
+Campo Verde|MS|-20.417|-54.067
+Dois Vizinhos|PR|-25.734|-53.057
+Igaraçu do Tietê|SP|-22.509|-48.558
+Jaciara|MT|-15.965|-54.968
+Caxambu|MG|-21.977|-44.932
+Maracaju|MS|-21.614|-55.168
+Iaçu|BA|-12.767|-40.212
+Coromandel|MG|-18.473|-47.200
+Serra Negra|SP|-22.612|-46.701
+Una|BA|-15.293|-39.075
+Jaguarari|BA|-10.264|-40.196
+Santo Antônio do Monte|MG|-20.087|-45.294
+Águas Belas|PE|-9.111|-37.123
+Campos Novos|SC|-27.402|-51.225
+Pereira Barreto|SP|-20.638|-51.109
+Amargosa|BA|-13.030|-39.605
+Casa Branca|SP|-21.774|-47.086
+Tijucas|SC|-27.241|-48.634
+Maués|AM|-3.384|-57.719
+Baturité|CE|-4.329|-38.885
+Muritiba|BA|-12.917|-39.250
+Barão de Cocais|MG|-19.946|-43.487
+Braço do Norte|SC|-28.275|-49.166
+Itaí|SP|-23.418|-49.091
+Campos Gerais|MG|-21.235|-45.759
+Posto da Mata|BA|-17.888|-39.856
+Itaberaí|GO|-16.020|-49.810
+Corinto|MG|-18.381|-44.456
+Maracás|BA|-13.441|-40.431
+Pedro II|PI|-4.425|-41.459
+Cururupu|MA|-1.828|-44.868
+Araçuaí|MG|-16.850|-42.070
+Nova Russas|CE|-4.707|-40.563
+Pomerode|SC|-26.741|-49.177
+Nerópolis|GO|-16.406|-49.219
+Várzea Alegre|CE|-5.350|-40.383
+Teutônia|RS|-29.448|-51.806
+Cláudio|MG|-20.443|-44.766
+Guaiúba|CE|-4.040|-38.637
+Jaguaruana|CE|-4.834|-37.781
+Pombal|PB|-6.770|-37.802
+Pirapozinho|SP|-22.275|-51.500
+Morro do Chapéu|BA|-11.549|-41.158
+Álvares Machado|SP|-22.079|-51.472
+Barras|PI|-4.244|-42.294
+Conceição do Jacuípe|BA|-12.317|-38.767
+Gandu|BA|-13.744|-39.487
+Moju|PA|-1.884|-48.769
+Taquarituba|SP|-23.533|-49.244
+Poconé|MT|-16.257|-56.623
+Santa Rosa de Viterbo|SP|-21.473|-47.363
+José de Freitas|PI|-4.756|-42.576
+Igarapé|MG|-20.070|-44.302
+Guaramirim|SC|-26.473|-49.003
+Vargem Grande|MA|-3.543|-43.916
+Cambará|PR|-23.046|-50.074
+Conchal|SP|-22.330|-47.172
+Portel|PA|-1.936|-50.821
+Itupiranga|PA|-5.135|-49.327
+Laranjal Paulista|SP|-23.050|-47.837
+Cambuí|MG|-22.612|-46.057
+Paracuru|CE|-3.410|-39.031
+Vassouras|RJ|-22.404|-43.663
+Ruy Barbosa|BA|-12.284|-40.494
+Oeiras|PI|-7.025|-42.131
+Três Coroas|RS|-29.517|-50.778
+Portão|RS|-29.702|-51.242
+Esperantina|PI|-3.902|-42.234
+Ribeirão da Ilha|SC|-27.699|-48.532
+Freguesia do Ribeirao da Ilha|SC|-27.718|-48.563
+Dois Córregos|SP|-22.366|-48.380
+Maragogipe|BA|-12.778|-38.919
+Pedra Azul|MG|-16.005|-41.297
+Frederico Westphalen|RS|-27.359|-53.394
+Barra|BA|-11.089|-43.142
+Sarzedo|MG|-20.035|-44.145
+Barra de São Francisco|ES|-18.755|-40.891
+Paty do Alferes|RJ|-22.429|-43.419
+Nova Xavantina|MT|-14.665|-52.356
+São João da Barra|RJ|-21.640|-41.051
+Itupeva|SP|-23.153|-47.058
+Jatobá|PE|-9.183|-38.269
+São Luís do Quitunde|AL|-9.318|-35.561
+Flores da Cunha|RS|-29.029|-51.182
+Sena Madureira|AC|-9.063|-68.672
+Almeirim|PA|-1.523|-52.582
+Colorado|PR|-22.837|-51.973
+São Pedro|RJ|-22.423|-42.966
+Murici|AL|-9.307|-35.943
+Júlio de Castilhos|RS|-29.227|-53.682
+Abaeté|MG|-19.160|-45.446
+Buíque|PE|-8.623|-37.156
+Castelo|ES|-20.604|-41.185
+Canguçu|RS|-31.395|-52.676
+Astorga|PR|-23.233|-51.666
+Itaparica|BA|-12.888|-38.679
+Nova Viçosa|BA|-17.892|-39.372
+Penha|SC|-26.769|-48.646
+Capelinha|MG|-17.691|-42.516
+Pedra Branca|CE|-5.454|-39.717
+Guaporé|RS|-28.846|-51.890
+Posse|GO|-14.093|-46.369
+Campinas|SC|-27.594|-48.607
+Tambaú|SP|-21.705|-47.274
+Ibirataia|BA|-14.067|-39.641
+Livramento do Brumado|BA|-13.651|-41.846
+Prata|MG|-19.307|-48.924
+Ituberá|BA|-13.735|-39.148
+João Câmara|RN|-5.537|-35.820
+Veranópolis|RS|-28.936|-51.549
+Catolé do Rocha|PB|-6.344|-37.747
+Guaçuí|ES|-20.776|-41.679
+Alegre|ES|-20.764|-41.533
+Itapuranga|GO|-15.562|-49.949
+Pentecoste|CE|-3.793|-39.270
+Imbituva|PR|-25.230|-50.604
+Miracema do Tocantins|TO|-9.567|-48.392
+Prudentópolis|PR|-25.213|-50.978
+Condado|PE|-7.586|-35.106
+Ibicaraí|BA|-14.865|-39.587
+Viçosa|AL|-9.371|-36.241
+São Raimundo Nonato|PI|-9.015|-42.699
+Santa Cruz Cabrália|BA|-16.278|-39.025
+Cajuru|SP|-21.275|-47.304
+São João dos Patos|MA|-6.495|-43.702
+Butiá|RS|-30.120|-51.962
+São Gonçalo do Sapucaí|MG|-21.892|-45.595
+Pinheiral|RJ|-22.513|-44.001
+Gameleira|PE|-8.584|-35.387
+Elói Mendes|MG|-21.610|-45.565
+Trindade|PE|-7.762|-40.268
+Conceição da Barra|ES|-18.593|-39.732
+Sobradinho|BA|-12.833|-39.100
+Baixo Guandu|ES|-19.519|-41.016
+Nova Olímpia|MT|-14.797|-57.288
+São Sepé|RS|-30.161|-53.565
+Aimorés|MG|-19.496|-41.064
+Pilar do Sul|SP|-23.813|-47.716
+Piraí|RJ|-22.629|-43.898
+Carlos Barbosa|RS|-29.297|-51.504
+Itabaiana|PB|-7.329|-35.333
+Goiás|GO|-15.934|-50.140
+Cupira|PE|-8.617|-35.950
+Casimiro de Abreu|RJ|-22.481|-42.204
+São Sebastião do Caí|RS|-29.587|-51.376
+Viseu|PA|-1.197|-46.140
+Nepomuceno|MG|-21.233|-45.235
+Atalaia|AL|-9.502|-36.023
+Guaratuba|PR|-25.883|-48.575
+Canguaretama|RN|-6.380|-35.129
+Mascote|BA|-15.563|-39.303
+Esplanada|BA|-11.796|-37.945
+Pitangui|MG|-19.683|-44.890
+Piracuruca|PI|-3.928|-41.709
+Bambuí|MG|-20.006|-45.977
+Rio Brilhante|MS|-21.802|-54.546
+Esperança|PB|-7.033|-35.857
+Anastácio|MS|-20.484|-55.807
+São Miguel do Araguaia|GO|-13.275|-50.163
+Águas de Lindóia|SP|-22.476|-46.633
+Ceres|GO|-15.308|-49.598
+Matriz de Camaragibe|AL|-9.152|-35.533
+Brotas|SP|-22.284|-48.127
+Pitanga|PR|-24.757|-51.761
+Palmeira|PR|-25.429|-50.006
+Nossa Senhora da Glória|SE|-10.218|-37.420
+Ipameri|GO|-17.722|-48.160
+São Marcos|RS|-28.971|-51.068
+Tapes|RS|-30.673|-51.396
+Palmital|SP|-22.789|-50.218
+Cassilândia|MS|-19.113|-51.734
+Santa Gertrudes|SP|-22.457|-47.530
+Martinópolis|SP|-22.146|-51.171
+Belo Oriente|MG|-19.220|-42.484
+Jacutinga|MG|-22.286|-46.612
+Ibiá|MG|-19.478|-46.539
+Laranjeiras do Sul|PR|-25.408|-52.416
+Paraipaba|CE|-3.439|-39.148
+Santo Amaro da Imperatriz|SC|-27.688|-48.779
+Simão Dias|SE|-10.738|-37.811
+Areia Branca|RN|-4.956|-37.137
+Brodósqui|SP|-20.991|-47.659
+Ibirama|SC|-27.057|-49.518
+Cícero Dantas|BA|-10.600|-38.383
+Três de Maio|RS|-27.773|-54.240
+São Domingos do Maranhão|MA|-5.576|-44.385
+Guará|SP|-20.428|-47.824
+Miguelópolis|SP|-20.179|-48.032
+Apiaí|SP|-24.509|-48.843
+Loanda|PR|-22.923|-53.137
+Tanabi|SP|-20.626|-49.649
+São José do Egito|PE|-7.479|-37.274
+Soure|PA|-0.717|-48.523
+Sertânia|PE|-8.074|-37.264
+Guaraciaba do Norte|CE|-4.167|-40.748
+Ivoti|RS|-29.591|-51.161
+Barreiro do Jaíba|MG|-15.615|-43.592
+Santo Antônio de Posse|SP|-22.606|-46.919
+Bela Vista|MS|-22.109|-56.521
+Monte Azul Paulista|SP|-20.907|-48.641
+Custódia|PE|-8.088|-37.643
+Floresta|PE|-8.601|-38.569
+Macau|RN|-5.115|-36.634
+Itamarandiba|MG|-17.857|-42.859
+Herval|RS|-32.024|-53.396
+Carauari|AM|-4.883|-66.896
+Pompéia|SP|-22.109|-50.172
+Extremoz|RN|-5.706|-35.307
+Tamandaré|PE|-8.756|-35.100
+Nova Prata|RS|-28.784|-51.610
+Jarinu|SP|-23.101|-46.728
+Timbiras|MA|-4.255|-43.941
+Camanducaia|MG|-22.755|-46.145
+Perdões|MG|-21.091|-45.091
+Monteiro|PB|-7.889|-37.120
+Lagoa do Itaenga|PE|-7.936|-35.290
+Buriti Bravo|MA|-5.837|-43.834
+Bastos|SP|-21.922|-50.734
+Barra Velha|SC|-26.632|-48.685
+Campos Sales|CE|-7.074|-40.376
+Estreito|MA|-5.783|-43.250
+Piúma|ES|-20.838|-40.722
+Espinosa|MG|-14.926|-42.819
+Itapemirim|ES|-21.011|-40.834
+Mari|PB|-7.060|-35.319
+Quatro Barras|PR|-25.366|-49.077
+Caçapava do Sul|RS|-30.514|-53.485
+Jandaia do Sul|PR|-23.603|-51.643
+Pirajuí|SP|-21.999|-49.457
+Tupanciretã|RS|-29.081|-53.836
+Barreirinhas|MA|-2.756|-42.826
+Guaranésia|MG|-21.299|-46.803
+Glória do Goitá|PE|-8.002|-35.293
+Ibotirama|BA|-12.185|-43.221
+Porto Calvo|AL|-9.045|-35.398
+Aparecida do Taboado|MS|-20.087|-51.094
+Itororó|BA|-15.117|-40.070
+Capim Grosso|BA|-11.381|-40.013
+Mendes|RJ|-22.527|-43.733
+Três Passos|RS|-27.456|-53.932
+São Bento|MA|-2.696|-44.821
+Santo Anastácio|SP|-21.838|-51.610
+Pindobaçu|BA|-10.742|-40.361
+Lavras da Mangabeira|CE|-6.753|-38.964
+Regente Feijó|SP|-22.221|-51.303
+Encruzilhada do Sul|RS|-30.544|-52.522
+Penalva|MA|-3.294|-45.174
+Eirunepé|AM|-6.660|-69.874
+Santa Quitéria do Maranhão|MA|-3.516|-42.547
+Viradouro|SP|-20.873|-48.297
+Iperó|SP|-23.350|-47.689
+Itabaianinha|SE|-11.274|-37.790
+Chã Grande|PE|-8.238|-35.462
+Ipueiras|PI|-7.033|-40.450
+Mombaça|CE|-5.743|-39.627
+São Jerônimo|RS|-29.959|-51.722
+Solânea|PB|-6.755|-35.540
+Sacramento|MG|-19.865|-47.440
+Barroso|MG|-21.187|-43.976
+Tabira|PE|-7.591|-37.539
+Riachão do Jacuípe|BA|-11.807|-39.386
+Silva Jardim|RJ|-22.651|-42.392
+Sidrolândia|MS|-20.932|-54.961
+Iracemápolis|SP|-22.581|-47.519
+Campo Alegre|AL|-9.782|-36.351
+Aragarças|GO|-15.898|-52.251
+Arari|MA|-3.454|-44.780
+Seabra|BA|-12.417|-41.770
+Itaocara|RJ|-21.669|-42.076
+Apodi|RN|-5.664|-37.799
+Piracanjuba|GO|-17.303|-49.017
+Santo Antônio do Amparo|MG|-20.946|-44.919
+Itapecerica|MG|-20.473|-45.126
+Itapissuma|PE|-7.776|-34.892
+Amaraji|PE|-8.383|-35.453
+Carandaí|MG|-20.954|-43.806
+Jeremoabo|BA|-10.075|-38.481
+Encantado|RS|-29.236|-51.870
+Viçosa do Ceará|CE|-3.562|-41.092
+Monte Santo de Minas|MG|-21.190|-46.980
+Rio Verde de Mato Grosso|MS|-18.918|-54.844
+Mocajuba|PA|-2.584|-49.507
+Tapiramutá|BA|-11.847|-40.791
+Tarauacá|AC|-8.161|-70.766
+Senador Pompeu|CE|-5.588|-39.372
+São Félix do Xingu|PA|-6.645|-51.995
+Varjota|CE|-4.194|-40.477
+Água Preta|PE|-8.707|-35.531
+Ipubi|PE|-7.652|-40.149
+Orleans|SC|-28.359|-49.291
+Piraí do Sul|PR|-24.526|-49.949
+Águas Vermelhas|MG|-15.747|-41.460
+Alagoa Grande|PB|-7.158|-35.630
+Tuntum|MA|-5.258|-44.649
+Parelhas|RN|-6.688|-36.657
+Carmo do Cajuru|MG|-20.184|-44.771
+Arroio do Meio|RS|-29.401|-51.945
+Orós|CE|-6.244|-38.914
+Monte Aprazível|SP|-20.773|-49.714
+Augusto Corrêa|PA|-1.022|-46.635
+Muzambinho|MG|-21.376|-46.526
+São Joaquim|SC|-28.294|-49.932
+Buritis|MG|-15.618|-46.423
+Piritiba|BA|-11.730|-40.555
+Carolina|MA|-7.336|-47.462
+Paranapanema|SP|-23.386|-48.724
+Macatuba|SP|-22.502|-48.711
+Conceição das Alagoas|MG|-19.915|-48.388
+Antonina|PR|-25.429|-48.712
+Cachoeira|BA|-12.601|-38.966
+Rubiataba|GO|-15.164|-49.803
+Padre Bernardo|GO|-15.166|-48.283
+Itapaci|GO|-14.951|-49.549
+Arroio Grande|RS|-32.237|-53.087
+Cabrobó|PE|-8.514|-39.310
+Maragogi|AL|-9.012|-35.222
+Fonte Boa|AM|-2.514|-66.092
+Nova Petrópolis|RS|-29.376|-51.114
+Santa Helena|MA|-2.231|-45.300
+Capela|SE|-10.503|-37.053
+Buerarema|BA|-14.959|-39.300
+Ipaba|MG|-19.414|-42.419
+Buri|SP|-23.797|-48.593
+Valparaíso|SP|-21.228|-50.868
+Pombos|PE|-8.141|-35.396
+Itaporanga|PB|-7.304|-38.150
+Satuba|AL|-9.563|-35.824
+Valença do Piauí|PI|-6.407|-41.746
+Conde|PB|-7.260|-34.907
+Coronel Vivida|PR|-25.980|-52.568
+Conceição da Feira|BA|-12.506|-38.999
+Ladário|MS|-19.005|-57.602
+Vitória do Mearim|MA|-3.462|-44.871
+Paraguaçu|MG|-21.547|-45.737
+Lajinha|MG|-20.151|-41.623
+Wenceslau Braz|PR|-23.874|-49.803
+Nova Granada|SP|-20.534|-49.314
+Diamantino|MT|-14.409|-56.446
+Itatinga|SP|-23.102|-48.616
+Anicuns|GO|-16.461|-49.962
+União|PI|-4.586|-42.864
+Saubara|BA|-12.738|-38.769
+Ubatã|BA|-14.209|-39.526
+Cordeiro|RJ|-22.029|-42.361
+Nova Era|MG|-19.750|-43.038
+Rolante|RS|-29.651|-50.576
+Campos Belos|GO|-13.037|-46.772
+Dom Pedro|MA|-5.037|-44.439
+Conde|BA|-11.814|-37.611
+Belém|PB|-6.692|-35.533
+Manhumirim|MG|-20.358|-41.958
+Rio Formoso|PE|-8.669|-35.163
+Itajuípe|BA|-14.678|-39.375
+Schroeder|SC|-26.413|-49.073
+Prado|BA|-17.341|-39.221
+Jequitinhonha|MG|-16.434|-41.003
+Vazante|MG|-17.987|-46.908
+São Miguel do Iguaçu|PR|-25.348|-54.238
+Araçoiaba da Serra|SP|-23.505|-47.614
+São José de Mipibu|RN|-6.075|-35.238
+Demerval Lobão|PI|-5.358|-42.676
+Medeiros Neto|BA|-17.374|-40.221
+São Gabriel da Cachoeira|AM|-0.118|-67.085
+Teodoro Sampaio|SP|-22.532|-52.167
+Celso Ramos|SC|-27.634|-51.336
+Sarandi|RS|-27.944|-52.923
+Pinhão|PR|-25.696|-51.660
+Resplendor|MG|-19.326|-41.255
+Paraty|RJ|-23.218|-44.713
+Trindade|SC|-27.586|-48.523
+Santa Cecília|SC|-26.961|-50.427
+Araci|BA|-11.333|-38.967
+Cajueiro|AL|-9.717|-36.450
+Cruzeiro do Oeste|PR|-23.785|-53.073
+Itamaracá|PE|-7.748|-34.826
+Pontal do Paraná|PR|-25.674|-48.511
+Engenheiro Beltrão|PR|-23.797|-52.269
+Itaú de Minas|MG|-20.739|-46.752
+Madre de Deus|BA|-12.741|-38.621
+Porto Franco|MA|-6.338|-47.399
+São Lourenço do Oeste|SC|-26.359|-52.851
+Sengés|PR|-24.113|-49.463
+Mandaguaçu|PR|-23.347|-52.095
+Sombrio|SC|-29.114|-49.617
+Três Barras|SC|-26.106|-50.322
+Boquim|SE|-11.147|-37.621
+São Gonçalo dos Campos|BA|-12.433|-38.967
+Jucás|CE|-6.525|-39.528
+Lucélia|SP|-21.720|-51.019
+Pio XII|MA|-3.833|-45.153
+Triunfo|RS|-29.943|-51.718
+Inhambupe|BA|-11.784|-38.353
+Brasília de Minas|MG|-16.206|-44.433
+Porto Belo|SC|-27.158|-48.553
+Santana do Acaraú|CE|-3.461|-40.212
+Clevelândia|PR|-26.396|-52.471
+Santa Maria da Boa Vista|PE|-8.808|-39.826
+Pirapora do Bom Jesus|SP|-23.397|-47.002
+Medina|MG|-16.223|-41.477
+Parambu|CE|-6.211|-40.694
+Itambacuri|MG|-18.031|-41.685
+Cedro|CE|-6.607|-39.062
+São Joaquim de Bicas|MG|-20.049|-44.274
+Altinópolis|SP|-21.026|-47.374
+Macaúbas|BA|-13.019|-42.699
+Otacílio Costa|SC|-27.483|-50.122
+Nossa Senhora das Dores|SE|-10.492|-37.193
+São João Batista|SC|-27.276|-48.849
+Novo Oriente|CE|-5.534|-40.774
+Pôrto Barra do Ivinheima|MS|-22.967|-53.667
+Lambari|MG|-21.976|-45.350
+Açucena|MG|-19.073|-42.546
+Bonito|MS|-21.121|-56.482
+Marco|CE|-3.124|-40.147
+Angatuba|SP|-23.490|-48.413
+Agrestina|PE|-8.458|-35.945
+Carmo do Rio Claro|MG|-20.972|-46.119
+Ibipeba|BA|-11.641|-42.011
+Boca do Acre|AM|-8.752|-67.398
+Horizontina|RS|-27.626|-54.308
+Luz|MG|-19.801|-45.686
+Cássia|MG|-20.583|-46.922
+Macaparana|PE|-7.555|-35.453
+Formosa do Rio Preto|BA|-11.048|-45.193
+Acajutiba|BA|-11.662|-38.017
+Bela Vista do Paraíso|PR|-22.997|-51.191
+São Francisco de Assis|RS|-29.550|-55.131
+Conchas|SP|-23.015|-48.011
+Tamboril|CE|-4.832|-40.321
+Iúna|ES|-20.346|-41.536
+Bela Vista de Goiás|GO|-16.973|-48.953
+Ampére|PR|-25.915|-53.473
+Cerqueira César|SP|-23.036|-49.166
+Panorama|SP|-21.356|-51.860
+Iguaí|BA|-14.756|-40.089
+Bady Bassitt|SP|-20.918|-49.445
+São José do Belmonte|PE|-7.861|-38.760
+Maraial|PE|-8.783|-35.809
+Ibirubá|RS|-28.628|-53.090
+Redenção|CE|-4.226|-38.731
+Barro Alto|BA|-11.761|-41.912
+Maracaçumé|MA|-2.043|-45.959
+Porteirinha|MG|-15.743|-43.028
+Chopinzinho|PR|-25.856|-52.523
+Baraúna|RN|-5.080|-37.617
+Guapiaçu|SP|-20.795|-49.220
+Tapejara|RS|-28.068|-52.014
+Manicoré|AM|-5.809|-61.300
+Mimoso do Sul|ES|-21.064|-41.366
+Cantagalo|RJ|-21.981|-42.368
+América Dourada|BA|-11.455|-41.436
+Saco dos Limoes|SC|-27.609|-48.536
+Benjamin Constant|AM|-4.376|-70.032
+Francisco Sá|MG|-16.476|-43.488
+Junqueirópolis|SP|-21.515|-51.434
+Juquitiba|SP|-23.932|-47.068
+Morro da Fumaça|SC|-28.651|-49.210
+Camamu|BA|-13.945|-39.104
+Água Branca|PI|-5.892|-42.636
+Sertanópolis|PR|-23.059|-51.036
+Pedras de Fogo|PB|-7.402|-35.116
+Castro Alves|BA|-12.766|-39.428
+Siqueira Campos|PR|-23.689|-49.834
+Itaíba|PE|-8.947|-37.423
+Caarapó|MS|-22.634|-54.822
+Piquete|SP|-22.614|-45.176
+Areia|PB|-6.963|-35.692
+Ubajara|CE|-3.854|-40.921
+Bom Sucesso|MG|-21.033|-44.758
+Cananéia|SP|-25.015|-47.927
+Cafelândia|SP|-21.802|-49.610
+Ecoporanga|ES|-18.373|-40.831
+Caaporã|PB|-7.516|-34.908
+Correia Pinto|SC|-27.585|-50.361
+Miguel Calmon|BA|-11.429|-40.595
+Taguatinga|TO|-12.404|-46.436
+Rio Pomba|MG|-21.275|-43.179
+Extrema|MG|-22.855|-46.318
+Chapada dos Guimarães|MT|-15.461|-55.750
+Pontalina|GO|-17.525|-49.447
+Pirenópolis|GO|-15.851|-48.961
+Regeneração|PI|-6.231|-42.687
+Inhapim|MG|-19.549|-42.120
+Presidente Olegário|MG|-18.418|-46.418
+Palmeiras de Goiás|GO|-16.805|-49.926
+Paraisópolis|MG|-22.554|-45.780
+Afonso Cláudio|ES|-20.074|-41.124
+Bom Jardim|PE|-7.796|-35.587
+São Joaquim do Monte|PE|-8.432|-35.804
+Amontada|CE|-3.362|-39.832
+Itanhém|BA|-17.166|-40.330
+Terra Santa|PA|-2.104|-56.487
+Juquiá|SP|-24.321|-47.635
+Lima Duarte|MG|-21.843|-43.793
+Mairi|BA|-11.711|-40.149
+Carambeí|PR|-24.953|-50.116
+Faxinal|PR|-24.000|-51.319
+Pariquera Açu|SP|-24.715|-47.881
+Goianinha|RN|-6.265|-35.212
+Aracoiaba|CE|-4.371|-38.814
+Lagoa da Canoa|AL|-9.830|-36.738
+Forquilha|CE|-3.798|-40.261
+Arroio dos Ratos|RS|-30.077|-51.729
+Taquaritinga do Norte|PE|-7.903|-36.044
+Juruti|PA|-2.152|-56.092
+São Lourenço da Serra|SP|-23.852|-46.943
+Cocal|SC|-28.603|-49.328
+São Francisco de Paula|RS|-29.448|-50.584
+Alpinópolis|MG|-20.864|-46.388
+Irauçuba|CE|-3.746|-39.783
+Vitorino Freire|MA|-4.042|-45.238
+Raposos|MG|-19.967|-43.804
+Florestópolis|PR|-22.863|-51.387
+Santa Luzia|PB|-6.872|-36.919
+Itirapina|SP|-22.253|-47.823
+Santa Rita|MA|-3.864|-43.860
+Severínia|SP|-20.809|-48.803
+Carlos Chagas|MG|-17.703|-40.766
+Pradópolis|SP|-21.359|-48.066
+Miranda|MS|-20.241|-56.378
+Correntina|BA|-13.343|-44.637
+Esperantinópolis|MA|-4.867|-44.708
+Campina Verde|MG|-19.538|-49.488
+Missão Velha|CE|-7.250|-39.143
+Araçoiaba|PE|-7.790|-35.091
+Santa Maria de Jetibá|ES|-20.027|-40.743
+Itacarambi|MG|-15.102|-44.092
+Espera Feliz|MG|-20.650|-41.907
+Luzilândia|PI|-3.458|-42.370
+Matipó|MG|-20.284|-42.341
+Feira Nova|PE|-7.951|-35.389
+Caririaçu|CE|-7.042|-39.284
+Terra Boa|PR|-23.768|-52.444
+Presidente Bernardes|SP|-22.006|-51.553
+Feijó|AC|-8.165|-70.355
+Cafarnaum|BA|-11.694|-41.468
+Costa Rica|MS|-23.417|-54.650
+São Geraldo do Araguaia|PA|-6.401|-48.555
+Santa Maria do Pará|PA|-1.350|-47.576
+Cachoeirinha|PE|-8.486|-36.233
+Umbaúba|SE|-11.383|-37.658
+Tocantins|MG|-21.175|-43.018
+Cacequi|RS|-29.884|-54.825
+Dores do Indaiá|MG|-19.463|-45.602
+Baependi|MG|-21.959|-44.890
+São Miguel|RN|-5.467|-35.367
+Carutapera|MA|-1.195|-46.020
+Cruzília|MG|-21.839|-44.808
+Borda da Mata|MG|-22.274|-46.165
+São José da Laje|AL|-9.010|-36.058
+Acará|PA|-1.961|-48.197
+Passa Quatro|MG|-22.390|-44.967
+Conselheiro Pena|MG|-19.172|-41.472
+Corbélia|PR|-24.799|-53.307
+Bela Cruz|CE|-3.051|-40.168
+Fundão|ES|-19.934|-40.405
+Buritama|SP|-21.066|-50.147
+Elias Fausto|SP|-23.043|-47.374
+São João do Piauí|PI|-8.358|-42.247
+Bicas|MG|-21.725|-43.059
+Maracanã|PA|-0.766|-47.454
+Porto Murtinho|MS|-21.699|-57.883
+Bom Jesus|PI|-9.074|-44.359
+Passira|PE|-7.995|-35.581
+Riacho de Santana|BA|-13.609|-42.939
+Campos Altos|MG|-19.696|-46.171
+Tibagi|PR|-24.509|-50.414
+Santana|BA|-14.467|-41.800
+Rio Claro|RJ|-22.723|-44.136
+Princesa Isabel|PB|-7.737|-37.993
+Serro|MG|-18.605|-43.379
+Barra da Estiva|BA|-13.626|-41.327
+Corupá|SC|-26.425|-49.243
+Milagres|CE|-7.313|-38.946
+Valente|BA|-11.412|-39.462
+Santa Adélia|SP|-21.243|-48.804
+Mutum|MG|-19.800|-41.438
+Itatiaia|RJ|-22.496|-44.563
+Não Me Toque|RS|-28.459|-52.821
+Assaí|PR|-23.373|-50.841
+Santo Antônio|RN|-6.311|-35.479
+Capela|AL|-9.408|-36.074
+Porciúncula|RJ|-20.963|-42.041
+Campanha|MG|-21.836|-45.401
+Capinópolis|MG|-18.682|-49.570
+Itacaré|BA|-14.279|-38.996
+Poxoréo|MT|-15.837|-54.389
+Bom Jesus do Galho|MG|-19.829|-42.316
+Caraúbas|RN|-5.793|-37.557
+Monte Alegre de Minas|MG|-18.871|-48.881
+Caconde|SP|-21.529|-46.644
+Riachão|MA|-7.362|-46.617
+Bom Jesus dos Perdões|SP|-23.135|-46.465
+Neópolis|SE|-10.320|-36.579
+Barroquinha|CE|-3.019|-41.136
+Coração de Jesus|MG|-16.685|-44.365
+Fartura|SP|-23.388|-49.510
+Conceição do Rio Verde|MG|-21.881|-45.085
+São José da Tapera|AL|-9.558|-37.381
+Charqueada|SP|-22.510|-47.778
+Coreaú|CE|-3.533|-40.657
+Messias|AL|-9.383|-35.842
+Ipuã|SP|-20.438|-48.012
+Itarantim|BA|-15.660|-40.066
+Paraibano|MA|-6.433|-43.984
+São Simão|SP|-21.479|-47.551
+Peabiru|PR|-23.913|-52.343
+Nova Olinda do Norte|AM|-3.892|-59.095
+Bom Jardim|MA|-7.017|-46.483
+Poção de Pedras|MA|-4.667|-44.850
+Sapucaia|RJ|-21.995|-42.914
+Baião|PA|-2.791|-49.672
+Olindina|BA|-11.367|-38.333
+Ibimirim|PE|-8.541|-37.690
+Urbano Santos|MA|-3.208|-43.404
+Ibatiba|ES|-20.234|-41.511
+Pindorama|SP|-21.186|-48.907
+Uruçuí|PI|-7.229|-44.556
+Itajobi|SP|-21.318|-49.054
+Umirim|CE|-3.677|-39.350
+Tutóia|MA|-2.762|-42.274
+Parnarama|MA|-5.682|-43.093
+Giruá|RS|-28.028|-54.350
+Poço Verde|SE|-10.708|-38.183
+Maruim|SE|-10.738|-37.082
+Caculé|BA|-14.503|-42.222
+São Pedro do Sul|RS|-29.621|-54.179
+Cocal|PI|-3.472|-41.557
+São Benedito do Rio Preto|MA|-3.334|-43.528
+Reriutaba|CE|-4.142|-40.582
+Uruburetama|CE|-3.625|-39.508
+Canhotinho|PE|-8.882|-36.191
+Matias Barbosa|MG|-21.869|-43.319
+Alvinópolis|MG|-20.107|-43.049
+Porto Real|RJ|-22.420|-44.290
+Natividade|RJ|-21.042|-41.973
+Nobres|MT|-14.720|-56.328
+Itacorubi|SC|-27.583|-48.495
+Capela do Alto|SP|-23.471|-47.735
+Auriflama|SP|-20.686|-50.555
+Maracaí|SP|-22.611|-50.667
+Plácido de Castro|AC|-10.335|-67.186
+Ribas do Rio Pardo|MS|-20.443|-53.759
+Montanha|ES|-18.127|-40.363
+Presidente Médici|RO|-11.175|-61.901
+Borba|AM|-4.391|-59.589
+Colônia Leopoldina|PE|-8.909|-35.725
+Altinho|PE|-8.490|-36.059
+Mundo Novo|BA|-11.859|-40.472
+Duartina|SP|-22.414|-49.404
+Coremas|PB|-7.014|-37.946
+Cunha|SP|-23.074|-44.960
+Raposa|MA|-6.517|-44.183
+Araripe|CE|-7.213|-40.137
+Curaçá|BA|-8.990|-39.909
+Papagaios|MG|-19.449|-44.748
+Lagoa Formosa|MG|-18.779|-46.407
+Batalha|AL|-9.678|-37.125
+Rio Tinto|PB|-6.803|-35.081
+Campestre|MG|-21.711|-46.246
+Joanópolis|SP|-22.930|-46.276
+Rio Casca|MG|-20.226|-42.651
+São Paulo de Olivença|AM|-3.378|-68.873
+Borborema|SP|-21.620|-49.074
+Manga|MG|-14.756|-43.932
+Senador Guiomard|AC|-10.150|-67.737
+Santo Antônio do Sudoeste|PR|-26.074|-53.725
+Canto do Buriti|PI|-8.110|-42.944
+Flores|PE|-7.868|-37.975
+Miracatu|SP|-24.281|-47.460
+Santa Vitória|MG|-18.839|-50.121
+Jaguaruna|SC|-28.621|-49.025
+Brejo|MA|-3.684|-42.750
+Jitaúna|BA|-14.013|-39.898
+Tabatinga|SP|-21.717|-48.688
+Boqueirão|PB|-7.482|-36.134
+Crixás|GO|-14.549|-49.969
+Carmo|RJ|-21.934|-42.609
+Ortigueira|PR|-24.208|-50.949
+Jucurutu|RN|-6.034|-37.020
+Quipapá|PE|-8.828|-36.012
+Barro|CE|-6.717|-38.867
+São José da Coroa Grande|PE|-8.898|-35.148
+Águas Formosas|MG|-17.082|-40.936
+Amarante do Maranhão|MA|-5.567|-46.742
+Itiruçu|BA|-13.532|-40.150
+Pão de Açúcar|AL|-9.748|-37.437
+Luís Correia|PI|-2.879|-41.667
+Uauá|BA|-9.841|-39.482
+Castilho|SP|-20.872|-51.487
+Carinhanha|BA|-14.305|-43.765
+Cuité|PB|-6.484|-36.154
+Porecatu|PR|-22.756|-51.379
+Silvânia|GO|-16.659|-48.608
+Assaré|CE|-6.874|-39.875
+Nova Soure|BA|-11.233|-38.483
+João Alfredo|PE|-7.856|-35.588
+Farias Brito|CE|-6.931|-39.566
+Itanhandu|MG|-22.296|-44.935
+Quixeré|CE|-5.074|-37.989
+Barreirinha|AM|-2.793|-57.070
+Lapão|BA|-11.383|-41.832
+Mozarlândia|GO|-14.745|-50.571
+Altãnia|PR|-23.874|-53.902
+Riachão das Neves|BA|-11.746|-44.910
+Monte Azul|MG|-15.155|-42.875
+Pedregulho|SP|-20.257|-47.477
+Ribeirópolis|SE|-10.539|-37.417
+Brasiléia|AC|-11.016|-68.748
+Pedra|PE|-8.497|-36.941
+Codajás|AM|-3.837|-62.057
+Iranduba|AM|-3.285|-60.186
+Pinheiro Machado|RS|-31.578|-53.381
+São Bernardo|MA|-3.361|-42.418
+Terra Nova|BA|-12.367|-40.667
+Jacupiranga|SP|-24.692|-48.002
+Itaquitinga|PE|-7.668|-35.102
+Belém de São Francisco|PE|-8.754|-38.966
+Camapuã|MS|-19.531|-54.044
+Independência|CE|-5.396|-40.309
+Iguaba Grande|RJ|-22.839|-42.229
+Itaberá|SP|-23.862|-49.137
+Reserva|PR|-24.650|-50.851
+Monte Sião|MG|-22.433|-46.572
+Botelhos|MG|-21.633|-46.395
+Canindé de São Francisco|SE|-9.660|-37.789
+Monção|MA|-3.492|-45.251
+Novo Aripuanã|AM|-5.121|-60.380
+Nova Londrina|PR|-22.766|-52.985
+Areal|RJ|-22.231|-43.106
+Astolfo Dutra|MG|-21.315|-42.862
+Caiapônia|GO|-16.957|-51.810
+Jardim de Piranhas|RN|-6.379|-37.352
+Guiratinga|MT|-16.345|-53.762
+Terra Roxa|PR|-23.856|-50.031
+Alto Paraná|PR|-23.129|-52.319
+Tupi Paulista|SP|-21.381|-51.571
+Ribeirão Bonito|SP|-22.067|-48.176
+Exu|PE|-7.512|-39.724
+Curuçá|PA|-0.729|-47.848
+Ipauçu|SP|-23.057|-49.626
+Cipó|BA|-11.100|-38.514
+Matelândia|PR|-25.241|-53.996
+Alhandra|PB|-7.439|-34.914
+Boa Esperança do Sul|SP|-21.992|-48.391
+Canarana|BA|-11.685|-41.769
+Picuí|PB|-6.511|-36.347
+Arraias|TO|-12.931|-46.938
+Aurora|CE|-6.942|-38.968
+Urupês|SP|-21.202|-49.290
+Tapejara|PR|-23.733|-52.873
+Conceição do Mato Dentro|MG|-19.037|-43.425
+Areado|MG|-21.359|-46.146
+Urussanga|SC|-28.518|-49.321
+Ibicuí|BA|-14.842|-39.987
+Padre Paraíso|MG|-17.074|-41.484
+Aquidabã|SE|-10.281|-37.019
+Riolândia|SP|-19.981|-49.682
+Cardoso|SP|-20.082|-49.914
+Itagi|BA|-14.163|-40.006
+Santa Inês|BA|-13.292|-39.819
+Piancó|PB|-7.198|-37.929
+Maribondo|AL|-9.577|-36.305
+Turiaçu|MA|-1.663|-45.372
+Pastos Bons|MA|-6.602|-44.077
+Rosário Oeste|MT|-14.836|-56.428
+Itapuí|SP|-22.233|-48.719
+Sumé|PB|-7.672|-36.880
+Rio Piracicaba|MG|-19.929|-43.174
+Queimadas|BA|-10.978|-39.626
+Miguel Alves|PI|-4.166|-42.895
+Elesbão Veloso|PI|-6.202|-42.140
+Realeza|PR|-25.769|-53.532
+Novo Cruzeiro|MG|-17.468|-41.875
+João Neiva|ES|-19.758|-40.386
+São Gonçalo do Amarante|RN|-5.793|-35.329
+Vicência|PE|-7.657|-35.327
+Quatá|SP|-22.247|-50.698
+Iporã|PR|-24.003|-53.704
+Terra Rica|PR|-22.709|-52.617
+Espumoso|RS|-28.725|-52.850
+Tarumã|SP|-22.747|-50.577
+Chavantes|SP|-23.039|-49.709
+Santo Augusto|RS|-27.851|-53.777
+Hidrolândia|CE|-4.408|-40.438
+Quatis|RJ|-22.407|-44.258
+Carira|SE|-10.361|-37.701
+Camocim de São Félix|PE|-8.359|-35.762
+Paratinga|BA|-12.691|-43.184
+Uruana|GO|-15.504|-49.683
+São José do Campestre|RN|-6.316|-35.714
+Anguera|BA|-12.151|-39.246
+Marapanim|PA|-0.718|-47.700
+Alvorada|TO|-12.480|-49.125
+São Raimundo das Mangabeiras|MA|-7.022|-45.481
+Itaporanga|SP|-23.708|-49.490
+Urucurituba|AM|-3.128|-58.159
+Oeiras do Pará|PA|-2.003|-49.854
+Cambuquira|MG|-21.852|-45.296
+Nísia Floresta|RN|-6.091|-35.209
+Goianápolis|GO|-16.511|-49.024
+Pacaembu|SP|-21.562|-51.261
+Caçu|GO|-18.557|-51.131
+Andrelândia|MG|-21.740|-44.309
+Arinos|MG|-15.917|-46.106
+Guapó|GO|-16.831|-49.532
+São João de Pirabas|PA|-0.775|-47.177
+Barra de Santo Antônio|AL|-9.405|-35.507
+São João Evangelista|MG|-18.548|-42.763
+Alto Piquiri|PR|-24.028|-53.441
+Lauro Muller|SC|-28.393|-49.397
+Mutuípe|BA|-13.229|-39.505
+Jataizinho|PR|-23.254|-50.980
+Nhandeara|SP|-20.690|-50.041
+Residencia Moacir PU5BHV|SC|-26.910|-49.365
+Manaquiri|AM|-3.317|-60.350
+Joaquim Nabuco|PE|-8.624|-35.533
+Envira|AM|-7.300|-70.217
+Teixeira|PB|-7.223|-37.254
+Santa Maria do Suaçuí|MG|-18.190|-42.414
+Porto de Moz|PA|-1.748|-52.238
+Piranhas|GO|-16.427|-51.822
+Piaçabuçu|AL|-10.406|-36.434
+Itagibá|BA|-14.284|-39.843
+Edéia|GO|-17.338|-49.931
+Belmonte|BA|-15.861|-38.880
+Guajará|AM|-2.967|-57.667
+Alexandria|RN|-6.412|-38.016
+Fortuna|MA|-5.733|-44.158
+Chorozinho|CE|-4.300|-38.498
+Paraúna|GO|-16.948|-50.449
+Ribeirão Branco|SP|-24.221|-48.766
+Sabinópolis|MG|-18.666|-43.084
+Conceição do Almeida|BA|-12.779|-39.170
+Guia Lopes da Laguna|MS|-21.458|-56.114
+Mar de Espanha|MG|-21.867|-43.010
+Remígio|PB|-6.946|-35.780
+Nortelândia|MT|-14.455|-56.803
+Iguatemi|MS|-23.680|-54.561
+Autazes|AM|-3.580|-59.131
+Girau do Ponciano|AL|-9.884|-36.829
+Sananduva|RS|-27.950|-51.807
+Anadia|AL|-9.684|-36.304
+São Felipe|BA|-14.839|-41.392
+São Sebastião|AL|-9.934|-36.554
+Cerro Largo|RS|-28.149|-54.738
+Rio Pardo de Minas|MG|-15.610|-42.540
+Mucurici|ES|-18.093|-40.516
+Jardim do Seridó|RN|-6.584|-36.774
+Guaratinga|BA|-16.586|-39.782
+Centralina|MG|-18.584|-49.199
+Buriti dos Lopes|PI|-3.175|-41.867
+São Domingos do Prata|MG|-19.865|-42.968
+Buriti Alegre|GO|-18.140|-49.040
+Porto da Folha|SE|-9.917|-37.278
+Cambuci|RJ|-21.575|-41.911
+Mirante do Paranapanema|SP|-22.292|-51.906
+Pendências|RN|-5.260|-36.722
+Bernardino de Campos|SP|-23.013|-49.474
+São Paulo do Potengi|RN|-5.895|-35.763
+Santo Amaro das Brotas|SE|-10.789|-37.054
+Santo Antônio do Içá|AM|-3.102|-67.940
+Costeira do Pirajubae|SC|-27.636|-48.521
+Guabiraba|PE|-8.417|-35.667
+Alterosa|MG|-21.249|-46.143
+Rialma|GO|-15.315|-49.584
+Boa Esperança|ES|-18.540|-40.296
+Iaciara|GO|-14.096|-46.632
+Ibiapina|CE|-3.923|-40.889
+Martinho Campos|MG|-19.332|-45.237
+Alagoa Nova|PB|-7.071|-35.758
+Santa Teresa|ES|-19.936|-40.600
+Irará|BA|-12.050|-38.767
+Firminópolis|GO|-16.582|-50.305
+Eldorado|MS|-23.787|-54.284
+Arenápolis|MT|-14.450|-56.846
+Divino das Laranjeiras|MG|-18.778|-41.480
+Joaíma|MG|-16.654|-41.031
+Nova Aurora|PR|-22.867|-52.567
+Cidreira|RS|-30.181|-50.206
+Mirabela|MG|-16.263|-44.164
+Santo Antônio do Tauá|PA|-1.152|-48.129
+Ibiraçu|ES|-19.832|-40.370
+Paulo Ramos|MA|-4.217|-45.183
+Recreio|MG|-21.525|-42.469
+Taperoá|PB|-7.207|-36.827
+Bonito|PE|-8.470|-35.729
+Paulista Flórida|SP|-21.600|-51.200
+São Caetano de Odivelas|PA|-0.750|-48.020
+São João do Paraíso|MG|-15.314|-42.014
+Juàzeirinho|PB|-6.817|-38.050
+Patu|RN|-6.110|-37.637
+Amarante|PI|-6.243|-42.845
+Malacacheta|MG|-17.842|-42.077
+Turmalina|MG|-17.286|-42.730
+Umarizal|RN|-5.991|-37.814
+Alto Araguaia|MT|-17.315|-53.215
+Belém do Brejo do Cruz|PB|-6.189|-37.536
+Serra Branca|PB|-6.533|-38.267
+Ibateguara|AL|-8.973|-35.939
+Ingá|PB|-7.281|-35.604
+Batalha|PI|-4.025|-42.075
+Cruz|CE|-2.921|-40.176
+Moreira Sales|PR|-24.062|-53.007
+Araioses|MA|-2.890|-41.903
+Santa Branca|SP|-23.397|-45.884
+Nova Floresta|PB|-6.455|-36.203
+Cândido Mendes|MA|-1.447|-45.717
+Urucará|AM|-2.536|-57.760
+Castelo do Piauí|PI|-5.322|-41.553
+Mantenópolis|ES|-18.863|-41.123
+Siderópolis|SC|-28.598|-49.424
+Major Isidoro|AL|-9.532|-36.985
+Miraí|MG|-21.195|-42.614
+Montanhas|RN|-6.486|-35.288
+Traipu|AL|-9.971|-37.003
+Palmares do Sul|RS|-30.258|-50.510
+São João da Ponte|MG|-15.929|-44.008
+Centenário do Sul|PR|-22.821|-51.595
+Pirpirituba|PB|-6.780|-35.499
+Cantanhede|MA|-3.633|-44.377
+Juripiranga|PB|-7.373|-35.238
+Muniz Freire|ES|-20.464|-41.413
+Itaguaçu|ES|-19.802|-40.856
+Pancas|ES|-19.225|-40.851
+Ourém|PA|-1.552|-47.114
+Pau Brasil|BA|-15.464|-39.651
+Lagoa Seca|PB|-7.171|-35.854
+Taperoá|BA|-13.538|-39.099
+Japaratuba|SE|-10.593|-36.940
+Soledade|PB|-7.057|-36.363
+General Salgado|SP|-20.648|-50.361
+Ubaíra|BA|-13.268|-39.663
+Tangará|RN|-6.199|-35.802
+Anori|AM|-3.773|-61.644
+Santana do Matos|RN|-5.957|-36.656
+Campo do Brito|SE|-10.733|-37.493
+São Miguel do Tapuio|PI|-5.504|-41.323
+Parnamirim|PE|-8.091|-39.578
+Itapirapuã|GO|-15.823|-50.613
+Pitimbu|PB|-7.471|-34.809
+Uiraúna|PB|-6.518|-38.412
+Vianópolis|GO|-16.742|-48.516
+Pocinhos|PB|-7.077|-36.061
+Mato Verde|MG|-15.397|-42.866
+Flexeiras|AL|-9.197|-35.781
+Guaraniaçu|PR|-25.101|-52.878
+Nhamundá|AM|-2.186|-56.713
+Junqueiro|AL|-9.925|-36.476
+Angicos|RN|-5.666|-36.601
+Petrolina de Goiás|GO|-16.095|-49.338
+Araruna|PB|-6.558|-35.742
+Touros|RN|-5.199|-35.461
+Arara|PB|-6.828|-35.758
+Barro Alto|GO|-14.971|-48.916
+Pauini|AM|-7.714|-66.976
+São José de Piranhas|PB|-7.121|-38.502
+Brejinho|RN|-6.191|-35.357
+Pilar|PB|-7.267|-35.260
+Orizona|GO|-17.031|-48.296
+Santa Terezinha|MT|-10.471|-50.514
+Inhapi|AL|-9.221|-37.749
+Baixa Grande|BA|-11.960|-40.168
+Alagoinha|PB|-6.950|-35.545
+Muaná|PA|-1.528|-49.217
+Cacimba de Dentro|PB|-6.642|-35.790
+São José do Calçado|ES|-21.025|-41.654
+Paramirim|BA|-13.443|-42.239
+Areia Branca|SE|-10.758|-37.315
+São Pedro do Piauí|PI|-5.929|-42.719
+Monte Santo|BA|-10.438|-39.333
+Passagem Franca|MA|-6.180|-43.784
+Bananeiras|PB|-6.750|-35.633
+Minas Novas|MG|-17.219|-42.590
+Barcelos|AM|-0.974|-62.927
+Bataiporã|MS|-22.295|-53.271
+Ibirapitanga|BA|-14.164|-39.374
+São Desidério|BA|-12.363|-44.973
+Arês|RN|-6.194|-35.160
+Jardim|CE|-3.464|-39.057
+Ponto Novo|BA|-10.863|-40.134
+Poço Branco|RN|-5.623|-35.663
+Jaicós|PI|-7.359|-41.138
+Palmas de Monte Alto|BA|-14.267|-43.162
+Mâncio Lima|AC|-7.614|-72.896
+Hidrolândia|GO|-16.962|-49.228
+Simplício Mendes|PI|-7.854|-41.910
+Abadiânia|GO|-16.204|-48.707
+Inhuma|PI|-6.668|-41.708
+Frei Paulo|SE|-10.549|-37.534
+Jacaraú|PB|-6.612|-35.293
+Afuá|PA|-0.157|-50.387
+Aroeiras|PB|-7.545|-35.708
+Paripiranga|BA|-10.688|-37.862
+Mirador|MA|-6.371|-44.363
+Afonso Bezerra|RN|-5.498|-36.506
+São João|PE|-8.876|-36.367
+Peçanha|MG|-18.549|-42.557
+Jerônimo Monteiro|ES|-20.789|-41.395
+Nuporanga|SP|-20.731|-47.752
+Cumaru|PE|-8.006|-35.697
+Matinha|MA|-3.101|-45.034
+Monte Alegre de Sergipe|SE|-10.027|-37.562
+Ocara|CE|-4.491|-38.597
+Caraí|MG|-17.189|-41.695
+Rio Novo do Sul|ES|-20.863|-40.936
+Upanema|RN|-5.642|-37.258
+Careiro da Várzea|AM|-3.197|-59.827
+Monte Alegre|RN|-5.890|-36.301
+Governador Dix Sept Rosado|RN|-5.459|-37.521
+Tanhaçu|BA|-14.021|-41.248
+Chuí|RS|-33.691|-53.457
+Quebrangulo|AL|-9.319|-36.471
+Coração de Maria|BA|-12.233|-38.750
+Porto|PI|-3.893|-42.710
+Paranhos|MS|-23.893|-55.431
+Mazagão|AP|-0.115|-51.289
+Prainha|PA|-1.800|-53.480
+Igaci|AL|-9.537|-36.634
+Gurupá|PA|-1.405|-51.640
+Santana do Mundaú|AL|-9.168|-36.222
+Pirapemas|MA|-3.727|-44.223
+Cristinápolis|SE|-11.476|-37.755
+Alfredo Chaves|ES|-20.635|-40.750
+Varzelândia|MG|-15.701|-44.028
+Santo Antônio do Leverger|MT|-15.866|-56.077
+Pedro Velho|RN|-6.439|-35.221
+Canutama|AM|-6.534|-64.383
+Boquira|BA|-12.823|-42.731
+Paraíso|SP|-23.576|-46.651
+Rio Novo|MG|-21.477|-43.126
+Juá dos Vieiras|CE|-3.533|-41.300
+Bujaru|PA|-1.515|-48.045
+Extrema|RO|-9.771|-66.356
+São Tomé|RN|-5.973|-36.075
+Terenos|MS|-20.442|-54.860
+Domingos Martins|ES|-20.363|-40.659
+Carmo do Rio Verde|GO|-15.354|-49.708
+Carnaíba|PE|-8.700|-37.667
+Porto Real do Colégio|AL|-10.186|-36.840
+Lagoa Nova|RN|-6.100|-36.483
+Orobó|PE|-7.745|-35.602
+Jetibá|ES|-20.021|-40.681
+Marechal Floriano|ES|-20.413|-40.683
+Jutaí|AM|-5.183|-68.900
+Cruz do Espírito Santo|PB|-7.140|-35.086
+Bueno Brandão|MG|-22.441|-46.351
+Tupanatinga|PE|-8.753|-37.340
+Xapuri|AC|-10.652|-68.504
+Senador José Porfírio|PA|-2.591|-51.954
+Bequimão|MA|-2.449|-44.782
+Alcântara|MA|-2.404|-44.417
+Anajatuba|MA|-3.264|-44.620
+Gurinhém|PB|-7.124|-35.424
+Irituia|PA|-1.771|-47.438
+Oliveira dos Brejinhos|BA|-12.317|-42.896
+Malhador|SE|-10.658|-37.305
+Novo Lino|AL|-8.915|-35.647
+Alvarães|AM|-3.221|-64.804
+Cariré|CE|-3.951|-40.473
+Salgado|SE|-11.032|-37.475
+Caetés|PE|-8.773|-36.623
+Desterro|PB|-7.291|-37.094
+Taquarana|AL|-9.645|-36.497
+Humberto de Campos|MA|-2.598|-43.461
+Lagoa|SC|-27.605|-48.467
+Água Branca|AL|-9.261|-37.936
+Itaueira|PI|-7.603|-43.026
+Fagundes|PB|-7.355|-35.775
+Iraquara|BA|-12.249|-41.619
+Cândido de Abreu|PR|-24.567|-51.333
+Santa Monica|SC|-27.591|-48.508
+Iconha|ES|-20.793|-40.811
+Beneditinos|PI|-5.450|-42.367
+Corrego Grande|SC|-27.601|-48.506
+Morro da Cruz|SC|-27.585|-48.536
+Itapicuru|BA|-11.317|-38.233
+Indiaroba|SE|-11.519|-37.512
+Pio IX|PI|-6.838|-40.579
+Itatuba|PB|-7.375|-35.628
+Tavares|PB|-7.636|-37.878
+Cerro Corá|RN|-6.046|-36.346
+Gilbués|PI|-9.832|-45.344
+Itinga|MG|-16.613|-41.765
+Manaíra|PB|-7.706|-38.154
+Ituaçu|BA|-13.813|-41.297
+Capoeiras|PE|-8.735|-36.627
+Morros|MA|-9.447|-46.300
+Rio Bananal|ES|-19.265|-40.333
+São Domingos|GO|-13.398|-46.318
+Mogeiro|PB|-7.299|-35.479
+Monsenhor Gil|PI|-5.564|-42.608
+Arauá|SE|-11.262|-37.620
+Encruzilhada|BA|-15.531|-40.909
+Laje|BA|-10.187|-40.971
+Pantanal|SC|-27.610|-48.516
+Vargem Alta|ES|-20.671|-41.007
+Mata Grande|AL|-9.117|-37.732
+Ipanguaçu|RN|-5.498|-36.855
+Cacimbinhas|AL|-9.400|-36.990
+Riachão do Dantas|SE|-11.069|-37.725
+Taipu|RN|-5.622|-35.597
+Igreja Nova|AL|-10.125|-36.662
+Umbuzeiro|PB|-7.696|-35.664
+Dois Riachos|AL|-9.393|-37.101
+Tonantins|AM|-2.873|-67.802
+Conceição do Castelo|ES|-20.368|-41.244
+Tiradentes|MG|-21.110|-44.178
+Alto Longá|PI|-5.251|-42.210
+Tomar do Geru|SE|-11.373|-37.841
+Maraã|AM|-1.824|-65.359
+Barão de Melgaço|MT|-16.194|-55.968
+Simões|PI|-7.599|-40.818
+Quijingue|BA|-10.752|-39.209
+Paraíso das Águas|MS|-19.017|-53.012
+Salgado de São Félix|PB|-7.357|-35.441
+Palmeirais|PI|-5.978|-43.063
+Japoatã|SE|-10.347|-36.801
+Mulungu|PB|-7.024|-35.462
+Santa Isabel do Rio Negro|AM|-0.414|-65.019
+Monte Verde|MG|-22.864|-46.035
+Portelândia|GO|-17.354|-52.679
+Limoeiro do Ajuru|PA|-1.895|-49.381
+Manoel Urbano|AC|-8.839|-69.260
+Itarana|ES|-19.874|-40.875
+Imaculada|PB|-7.390|-37.509
+Matias Olímpio|PI|-3.716|-42.556
+Marilândia|ES|-19.413|-40.542
+Triunfo|PB|-6.567|-38.600
+Pimenteiras|PI|-6.245|-41.419
+Juru|PB|-7.537|-37.819
+Anagé|BA|-14.612|-41.136
+Cavalcante|GO|-13.797|-47.458
+Dona Inês|PB|-6.614|-35.627
+Carianos|SC|-27.661|-48.543
+Paulista|PB|-6.594|-37.624
+Icatu|MA|-2.776|-44.066
+São João Batista|MA|-2.955|-44.807
+Moita Bonita|SE|-10.578|-37.343
+Montes Altos|MA|-5.833|-47.067
+Araguaiana|MT|-15.734|-51.831
+Irupi|ES|-20.345|-41.641
+Beira Rio|BA|-12.254|-42.755
+Natuba|PB|-7.641|-35.550
+Anitápolis|SC|-27.902|-49.129
+Tremedal|BA|-14.976|-41.411
+Puxinanã|PB|-7.161|-35.961
+Massaranduba|PB|-7.200|-35.789
+Campo Grande|AL|-10.233|-36.500
+Laranja da Terra|ES|-19.899|-41.057
+Fernando de Noronha (Distrito Estadual)|PE|-3.840|-32.411
+Ilha Grande|RJ|-23.152|-44.232
+Carvoeira|SC|-27.599|-48.526
+Gararu|SE|-9.967|-37.083
+Maraú|BA|-14.104|-39.015
+Itainópolis|PI|-7.447|-41.478
+Olivença|AL|-9.519|-37.191
+Uarini|AM|-2.990|-65.108
+Limoeiro de Anadia|AL|-9.741|-36.503
+Pacatuba|SE|-10.453|-36.651
+Rio Tavares|SC|-27.645|-48.475
+Águia Branca|ES|-18.983|-40.740
+Coité do Nóia|AL|-9.632|-36.579
+Severiano Melo|RN|-5.777|-37.958
+Armação|SC|-27.750|-48.507
+Santa Leopoldina|ES|-20.101|-40.530
+Pantano do Sul|SC|-27.780|-48.509
+Jundiá|AL|-8.935|-35.574
+Atins|MA|-2.570|-42.742
+Minador do Negrão|AL|-9.305|-36.865
+Porto Walter|AC|-8.269|-72.744
+Marechal Thaumaturgo|AC|-8.941|-72.792
+Poço das Trincheiras|AL|-9.312|-37.286
+Pinheiros|RS|-29.783|-52.733
+Tapera|SC|-27.685|-48.551
+Jacareacanga|PA|-6.222|-57.753
+São Gonçalo|RJ|-22.827|-43.054
+Rodeio|SC|-26.923|-49.366
+Porangaba|SP|-23.176|-48.125
+Capitólio|MG|-20.615|-46.050
+Boracéia|SP|-22.193|-48.779
+Alta Floresta|MT|-9.876|-56.086
+Araguanã|MA|-2.946|-45.661
+Campo Limpo Paulista|SP|-23.206|-46.784
+Lago dos Rodrigues|MA|-4.613|-44.980
+Lucas do Rio Verde|MT|-13.070|-55.923
+Teixeira de Freitas|BA|-17.535|-39.742
+Vargem Grande Paulista|SP|-23.603|-47.026
+Cambebba|CE|-3.621|-38.829
+Butia Inferior|RS|-28.071|-54.885
+Nova Olina do Marnhao|MA|-2.842|-45.698

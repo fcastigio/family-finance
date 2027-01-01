@@ -1,0 +1,114 @@
+Dhaka||23.710|90.407
+Chittagong||22.338|91.832
+Khulna||22.810|89.564
+Rājshāhi||24.374|88.601
+Comilla||23.462|91.185
+Shibganj||25.001|89.323
+Natore||24.411|88.987
+Rangpur||25.747|89.252
+Tungi||23.892|90.402
+Narsingdi||23.923|90.718
+Bagerhat||22.657|89.791
+Cox’s Bāzār||21.440|92.010
+Jessore||23.170|89.214
+Nāgarpur||24.058|89.877
+Sylhet||24.899|91.872
+Mymensingh||24.756|90.406
+Nārāyanganj||23.614|90.503
+Bogra||24.851|89.371
+Dinājpur||25.627|88.638
+Barisāl||22.705|90.370
+Saidpur||25.778|88.892
+Pār Naogaon||24.804|88.949
+Pābna||24.006|89.237
+Paltan||23.736|90.414
+Tāngāil||24.250|89.917
+Jamālpur||24.920|89.948
+Puthia||24.365|88.834
+Nawābganj||24.590|88.274
+Kushtia||23.903|89.119
+Sonārgaon||23.650|90.617
+Sātkhira||22.708|89.072
+Sirajganj||24.458|89.708
+Farīdpur||23.606|89.841
+Sherpur||25.019|90.018
+Bhairab Bāzār||24.052|90.976
+Shāhzādpur||24.177|89.599
+Bhola||22.688|90.644
+Azimpur||23.730|90.385
+Kishorganj||24.439|90.783
+Bibir Hat||22.683|91.791
+Habiganj||24.380|91.413
+Mādārīpur||23.171|90.209
+Feni||23.014|91.397
+Lākshām||23.240|91.121
+Ishurdi||24.129|89.066
+Sarishābāri||24.751|89.831
+Netrakona||24.884|90.729
+Joypur Hāt||25.101|89.027
+Thākurgaon||26.031|88.470
+Pālang||23.218|90.351
+Lalmonirhat||25.917|89.446
+Rāipur||23.039|90.768
+Tungipāra||22.900|89.903
+Lakshmīpur||22.944|90.830
+Maulavi Bāzār||24.489|91.771
+Rāmganj||23.101|90.850
+Narail||23.155|89.495
+Pirojpur||22.580|89.975
+Sandwīp||22.514|91.455
+Sātkania||22.076|92.050
+Patiya||22.295|91.979
+Khagrachhari||23.108|91.970
+Chilmāri||25.556|89.671
+Nageswari||25.968|89.692
+Panchagarh||26.333|88.558
+Uttar Char Fasson||22.226|90.713
+Parbatipur||25.664|88.931
+Burhānuddin||22.495|90.724
+Kālīganj||23.410|89.138
+Dohār||23.593|90.143
+Hājīganj||23.252|90.855
+Bhātpāra Abhaynagar||23.015|89.439
+Lālmohan||22.338|90.737
+Jhingergācha||23.111|89.091
+Mirzāpur||24.103|90.098
+Sakhipur||24.320|90.169
+Teknāf||20.858|92.298
+Gaurnadi||22.974|90.224
+Kālia||23.043|89.631
+Bera||24.078|89.633
+Mehendiganj||22.823|90.529
+Chhāgalnāiya||23.025|91.511
+Chhātak||25.039|91.670
+Nālchiti||22.637|90.272
+Bherāmāra||24.025|88.992
+Phultala||22.717|89.512
+Baniachang||24.519|91.358
+Sarankhola||22.310|89.791
+Pīrgaaj||25.856|88.359
+Bājitpur||24.216|90.950
+Char Bhadrāsan||23.309|90.227
+Gafargaon||24.432|90.558
+Badarganj||25.674|89.054
+Bāndarban||22.195|92.219
+Nabīnagar||23.888|90.968
+Morrelgonj||22.456|89.856
+Kesabpur||22.907|89.220
+Bhāndāria||22.489|90.063
+Mathba||22.286|89.959
+Raojān||22.535|91.919
+Manikchari||22.840|91.841
+Muktāgācha||24.765|90.257
+Parvez Ali||23.817|90.119
+Khanbaniara||23.782|90.184
+Char Golora||23.820|90.122
+Ujalpur||23.806|88.624
+Nowlamary||23.673|88.989
+Ramnagar||23.777|90.176
+Jahedpur||24.833|91.650
+Mahasthangarh||24.961|89.343
+Sayani||23.791|90.170
+Purbadhala||24.941|90.600
+Magura||23.487|89.416
+Gaibandha||25.329|89.544

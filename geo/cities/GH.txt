@@ -1,0 +1,79 @@
+Accra||5.556|-0.197
+Kumasi||6.688|-1.624
+Tamale||9.401|-0.839
+Takoradi||4.898|-1.760
+Atsiaman||5.698|-0.328
+Tema||5.670|-0.017
+Teshi Old Town||5.584|-0.107
+Cape Coast||5.105|-1.247
+Sekondi-Takoradi||4.927|-1.758
+Obuase||6.202|-1.668
+Medina Estates||5.666|-0.163
+Koforidua||6.094|-0.259
+Japekrom||7.576|-2.785
+Wa||10.061|-2.502
+Ejura||7.386|-1.356
+Nungua||5.601|-0.077
+Sunyani||7.340|-2.327
+Ho||6.601|0.471
+Techiman||7.591|-1.939
+Aflao||6.120|1.190
+Berekum||7.453|-2.584
+Akim Oda||5.927|-0.986
+Bawku||11.062|-0.242
+Hohoe||7.152|0.474
+Bolgatanga||10.786|-0.851
+Tafo||6.732|-1.614
+Swedru||5.537|-0.700
+Suhum||6.041|-0.450
+Dome||5.650|-0.236
+Kintampo||8.056|-1.731
+Gbawe||5.577|-0.310
+Nsawam||5.809|-0.350
+Winneba||5.351|-0.623
+Kasoa||5.534|-0.417
+Yendi||9.443|-0.010
+Mampong||7.063|-1.400
+Konongo||6.617|-1.217
+Asamankese||5.860|-0.663
+Prestea||5.434|-2.143
+Tarkwa||5.304|-1.990
+Dunkwa||5.960|-1.778
+Agogo||6.800|-1.082
+Wankyi||7.739|-2.104
+Anloga||5.795|0.897
+Begoro||6.387|-0.377
+Savelugu||9.624|-0.825
+Kpandu||6.995|0.293
+Elmina||5.085|-1.351
+Salaga||8.551|-0.519
+Navrongo||10.896|-1.092
+Saltpond||5.209|-1.061
+Axim||4.866|-2.242
+Akwatia||6.040|-0.809
+Shama Junction||5.018|-1.664
+Apam||5.285|-0.737
+Foso||5.701|-1.287
+Bibiani||6.463|-2.319
+Aburi||5.848|-0.174
+Keta||5.918|0.988
+Duayaw-Nkwanta||7.175|-2.100
+Bechem||7.090|-2.025
+Mumford||5.262|-0.759
+Akropong||5.975|-0.085
+Kete Krachi||7.794|-0.050
+Akim Swedru||5.894|-1.016
+Kibi||6.165|-0.554
+Mpraeso||6.593|-0.735
+Aboso||5.361|-1.949
+Kpandae||8.469|-0.011
+Bekwai||6.452|-1.579
+Zonno||10.784|-0.784
+Sefwi Wiawso||6.206|-2.489
+Nalerigu||10.527|-0.370
+Goaso||6.804|-2.517
+Dambai||8.066|0.179
+Damongo||9.083|-1.819
+Mamponteng||6.733|-1.550
+Wassa-Akropong||5.787|-2.084
+Odumase Krobo||6.533|-0.817

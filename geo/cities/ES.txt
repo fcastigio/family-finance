@@ -1,0 +1,6943 @@
+Madrid||40.416|-3.703
+Barcelona||41.389|2.159
+Valencia||39.470|-0.377
+Sevilla||37.383|-5.973
+Zaragoza||41.656|-0.877
+Málaga||36.720|-4.420
+Murcia||37.987|-1.130
+Palma||39.569|2.650
+Las Palmas de Gran Canaria||28.100|-15.413
+Bilbao||43.263|-2.925
+Alicante||38.345|-0.481
+Córdoba||37.892|-4.773
+Valladolid||41.655|-4.724
+Vigo||42.233|-8.723
+Gijón||43.536|-5.662
+Eixample||41.389|2.162
+L'Hospitalet de Llobregat||41.360|2.100
+Latina||40.389|-3.746
+Carabanchel||40.391|-3.724
+A Coruña||43.371|-8.396
+Puente de Vallecas||40.394|-3.662
+Gasteiz / Vitoria||42.850|-2.673
+Granada||37.188|-3.607
+Elche||38.262|-0.701
+Ciudad Lineal||40.445|-3.651
+Oviedo||43.360|-5.845
+Santa Cruz de Tenerife||28.468|-16.255
+Fuencarral-El Pardo||40.498|-3.731
+Badalona||41.450|2.247
+Cartagena||37.605|-0.986
+Terrassa||41.567|2.017
+Jerez de la Frontera||36.686|-6.136
+Sabadell||41.543|2.109
+Móstoles||40.322|-3.865
+Alcalá de Henares||40.482|-3.360
+Pamplona||42.817|-1.643
+Fuenlabrada||40.284|-3.794
+Almería||36.838|-2.460
+Leganés||40.327|-3.764
+Donostia / San Sebastián||43.313|-1.975
+Sants-Montjuïc||41.373|2.155
+Santander||43.465|-3.804
+Castelló de la Plana||39.986|-0.049
+Burgos||42.341|-3.702
+Albacete||38.994|-1.856
+Horta-Guinardó||41.418|2.168
+Alcorcón||40.346|-3.825
+Getafe||40.306|-3.733
+Nou Barris||41.442|2.177
+Hortaleza||40.474|-3.641
+San Blas-Canillejas||40.439|-3.615
+Salamanca||40.969|-5.664
+Tetuán de las Victorias||40.460|-3.697
+Logroño||42.467|-2.450
+La Laguna||28.485|-16.320
+City Center||40.418|-3.703
+Huelva||37.266|-6.940
+Arganzuela||40.400|-3.696
+Badajoz||38.878|-6.971
+Sarrià-Sant Gervasi||41.401|2.139
+Sant Andreu||41.435|2.190
+Chamberí||40.434|-3.704
+Usera||40.389|-3.700
+Tarragona||41.117|1.250
+Chamartín||40.462|-3.677
+Lleida||41.617|0.622
+Marbella||36.515|-4.886
+León||42.600|-5.570
+Villaverde||40.350|-3.700
+Cadiz||36.527|-6.289
+Retiro||40.413|-3.683
+Dos Hermanas||37.283|-5.921
+Mataró||41.542|2.445
+Gràcia||41.402|2.156
+Santa Coloma de Gramenet||41.452|2.208
+Torrejón de Ardoz||40.455|-3.470
+Jaén||37.769|-3.790
+Moncloa-Aravaca||40.435|-3.732
+Algeciras||36.133|-5.451
+Parla||40.236|-3.768
+Delicias||41.649|-0.908
+Ourense||42.337|-7.864
+Alcobendas||40.547|-3.642
+Reus||41.156|1.107
+Moratalaz||40.407|-3.649
+Ciutat Vella||41.380|2.173
+Torrevieja||37.979|-0.682
+Telde||27.992|-15.419
+Barakaldo||43.296|-2.988
+Lugo||43.010|-7.556
+San Fernando||36.476|-6.198
+Girona||41.983|2.825
+Santiago de Compostela||42.881|-8.546
+Cáceres||39.476|-6.372
+Lorca||37.671|-1.702
+Coslada||40.424|-3.561
+Talavera de la Reina||39.963|-4.831
+El Puerto de Santa María||36.594|-6.233
+Cornellà de Llobregat||41.350|2.083
+Las Rozas de Madrid||40.493|-3.874
+Orihuela||38.085|-0.944
+Avilés||43.555|-5.925
+El Ejido||36.776|-2.815
+Guadalajara||40.629|-3.162
+Roquetas de Mar||36.764|-2.615
+Palencia||42.010|-4.524
+Algorta||43.349|-3.009
+Sant Boi de Llobregat||41.344|2.037
+Pozuelo de Alarcón||40.433|-3.813
+Toledo||39.858|-4.023
+Les Corts||41.387|2.130
+Pontevedra||42.431|-8.644
+Getxo||43.357|-3.011
+Gandia||38.967|-0.183
+Sant Cugat del Vallès||41.471|2.086
+Ceuta||35.889|-5.320
+Arona||28.100|-16.681
+Torrent||39.437|-0.465
+Chiclana de la Frontera||36.420|-6.144
+Manresa||41.728|1.824
+San Sebastián de los Reyes||40.556|-3.627
+Ferrol||43.485|-8.233
+Vélez-Málaga||36.781|-4.103
+Ciudad Real||38.986|-3.929
+Mijas||36.596|-4.637
+Melilla||35.294|-2.938
+Rubí||41.492|2.033
+Fuengirola||36.540|-4.625
+Benidorm||38.538|-0.131
+Alcalá de Guadaira||37.338|-5.840
+Ponferrada||42.547|-6.596
+Rivas-Vaciamadrid||40.326|-3.511
+Majadahonda||40.474|-3.872
+Campiña||38.219|-2.981
+Vicálvaro||40.400|-3.600
+Zamora||41.506|-5.745
+Sagunto||39.683|-0.267
+Vilanova i la Geltrú||41.224|1.725
+Sanlúcar de Barrameda||36.778|-6.351
+Estepona||36.428|-5.146
+Torremolinos||36.620|-4.500
+Villa de Vallecas||40.367|-3.601
+La Línea de la Concepción||36.168|-5.348
+Molina de Segura||38.055|-1.208
+Paterna||39.503|-0.441
+Santa Lucía||27.912|-15.541
+Viladecans||41.314|2.014
+El Prat de Llobregat||41.328|2.095
+Valdemoro||40.191|-3.679
+Grao de Murviedro||39.642|-0.239
+Castelldefels||41.278|1.970
+Alcoy||38.705|-0.474
+Linares||38.095|-3.636
+Irun||43.339|-1.789
+Granollers||41.608|2.288
+Motril||36.751|-3.518
+Gamonal||42.357|-3.673
+Santutxu||43.253|-2.916
+Arrecife||28.963|-13.548
+Benalmádena||36.596|-4.573
+Cerdanyola del Vallès||41.491|2.141
+la Nova Esquerra de l'Eixample||41.383|2.149
+Ávila||40.657|-4.700
+Barri de Sant Andreu||41.437|2.190
+Segovia||40.948|-4.118
+Mérida||38.916|-6.344
+Cuenca||40.067|-2.133
+Torrelavega||43.349|-4.048
+Elda||38.478|-0.792
+Collado-Villalba||40.635|-4.005
+Aranjuez||40.031|-3.602
+San Vicent del Raspeig||38.396|-0.525
+Mollet del Vallès||41.540|2.213
+San Bartolomé de Tirajana||27.925|-15.573
+Huesca||42.136|-0.409
+Puertollano||38.687|-4.107
+Calvià||39.566|2.506
+Sagrada Família||41.404|2.173
+Arganda||40.301|-3.437
+Vila-real||39.938|-0.101
+la Vila de Gràcia||41.403|2.157
+Utrera||37.185|-5.781
+Ibiza||38.909|1.433
+el Raval||41.380|2.169
+Portugalete||43.321|-3.021
+Sant Gervasi - Galvany||41.398|2.143
+Santurtzi||43.328|-3.032
+Esplugues de Llobregat||41.377|2.088
+Barri de les Corts||41.387|2.135
+Gavà||41.306|2.001
+Sama||43.296|-5.684
+Antequera||37.019|-4.561
+Alzira||39.150|-0.433
+Denia||38.841|0.106
+Mieres||43.250|-5.767
+Dreta de l'Eixample||41.396|2.167
+Llefià||41.438|2.220
+Mislata||39.475|-0.418
+Colmenar Viejo||40.659|-3.768
+Pinto||40.241|-3.700
+Barajas de Madrid||40.474|-3.578
+Boadilla del Monte||40.405|-3.878
+Figueres||42.266|2.962
+Adeje||28.123|-16.726
+Sant Feliu de Llobregat||41.383|2.050
+Basauri||43.240|-2.886
+Lucena||37.409|-4.485
+l'Antiga Esquerra de l'Eixample||41.389|2.155
+Tres Cantos||40.601|-3.708
+Sants||41.374|2.138
+La Orotava||28.391|-16.523
+Plasencia||40.031|-6.088
+Alcantarilla||37.969|-1.217
+San Fernando de Henares||40.424|-3.533
+Poble Sec||41.375|2.163
+Mairena del Aljarafe||37.345|-6.064
+Manacor||39.570|3.210
+Écija||37.542|-5.083
+Puerto Real||36.528|-6.190
+Blanes||41.674|2.790
+Granadilla de Abona||28.119|-16.576
+Vic||41.930|2.255
+Soria||41.764|-2.469
+Lloret de Mar||41.700|2.846
+Miranda de Ebro||42.687|-2.947
+Andújar||38.039|-4.051
+Igualada||41.581|1.617
+Errenteria||43.312|-1.902
+Rincón de la Victoria||36.717|-4.276
+Sant Antoni||41.379|2.159
+Burjassot||39.510|-0.413
+Vilafranca del Penedès||41.346|1.697
+el Camp de l'Arpa del Clot||41.412|2.182
+Tomelloso||39.158|-3.022
+Ontinyent||38.822|-0.606
+Narón||43.502|-8.191
+Vilagarcía de Arousa||42.596|-8.764
+Los Realejos||28.385|-16.583
+Ripollet||41.497|2.157
+Ronda||36.742|-5.167
+Los Palacios y Villafranca||37.162|-5.924
+Arucas||28.120|-15.523
+Llucmajor||39.491|2.891
+el Guinardó||41.419|2.174
+Realejo Alto||28.376|-16.586
+La Rinconada||37.486|-5.981
+El Vendrell||41.217|1.533
+Don Benito||38.956|-5.862
+Puerto del Rosario||28.500|-13.863
+Úbeda||38.013|-3.370
+Teruel||40.346|-1.106
+Villena||38.637|-0.866
+Mazarrón||37.599|-1.315
+Cieza||38.240|-1.420
+Tortosa||40.812|0.522
+Alhaurín de la Torre||36.664|-4.561
+Yecla||38.614|-1.115
+San Pedro de Alcántara||36.488|-4.991
+Tudela||42.062|-1.605
+Burriana||39.889|-0.085
+Águilas||37.406|-1.583
+el Camp d'en Grassot i Gràcia Nova||41.406|2.165
+Villajoyosa||38.508|-0.233
+Sant Adrià de Besòs||41.431|2.219
+el Poblenou||41.404|2.204
+Almendralejo||38.683|-6.407
+Olot||42.181|2.490
+Montcada i Reixac||41.483|2.183
+Oleiros||43.333|-8.317
+Marratxí||39.621|2.725
+Maspalomas||27.761|-15.586
+Aranda de Duero||41.670|-3.689
+Azuqueca de Henares||40.566|-3.268
+Cambrils||41.070|1.059
+Puerto de la Cruz||28.414|-16.549
+Sant Joan Despí||41.367|2.057
+Fort Pienc||41.395|2.179
+El Carmel||41.418|2.159
+Galapagar||40.578|-4.004
+Santa Pola||38.192|-0.566
+Castro-Urdiales||43.383|-3.220
+Javea||38.783|0.167
+Torre-Pacheco||37.743|-0.954
+San Javier||37.806|-0.837
+Camargo||43.407|-3.885
+Santa Eulària des Riu||38.985|1.534
+Arcos de la Frontera||36.751|-5.811
+Leioa||43.327|-2.989
+Valdepeñas||38.762|-3.385
+Barberà del Vallès||41.516|2.125
+Carballo||43.213|-8.691
+Hellín||38.511|-1.701
+San Andrés del Rabanedo||42.612|-5.617
+Xirivella||39.466|-0.426
+Alcázar de San Juan||39.390|-3.208
+Manises||39.491|-0.463
+la Marina de Port||41.360|2.140
+Alaquàs||39.456|-0.461
+Oliver-Valdefierro||41.645|-0.933
+Puente-Genil||37.389|-4.767
+Redondela||42.283|-8.610
+Atamaría||37.600|-0.807
+Pinar de Chamartín||40.479|-3.668
+Puerto del Carmen||28.923|-13.666
+Salt||41.975|2.793
+Aldaia||39.466|-0.460
+Arteixo||43.305|-8.507
+Calp||38.645|0.044
+Sestao||43.310|-3.007
+Xàtiva||38.990|-0.519
+Ingenio||27.919|-15.434
+Inca||39.721|2.911
+el Putxet i el Farró||41.407|2.144
+San Roque||36.211|-5.384
+Galdakao||43.231|-2.843
+Totana||37.769|-1.502
+Rota||36.625|-6.362
+Ciutadella||40.001|3.841
+La Sagrera||41.423|2.186
+Maó||39.889|4.266
+la Verneda i la Pau||41.424|2.203
+Agüimes||27.905|-15.446
+Sueca||39.203|-0.311
+Crevillente||38.250|-0.810
+Morón de la Frontera||37.121|-5.454
+Oliva||38.920|-0.119
+Sant Pere de Ribes||41.260|1.774
+Carmona||37.471|-5.646
+Algemesí||39.190|-0.436
+Vinaròs||40.470|0.476
+Durango||43.171|-2.634
+Culleredo||43.288|-8.389
+Coria del Río||37.288|-6.054
+Sant Vicenç dels Horts||41.393|2.007
+Almuñécar||36.734|-3.691
+Sitges||41.235|1.812
+Ribeira||42.746|-8.444
+Eibar||43.185|-2.472
+Premià de Mar||41.492|2.365
+el Clot||41.410|2.191
+Santa Uxía de Ribeira||42.554|-8.991
+Novelda||38.385|-0.768
+Catarroja||39.400|-0.400
+Amés||42.904|-8.656
+Martorell||41.474|1.931
+Horta||41.436|2.157
+Benicarló||40.416|0.427
+Salou||41.077|1.142
+Villarrobledo||39.270|-2.601
+Níjar||36.967|-2.206
+El Campello||38.429|-0.398
+Villaviciosa de Odón||40.358|-3.904
+Lebrija||36.921|-6.075
+Caravaca||38.106|-1.863
+Sant Andreu de la Barca||41.447|1.972
+la Prosperitat||41.443|2.182
+Pineda de Mar||41.628|2.689
+Sant Martí de Provençals||41.420|2.196
+Camas||37.402|-6.033
+Marín||42.391|-8.701
+Lepe||37.255|-7.204
+Villanueva de la Serena||38.977|-5.797
+Almozara||41.661|-0.902
+el Baix Guinardó||41.412|2.168
+Cangas do Morrazo||42.264|-8.785
+Almansa||38.869|-1.097
+Onda||39.965|-0.260
+Jumilla||38.479|-1.325
+Vilapicina i la Torre Llobeta||41.429|2.174
+La Bonanova||41.406|2.132
+Quart de Poblet||39.481|-0.439
+Valls||41.286|1.250
+Santa Perpètua de Mogoda||41.533|2.183
+Almassora||39.947|-0.063
+Iturrama||42.808|-1.658
+Sarrià||41.403|2.116
+Calahorra||42.305|-1.965
+Martos||37.721|-3.973
+Porta||41.435|2.179
+Gáldar||28.147|-15.650
+Adra||36.748|-3.021
+Sants - Badal||41.375|2.128
+Candelaria||28.355|-16.373
+Calafell||41.200|1.568
+Erandio||43.304|-2.974
+Cullera||39.167|-0.250
+Ibi||38.625|-0.572
+Molins de Rei||41.417|2.017
+la Maternitat i Sant Ramon||41.381|2.117
+Icod de los Vinos||28.372|-16.712
+Montilla||37.586|-4.638
+Altea||38.599|-0.051
+San Pedro del Pinatar||37.836|-0.791
+Tacoronte||28.477|-16.410
+Paiporta||39.428|-0.418
+Priego de Córdoba||37.438|-4.195
+Baza||37.491|-2.773
+Alhaurín el Grande||36.643|-4.687
+Olesa de Montserrat||41.544|1.894
+el Besòs i el Maresme||41.413|2.217
+Cambre||43.294|-8.347
+Ponteareas||42.175|-8.504
+Castellar del Vallès||41.617|2.083
+Barbate||36.192|-5.922
+Sant Pere, Santa Caterina i La Ribera||41.385|2.182
+Vícar||36.832|-2.643
+Alcalá la Real||37.461|-3.923
+Tomares||37.373|-6.046
+Llíria||39.629|-0.598
+Zarautz||43.284|-2.170
+Primer Ensanche||42.815|-1.649
+Segundo Ensanche||42.814|-1.643
+Mutxamel||38.416|-0.445
+Mejorada del Campo||40.393|-3.482
+Alboraya||39.500|-0.350
+Palafrugell||41.917|3.163
+Los Barrios||36.185|-5.492
+El Masnou||41.480|2.319
+Ciempozuelos||40.159|-3.621
+Barañáin||42.806|-1.677
+Arrasate / Mondragón||43.064|-2.490
+Navas||41.418|2.186
+Pilar de la Horadada||37.866|-0.793
+Carrizal||27.912|-15.406
+La Oliva||28.611|-13.929
+Torre del Mar||36.742|-4.093
+Sant Feliu de Guíxols||41.783|3.033
+San Juan de Alicante||38.401|-0.436
+Calatayud||41.354|-1.643
+Moncada||39.546|-0.396
+A Estrada||42.689|-8.488
+Coín||36.659|-4.756
+Esparreguera||41.538|1.870
+Sant Antoni de Portmany||38.981|1.304
+Nerja||36.753|-3.874
+Almonte||37.265|-6.517
+Torrelodones||40.577|-3.927
+Laguna de Duero||41.582|-4.723
+Carcaixent||39.122|-0.448
+Mogán||27.884|-15.725
+Palma del Río||37.700|-5.281
+Navalcarnero||40.289|-4.012
+Loja||37.169|-4.151
+Medina del Campo||41.312|-4.914
+Armilla||37.144|-3.625
+Cabra||37.472|-4.442
+Isla Cristina||37.200|-7.317
+Cártama||36.711|-4.633
+Requena||39.488|-1.100
+Illescas||40.122|-3.847
+Lalín||42.661|-8.113
+Amposta||40.710|0.579
+Las Torres de Cotillas||38.028|-1.242
+l'Alfàs del Pi||38.581|-0.103
+Conil de la Frontera||36.277|-6.088
+Baena||37.617|-4.322
+Vila-seca||41.111|1.148
+Alfafar||39.417|-0.383
+Pájara||28.350|-14.108
+Maracena||37.208|-3.635
+San Juan de Aznalfarache||37.358|-6.037
+Los Llanos de Aridane||28.659|-17.918
+Bétera||39.591|-0.462
+Manlleu||42.002|2.285
+Guía de Isora||28.212|-16.779
+Rojales||38.088|-0.725
+Mairena del Alcor||37.373|-5.750
+Ribarroja del Turia||39.546|-0.571
+La Pobla de Vallbona||39.597|-0.555
+Guadix||37.299|-3.139
+Ayamonte||37.213|-7.408
+Provenals del Poblenou||41.411|2.203
+Algete||40.597|-3.497
+Roses||42.262|3.177
+Aspe||38.345|-0.767
+Montecanal||41.630|-0.939
+Natahoyo||43.540|-5.682
+Alhama de Murcia||37.851|-1.425
+Tías||28.961|-13.645
+Picassent||39.364|-0.459
+Marchena||37.329|-5.417
+Moguer||37.276|-6.839
+Monforte de Lemos||42.522|-7.514
+San Isidro||28.076|-16.558
+Vilassar de Mar||41.505|2.392
+Teguise||29.060|-13.564
+Lora del Río||37.659|-5.528
+Hernani||43.266|-1.976
+El Arahal||37.263|-5.545
+Manzanares||38.999|-3.370
+Santa Brígida||28.032|-15.504
+Almoradí||38.109|-0.792
+Benavente||42.002|-5.678
+Alcúdia||39.853|3.121
+Puçol||39.617|-0.300
+Moaña||42.278|-8.739
+Silla||39.363|-0.412
+Boiro||42.647|-8.885
+Bailén||38.096|-3.778
+Calella||41.614|2.654
+Bormujos||37.374|-6.072
+Chipiona||36.737|-6.437
+Daimiel||39.070|-3.615
+San Bartolomé||29.001|-13.613
+La Bordeta||41.374|2.144
+Malgrat de Mar||41.647|2.741
+Sant Quirze del Vallès||41.533|2.083
+El Viso del Alcor||37.391|-5.720
+Banyoles||42.117|2.767
+Laudio / Llodio||43.143|-2.962
+Felanitx||39.470|3.148
+San Martín de la Vega||40.207|-3.571
+Archena||38.116|-1.300
+Tavernes de la Valldigna||39.072|-0.266
+Burlata||42.826|-1.617
+Palamós||41.848|3.129
+Humanes de Madrid||40.250|-3.831
+Benicàssim||40.050|0.067
+Tolosa||43.135|-2.078
+Nigrán||42.142|-8.807
+Aljaraque||37.270|-7.023
+Callosa de Segura||38.125|-0.878
+Cartaya||37.281|-7.151
+San Lorenzo de El Escorial||40.591|-4.147
+la Nucia||38.614|-0.127
+Osuna||37.238|-5.103
+Oria||43.255|-2.019
+Amorebieta||43.217|-2.733
+Teo||42.750|-8.500
+Zubia||37.119|-3.584
+Tarifa||36.014|-5.607
+Lasarte||43.268|-2.022
+La Unión||37.619|-0.878
+Utebo||41.708|-0.999
+Pozoblanco||38.379|-4.848
+Güimar||28.311|-16.413
+Huércal-Overa||37.389|-1.943
+Parets del Vallès||41.575|2.233
+Porriño||42.162|-8.620
+El Astillero||43.401|-3.821
+Ejea de los Caballeros||42.126|-1.137
+Sanxenxo||42.400|-8.807
+Vilaseca||42.062|2.255
+La Pineda||41.076|1.185
+Tui||42.047|-8.644
+Pollença||39.877|3.016
+Navalmoral de la Mata||39.892|-5.541
+Ermitagaña||42.811|-1.664
+Berga||42.104|1.846
+Playa del Ingles||27.757|-15.579
+Castilleja de la Cuesta||37.386|-6.053
+Albolote||37.231|-3.655
+Santa Cruz de la Palma||28.684|-17.764
+Monzón||41.911|0.194
+Villaquilambre||42.647|-5.558
+Ubrique||36.678|-5.446
+Mula||38.041|-1.490
+Bermeo||43.421|-2.722
+Barbastro||42.036|0.127
+Torrox||36.758|-3.952
+Caldes de Montbui||41.633|2.167
+Sant Celoni||41.689|2.490
+Villanueva de la Cañada||40.447|-4.004
+Balaguer||41.791|0.811
+Cardedeu||41.640|2.357
+L'Eliana||39.567|-0.533
+Tàrrega||41.647|1.140
+Las Tres Torres||41.400|2.129
+La Solana||38.944|-3.238
+Las Cabezas de San Juan||36.984|-5.939
+Hondarribia||43.369|-1.796
+Zafra||38.425|-6.417
+Alcañiz||41.050|-0.133
+Las Gabias||37.135|-3.670
+Guardamar del Segura||38.090|-0.656
+Baeza||37.994|-3.471
+Ermua||43.187|-2.503
+Gernika-Lumo||43.317|-2.683
+Viveiro||43.662|-7.593
+Montijo||38.908|-6.618
+Cehegín||38.092|-1.798
+Seseña||40.105|-3.698
+Mungia||43.355|-2.845
+San Miguel De Abona||28.098|-16.617
+La Roda||39.207|-2.157
+Poio||42.448|-8.686
+El Grao||39.974|0.013
+Canovelles||41.617|2.283
+Pasaia||43.325|-1.927
+Corvera de Asturias||43.536|-5.889
+Hostafrancs||41.377|2.143
+La Carolina||38.276|-3.615
+Barri Gòtic||41.384|2.176
+Sant Just Desvern||41.384|2.068
+Tarancón||40.009|-3.007
+les Roquetes||41.448|2.175
+Los Alcázares||37.744|-0.850
+Vallcarca||41.412|2.144
+el Turó de la Peira||41.432|2.169
+Carlet||39.227|-0.521
+Sant Carles de la Ràpita||40.617|0.600
+Montornès del Vallès||41.542|2.267
+Albal||39.400|-0.417
+Vilalba||43.298|-7.681
+Santafé||37.189|-3.719
+Atarfe||37.225|-3.687
+Tordera||41.699|2.719
+Santomera||38.061|-1.049
+Benetússer||39.423|-0.397
+Arenys de Mar||41.582|2.549
+Torredembarra||41.145|1.399
+la Barceloneta||41.380|2.190
+Massamagrell||39.567|-0.333
+la Guineueta||41.439|2.169
+Villanueva del Pardillo||40.490|-3.964
+Berja||36.847|-2.950
+Béjar||40.386|-5.763
+Campo de Criptana||39.405|-3.125
+la Garriga||41.683|2.283
+El Escorial||40.583|-4.128
+el Parc i la Llacuna del Poblenou||41.399|2.190
+La Algaba||37.463|-6.011
+Huércal de Almería||36.885|-2.438
+Vecindario||27.846|-15.445
+Guadarrama||40.673|-4.089
+Sarriguren||42.813|-1.598
+Villaviciosa||43.481|-5.436
+Punta Umbría||37.182|-6.966
+Bergara||43.115|-2.417
+Andoain||43.217|-2.025
+Mos||43.157|-7.550
+Santa Marta de Tormes||40.951|-5.627
+Torre del Campo||37.771|-3.897
+Teulada||38.729|0.104
+Cangas del Narcea||43.183|-6.550
+Sada||43.356|-8.258
+Arnedo||42.228|-2.101
+Verín||41.941|-7.438
+Azpeitia||43.182|-2.267
+Paracuellos de Jarama||40.504|-3.528
+Piera||41.522|1.751
+Mollerussa||41.633|0.900
+Fraga||41.523|0.349
+Estella-Lizarra||42.672|-2.032
+Las Matas||40.558|-3.892
+O Barco de Valdeorras||42.416|-6.990
+Pola de Laviana||43.245|-5.563
+Torredonjimeno||37.767|-3.958
+Chiva||39.467|-0.717
+Fene||43.450|-8.150
+el Congrés i els Indians||41.425|2.181
+Lliçà d'Amunt||41.617|2.233
+Canet de Mar||41.591|2.581
+O Carballiño||42.432|-8.079
+Ciudad Rodrigo||40.600|-6.533
+Vallirana||41.387|1.932
+Guia||28.140|-15.633
+Santa Úrsula||28.426|-16.489
+Llanes||43.420|-4.755
+Lugones||43.403|-5.812
+Miguelturra||38.964|-3.890
+Vera||37.243|-1.859
+Puerto Lumbreras||37.563|-1.810
+Sóller||39.766|2.715
+Canals||38.963|-0.584
+Bollullos par del Condado||37.341|-6.540
+Aguadulce||36.814|-2.572
+Corbera de Llobregat||41.417|1.920
+Gondomar||42.112|-8.750
+Arroyomolinos||40.270|-3.919
+La Llagosta||41.514|2.193
+Manilva||36.376|-5.250
+Torelló||42.046|2.267
+Llanera||43.462|-5.931
+Cubelles||41.208|1.673
+Cambados||42.512|-8.813
+Betanzos||43.280|-8.215
+Tuineje||28.324|-14.047
+Corralejo||28.731|-13.867
+Beasain||43.050|-2.201
+Valdés||36.758|-4.242
+Pinos Puente||37.251|-3.750
+Aguilar||37.515|-4.657
+Sarria||42.781|-7.414
+Nules||39.854|-0.156
+Diagonal Mar||41.409|2.216
+Jaca||42.569|-0.550
+Alora||36.824|-4.706
+Pilas||37.303|-6.301
+Villafranca de los Barros||38.561|-6.338
+Zizur Mayor||42.788|-1.691
+Tomiño||41.988|-8.755
+la Salut||41.412|2.154
+Godella||39.533|-0.417
+Alginet||39.267|-0.467
+Benissa||38.715|0.048
+La Carlota||37.674|-4.931
+Socuéllamos||39.286|-2.792
+Ogíjares||37.119|-3.608
+Torrijos||39.982|-4.283
+La Seu d'Urgell||42.359|1.461
+Monóvar||38.438|-0.841
+Cuevas del Almanzora||37.297|-1.882
+Abarán||38.206|-1.399
+Vejer de la Frontera||36.252|-5.967
+Gines||37.386|-6.077
+Teror||28.061|-15.549
+Mont-roig del Camp||41.087|0.959
+Coria||39.984|-6.536
+Alpedrete||40.659|-4.025
+Valverde del Camino||37.575|-6.754
+sa Pobla||39.769|3.024
+Ruayer||43.054|-5.550
+Pola de Lena||43.161|-5.829
+el Bon Pastor||41.437|2.202
+Ordes||43.077|-8.409
+Sanlúcar la Mayor||37.388|-6.203
+Salobreña||36.743|-3.587
+Quintanar de la Orden||39.594|-3.042
+Santanyí||39.355|3.129
+Vilanova del Camí||41.572|1.638
+Espartinas||37.382|-6.126
+Estepa||37.293|-4.879
+Pola de Siero||43.392|-5.663
+Laredo||43.410|-3.416
+Villamartín||36.860|-5.645
+Bullas||38.047|-1.672
+Bolaños de Calatrava||38.907|-3.663
+Brenes||37.549|-5.871
+Arrigorriaga||43.210|-2.886
+Utiel||39.567|-1.200
+Meco||40.553|-3.329
+Sopela||43.379|-2.983
+Bueu||42.325|-8.785
+Verdun||41.443|2.176
+Cunit||41.198|1.636
+Haro||42.576|-2.848
+Gibraleón||37.376|-6.969
+Sant Sadurní d'Anoia||41.426|1.785
+Son Servera||39.621|3.360
+Benifaió||39.284|-0.426
+Jódar||37.841|-3.353
+La Puebla del Río||37.268|-6.063
+Castelló d'Empúries||42.257|3.074
+Baiona||42.117|-8.850
+Astorga||42.459|-6.056
+Santiago del Teide||28.294|-16.816
+Churriana de la Vega||37.145|-3.646
+Castellbisbal||41.475|1.982
+Olivenza||38.683|-7.100
+Capdepera||39.702|3.435
+Peñarroya-Pueblonuevo||38.300|-5.267
+Pedralbes||41.390|2.110
+Rianxo||42.650|-8.818
+Deltebre||40.719|0.708
+Albatera||38.179|-0.871
+Santa Coloma de Farners||41.867|2.667
+Arroyo de la Encomienda||41.610|-4.797
+Andratx||39.576|2.420
+Medina Sidonia||36.457|-5.927
+Argentona||41.553|2.401
+Torroella de Montgrí||42.043|3.127
+Moralzarzal||40.678|-3.971
+Santoña||43.444|-3.458
+Velilla de San Antonio||40.365|-3.485
+Santa Margalida||39.701|3.102
+Abrera||41.517|1.901
+Los Corrales de Buelna||43.264|-4.073
+Cocentaina||38.740|-0.440
+As Pontes de García Rodríguez||43.453|-7.852
+la Teixonera||41.423|2.147
+Madridejos||39.468|-3.532
+Tafalla||42.527|-1.674
+L'Alcúdia||39.197|-0.505
+La Puebla de Cazalla||37.222|-5.312
+Huétor Vega||37.145|-3.570
+Villacarrillo||38.116|-3.085
+Santa Cruz de Bezana||43.444|-3.903
+Azkoitia||43.177|-2.311
+Sonseca||39.677|-3.974
+O Grove||42.494|-8.865
+Elgoibar||43.216|-2.413
+Tarazona||41.905|-1.727
+Villarrubia de los Ojos||39.221|-3.608
+Oropesa del Mar||40.091|0.141
+Albox||37.389|-2.149
+Alberic||39.117|-0.517
+Laracha||43.254|-8.585
+l'Alcora||40.067|-0.200
+Tineo||43.338|-6.415
+Alcaudete||37.591|-4.082
+Pallejà||41.424|1.995
+San Agustín del Guadalix||40.679|-3.616
+Pego||38.843|-0.117
+Guillena||37.543|-6.056
+Ripoll||42.201|2.190
+La Bañeza||42.300|-5.898
+Picanya||39.433|-0.433
+Valdemorillo||40.501|-4.067
+Grado||43.388|-6.074
+Benaguasil||39.600|-0.583
+Puerto Rico||27.789|-15.710
+Mancha Real||37.786|-3.612
+Fuensalida||40.053|-4.207
+Beniel||38.046|-1.002
+Consuegra||39.462|-3.608
+Peligros||37.232|-3.629
+Oñati||43.033|-2.410
+Alcalá del Río||37.518|-5.982
+Fuente Palmera||37.705|-5.100
+Sant Joan de Vilatorrada||41.745|1.805
+Calasparra||38.230|-1.700
+Santa Ponsa||39.509|2.477
+Alovera||40.594|-3.245
+Vilanova de Arousa||42.564|-8.828
+Luanco||43.615|-5.793
+Tegueste||28.517|-16.317
+Villablino||42.939|-6.319
+Villacañas||39.624|-3.338
+Calonge||41.859|3.079
+Cantillana||37.610|-5.825
+Alcanar||40.543|0.481
+Rute||37.327|-4.368
+Mora||39.685|-3.774
+Santa Comba||43.033|-8.809
+la Font de la Guatlla||41.370|2.145
+Illora||37.288|-3.881
+Coll d'en Rabassa||39.551|2.695
+Jimena de la Frontera||36.435|-5.454
+La Palma del Condado||37.386|-6.552
+Meliana||39.533|-0.333
+la Bisbal d'Empordà||41.950|3.050
+Sabiñánigo||42.519|-0.366
+Castell-Platja d'Aro||41.818|3.067
+Antigua||28.423|-14.014
+Ciutat Meridiana||41.461|2.175
+Atarrabia||42.832|-1.607
+Miajadas||39.151|-5.908
+Caudete||38.707|-0.987
+Castalla||38.597|-0.672
+Reinosa||43.000|-4.138
+Montgat||41.469|2.280
+la Trinitat Vella||41.452|2.193
+Jerez de los Caballeros||38.321|-6.773
+La Roca del Vallès||41.583|2.333
+s'Arenal||39.500|2.750
+Talayuela||39.987|-5.610
+Sant Andreu de Llavaneres||41.567|2.483
+Ceuti||38.079|-1.275
+Xinzo de Limia||42.063|-7.725
+l'Escala||42.126|3.133
+Zumarraga||43.089|-2.314
+Amurrio||43.050|-3.000
+Bembibre||42.618|-6.415
+Buñol||39.417|-0.783
+Villanueva de Córdoba||38.323|-4.629
+Sax||38.537|-0.818
+Caldas de Reis||42.605|-8.642
+El Casar||38.531|-5.925
+Playa Blanca||28.864|-13.828
+Nazaret||29.038|-13.564
+La Manga del Mar Menor||37.641|-0.717
+Muros||42.776|-9.060
+Montoro||38.024|-4.383
+La Gangosa Vistasol||36.806|-2.622
+Campos||39.431|3.019
+Sangonera la Verde||37.929|-1.208
+Foz||43.569|-7.254
+Porto do Son||42.725|-9.005
+Cuéllar||41.402|-4.315
+Alfaro||42.180|-1.750
+Salvatierra de Miño||42.083|-8.500
+Toro||41.524|-5.395
+Ondarroa||43.317|-2.417
+Piedras Blancas||43.559|-5.976
+la Font d'en Fargues||41.425|2.165
+Fuente-Álamo de Murcia||37.724|-1.170
+A Pobra do Caramiñal||42.603|-8.938
+Zierbena||43.350|-3.083
+la Vila Olímpica del Poblenou||41.391|2.197
+Fernán-Núñez||37.670|-4.726
+Ribadeo||43.537|-7.041
+Chantada||42.609|-7.771
+Trujillo||39.458|-5.882
+Huétor-Tájar||37.198|-4.047
+Tocina||37.609|-5.734
+Padrón||42.739|-8.661
+Tavernes Blanques||39.500|-0.367
+Silleda||42.696|-8.247
+Navia||43.535|-6.719
+Mengibar||37.970|-3.809
+San Sebastián de la Gomera||28.092|-17.113
+Can Baró||41.417|2.162
+Binéfar||41.851|0.294
+Alella||41.494|2.295
+Puigcerdà||42.432|1.928
+Sant Cristòfol de les Fonts||42.170|2.499
+Sedaví||39.433|-0.383
+Yaiza||28.957|-13.765
+Olivares||37.418|-6.156
+Zumaia||43.295|-2.253
+Cervera||41.670|1.272
+Montmeló||41.550|2.242
+Villanueva del Arzobispo||38.168|-3.007
+Alaior||39.930|4.140
+Valsequillo de Gran Canaria||27.986|-15.497
+Ortuella||43.311|-3.056
+Almagro||38.889|-3.711
+Moratalla||38.189|-1.892
+Olvera||36.934|-5.267
+Archidona||37.097|-4.389
+Cassà de la Selva||41.888|2.875
+La Victoria de Acentejo||28.432|-16.462
+Piloña||43.350|-5.367
+Es Molinar||39.561|2.675
+Segorbe||39.850|-0.483
+Solsona||41.994|1.517
+Burela de Cabo||43.650|-7.400
+Tordesillas||41.502|-5.001
+Azuaga||38.267|-5.683
+Berriozar||42.831|-1.666
+Huéscar||37.811|-2.541
+Alcàsser||39.368|-0.444
+Sauzal||28.467|-16.417
+Binissalem||39.687|2.844
+Bornos||36.817|-5.744
+Sant Vicenç de Castellet||41.667|1.867
+Castro del Río||37.691|-4.481
+Santiago de la Ribera||37.797|-0.805
+Cabezón de la Sal||43.308|-4.236
+Villalbilla||40.430|-3.299
+Caspe||41.234|-0.039
+Cazorla||37.915|-3.003
+Campillos||37.048|-4.863
+Empuriabrava||42.247|3.121
+Moraleja||40.067|-6.660
+Muro del Alcoy||38.781|-0.436
+Matadepera||41.599|2.026
+Palos de la Frontera||37.235|-6.895
+San Nicolás||27.989|-15.781
+Fortuna||38.181|-1.126
+Zalla||43.233|-3.133
+Los Santos de Maimona||38.450|-6.383
+Malagón||39.167|-3.854
+Guardo||42.790|-4.848
+Outes||42.862|-8.902
+Gelves||37.335|-6.026
+Andorra||40.977|-0.447
+Tobarra||38.592|-1.692
+Herencia||39.366|-3.357
+Puig||39.589|-0.303
+Bujalance||37.896|-4.381
+La Mojonera||37.292|-2.437
+Brunete||40.405|-3.998
+Pedro Muñoz||39.403|-2.947
+Nájera||42.418|-2.729
+El Cuervo||36.853|-6.038
+Santa Maria de Palautordera||41.694|2.446
+Bargas||39.941|-4.020
+Alguazas||38.054|-1.251
+Castellet||41.263|1.634
+La Matanza de Acentejo||28.452|-16.447
+La Puebla de Montalbán||39.863|-4.359
+Arévalo||41.063|-4.720
+Vega de San Mateo||28.009|-15.533
+Coristanco||43.200|-8.750
+Santa Marta de Ortigueira||43.683|-7.850
+L'Olleria||38.917|-0.550
+Marmolejo||38.045|-4.170
+Sentmenat||41.609|2.135
+Costa Teguise||28.998|-13.499
+Corella||42.115|-1.786
+Santiponce||37.436|-6.041
+Hinojosa del Duque||38.501|-5.147
+Quintanar del Rey||39.333|-1.933
+El Plan||37.650|-1.017
+Moya||28.111|-15.583
+Almodóvar del Río||37.811|-5.020
+Griñón||40.212|-3.855
+Onil||38.626|-0.673
+la Trinitat Nova||41.451|2.185
+Almussafes||39.283|-0.417
+Cedeira||43.660|-8.057
+Es Castell||39.878|4.290
+Pulpí||37.412|-1.745
+Jijona||38.541|-0.503
+Altsasu||42.900|-2.165
+Villa del Río||37.981|-4.290
+El entrego||43.288|-5.638
+Arenys de Munt||41.614|2.540
+Cee||42.955|-9.188
+La Rambla||37.608|-4.740
+Posadas||37.802|-5.107
+Porto Cristo||39.540|3.333
+Aracena||37.894|-6.561
+Pizarra||36.765|-4.708
+Fuentes de Andalucía||37.464|-5.346
+el Coll||41.417|2.147
+Valencina de la Concepción||37.416|-6.074
+Tauste||41.918|-1.253
+Guareña||38.860|-6.100
+L'Ametlla del Vallès||41.667|2.267
+Aguilar de Campoo||42.795|-4.259
+Padul||37.025|-3.627
+Can Picafort||39.766|3.155
+Cheste||39.483|-0.683
+Lekeitio||43.364|-2.505
+Daganzo de Arriba||40.543|-3.455
+Villanueva de Castellón||39.077|-0.512
+Reocín||43.339|-4.094
+Trigueros||37.386|-6.827
+Carboneras||36.997|-1.897
+Cabanillas del Campo||40.634|-3.229
+Candás||43.589|-5.767
+Lomo de Arico||28.167|-16.483
+Colindres||43.397|-3.454
+Bigues i Riells||41.683|2.233
+Colmenarejo||40.561|-4.017
+Cervelló||41.396|1.959
+Masquefa||41.504|1.811
+Dolores||38.140|-0.771
+Sallent||41.826|1.895
+Firgas||28.107|-15.563
+Hoyo de Manzanares||40.623|-3.907
+Breña Alta||28.650|-17.783
+Pinoso||38.402|-1.042
+Santa Coloma de Cervelló||41.367|2.014
+Paradas||37.290|-5.497
+La Pobla de Farnals||39.566|-0.284
+Negreira||42.904|-8.743
+El Paso||28.650|-17.883
+Tiana||41.482|2.267
+Velez Rubio||37.648|-2.077
+Elorrio||43.129|-2.541
+Palmanova||39.525|2.539
+Playa de San Juan||28.182|-16.817
+Canyelles||41.445|2.163
+Iznalloz||37.393|-3.528
+Las Pedroñeras||39.450|-2.674
+Suances||43.433|-4.043
+Colmenar de Oreja||40.107|-3.385
+San Martín de Valdeiglesias||40.362|-4.398
+Tona||41.848|2.228
+Porcuna||37.871|-4.185
+Garrucha||37.181|-1.823
+Ocaña||39.958|-3.498
+Dúrcal||36.988|-3.566
+Argamasilla de Alba||39.129|-3.092
+Almodóvar del Campo||38.709|-4.179
+Sant Genís dels Agudells||41.425|2.130
+Briviesca||42.550|-3.323
+Montellano||36.995|-5.571
+Valdoviño||43.600|-8.133
+San Juan del Puerto||37.317|-6.841
+Malpica||43.323|-8.811
+Castuera||38.732|-5.544
+Puerto Serrano||36.922|-5.543
+Trebujena||36.871|-6.176
+Torreperogil||38.035|-3.290
+San Clemente||39.404|-2.428
+Constantina||37.867|-5.617
+El Álamo||40.231|-3.994
+Benalup-Casas Viejas||36.344|-5.813
+Fuente del Maestre||38.527|-6.448
+Cercedilla||40.741|-4.056
+Vilamarxant||39.569|-0.625
+Llagostera||41.827|2.894
+Santa María de Cayón||43.308|-3.837
+Cintruénigo||42.079|-1.805
+Villaverde del Río||37.589|-5.874
+Jaraíz de la Vera||40.060|-5.754
+Arroyo de la Luz||39.485|-6.584
+Artà||39.693|3.350
+La Almunia de Doña Godina||41.477|-1.375
+Montblanc||41.376|1.162
+Montefrío||37.323|-4.009
+Cangas de Onís||43.351|-5.129
+Alcalà de Xivert||40.300|0.233
+Muro||39.737|3.056
+Arzúa||42.933|-8.150
+Iscar||41.361|-4.533
+Pedreguer||38.793|0.034
+Arenas de San Pedro||40.210|-5.087
+Tarazona de la Mancha||39.250|-1.917
+Redován||38.116|-0.910
+Bollullos de la Mitación||37.340|-6.137
+Centelles||41.797|2.219
+Membrilla||38.972|-3.343
+Bergondo||43.317|-8.233
+Sevilla La Nueva||40.348|-4.027
+Camariñas||43.131|-9.182
+Esparragal||38.033|-1.083
+Villarejo de Salvanés||40.167|-3.273
+Cox||38.142|-0.887
+Oroso||42.983|-8.433
+Salas||43.412|-6.260
+Aretxabaleta||43.034|-2.505
+Cabrils||41.528|2.370
+Tudela de Duero||41.584|-4.581
+Cenes de la Vega||37.160|-3.535
+Lorquí||38.083|-1.251
+San Miguel de Salinas||37.980|-0.789
+Ulldecona||40.597|0.447
+Peñaranda de Bracamonte||40.901|-5.200
+Albaida||38.838|-0.517
+Ribadesella||43.461|-5.060
+Olula del Río||37.354|-2.298
+Cala Rajada||39.712|3.463
+Manzanares el Real||40.726|-3.863
+Herrera||37.364|-4.850
+Súria||41.833|1.750
+Los Yébenes||39.582|-3.871
+Santo Domingo de la Calzada||42.440|-2.954
+Lardero||42.427|-2.462
+Polinyà||41.550|2.150
+Huelma||37.648|-3.460
+Morata de Tajuña||40.227|-3.433
+Albuñol||36.792|-3.205
+Catral||38.161|-0.802
+Güeñes||43.213|-3.095
+Valga||42.698|-8.640
+Alagón||41.770|-1.119
+Valencia de Alcántara||39.411|-7.244
+Calamonte||38.889|-6.388
+Zuera||41.868|-0.790
+Macael||37.333|-2.301
+Celanova||42.153|-7.955
+Alhama de Granada||37.007|-3.990
+Abanilla||38.205|-1.042
+San Adrián||42.334|-1.935
+Berango||43.365|-2.996
+Blanca||38.179|-1.375
+Rocafort||39.533|-0.400
+Foios||39.533|-0.350
+Guitiriz||43.182|-7.897
+O Rosal||41.935|-8.837
+Mota del Cuervo||39.502|-2.870
+Nerva||37.696|-6.550
+Sant Vicenç de Montalt||41.579|2.509
+Peníscola||40.357|0.407
+Monforte del Cid||38.380|-0.729
+Garachico||28.778|-17.765
+Quesada||37.843|-3.066
+Cudillero||43.562|-6.146
+Cistérniga||41.613|-4.687
+Collado Mediano||40.693|-4.023
+Santaella||37.563|-4.844
+Venta de Baños||41.921|-4.491
+Betxí||39.933|-0.200
+Port de Pollença||39.907|3.081
+Lezo||43.321|-1.897
+Sant Lluís||39.849|4.258
+Prado del Rey||36.788|-5.556
+Monachil||37.133|-3.537
+Aznalcóllar||37.519|-6.270
+Infantes||38.737|-3.012
+Urnieta||43.247|-1.991
+Villabona||43.185|-2.053
+Castro||42.767|-7.583
+Santa Eulàlia de Ronçana||41.650|2.233
+Torres de la Alameda||40.403|-3.358
+La Canonja||41.121|1.181
+Teià||41.498|2.322
+Gerena||37.530|-6.155
+Ondara||38.828|0.017
+Almazán||41.486|-2.531
+Bigastro||38.062|-0.898
+Gelida||41.433|1.867
+Parres||43.350|-5.150
+Corral de Almaguer||39.760|-3.165
+Peralta||42.338|-1.800
+Benigànim||38.950|-0.433
+Llerena||38.233|-6.017
+Abegondo||43.217|-8.283
+Benacazón||37.353|-6.197
+Navàs||41.900|1.878
+Montehermoso||40.088|-6.350
+Castro de Rei||43.209|-7.400
+Oliva de la Frontera||38.276|-6.919
+Riudoms||41.133|1.050
+Algodonales||36.880|-5.405
+Tazacorte||28.642|-17.934
+Costa Calma||28.162|-14.227
+Son Ferrer||39.497|2.501
+Arjona||37.935|-4.055
+Alcalá de los Gazules||36.462|-5.724
+Tremp||42.167|0.895
+La Puebla de Almoradiel||39.599|-3.118
+Torreblanca||40.220|0.197
+Almacelles||41.732|0.437
+Alburquerque||39.221|-7.002
+Yuncos||40.086|-3.871
+Motilla del Palancar||39.567|-1.883
+Puebla de la Calzada||38.894|-6.626
+Constantí||41.154|1.213
+Cabeza del Buey||38.722|-5.219
+Los Silos||28.366|-16.816
+Los Gabatos||37.633|-1.000
+Taradell||41.875|2.287
+Guadassuar||39.187|-0.479
+Nueva-Carteya||37.586|-4.468
+Usurbil||43.272|-2.049
+Navarcles||41.752|1.904
+Begues||41.333|1.933
+Umbrete||37.369|-6.158
+Carral||43.229|-8.355
+Medina de Pomar||42.929|-3.488
+Fuente el Saz||40.632|-3.511
+Mazaricos||42.940|-8.972
+Campanario||38.864|-5.617
+Mugardos||43.460|-8.255
+Ayora||39.059|-1.056
+Meaño||42.447|-8.781
+Nuevo Baztán||40.367|-3.241
+Ribadavia||42.288|-8.144
+Cúllar-Vega||37.154|-3.671
+Peal de Becerro||37.913|-3.121
+Enguera||38.980|-0.687
+Bunyola||39.696|2.700
+Villanueva del Ariscal||37.396|-6.141
+la Vall d'Hebron||41.430|2.148
+Agaete||28.100|-15.700
+Peñafiel||41.602|-4.114
+Fuente Obejuna||38.267|-5.417
+Pereiro de Aguiar||42.345|-7.800
+Villamuriel de Cerrato||41.949|-4.516
+San Ildefonso||40.902|-4.007
+La Guancha||28.373|-16.652
+Mugia||43.104|-9.218
+Pozo Alcón||37.703|-2.934
+Aceuchal||38.646|-6.486
+Cuntis||42.634|-8.563
+Allariz||42.190|-7.802
+Can Pastilla||39.536|2.718
+Casariche||37.294|-4.760
+Villa del Prado||40.279|-4.305
+Vielha||42.702|0.796
+Arafo||28.340|-16.422
+Argamasilla de Calatrava||38.730|-4.076
+Otura||37.088|-3.633
+Agramunt||41.787|1.097
+Ares||43.430|-8.243
+Torrejón de la Calzada||40.199|-3.797
+Olías del Rey||39.944|-3.987
+El Altet||38.273|-0.540
+Alcalá del Valle||36.904|-5.172
+Paterna de Rivera||36.522|-5.866
+Turís||39.383|-0.700
+Lloseta||39.718|2.867
+Benejúzar||38.077|-0.839
+Los Villares||37.691|-3.819
+Gata de Gorgos||38.774|0.085
+Mondariz||42.231|-8.458
+Bonares||37.324|-6.681
+Deba||43.296|-2.352
+Beas de Segura||38.252|-2.889
+Quintana de la Serena||38.746|-5.672
+Alameda||37.209|-4.659
+Moral de Calatrava||38.830|-3.578
+Buenavista del Norte||28.375|-16.861
+Tinajo||29.063|-13.676
+Cardona||41.914|1.679
+Guijuelo||40.558|-5.671
+Órgiva||36.903|-3.424
+Villanueva del Río y Minas||37.655|-5.714
+Fregenal de la Sierra||38.169|-6.654
+Talavera La Real||38.878|-6.769
+La Campana||37.569|-5.427
+Capellades||41.530|1.687
+Villafranca de los Caballeros||39.428|-3.361
+Carnota||42.823|-9.089
+Miguel Esteban||39.524|-3.076
+Anglès||41.956|2.636
+Mojacar||37.140|-1.851
+Fabero||42.768|-6.627
+Alcarràs||41.567|0.517
+Cacabelos||42.600|-6.724
+Montbau||41.435|2.138
+Miraflores de la Sierra||40.816|-3.762
+Boalo||40.716|-3.917
+Miño||43.350|-8.200
+Santa Cristina d'Aro||41.817|3.000
+Moià||41.811|2.098
+Navas de San Juan||38.184|-3.316
+Sant Pol de Mar||41.602|2.617
+Añover de Tajo||39.989|-3.766
+Algarrobo||36.774|-4.040
+Vedra||42.778|-8.476
+Villanueva del Trabuco||37.028|-4.339
+Candeleda||40.155|-5.240
+Medina de Ríoseco||41.883|-5.044
+El Burgo de Osma||41.586|-3.065
+Castillo de Locubín||37.529|-3.942
+El Molar||40.732|-3.580
+Pedrera||37.226|-4.894
+Camarma de Esteruelas||40.550|-3.373
+Almenara||39.750|-0.217
+Sangüesa/Zangoza||42.575|-1.283
+Gójar||37.105|-3.606
+Illa de Arousa||42.564|-8.873
+Alpicat||41.666|0.556
+Doña Mencía||37.553|-4.356
+El Coronil||37.080|-5.634
+San Juan de la Rambla||28.393|-16.650
+Las Navas del Marqués||40.602|-4.334
+Fisterra||42.905|-9.263
+Tossa de Mar||41.717|2.933
+Outeiro de Rei||43.102|-7.615
+Valverde||27.806|-17.916
+Xeraco,Jaraco||39.033|-0.217
+Estación de Cártama||36.733|-4.617
+Llançà||42.362|3.152
+La Cuesta||41.083|-3.960
+Alcocéber||40.251|0.284
+Fonsagrada||43.124|-7.068
+Meis||42.500|-8.750
+A Rúa||42.400|-7.103
+Guadalix de la Sierra||40.785|-3.693
+Fuente de Cantos||38.250|-6.300
+Artés||41.798|1.954
+Alfacar||37.237|-3.568
+Barrio de la Concepción||37.600|-1.000
+Moncofa||39.809|-0.147
+Vilches||38.207|-3.510
+Benamejí||37.268|-4.541
+Iznájar||37.258|-4.308
+Cervo||43.670|-7.410
+Derio||43.305|-2.881
+Alhendín||37.109|-3.646
+Villanueva de la Torre||40.582|-3.298
+Chinchón||40.140|-3.423
+Mondoñedo||43.400|-7.400
+Almensilla||37.311|-6.110
+Alba de Tormes||40.827|-5.512
+Gironella||42.034|1.880
+Piedrabuena||39.035|-4.175
+Pulianas||37.223|-3.608
+Caniles||37.437|-2.725
+Elexalde||43.415|-2.937
+Sant Joan de Labritja||39.079|1.514
+Haría||29.146|-13.500
+Santa Cruz de Mudela||38.642|-3.466
+Vilafant||42.247|2.938
+Sigüenza||41.069|-2.643
+Mazo||28.609|-17.778
+Loeches||40.383|-3.415
+L'Alcúdia de Crespìns||38.967|-0.583
+Palomares del Río||37.322|-6.059
+Cariño||43.741|-7.867
+Santisteban del Puerto||38.248|-3.208
+Santa Cruz de la Zarza||39.981|-3.188
+Yepes||39.902|-3.625
+La Selva del Camp||41.215|1.139
+Mutriku||43.306|-2.385
+Valverde de la Virgen||42.568|-5.685
+Casar de Cáceres||39.561|-6.419
+Lodosa||42.423|-2.077
+Castilblanco de los Arroyos||37.676|-5.989
+Alaró||39.704|2.792
+Marchamalo||40.667|-3.199
+Navalvillar de Pela||39.094|-5.468
+Hornachuelos||37.833|-5.233
+Vallvidrera, el Tibidabo i les Planes||41.420|2.089
+Montalbán de Córdoba||37.580|-4.749
+La Robla||42.803|-5.629
+Noreña||43.394|-5.707
+Esquivias||40.104|-3.767
+La Calzada de Calatrava||38.703|-3.776
+Simancas||41.591|-4.828
+Becerril de la Sierra||40.717|-3.989
+Madrigueras||39.233|-1.800
+Outeiro||43.145|-7.292
+Porreres||39.514|3.022
+Agost||38.440|-0.638
+Portocolom||39.416|3.257
+Orio||43.279|-2.125
+Touro||42.868|-8.308
+Museros||39.567|-0.350
+Villamayor||40.999|-5.696
+Torrelles de Llobregat||41.350|1.983
+Friol||43.032|-7.795
+Sollana||39.278|-0.382
+Mogente||38.876|-0.751
+Calañas||37.656|-6.880
+Bocairent||38.767|-0.617
+Berriz||43.167|-2.567
+Retamar||36.833|-2.316
+El Carpio||37.941|-4.497
+San Vicente de la Barquera||43.385|-4.399
+La Pobla Llarga||39.083|-0.467
+Roda de Barà||41.186|1.459
+Esporles||39.668|2.579
+Los Molinos||40.716|-4.074
+Mocejón||39.939|-3.917
+La Luisiana||37.526|-5.249
+Alcover||41.263|1.170
+Vegadeo||43.468|-7.054
+Villanueva de Algaidas||37.184|-4.450
+Ferreries||39.983|4.012
+Adamuz||38.027|-4.522
+Monesterio||38.083|-6.267
+Casas Ibáñez||39.283|-1.467
+Borja||41.834|-1.533
+Vergel||38.847|0.010
+Malpartida de Cáceres||39.447|-6.508
+Santa Amalia||39.011|-6.012
+Chauchina||37.200|-3.772
+Iniesta||39.433|-1.750
+Magaluf||39.511|2.535
+Alosno||37.549|-7.115
+Valdepeñas de Jaén||37.589|-3.814
+Elorz||42.733|-1.562
+El Saucejo||37.072|-5.098
+Borriol||40.042|-0.070
+Aielo de Malferit||38.883|-0.583
+Tapia de Casariego||43.570|-6.944
+Calamocha||40.919|-1.298
+Corgo||42.944|-7.431
+Teba||36.984|-4.919
+Ribadumia||42.517|-8.750
+La Roda de Andalucía||37.204|-4.778
+Ses Salines||39.338|3.053
+Malpartida de Plasencia||39.980|-6.046
+Zalamea de la Serena||38.651|-5.661
+Moraña||42.550|-8.583
+Bellpuig||41.626|1.011
+Algaida||39.559|2.895
+Astigarraga||43.282|-1.946
+La Herradura||36.735|-3.738
+Breña Baja||28.630|-17.790
+Algarinejo||37.325|-4.159
+La Pola de Gordón||42.857|-5.668
+Monterroso||42.792|-7.834
+Almogía||36.825|-4.541
+Beas||37.426|-6.793
+Villa de Don Fadrique||39.615|-3.219
+Sotillo de la Adrada||40.291|-4.584
+Port d'Alcúdia||39.842|3.133
+Valencia de Don Juan||42.294|-5.517
+Santa Marta||38.614|-6.628
+Moclín||37.340|-3.787
+Fuentes de Ebro||41.513|-0.632
+Navahermosa||39.635|-4.470
+Librilla||37.886|-1.356
+Agurain / Salvatierra||42.852|-2.391
+Sabiote||38.069|-3.314
+Calera y Chozas||39.883|-4.982
+Quiroga||42.477|-7.275
+Valleseco||28.043|-15.576
+Burguillos||37.584|-5.967
+Épila||41.600|-1.280
+Moraleja de Enmedio||40.261|-3.860
+Soto del Barco||43.533|-6.070
+Casarrubios del Monte||40.187|-4.036
+Monserrat||39.367|-0.600
+Mollina||37.125|-4.657
+Villares de la Reina||41.008|-5.649
+Los Corrales||37.099|-4.984
+Coma-ruga||41.180|1.525
+Urduña / Orduña||42.994|-3.010
+El Franco||43.555|-6.866
+Mercadal||39.990|4.094
+Dumbría||43.008|-9.113
+Sariñena||41.791|-0.158
+Arroyo de San Serván||38.854|-6.454
+Cabrera de Mar||41.517|2.400
+Santillana||43.389|-4.108
+Casares||36.447|-5.286
+Dosrius||41.583|2.417
+Torrelaguna||40.828|-3.537
+Frontera||27.754|-18.004
+Cájar||37.134|-3.573
+Autol||42.217|-2.005
+Sarrià de Ter||42.017|2.833
+Mazagón||37.137|-6.827
+Eskoriatza||43.018|-2.526
+Villalonga||38.886|-0.208
+els Pallaresos||41.175|1.271
+Peguera||39.538|2.448
+Lopera||37.945|-4.215
+Munera||39.042|-2.481
+Begur||41.950|3.217
+Porzuna||39.146|-4.154
+Flix||41.231|0.550
+Altafulla||41.143|1.373
+Arbo||42.117|-8.317
+Niebla||37.362|-6.679
+Villamalea||39.367|-1.583
+Fuente Vaqueros||37.220|-3.783
+Cuevas de San Marcos||37.267|-4.414
+Montemayor||37.648|-4.698
+Viator||36.890|-2.427
+Cobeña||40.567|-3.500
+Miengo||43.429|-3.999
+Arjonilla||37.974|-4.107
+Finestrat||38.567|-0.212
+Cistierna||42.803|-5.127
+Elche de la Sierra||38.451|-2.048
+Bellreguard||38.950|-0.167
+Huarte-Uharte||42.830|-1.591
+Valverde de Leganés||38.671|-6.980
+Sils||41.808|2.745
+Colunga||43.485|-5.270
+Alquerías del Niño Perdido||39.895|-0.129
+Lousame||42.765|-8.849
+El Tiemblo||40.415|-4.502
+Cómpeta||36.834|-3.974
+Hervás||40.271|-5.867
+Cala d'Or||39.378|3.235
+Arriate||36.800|-5.141
+Taboada||42.699|-7.823
+Salteras||37.421|-6.110
+Gilena||37.252|-4.914
+Espera||36.874|-5.806
+Villanueva de Gállego||41.769|-0.824
+Villamediana de Iregua||42.427|-2.419
+Villafranca de Córdoba||37.963|-4.545
+Hornachos||38.554|-6.068
+Espejo||37.680|-4.554
+La Lantejuela||37.353|-5.225
+Cartes||43.326|-4.069
+Villamanrique de la Condesa||37.245|-6.307
+Lanjarón||36.919|-3.482
+Campo Real||40.333|-3.383
+Náquera||39.650|-0.417
+Bescanó||41.966|2.739
+Horcajo de Santiago||39.842|-2.997
+Azagra||42.300|-1.900
+Hinojos||37.292|-6.379
+Villafranca del Bierzo||42.606|-6.811
+Rus||38.048|-3.463
+Llosa de Ranes||39.022|-0.538
+Mendavia||42.443|-2.201
+Tíjola||37.346|-2.433
+Ampuero||43.343|-3.417
+Covelo||42.233|-8.350
+els Poblets||38.854|0.021
+Numancia de la Sagra||40.074|-3.851
+Cantalejo||41.258|-3.928
+Santa Bárbara||40.715|0.493
+Peñaflor||37.709|-5.345
+Dalías||36.822|-2.871
+Bera||43.282|-1.686
+Begonte||43.151|-7.686
+Canet d'En Berenguer||39.683|-0.217
+Toreno||42.700|-6.512
+Rafal||38.105|-0.849
+Villanueva de Alcardete||39.673|-3.014
+Artesa de Segre||41.895|1.046
+El Pardo||40.515|-3.773
+Tamarit de Llitera / Tamarite de Litera||41.869|0.422
+Villaviciosa de Córdoba||38.083|-5.017
+Aznalcázar||37.304|-6.250
+Barcarrota||38.515|-6.849
+Benitachell||38.733|0.144
+Calanda||40.942|-0.232
+Villar del Arzobispo||39.733|-0.817
+Paterna del Campo||37.419|-6.402
+Herrera del Duque||39.168|-5.050
+Castejón||42.169|-1.690
+Talarrubias||39.037|-5.234
+Breda||41.748|2.560
+Sant Joan de les Abadesses||42.233|2.285
+Biar||38.631|-0.765
+Trazo||43.017|-8.533
+Cariñena||41.337|-1.224
+Sariegos||42.650|-5.633
+Villanueva del Fresno||38.376|-7.168
+Zarza de Alange||38.818|-6.218
+Yeste||38.369|-2.318
+Cortes de la Frontera||36.617|-5.343
+Olmedo||41.287|-4.689
+Belalcázar||38.576|-5.167
+Alcorisa||40.892|-0.381
+El Rubio||37.356|-4.989
+Puebla de Alfindén||41.632|-0.752
+Pradejón||42.334|-2.069
+Rincón de Soto||42.235|-1.852
+Pliego||37.989|-1.504
+Almenar||41.796|0.568
+Molina de Aragón||40.844|-1.888
+Polán||39.788|-4.168
+Catoira||42.667|-8.723
+Zalamea la Real||37.680|-6.660
+A Baña||42.962|-8.758
+Cantoria||37.351|-2.192
+La Antilla||37.207|-7.209
+Camponaraya||42.578|-6.667
+Cartelle||42.251|-8.071
+Albalat dels Sorells||39.533|-0.350
+Cigales||41.758|-4.698
+Carracedelo||42.556|-6.733
+Benijofar||38.078|-0.737
+Bélmez||38.267|-5.200
+Carbajosa de la Sagrada||40.933|-5.650
+Fuente el Fresno||39.228|-3.775
+Pastoriza||43.333|-8.467
+Albalat de la Ribera||39.200|-0.383
+Albuixech||39.550|-0.317
+Hostalric||41.750|2.633
+Coaña||43.514|-6.755
+Graus||42.189|0.337
+Villaescusa||42.963|-4.167
+Olite||42.480|-1.652
+Villasana de Mena||43.100|-3.283
+Ribaforada||41.998|-1.513
+Villalba del Alcor||37.397|-6.475
+Periana||36.929|-4.192
+Becerreá||42.856|-7.164
+Castellar de Santisteban||38.254|-3.132
+Jamilena||37.747|-3.914
+Rodeiro||42.652|-7.955
+Illueca||41.538|-1.627
+Alhama de Almería||36.957|-2.569
+Villanueva de la Reina||38.004|-3.916
+Celrà||42.033|2.883
+Gálvez||39.702|-4.272
+Mallén||41.901|-1.420
+Villanueva del Rosario||36.997|-4.365
+Chinchilla de Monte Aragón||38.921|-1.720
+Polop||38.623|-0.131
+Villavieja||39.850|-0.183
+Pedrajas de San Esteban||41.341|-4.582
+Campdevànol||42.224|2.169
+Olvega||41.779|-1.984
+Vallada||38.896|-0.691
+Alcolea del Río||37.615|-5.667
+Alfarràs||41.817|0.583
+Torrejoncillo||39.897|-6.467
+Noblejas||39.981|-3.440
+Murchante||42.032|-1.656
+Sierra de Yeguas||37.124|-4.868
+Calaf||41.733|1.514
+Vallehermosa||28.179|-17.267
+La Puebla de los Infantes||37.781|-5.388
+Yunquera||36.733|-4.921
+Coles||42.400|-7.833
+Simat de la Valldigna||39.033|-0.317
+Ribera del Fresno||38.552|-6.238
+Collbató||41.570|1.827
+Villarejo de Órbigo||42.446|-5.905
+Cebolla||39.949|-4.572
+Casabermeja||36.893|-4.429
+San Esteban de Gormaz||41.574|-3.204
+Luque||37.558|-4.280
+Altura||39.850|-0.517
+Tabernas||37.050|-2.391
+Robledo de Chavela||40.501|-4.236
+Balsareny||41.863|1.874
+Terradillos||40.838|-5.542
+Maceda||42.270|-7.651
+Fuensanta de Martos||37.648|-3.908
+Colmenar||36.905|-4.336
+Cebreros||40.458|-4.464
+Utrillas||40.813|-0.845
+Castroverde||43.030|-7.324
+Ágreda||41.856|-1.922
+Benalúa de Guadix||37.352|-3.164
+Torrejón de Velasco||40.187|-3.777
+Selva||39.755|2.901
+Puente Nuevo||43.349|-7.195
+Los Montesinos||38.028|-0.745
+Orellana la Vieja||39.006|-5.534
+Abadín||43.367|-7.483
+Cañete de las Torres||37.867|-4.318
+Zamudio||43.286|-2.870
+Landa||43.383|-2.950
+Mesia||43.100|-8.267
+Badolatosa||37.308|-4.673
+Portas||42.585|-8.656
+Burguillos del Cerro||38.380|-6.590
+Antas||37.245|-1.918
+Pantón||42.517|-7.600
+El Bonillo||38.950|-2.540
+Beriáin||42.733|-1.644
+Boborás||42.433|-8.144
+Losar de la Vera||40.122|-5.605
+Sant Salvador de Guardiola||41.683|1.767
+Baralla||42.892|-7.255
+Méntrida||40.239|-4.193
+Sant Martí Sarroca||41.386|1.611
+Valdetorres de Jarama||40.694|-3.512
+Benahadux||36.925|-2.459
+Urda||39.412|-3.715
+Láncara||42.864|-7.337
+Santa María del Páramo||42.355|-5.752
+Jarandilla de la Vera||40.129|-5.661
+Cervera del Río Alhama||42.005|-1.955
+Begíjar||37.985|-3.531
+Ajalvir||40.532|-3.478
+Pegalajar||37.740|-3.649
+Puebla de Guzmán||37.614|-7.249
+Maside||42.410|-8.026
+La Alameda de la Sagra||40.012|-3.793
+Torrenueva||38.640|-3.363
+Villarta de San Juan||39.238|-3.423
+Castandiello||43.280|-5.892
+Cañada Rosal||37.599|-5.210
+Pantoja||40.043|-3.833
+Tanque||28.367|-16.833
+Dueñas||41.877|-4.547
+Cambil||37.679|-3.565
+Corbera||39.150|-0.350
+Alcuéscar||39.181|-6.229
+Mojados||41.432|-4.665
+Sineu||39.643|3.010
+Casasimarro||39.367|-2.033
+Juneda||41.548|0.825
+Pruna||36.972|-5.222
+Calatorao||41.522|-1.347
+Monistrol de Montserrat||41.617|1.850
+Santa Olalla||40.023|-4.430
+Santa Susanna||41.633|2.717
+Setenil de las Bodegas||36.864|-5.182
+Milagro||42.242|-1.766
+Villaconejos||40.101|-3.483
+Güéjar-Sierra||37.160|-3.439
+Ibros||38.021|-3.503
+Bárcena de Cicero||43.422|-3.510
+Gádor||36.953|-2.493
+Navalquejigo||40.607|-4.050
+Las Tablas||40.506|-3.672
+Playa de las Américas||28.064|-16.730
+Valdezorras||37.429|-5.926
+Torralba de Calatrava||39.018|-3.751
+Saldaña||42.521|-4.736
+Lo Pagán||37.818|-0.788
+Alguaire||41.737|0.585
+Sober||42.461|-7.586
+San Bartolomé de la Torre||37.445|-7.106
+Menasalbas||39.640|-4.284
+Yeles||40.120|-3.805
+Castell de Ferro||36.726|-3.355
+l'Estartit||42.053|3.198
+Vitigudino||41.009|-6.434
+Cea||42.475|-7.987
+Gandesa||41.054|0.439
+Guarromán||38.183|-3.687
+Ríogordo||36.917|-4.293
+Ugena||40.156|-3.876
+Seva||41.838|2.280
+Viso del Marqués||38.522|-3.563
+Pedrola||41.791|-1.214
+Zahinos||38.331|-6.955
+Castellar de la Frontera||36.317|-5.454
+Navarrés||39.102|-0.695
+Madroñera||39.425|-5.756
+Gallur||41.868|-1.316
+Pedro Abad||37.967|-4.456
+Nambroca||39.798|-3.944
+Cabrerizos||40.978|-5.609
+Cuarte de Huerva||41.595|-0.933
+Òdena||41.600|1.650
+Port de Sóller||39.798|2.696
+Benamocarra||36.791|-4.161
+El Perelló||39.277|-0.276
+Colònia de Sant Jordi||39.318|2.992
+Cadaqués||42.289|3.277
+Villarrubia||37.850|-4.900
+Valmojado||40.204|-4.091
+Benavides||42.504|-5.894
+Consell||39.669|2.813
+Torrejón del Rey||40.643|-3.334
+Recas||40.053|-3.991
+Cobisa||39.804|-4.025
+Cubas||40.189|-3.835
+Lama||42.400|-8.433
+Puebla de Sancho Pérez||38.400|-6.400
+Carcabuey||37.444|-4.275
+Villarrubia de Santiago||39.986|-3.369
+El Viso||38.483|-4.950
+Sahagún||42.371|-5.029
+Humilladero||37.114|-4.703
+Los Molares||37.157|-5.718
+Oropesa||39.917|-5.174
+Andosilla||42.381|-1.673
+Fuenmayor||42.467|-2.562
+Ossa de Montiel||38.964|-2.746
+Cella||40.453|-1.288
+Subirats||41.400|1.833
+Villamayor de Gállego||41.686|-0.772
+Morella||40.620|-0.099
+Martín de la Jara||37.109|-4.963
+Villafranca||42.279|-1.746
+Alfara del Patriarca||39.550|-0.383
+Oion / Oyón||42.506|-2.436
+Fasnia||28.236|-16.439
+Brihuega||40.760|-2.870
+Anna||39.020|-0.646
+Salar||37.150|-4.066
+Villamayor de Santiago||39.731|-2.924
+Láchar||37.195|-3.833
+Formentera de Segura||38.085|-0.746
+Pozuelo de Calatrava||38.583|-3.833
+Santa Oliva||41.254|1.551
+Los Navalmorales||39.725|-4.642
+Orgaz||39.648|-3.876
+Avión||42.383|-8.250
+Monterrubio de la Serena||38.589|-5.446
+Palazuelos de Eresma||40.931|-4.061
+Baños de la Encina||38.174|-3.775
+Los Navalucillos||39.667|-4.642
+Turre||37.152|-1.895
+Fuente-Álamo||38.693|-1.432
+Faura||39.717|-0.250
+Huesa||37.764|-3.076
+Moraleda de Zafayona||37.167|-3.965
+Los Gigantes||28.244|-16.842
+Llombai||39.283|-0.567
+Torre Baró||41.455|2.174
+Torreblascopedro||37.998|-3.638
+Serranillos del Valle||40.202|-3.882
+Petra||39.614|3.113
+Molvízar||36.786|-3.608
+Camarena||40.093|-4.119
+Cruce de Arinaga||27.877|-15.428
+Escalona||40.167|-4.405
+Valdelacalzada||38.889|-6.700
+Zújar||37.543|-2.842
+Cervera de Pisuerga||42.867|-4.498
+Marinaleda||37.371|-4.959
+Santovenia de Pisuerga||41.695|-4.690
+Pozo-Cañada||38.803|-1.735
+Sorbas||37.098|-2.123
+Torre de la Horadada||37.870|-0.758
+Carrión de Calatrava||39.019|-3.817
+El Provencio||39.377|-2.574
+Nava de la Asunción||41.156|-4.488
+Falset||41.146|0.820
+La Puerta de Segura||38.353|-2.740
+Carcastillo||42.379|-1.444
+Sant Francesc de Formentera||38.706|1.429
+Sencelles||39.646|2.898
+Balazote||38.884|-2.152
+Arroyo del Ojanco||38.321|-2.895
+Fuentes de León||38.069|-6.539
+Quart d’Onyar||41.940|2.841
+Tijarafe||28.700|-17.950
+Montejicar||37.572|-3.505
+Vega de Espinareda||42.725|-6.654
+Lerma||42.026|-3.760
+Albelda de Iregua||42.358|-2.473
+El Cerro de Andévalo||37.735|-6.937
+Marcilla||42.328|-1.737
+Ardales||36.878|-4.847
+Dos Torres||38.450|-4.900
+Berlanga||38.283|-5.817
+Ricla||41.506|-1.405
+Mondéjar||40.321|-3.107
+Portillo||41.479|-4.590
+Vélez de Benaudalla||36.832|-3.515
+Chella||39.042|-0.659
+Lillo||39.723|-3.306
+Chilches||39.782|-0.187
+Sant Joan les Fonts||42.212|2.513
+Arboleas||37.350|-2.074
+Torre del Bierzo||42.608|-6.367
+Lobón||38.849|-6.624
+Toén||42.318|-7.954
+Cabanes||40.156|0.043
+Solana de los Barros||38.725|-6.539
+Falces||42.390|-1.793
+Villanueva de la Fuente||38.695|-2.696
+Godelleta||39.417|-0.683
+Borox||40.068|-3.738
+Montuïri||39.567|2.982
+Linyola||41.700|0.917
+Carrizo de la Ribera||42.584|-5.829
+Puente la Reina||42.673|-1.814
+Vinalesa||39.533|-0.367
+Boecillo||41.541|-4.699
+Pedrezuela||40.743|-3.600
+Genovés||38.989|-0.470
+Valverde del Fresno||40.222|-6.878
+Villafranca del Cid||40.429|-0.258
+María de Huerva||41.539|-0.996
+Almedinilla||37.439|-4.091
+Frigiliana||36.787|-3.894
+Gualchos||36.745|-3.391
+Nogueira de Ramuín||42.417|-7.750
+Puente Viesgo||43.298|-3.968
+Fustiñana||42.021|-1.485
+Aldeanueva de Ebro||42.229|-1.887
+Castril||37.796|-2.780
+Ugíjar||36.961|-3.055
+Las Mesas||39.389|-2.765
+Lucena del Puerto||37.304|-6.729
+Baró de Viver||41.446|2.199
+Cabezón||41.734|-4.645
+Villasequilla de Yepes||39.876|-3.731
+Getaria||43.303|-2.204
+Quatretonda||38.950|-0.400
+La Garrovilla||38.920|-6.477
+Caparroso||42.341|-1.650
+Vilafranca de Bonany||39.569|3.088
+Campanet||39.775|2.965
+Llutxent||38.933|-0.350
+Lobios||42.407|-7.532
+Creixell||41.166|1.440
+Manuel||39.051|-0.490
+Higuera la Real||38.141|-6.689
+Carbonero el Mayor||41.123|-4.265
+Carranque||40.170|-3.901
+Casarabonela||36.786|-4.843
+Catadau||39.267|-0.567
+Mequinensa / Mequinenza||41.372|0.302
+Granja de Torrehermosa||38.317|-5.583
+Santa Cruz||38.022|-1.057
+Boimorto||43.000|-8.133
+Yuncler||40.041|-3.900
+Perales de Tajuña||40.231|-3.350
+San Mateo de Gállego||41.830|-0.766
+L'Ampolla||40.812|0.710
+Monfero||43.333|-8.017
+Herrera de Pisuerga||42.595|-4.330
+Encinas Reales||37.274|-4.488
+Comillas||43.386|-4.292
+Jalón||38.741|-0.011
+San Cristóbal de Segovia||40.952|-4.077
+Pedralba||39.600|-0.717
+Valtierra||42.197|-1.635
+Camprodon||42.312|2.365
+Padrenda||42.133|-8.150
+Almudévar||42.043|-0.581
+Serón||37.345|-2.509
+Ontur||38.615|-1.497
+Velada||39.977|-4.976
+El Hoyo de Pinares||40.501|-4.424
+Deifontes||37.326|-3.596
+Villahermosa||38.750|-2.871
+Cesuras||43.173|-8.201
+Yunquera de Henares||40.751|-3.163
+Echarri-Aranaz||42.908|-2.065
+El Barco de Ávila||40.357|-5.524
+Fiñana||37.172|-2.840
+Manzanilla||37.390|-6.433
+Funes||42.316|-1.800
+Castilleja de Guzmán||37.410|-6.055
+Navacerrada||40.729|-4.017
+Buñuel||41.980|-1.445
+Rafelguaraf||39.051|-0.455
+Zaratán||41.660|-4.784
+Puntallana||28.733|-17.733
+Jabalquinto||38.019|-3.725
+Garrovillas||39.711|-6.550
+Santa Cruz del Retamar||40.119|-4.242
+Monreal del Campo||40.788|-1.355
+Casinos||39.700|-0.700
+Arguedas||42.178|-1.597
+Cànoves i Samalús||41.683|2.350
+Pina de Ebro||41.488|-0.531
+A Pobra do Brollon||42.556|-7.391
+El Pla de Santa Maria||41.363|1.292
+Bienvenida||38.300|-6.200
+Pinseque||41.737|-1.100
+Pals||41.971|3.148
+Ponts||41.916|1.185
+Sopuerta||43.262|-3.155
+Belmonte||39.557|-2.705
+Tielmes||40.247|-3.315
+La Lastrilla||40.968|-4.105
+Medellín||38.963|-5.958
+Villatobas||39.902|-3.324
+Paradela||42.767|-7.567
+Cortes de Baza||37.655|-2.772
+San Leonardo de Yagüe||41.830|-3.069
+Amoeiro||42.417|-7.950
+Agullent||38.823|-0.548
+Aldeanueva de la Vera||40.127|-5.702
+Carrión de los Condes||42.341|-4.601
+Piles||38.941|-0.133
+Ojén||36.565|-4.856
+Valdilecha||40.295|-3.302
+Navas del Rey||40.386|-4.251
+Sant Josep de sa Talaia||38.922|1.294
+Murgia||42.957|-2.819
+Tejeda||27.995|-15.615
+Serra||39.683|-0.433
+Barlovento||28.827|-17.804
+La Romana||38.368|-0.899
+Espiel||38.200|-5.017
+La Guardia||39.788|-3.476
+Alpera||38.959|-1.231
+Montealegre del Castillo||38.789|-1.327
+Sobrado||43.039|-8.028
+El Toro||39.485|2.482
+Almorox||40.234|-4.390
+Zurgena||37.342|-2.040
+O Incio||42.633|-7.350
+La Coronada||38.920|-5.670
+Bande||42.031|-7.975
+Aiguafreda||41.768|2.251
+Avellaneda||43.229|-3.162
+Castelló de Rugat||38.883|-0.367
+Minglanilla||39.533|-1.600
+Cazalla||37.649|-1.668
+Boñar||42.867|-5.324
+La Guardia de Jaén||37.743|-3.693
+Cadrete||41.556|-0.960
+Can Peguera||41.435|2.166
+Ramales de la Victoria||43.257|-3.465
+Benamaurel||37.608|-2.703
+Alberite||42.407|-2.439
+Villablanca||37.302|-7.344
+Carrión de los Céspedes||37.370|-6.329
+Santa Marina del Rey||42.513|-5.861
+Villar del Rey||39.133|-6.848
+Benahavís||36.524|-5.046
+Paredes de Nava||42.154|-4.692
+Santo Tomé||38.029|-3.101
+Aitona||41.483|0.467
+Busot||38.482|-0.419
+Torrefarrera||41.673|0.607
+Albaida del Aljarafe||37.424|-6.167
+La Cabrera||40.864|-3.613
+La Adrada||40.300|-4.636
+Olivella||41.317|1.817
+Bellvís||41.673|0.818
+Carreña||43.317|-4.846
+Tolox||36.687|-4.905
+Lezama||43.028|-2.973
+Noja||43.489|-3.523
+Cualedro||41.989|-7.595
+Guadalupe||39.451|-5.326
+Alozaina||36.727|-4.858
+Roa||41.697|-3.928
+Aranga||43.235|-8.017
+Daimús||38.967|-0.150
+Canillas de Aceituno||36.873|-4.083
+Cabra del Santo Cristo||37.704|-3.288
+Valencia del Ventoso||38.267|-6.467
+Polinyà de Xúquer||39.200|-0.367
+Benasque||42.605|0.523
+Navalcán||40.067|-5.083
+Dosbarrios||39.882|-3.484
+Pola de Allande||43.273|-6.622
+Siruela||38.977|-5.050
+Purullena||37.318|-3.191
+Besalú||42.199|2.700
+Valdeolmos||40.637|-3.451
+Logrosán||39.336|-5.493
+La Codosera||39.209|-7.173
+Tembleque||39.695|-3.504
+Fitero||42.058|-1.858
+Cabezuela del Valle||40.194|-5.806
+Portonovo||42.394|-8.826
+Pelayos de la Presa||40.361|-4.335
+Gurb||41.954|2.235
+Hermigua||28.168|-17.191
+Vilablareix||41.957|2.774
+Pobra de Trives||42.339|-7.253
+Cadreita||42.217|-1.683
+Segura de León||38.117|-6.517
+Aoiz||42.786|-1.373
+Daroca||41.115|-1.415
+Torremegía||38.790|-6.377
+Ajofrín||39.711|-3.982
+Zafarraya||36.976|-4.144
+El Carpio de Tajo||39.888|-4.454
+Bagà||42.253|1.861
+Castellar de Santiago||38.539|-3.276
+Idiazabal||43.012|-2.234
+Salvaleón||38.510|-6.786
+Villanueva de la Vera||40.130|-5.463
+Santa Maria de Corcó||42.033|2.367
+Portillo de Toledo||40.064|-4.228
+Higuera de Vargas||38.447|-6.975
+Villanueva de la Jara||39.433|-1.933
+Albalate del Arzobispo||41.122|-0.511
+Boal||43.432|-6.815
+Noalejo||37.530|-3.656
+Grazalema||36.760|-5.368
+Morales del Vino||41.447|-5.731
+Gerindote||39.966|-4.303
+Escacena del Campo||37.408|-6.389
+El Toboso||39.513|-2.997
+Casarrubuelos||40.171|-3.831
+Villarrasa||37.388|-6.606
+La Font de la Figuera||38.800|-0.883
+La Gineta||39.115|-1.996
+Piedralaves||40.317|-4.700
+Quijorna||40.428|-4.057
+Villadecanes||42.580|-6.760
+Navaconcejo||40.177|-5.831
+Maria de la Salut||39.663|3.073
+Gilet||39.683|-0.317
+Navaluenga||40.411|-4.709
+Granja de Rocamora||38.152|-0.892
+Orcera||38.317|-2.665
+Sant Pere de Riudebitlles||41.450|1.700
+Algorfa||38.086|-0.796
+Barraco||40.476|-4.643
+Nava del Rey||41.330|-5.081
+Ezcaray||42.325|-3.013
+Belorado||42.420|-3.191
+Orba||38.780|-0.063
+Brozas||39.613|-6.778
+La Pueblanueva||39.912|-4.679
+Fuente de Piedra||37.135|-4.730
+Madrigalejo||39.139|-5.627
+Canena||38.049|-3.483
+Avinyó||41.864|1.971
+Orkoien||42.824|-1.705
+Hondón de las Nieves||38.308|-0.853
+Batea||41.094|0.311
+Campillo de Arenas||37.555|-3.636
+Monda||36.630|-4.832
+Valderrobres||40.872|0.154
+San Justo de la Vega||42.457|-6.018
+Ceclavín||39.822|-6.773
+Huete||40.145|-2.690
+Riós||41.975|-7.282
+Sort||42.413|1.130
+Salas de los Infantes||42.022|-3.286
+Campo de Caso||43.183|-5.345
+Cedillo del Condado||40.113|-3.921
+Cañete la Real||36.952|-5.024
+Guaro||36.656|-4.834
+Alajeró||28.062|-17.241
+Campos del Río||38.040|-1.353
+Puente de Génave||38.355|-2.803
+Fornelos de Montes||42.341|-8.453
+Arbeca||41.542|0.925
+Ateca||41.331|-1.794
+Almargen||37.002|-5.022
+Riaza||41.278|-3.478
+Villalón de Campos||42.100|-5.034
+Muros de Nalón||43.543|-6.103
+Vélez-Blanco||37.692|-2.096
+Alcoletge||41.648|0.694
+Coca||41.218|-4.521
+Dozón||42.583|-8.017
+Cuevas del Campo||37.608|-2.929
+Almoharín||39.177|-6.043
+Cobeja||40.021|-3.856
+Valderas||42.078|-5.444
+Santa Eugènia de Berga||41.900|2.283
+Mayorga||42.167|-5.263
+Ribes de Freser||42.304|2.168
+Castrelo de Miño||42.285|-8.106
+Monturque||37.472|-4.582
+Real de Montroi||39.333|-0.600
+Llubí||39.699|3.007
+Galisteo||39.976|-6.268
+Covaleda||41.935|-2.883
+Arriba||43.516|-5.535
+La Plaza||43.164|-6.099
+Càrcer||39.067|-0.567
+Cifuentes||40.786|-2.622
+Aldea del Rey||38.738|-3.840
+Brea de Aragón||41.524|-1.603
+Quinto||41.424|-0.496
+Cenicero||42.481|-2.644
+Benimodo||39.214|-0.527
+Alange||38.785|-6.246
+Quel||42.230|-2.052
+Lumbrales||40.935|-6.719
+Puebla de Obando||39.176|-6.628
+Montánchez||39.225|-6.149
+Guadahortuna||37.557|-3.399
+La Pobla de Claramunt||41.554|1.677
+Montizón||38.342|-3.104
+El Varadero||36.725|-3.522
+Las Rosas||28.015|-16.654
+La Torrecilla||37.624|-1.728
+Maella||41.123|0.139
+Barrax||39.046|-2.202
+Usagre||38.350|-6.167
+El Viso de San Juan||40.142|-3.918
+Baños de Molgas||42.241|-7.672
+Selaya||43.214|-3.806
+Grañén||41.941|-0.369
+Aldea del Fresno||40.324|-4.203
+Chucena||37.363|-6.393
+Benzú||35.917|-5.373
+San Román||42.869|-7.063
+Chelva||39.749|-0.997
+El Bosque||36.758|-5.505
+Talamanca de Jarama||40.743|-3.509
+Yátova||39.383|-0.800
+Torres de Segre||41.534|0.514
+Luzmela||43.297|-4.209
+Vilaflor||28.156|-16.636
+Alconchel||38.516|-7.072
+Arquillos||38.181|-3.428
+Arenas del Rey||36.958|-3.894
+Oimbra||41.886|-7.472
+Chozas de Abajo||42.507|-5.687
+Benisanó||39.617|-0.567
+Espinosa de los Monteros||43.078|-3.554
+Ontígola||40.004|-3.572
+Cilleros||40.115|-6.793
+Muiños||41.956|-7.974
+Larraga||42.558|-1.850
+Xeresa||39.017|-0.217
+Beneixama||38.700|-0.767
+Fines||37.361|-2.258
+Bimenes||43.317|-5.550
+San Juan de Moró||40.060|-0.137
+El Gastor||36.855|-5.323
+Güevéjar||37.258|-3.597
+Sant Joan de Mediona||41.479|1.612
+Fuentealbilla||39.267|-1.550
+Cijuela||37.198|-3.812
+Corcubión||42.944|-9.193
+Melgar de Fernamental||42.404|-4.245
+Aldeamayor de San Martín||41.513|-4.640
+Garafía||28.817|-17.933
+Fuenlabrada de los Montes||39.133|-4.935
+San Antolín||43.038|-6.874
+Soto de la Vega||42.332|-5.882
+Híjar||41.174|-0.451
+Sádaba||42.282|-1.270
+Ledaña||39.367|-1.700
+Chozas de Canales||40.100|-4.043
+Valdefresno||42.595|-5.494
+Valldemossa||39.710|2.622
+Socovos||38.332|-1.985
+Almáchar||36.809|-4.216
+Benifairó de les Valls||39.733|-0.267
+Villadiego||42.516|-4.010
+Arenas de Iguña||43.183|-4.047
+Villamanta||40.299|-4.109
+Sierra de Fuentes||39.440|-6.272
+Fuencaliente de la Palma||28.492|-17.845
+Aliseda||39.423|-6.692
+Palmeira||42.583|-8.950
+Mundaka||43.408|-2.699
+Bareyo||43.467|-3.601
+Real de Gandía||38.948|-0.192
+O Páramo||42.950|-7.300
+Salvatierra de los Barros||38.491|-6.684
+Higuera de Arjona||37.971|-3.991
+Cuevas de Vinromá||40.310|0.121
+Oliva de Mérida||38.791|-6.124
+El Burgo de Ebro||41.572|-0.741
+Ambía||42.206|-7.737
+Seròs||41.467|0.417
+Fuentesaúco||41.230|-5.497
+Valdeganga||39.135|-1.677
+Mediona||41.478|1.612
+Arcos de Jalón||41.216|-2.275
+Oliana||42.069|1.314
+Samos||42.731|-7.326
+Cuevas del Becerro||36.875|-5.045
+Bélmez de la Moraleda||37.724|-3.382
+Molledo||43.150|-4.042
+Sobradelo||42.583|-8.783
+Favara||39.117|-0.283
+Alfajarín||41.614|-0.704
+Ledesma||41.088|-6.002
+Horche||40.564|-3.061
+Artana||39.891|-0.258
+Gaucín||36.518|-5.316
+Mansilla de las Mulas||42.499|-5.417
+Rosal de la Frontera||37.968|-7.219
+Moraira||38.689|0.135
+Cobatillas||38.055|-1.077
+les Borges del Camp||41.167|1.017
+La Victoria||37.681|-4.852
+Villar del Olmo||40.335|-3.234
+Chapinería||40.379|-4.210
+Quintanar de la Sierra||41.983|-3.038
+Pozohondo||38.721|-1.912
+Puente de Domingo Flórez||42.412|-6.821
+Castropodame||42.579|-6.468
+Vallgorguina||41.648|2.510
+La Iruela||37.920|-2.997
+Fornells de la Selva||41.932|2.809
+Serradilla||39.829|-6.140
+Chirivel||37.595|-2.268
+Camuñas||39.427|-3.455
+Laujar de Andarax||36.995|-2.890
+Castro Caldelas||42.374|-7.426
+Buitrago del Lozoya||40.991|-3.634
+Cuadros||42.712|-5.638
+Berriobeiti||42.850|-1.700
+Bellver de Cerdanya||42.367|1.783
+Lerín||42.483|-1.972
+La Alberca de Záncara||39.515|-2.493
+Madrigal de las Altas Torres||41.090|-4.999
+les Planes d'Hostoles||42.057|2.541
+Rairiz de Veiga||42.084|-7.835
+La Albuera||38.718|-6.823
+Vilaión||43.449|-6.705
+Viana de Cega||41.529|-4.752
+Chiloeches||40.570|-3.160
+Frailes||37.486|-3.837
+Gata||40.238|-6.597
+Cardeña||38.270|-4.324
+Combarro||42.432|-8.706
+Beniparrell||39.383|-0.417
+Zorita||39.285|-5.700
+Montaberner||38.890|-0.496
+Sisante||39.408|-2.202
+Meira||43.213|-7.294
+Belvis de la Jara||39.758|-4.949
+Segura de la Sierra||38.298|-2.652
+Laza||42.061|-7.462
+Riudellots de la Selva||41.893|2.805
+Montroy||39.333|-0.617
+Sarreaus||42.088|-7.603
+Cabañas de la Sagra||40.006|-3.946
+Uceda||40.839|-3.460
+Alcaraz||38.667|-2.491
+Ea||43.380|-2.586
+Trasmiras||42.025|-7.617
+Torres||37.785|-3.509
+Villaturiel||42.518|-5.486
+Zarza de Granadilla||40.237|-6.048
+Gurrea de Gállego||42.015|-0.761
+Guadamur||39.812|-4.149
+El Rompido||37.218|-7.122
+Huerta de Valdecarábanos||39.863|-3.613
+Bustarviejo||40.857|-3.708
+Jacarilla||38.062|-0.868
+Fresno de Torote||40.590|-3.410
+Ranón||43.554|-6.065
+Madrigal de la Vera||40.148|-5.368
+Zaidín||41.604|0.264
+Alcántara||39.719|-6.884
+Olazagutía||42.876|-2.195
+Pedroche||38.428|-4.763
+Villacarriedo||43.229|-3.811
+Burguillos de Toledo||39.796|-3.993
+Riola||39.200|-0.333
+Penagos||43.352|-3.814
+Campillo de Altobuey||39.600|-1.800
+Minaya||39.271|-2.322
+Huétor Santillán||37.221|-3.516
+Navalagamella||40.469|-4.123
+Axpe de Busturia||43.384|-2.698
+Baños de Río Tobía||42.335|-2.761
+Alcaucín||36.903|-4.114
+Lezuza||38.950|-2.354
+Villanueva de Tapia||37.183|-4.334
+Chilluévar||38.001|-3.032
+Ríotorto||43.350|-7.233
+Villalba de los Barros||38.613|-6.509
+Coirós||43.250|-8.167
+Montiel||38.698|-2.864
+Lubrín||37.215|-2.067
+Alaejos||41.307|-5.216
+Torreorgaz||39.383|-6.249
+Abenójar||38.880|-4.357
+Valdestillas||41.477|-4.771
+Taboadela||42.242|-7.827
+La Torre de Esteban Hambrán||40.169|-4.215
+Miramar||38.950|-0.140
+Sacedón||40.481|-2.733
+Fuentidueña de Tajo||40.116|-3.157
+Villaralbo||41.492|-5.684
+Villanueva del Duque||38.383|-5.000
+Navia de Suarna||42.967|-7.000
+Magán||39.961|-3.932
+Almoines||38.943|-0.182
+Càlig||40.463|0.355
+Benaoján||36.719|-5.252
+Villafamés||40.117|-0.050
+Puntagorda||28.775|-17.977
+Dílar||37.073|-3.601
+Casas de Don Pedro||39.108|-5.331
+Congosto||42.618|-6.520
+Palma de Gandía||38.927|-0.220
+Nerpio||38.148|-2.302
+Honrubia||39.614|-2.281
+Mendaro||43.253|-2.386
+Pinofranqueado||40.304|-6.332
+Zaratamo||43.217|-2.867
+Pradoluengo||42.325|-3.203
+San Cristóbal de Entreviñas||42.046|-5.635
+Artajona||42.589|-1.765
+Algar||36.657|-5.656
+Rábade||43.117|-7.617
+Alcolea de Calatrava||38.987|-4.116
+El Castillo de las Guardas||37.693|-6.315
+Igüeña||42.729|-6.277
+Campillo de Llerena||38.502|-5.831
+Bustillo del Páramo||42.441|-5.793
+Cañamero||39.380|-5.389
+Ascó||41.183|0.567
+Barxeta||39.017|-0.417
+Villacastín||40.780|-4.414
+Puebla de Sanabria||42.054|-6.633
+Villalpando||41.865|-5.412
+Lagartera||39.906|-5.201
+Binaced||41.826|0.201
+Carballeda de Avia||42.321|-8.165
+Villaseca de la Sagra||39.962|-3.883
+Castilléjar||37.717|-2.641
+Purchena||37.347|-2.361
+Viñuela||36.863|-4.141
+Velilla del Río Carrión||42.826|-4.846
+Rascafría||40.904|-3.879
+Soses||41.533|0.483
+Araia||42.893|-2.313
+Ahigal||40.190|-6.188
+Montemolín||38.150|-6.200
+Barruelo de Santullán||42.906|-4.286
+Polopos||36.795|-3.298
+Valdefuentes||39.274|-6.122
+Zahara||36.841|-5.391
+Albaladejo||38.619|-2.808
+Melón||42.260|-8.214
+Canjáyar||37.010|-2.739
+Belchite||41.306|-0.754
+Onzonilla||42.524|-5.582
+La Granada||41.378|1.719
+Artenara||28.021|-15.647
+Palenciana||37.249|-4.583
+María||37.710|-2.165
+Liétor||38.543|-1.954
+Carrizosa||38.842|-2.993
+Sabero||42.836|-5.149
+Cenlle||42.342|-8.090
+Cabeza la Vaca||38.083|-6.417
+Benamargosa||36.835|-4.194
+Guijo de Galisteo||40.094|-6.410
+Vilasantar||43.071|-8.122
+Peraleda de la Mata||39.853|-5.461
+Lucena del Cid||40.133|-0.283
+Colomera||37.372|-3.714
+La Roca de la Sierra||39.110|-6.689
+Jérica||39.917|-0.567
+Santa Pau||42.144|2.571
+Villar de Rena||39.077|-5.811
+Nuñomoral||40.407|-6.246
+Albesa||41.753|0.659
+Beniarbeig||38.822|-0.002
+Vallfogona de Balaguer||41.752|0.814
+Fuentes de Oñoro||40.591|-6.811
+Fermoselle||41.317|-6.396
+Masalavés||39.144|-0.523
+Éller||42.416|1.792
+Cerdido||43.621|-8.000
+Traiguera||40.525|0.290
+Les Cases d'Alcanar||40.554|0.530
+Trabada||43.445|-7.195
+Piornal||40.117|-5.848
+Quismondo||40.105|-4.324
+Macotera||40.831|-5.285
+Esparragalejo||38.943|-6.435
+Alfamén||41.439|-1.245
+Añora||38.417|-4.900
+Tibi||38.531|-0.578
+Puigpunyent||39.625|2.528
+Pola de Somiedo||43.093|-6.256
+Cádiar||36.946|-3.180
+Ataun||43.006|-2.177
+Villamanrique||38.546|-2.997
+Doneztebe||43.133|-1.667
+Riópar||38.500|-2.450
+Albudeite||38.029|-1.387
+Darro||37.350|-3.295
+Aínsa||42.415|0.140
+Camp de Mar||39.538|2.424
+Antella||39.080|-0.592
+Laguardia||42.555|-2.585
+Jimena||37.842|-3.477
+Benferri||38.141|-0.962
+Matallana de Torío||42.866|-5.520
+Venta del Moro||39.483|-1.350
+Alforja||41.211|0.975
+Ricote||38.153|-1.366
+Navas del Madroño||39.623|-6.653
+Carabaña||40.254|-3.236
+Daya Nueva||38.113|-0.760
+Aldeadávila de la Ribera||41.218|-6.618
+Limpias||43.364|-3.418
+Zarza la Mayor||39.877|-6.862
+Potes||43.155|-4.621
+Abla||37.142|-2.778
+Bárzana||43.157|-5.973
+El Puente del Arzobispo||39.802|-5.172
+Cuevas Bajas||37.235|-4.487
+Rueda||41.412|-4.959
+Campaspero||41.492|-4.196
+Valle de la Serena||38.710|-5.798
+Chimeneas||37.131|-3.821
+Montalbán||40.833|-0.802
+Torres de Berrellén||41.758|-1.065
+Mora de Rubielos||40.250|-0.752
+Ullastrell||41.526|1.955
+Térmens||41.717|0.767
+Lanaja||41.771|-0.331
+Obejo||38.133|-4.800
+Marines||39.742|-0.531
+Comares||36.849|-4.247
+L'Alqueria de la Comtessa||38.933|-0.150
+Adzaneta||40.216|-0.170
+el Torricó / Altorricon||41.803|0.414
+Istán||36.583|-4.950
+Benirredrà||38.967|-0.183
+Casavieja||40.283|-4.767
+Escalonilla||39.926|-4.351
+Bolbaite||39.060|-0.675
+Alcaracejos||38.383|-4.967
+Cazalegas||40.010|-4.676
+Golmés||41.634|0.931
+Los Santos de la Humosa||40.500|-3.253
+Algueña||38.339|-1.004
+Lominchar||40.091|-3.967
+La Fuente de San Esteban||40.802|-6.259
+Oña||42.734|-3.415
+Valdepolo||42.577|-5.225
+Sant Esteve d'en Bas||42.118|2.457
+Villanueva de San Juan||37.050|-5.175
+La Haba||38.919|-5.800
+Burujón||39.901|-4.297
+Moeche||43.550|-8.017
+San Juan de la Arena||43.559|-6.074
+Viver||39.917|-0.600
+Mas de las Matas||40.834|-0.243
+Yerri||42.702|-1.938
+Navas de Oro||41.196|-4.438
+Lumbier||42.653|-1.307
+Bordils||42.043|2.911
+La Parra||38.521|-6.623
+Beniarjó||38.932|-0.186
+Las Ventas de Retamosa||40.155|-4.115
+Cubillos del Sil||42.625|-6.564
+Majadas||39.943|-5.746
+Baltanás||41.938|-4.247
+Barx||39.017|-0.300
+Salinas||38.520|-0.912
+Santa Eugènia||39.624|2.839
+Alfarnate||36.994|-4.259
+Vallmoll||41.243|1.249
+Coripe||36.973|-5.440
+Campotéjar||37.482|-3.618
+la Pobla de Mafumet||41.183|1.217
+Verea||42.107|-8.001
+Montesa||38.950|-0.652
+Portbou||42.426|3.158
+Somozas||43.533|-7.933
+Villaralto||38.450|-4.983
+Medina de las Torres||38.333|-6.400
+Landete||39.900|-1.367
+San Miguel de Meruelo||43.462|-3.589
+Batres||40.210|-3.923
+Alcalá del Júcar||39.193|-1.430
+Olesa de Bonesvalls||41.354|1.849
+Rafelcofer||38.932|-0.168
+Quartell||39.738|-0.265
+Pulgar||39.694|-4.152
+Fontanar||40.725|-3.173
+Los Martínez||37.818|-1.079
+Albocàsser||40.350|0.033
+Casatejada||39.886|-5.682
+Villoría||40.994|-5.374
+Valenzuela||37.776|-4.220
+Ventas con Peña Aguilera||39.610|-4.231
+Benalúa de las Villas||37.427|-3.683
+Torrecampo||38.467|-4.667
+Duruelo de la Sierra||41.954|-2.931
+Feria||38.512|-6.564
+Belver de Cinca||41.693|0.178
+Alcàntera de Xúquer||39.067|-0.550
+Argoños||43.457|-3.490
+Peñalsordo||38.820|-5.114
+Abrucena||37.132|-2.797
+El Ronquillo||37.726|-6.176
+Rosalejo||39.437|-4.908
+Gatika||43.363|-2.873
+Valverde de Júcar||39.719|-2.221
+Camporrobles||39.650|-1.400
+Asteasu||43.194|-2.098
+Jadraque||40.925|-2.925
+Alfarp||39.283|-0.550
+Galar||42.761|-1.699
+Sariego||43.400|-5.533
+El Casar de Escalona||40.046|-4.525
+Sayalonga||36.798|-4.013
+Sesma||42.477|-2.084
+Villanubla||41.699|-4.842
+Santibáñez de la Peña||42.809|-4.730
+Morata de Jalón||41.473|-1.476
+Mirandilla||39.002|-6.289
+Bastida / Labastida||42.590|-2.796
+Sepúlveda||41.297|-3.742
+Sartaguda||42.383|-2.057
+Golmayo||41.766|-2.523
+Legorreta||43.085|-2.150
+Vilaxoán||42.584|-8.794
+San Amaro||42.374|-8.073
+Trillo||40.701|-2.593
+Higueruela||38.964|-1.444
+Entrimo||41.933|-8.117
+Cuerva||39.664|-4.211
+Santiurde de Toranzo||43.238|-3.939
+Vallbona||41.463|2.184
+Trujillanos||38.952|-6.258
+Soneja||39.817|-0.417
+Mahora||39.217|-1.733
+Ador||38.918|-0.222
+Villagonzalo||38.863|-6.197
+Atzeneta d'Albaida||38.833|-0.500
+Palacios del Sil||42.876|-6.431
+Laguna de Negrillos||42.239|-5.661
+Beniarrés||38.820|-0.377
+Orce||37.721|-2.478
+Galende||42.104|-6.663
+Casalarreina||42.549|-2.910
+Algámitas||37.015|-5.149
+Torre de Juan Abad||38.584|-3.060
+Rioja||36.945|-2.463
+Mazarambroz||39.694|-4.020
+Ríolobos||39.921|-6.304
+Moraleja del Vino||41.464|-5.656
+Benassal||40.377|-0.140
+Ourol||42.870|-7.614
+Almendral||38.614|-6.821
+Zarzalejo||40.548|-4.182
+Oltza||42.850|-1.767
+Mataporquera||42.875|-4.163
+Casas de Juan Núñez||39.102|-1.558
+Castellví de Rosanes||41.450|1.900
+Ribesalbes||40.017|-0.267
+Casas de Fernando Alonso||39.351|-2.324
+Ayegui||42.657|-2.039
+San Lorenzo de la Parrilla||39.851|-2.361
+Cheles||38.512|-7.282
+Anglesola||41.656|1.083
+Jerte||40.223|-5.750
+Paymogo||37.740|-7.345
+Santa María la Real de Nieva||41.070|-4.407
+Sasamón||42.417|-4.043
+Sumacàrcer||39.100|-0.633
+Bermillo de Sayago||41.366|-6.112
+Zahara de los Atunes||36.137|-5.846
+Miralcamp||41.605|0.880
+Almaraz||39.814|-5.677
+Cózar||38.662|-3.072
+Humanes||40.826|-3.153
+Rosell||40.618|0.221
+Orcheta||38.564|-0.263
+Ariza||41.314|-2.053
+Valdetorres||38.915|-6.068
+Montillana||37.502|-3.674
+Alcalalí||38.750|-0.040
+Cantimpalos||41.074|-4.160
+Santa Elena de Jamuz||42.261|-5.888
+Los Arcos||42.571|-2.193
+Esgos||42.325|-7.697
+El Vellón||40.765|-3.580
+El Pedernoso||39.486|-2.746
+Sástago||41.322|-0.351
+Hazas de Cesto||43.397|-3.589
+Folgoso de la Ribera||42.647|-6.320
+Luintra||42.410|-7.727
+San Asensio||42.497|-2.751
+Sallent de Gállego||42.771|-0.334
+Fuente de Pedro Naharro||39.924|-3.009
+Tornavacas||40.255|-5.689
+Ibeas de Juarros||42.331|-3.535
+San Pedro||38.825|-2.183
+Rótova||38.932|-0.258
+Alfarrasí||38.900|-0.500
+Mejorada||40.010|-4.885
+Cañaveral||39.792|-6.391
+Puebla de Alcocer||38.986|-5.256
+Degaña||42.940|-6.569
+Llaurí||39.147|-0.329
+Leciñena||41.799|-0.612
+Casar de Palomero||40.295|-6.257
+Corral de Calatrava||38.858|-4.081
+Islantilla||37.206|-7.237
+Peñas de San Pedro||38.729|-2.005
+San Martín de Elines||42.829|-3.869
+Caminomorisco||40.327|-6.289
+Corte de Peleas||38.726|-6.670
+Alcolea de Cinca||41.719|0.117
+Bonete||38.871|-1.349
+Agulo||28.188|-17.197
+Villamañán||42.322|-5.582
+Valdecaballeros||39.243|-5.190
+Santibáñez de Vidriales||42.074|-6.015
+Entrena||42.388|-2.531
+Pedro Bernardo||40.242|-4.910
+Puebla de Don Rodrigo||39.086|-4.620
+Jayena||36.949|-3.823
+Quero||39.511|-3.247
+Torà de Riubregós||41.817|1.400
+Ainzón||41.816|-1.520
+Fonollosa||41.763|1.669
+Sinarcas||39.733|-1.233
+Chiclana de Segura||38.312|-3.042
+La Fuliola||41.714|1.017
+S'Agaró||41.794|3.054
+Pinos Genil||37.163|-3.502
+Huéneja||37.177|-2.950
+Fuencaliente||39.186|-4.026
+Guadalcázar||37.757|-4.944
+Segura||43.008|-2.254
+Cruïlles||41.950|3.017
+Sorihuela del Guadalimar||38.241|-3.054
+Siete Aguas||39.467|-0.917
+Murillo de Río Leza||42.401|-2.325
+Pedro Martínez||37.503|-3.231
+Ayllón||41.419|-3.375
+Cantalapiedra||41.126|-5.184
+Huerta del Rey||41.839|-3.348
+Castrocalbón||42.197|-5.982
+Fuerte del Rey||37.875|-3.884
+Gelsa||41.408|-0.462
+Bellcaire d'Urgell||41.750|0.917
+San Carlos del Valle||38.844|-3.241
+Santa Cristina de la Polvorosa||42.000|-5.714
+Tuéjar||39.767|-1.033
+San Vicente de la Sonsierra||42.563|-2.761
+Sant Julià de Cerdanyola||42.224|1.893
+Costacabana||36.838|-2.381
+Mira||39.717|-1.433
+Letur||38.366|-2.102
+Cenizate||39.300|-1.650
+Grandas de Salime||43.216|-6.876
+Valle de Santa Ana||38.366|-6.789
+Arenas||36.816|-4.044
+Belmonte de Tajo||40.132|-3.336
+Torre de Miguel Sesmero||38.619|-6.796
+Turcia||42.534|-5.878
+Venturada||40.797|-3.620
+El Cotillo||28.683|-14.006
+Remolinos||41.839|-1.178
+Fabara||41.178|0.169
+Olost||41.985|2.095
+Calvos||41.948|-7.896
+Torrecillas de la Tiesa||39.568|-5.742
+Astudillo||42.193|-4.294
+Albalate de Cinca||41.725|0.152
+Estremera||40.183|-3.100
+Burgohondo||40.414|-4.785
+Iznatoraf||38.157|-3.032
+Castañar de Ibor||39.628|-5.417
+Navalmanzano||41.216|-4.256
+Gavarda||39.083|-0.550
+Loriguilla||39.683|-0.917
+Alhambra||38.899|-3.053
+La Secuita||41.205|1.280
+Fuensaldaña||41.706|-4.765
+Villabrágima||41.822|-5.115
+Gradefes||42.624|-5.227
+Navalperal de Pinares||40.594|-4.411
+Colmenar del Arroyo||40.419|-4.198
+Bodonal de la Sierra||38.148|-6.559
+Alía||39.448|-5.218
+Alar del Rey||42.660|-4.313
+Fresno El Viejo||41.198|-5.144
+Arróniz||42.588|-2.092
+Moclinejo||36.771|-4.255
+Castilblanco||39.285|-5.091
+Verges||42.063|3.046
+Baltar||41.952|-7.716
+Villada||42.251|-4.967
+Estivella||39.717|-0.350
+Corbins||41.683|0.700
+Zeanuri||43.100|-2.750
+La Pesga||40.326|-6.176
+Fonelas||37.410|-3.172
+Santa Eulalia||40.567|-1.314
+Biota||42.262|-1.187
+Villardompardo||37.837|-4.001
+Garganta la Olla||40.110|-5.777
+Villalpardo||39.467|-1.633
+Mombeltrán||40.260|-5.017
+Molinicos||38.467|-2.239
+Turégano||41.156|-4.007
+Alhama de Aragón||41.297|-1.894
+Muel||41.466|-1.085
+Quintanilla de Onésimo||41.625|-4.363
+La Nava de Santiago||39.063|-6.505
+Escatrón||41.291|-0.323
+Coreses||41.548|-5.623
+Magallón||41.832|-1.460
+Bogarra||38.581|-2.213
+Ademuz||40.061|-1.287
+Villasabariego||42.533|-5.413
+Manzaneda||42.310|-7.232
+la Marina del Prat Vermell||41.339|2.143
+Macastre||39.383|-0.783
+Torremocha||39.346|-6.173
+Figueruelas||41.767|-1.175
+Lloret de Vistalegre||39.618|2.975
+Calaceite||41.016|0.189
+Serrada||41.457|-4.863
+Segurilla||40.024|-4.864
+Fresnedillas||40.487|-4.171
+Corullón||42.579|-6.819
+Villamanín||42.939|-5.657
+Olocau||39.700|-0.533
+Llers||42.296|2.912
+Villagordo del Júcar||39.300|-2.067
+Irura||43.167|-2.067
+Eljas||40.216|-6.846
+Blancos||41.997|-7.752
+Valverde de Mérida||38.911|-6.220
+Berriatua||43.317|-2.467
+Vilanova de Bellpuig||41.614|0.964
+Ruesga||42.864|-4.529
+Esparragosa de la Serena||38.651|-5.607
+Brazatortas||38.659|-4.294
+Tous||39.140|-0.588
+Castellserà||41.750|1.000
+Maguilla||38.367|-5.833
+Higuera de la Serena||38.646|-5.741
+Galera||37.743|-2.552
+Alàs i Cerc||42.350|1.517
+Piñar||37.445|-3.439
+Villagonzalo-Pedernales||42.301|-3.735
+Benavarri / Benabarre||42.106|0.482
+Villafufre||43.266|-3.894
+Torre-Cardela||37.505|-3.356
+Punta de Mujeres||29.147|-13.448
+Villanueva de Duero||41.519|-4.867
+Castillo de Bayuela||40.100|-4.686
+Ahillones||38.267|-5.850
+Garrafe de Torío||42.733|-5.524
+Valderrueda||42.816|-4.947
+Los Hinojosos||39.604|-2.826
+Escucha||40.795|-0.810
+Ayerbe||42.273|-0.688
+Morales de Toro||41.537|-5.306
+Riudecols||41.169|0.976
+Zagra||37.256|-4.169
+Berlanga de Duero||41.466|-2.861
+Valdevimbre||42.420|-5.620
+Alcañices||41.699|-6.346
+Petín||42.382|-7.129
+Allo||42.567|-2.021
+Quart de les Valls||39.733|-0.267
+Almoster||41.198|1.112
+Montederramo||42.276|-7.501
+La Alberca||40.489|-6.111
+Llamas de la Ribera||42.635|-5.825
+Arenas de San Juan||39.219|-3.502
+Solórzano||43.382|-3.588
+Pastrana||40.419|-2.923
+Gérgal||37.119|-2.540
+Villanueva de Valdegovía||42.848|-3.099
+Aledo||37.793|-1.574
+Villarino de los Aires||41.271|-6.468
+La Seca||41.414|-4.906
+El Robledo||39.219|-4.281
+Beas de Granada||37.218|-3.481
+Torquemada||42.035|-4.318
+Sierra-Engarcerán||40.269|-0.019
+Mácher||28.948|-13.691
+Jérez del Marquesado||37.184|-3.160
+Ítrabo||36.800|-3.639
+Villanueva del Campo||41.985|-5.407
+Castrocontrigo||42.184|-6.190
+El Real de San Vicente||40.136|-4.691
+Albuñuelas||36.928|-3.632
+Cordobilla de Lácara||39.148|-6.436
+Tardienta||41.978|-0.537
+Sarrión||40.142|-0.815
+Hospital de Órbigo||42.464|-5.886
+Llanera de Ranes||38.995|-0.575
+Trespaderne||42.802|-3.390
+Cárcar||42.393|-1.979
+Hondón de los Frailes||38.274|-0.929
+Casas de Benítez||39.367|-2.133
+Vilajuïga||42.325|3.093
+Verdú||41.611|1.143
+Castronuño||41.389|-5.264
+Otívar||36.816|-3.680
+Trijueque||40.774|-2.993
+Priego||40.449|-2.314
+Cantalpino||41.053|-5.330
+Esparragosa de Lares||38.975|-5.270
+Igualeja||36.632|-5.122
+Freila||37.530|-2.908
+Calera de León||38.100|-6.333
+San Enrique de Guadiaro||36.305|-5.291
+Fonz||42.010|0.259
+Retuerta de Bullaque||39.464|-4.414
+La Pedraja de Portillo||41.471|-4.646
+Grijota||42.053|-4.583
+Luceni||41.829|-1.239
+Santa Maria d'Oló||41.867|2.033
+Mendigorría||42.628|-1.835
+Villavieja de Yeltes||40.876|-6.468
+Montemayor de Pililla||41.509|-4.457
+Nonaspe||41.209|0.248
+Senyera||39.067|-0.500
+Villadangos del Páramo||42.517|-5.767
+Terrinches||38.611|-2.842
+Vimbodí||41.401|1.051
+Matapozuelos||41.414|-4.791
+Fonfría||41.635|-6.141
+Corrales||41.358|-5.725
+Villar de Olalla||40.015|-2.196
+Cáseda||42.523|-1.366
+La Cumbre||39.405|-5.976
+Villatuerta||42.660|-1.992
+Candelario||40.368|-5.745
+Boquiñeni||41.848|-1.252
+Gor||37.369|-2.970
+Quéntar||37.193|-3.467
+Vinuesa||41.910|-2.765
+Benidoleig||38.793|-0.030
+Solosancho||40.553|-4.905
+Becerril de Campos||42.108|-4.642
+Ballobar||41.621|0.192
+Figaró||41.721|2.273
+Villaquejida||42.145|-5.597
+Carcaboso||40.050|-6.214
+Quintana del Castillo||42.660|-6.050
+Maluenda||41.288|-1.616
+Santacara||42.367|-1.633
+Forua||43.333|-2.675
+Búger||39.758|2.983
+Santa Eufemia||38.600|-4.900
+Masdenverge||40.716|0.530
+Illas||43.497|-5.975
+San José||36.760|-2.109
+Alcolea||36.975|-2.962
+Villagarcía de la Torre||38.300|-6.083
+Linares de Riofrío||40.583|-5.921
+Fortaleny||39.183|-0.300
+Toloriu||42.362|1.628
+Albarracín||40.408|-1.444
+Lupión||37.997|-3.547
+Ríofrío de Aliste||41.817|-6.177
+Quer||40.605|-3.275
+Viladrau||41.847|2.390
+Calvarrasa de Abajo||40.946|-5.553
+Rotglá y Corbera||39.005|-0.565
+Puerto Lápice||39.324|-3.481
+Costitx||39.657|2.950
+Polanco||43.385|-4.016
+Cortes de Pallás||39.250|-0.933
+Castellnovo||39.867|-0.450
+Nombela||40.155|-4.502
+Babilafuente||40.977|-5.426
+Navaleno||41.838|-3.004
+Mozoncillo||41.145|-4.188
+Bujaraloz||41.498|-0.153
+Santa Elena||38.342|-3.540
+Fontanars dels Alforins||38.784|-0.787
+Riego de la Vega||42.391|-5.981
+Miranda de Arga||42.483|-1.828
+Torremayor||38.901|-6.539
+Santa María de la Alameda||40.595|-4.258
+Ruente||43.258|-4.268
+Abengibre||39.217|-1.533
+Villarramiel||42.043|-4.912
+Relleu||38.587|-0.312
+Samper de Calanda||41.189|-0.389
+Tamames||40.657|-6.105
+Ulea||38.140|-1.330
+Montejaque||36.737|-5.250
+Villoruela||41.009|-5.394
+Jalance||39.200|-1.067
+Mancor de la Vall||39.750|2.873
+Soto y Amío||42.775|-5.887
+Tejeda de Tiétar||40.018|-5.870
+Fuentepelayo||41.222|-4.176
+Echo||42.738|-0.750
+Perales del Puerto||40.156|-6.682
+Arbizu||42.915|-2.039
+Pioz||40.462|-3.172
+Cabrillanes||42.953|-6.148
+San Martín de Trevejo||40.212|-6.795
+Poblete||38.935|-3.981
+Agoncillo||42.447|-2.290
+Hoyos||40.172|-6.721
+Ginestar||41.042|0.633
+Villamontán de la Valduerna||42.310|-5.997
+Camarzana de Tera||41.995|-6.027
+Villanueva de Perales||40.345|-4.099
+Nalda||42.335|-2.487
+Algimia de Alfara||39.750|-0.367
+Santas Martas||42.432|-5.371
+Uleila del Campo||37.185|-2.205
+Sevilleja de la Jara||39.575|-4.964
+Puebla del Príncipe||38.568|-2.926
+Encinedo||42.270|-6.594
+Cofrentes||39.229|-1.061
+Alborache||39.383|-0.767
+Traspinedo||41.575|-4.476
+Fondón||36.980|-2.860
+Vega de Pas||43.157|-3.783
+Titulcia||40.135|-3.568
+Llera||38.450|-6.050
+Ayna||38.550|-2.083
+Villarquemado||40.517|-1.265
+Ullà||42.050|3.108
+Muras||43.467|-7.724
+Rasines||43.305|-3.429
+Villagarcía del Llano||39.317|-1.833
+San Cristóbal de la Polantera||42.390|-5.907
+Hoya-Gonzalo||38.958|-1.557
+Fontiveros||40.930|-4.964
+Algatocín||36.574|-5.276
+Nava de Arévalo||40.978|-4.776
+Botarell||41.136|0.989
+Tábara||41.825|-5.964
+Escañuela||37.879|-4.034
+Olaberria||43.027|-2.203
+Puebla de la Reina||38.665|-6.102
+Villazala||42.361|-5.856
+Talaván||39.717|-6.281
+Parcent||38.745|-0.064
+Quiruelas de Vidriales||42.018|-5.829
+Nigüelas||36.978|-3.539
+Turleque||39.601|-3.614
+Fuentelapeña||41.251|-5.383
+Frómista||42.267|-4.405
+Pelabravo||40.937|-5.579
+Carboneras de Guadazaón||39.883|-1.800
+Palomares del Campo||39.947|-2.598
+Albondón||36.828|-3.211
+Camarasa||41.875|0.878
+Elciego||42.516|-2.619
+Potríes||38.916|-0.196
+Abades||40.916|-4.269
+Mijares||40.297|-4.837
+Aldeacentenera||39.527|-5.629
+Almonacid de la Sierra||41.398|-1.324
+Canet lo Roig||40.551|0.243
+Ariño||41.030|-0.592
+Santibáñez el Bajo||40.176|-6.224
+Albalá||39.256|-6.185
+Sant Martí de Centelles||41.766|2.206
+Obanos||42.681|-1.785
+Boltaña||42.446|0.068
+Bàscara||42.160|2.910
+Huércanos||42.428|-2.696
+Chert/Xert||40.519|0.158
+Casas del Monte||40.203|-5.962
+Vilamalla||42.217|2.970
+Otero de Herreros||40.820|-4.210
+Luna||42.168|-0.933
+Escurial||39.169|-5.885
+Benilloba||38.700|-0.390
+Ausejo||42.342|-2.167
+Albelda||41.865|0.460
+Santiago de Calatrava||37.754|-4.171
+Langa de Duero||41.610|-3.401
+Torre Alháquime||36.916|-5.234
+Palacios de la Sierra||41.964|-3.128
+Pétrola||38.826|-1.557
+Villabuena del Puente||41.381|-5.408
+Cabezas Rubias||37.727|-7.087
+Amieva||43.244|-5.075
+Aldeatejada||40.922|-5.693
+Cimanes del Tejar||42.618|-5.805
+Cañete||40.050|-1.650
+Lumpiaque||41.630|-1.302
+San Sebastián de los Ballesteros||37.654|-4.824
+Tivenys||40.908|0.512
+Rasquera||41.003|0.600
+Petrés||39.683|-0.300
+Crémenes||42.904|-5.144
+Villalbilla de Burgos||42.348|-3.781
+Ohanes||37.039|-2.745
+Luyego||42.367|-6.233
+Aldeanueva del Camino||40.260|-5.929
+Villamejil||42.562|-6.025
+Jarafuel||39.140|-1.073
+Alpuente||39.867|-1.017
+Arganza||42.641|-6.686
+Bugarra||39.617|-0.767
+Carmena||39.956|-4.401
+Alfondeguilla||39.833|-0.267
+Fuenteguinaldo||40.429|-6.675
+Navata||42.224|2.861
+Eslida||39.883|-0.300
+Cogeces del Monte||41.510|-4.317
+Albatana||38.571|-1.522
+San Esteban del Valle||40.275|-4.982
+Uncastillo||42.360|-1.128
+Longares||41.403|-1.169
+Carratraca||36.853|-4.820
+Briones||42.544|-2.786
+Catí||40.472|0.023
+Vega de Infanzones||42.481|-5.533
+Laguna Dalga||42.332|-5.752
+Burganes de Valverde||41.921|-5.782
+Acedera||39.077|-5.574
+Priaranza del Bierzo||42.510|-6.670
+Torrico||39.829|-5.226
+Villares de Órbigo||42.470|-5.910
+Vilabertran||42.283|2.981
+Benlloch||40.211|0.027
+Valdemanco||40.870|-3.659
+Torrecaballeros||40.992|-4.025
+Trevélez||37.000|-3.265
+Casillas||40.326|-4.572
+Casas de Haro||39.334|-2.273
+Sanchonuño||41.323|-4.305
+Deleitosa||39.644|-5.646
+Santa Magdalena de Pulpis||40.356|0.303
+Lapuebla de Labarca||42.495|-2.573
+Palomeque||40.120|-3.964
+Doñinos de Salamanca||40.960|-5.743
+Galápagos||40.693|-3.335
+Villarta||39.450|-1.650
+Estadilla||42.057|0.243
+Aliaguilla||39.741|-1.326
+Taramundi||43.360|-7.108
+Zuheros||37.543|-4.315
+Villanueva de los Castillejos||37.499|-7.291
+Iznate||36.783|-4.183
+Vallelado||41.404|-4.427
+Almonacid de Zorita||40.329|-2.850
+Alcolea de Tajo||39.810|-5.147
+Tornabous||41.701|1.054
+Cazalilla||37.984|-3.883
+Villanueva de Bogas||39.723|-3.657
+Lora de Estepa||37.269|-4.828
+Alamedilla||37.582|-3.242
+Alquife||37.180|-3.116
+Quintela de Leirado||42.140|-8.101
+Diezma||37.320|-3.333
+Fontellas||42.027|-1.576
+Valencia del Mombuey||38.242|-7.120
+Castelserás||40.981|-0.147
+Ataquines||41.182|-4.803
+Fuente-Tójar||37.511|-4.146
+Barajas de Melo||40.123|-2.917
+Férez||38.350|-2.000
+Novallas||41.950|-1.700
+Benifallet||40.974|0.518
+Bérchules||36.977|-3.191
+Noez||39.741|-4.184
+Lúcar||37.400|-2.425
+Vega de Valcarce||42.661|-6.938
+Mestanza||38.576|-4.071
+Casas de Ves||39.250|-1.333
+Os de Balaguer||41.873|0.720
+Totalán||36.765|-4.297
+Puebla del Maestre||38.083|-6.083
+Albalat dels Tarongers||39.700|-0.333
+Manganeses de la Polvorosa||42.036|-5.747
+Planes||38.785|-0.343
+Bárcena de Pie de Concha||43.126|-4.057
+Canillas de Albaida||36.847|-3.987
+Bienservida||38.517|-2.611
+Miravet||41.039|0.597
+Salorino||39.480|-7.008
+Villaumbrales||42.089|-4.614
+Torresandino||41.829|-3.910
+Caudete de las Fuentes||39.560|-1.279
+Alborea||39.283|-1.383
+Aguarón||41.339|-1.271
+Alcublas||39.800|-0.700
+San Miguel del Arroyo||41.443|-4.460
+la Granadella||41.350|0.667
+San Pedro de Mérida||38.950|-6.186
+San Martín de Pusa||39.784|-4.633
+Villar del Buey||41.330|-6.189
+Valdeavero||40.630|-3.330
+Alcadozo||38.649|-1.980
+Proaza||43.252|-6.016
+Valenzuela de Calatrava||38.853|-3.772
+Bédar||37.194|-1.982
+Hontoria del Pinar||41.848|-3.162
+Estépar||42.277|-3.899
+Tiñosillos||40.934|-4.728
+Castellote||40.800|-0.320
+Monfarracinos||41.555|-5.708
+Goizueta||43.172|-1.864
+Pollos||41.444|-5.125
+Olombrada||41.415|-4.161
+Castejón de Sos||42.512|0.492
+Albalate de Zorita||40.308|-2.843
+Hinojosa de Duero||40.987|-6.795
+Uruñuela||42.443|-2.707
+Víznar||37.231|-3.554
+Valdemaqueda||40.512|-4.297
+Valdeobispo||40.083|-6.248
+Chulilla||39.650|-0.883
+Vilademuls||42.139|2.888
+Vilabella||41.248|1.330
+Santa María del Campo Rus||39.559|-2.423
+Espelúy||38.032|-3.863
+Villapalacios||38.575|-2.634
+Valverde de Llerena||38.217|-5.817
+Tales||39.948|-0.307
+Holguera||39.899|-6.350
+Agullana||42.394|2.847
+Bot||41.009|0.384
+Alconera||38.400|-6.467
+Fuentes de Nava||42.083|-4.783
+Mélida||42.359|-1.549
+Lécera||41.205|-0.711
+Puigpelat||41.279|1.297
+Navalafuente||40.821|-3.673
+Sanchidrián||40.893|-4.581
+Escalante||43.437|-3.513
+San Emiliano||42.972|-6.001
+Caminreal||40.839|-1.324
+Illana||40.184|-2.909
+Cervià de Ter||42.066|2.907
+Les||42.811|0.711
+Sobradiel||41.739|-1.038
+Páramo del Sil||42.821|-6.487
+Alcanadre||42.405|-2.121
+Rabanales||41.743|-6.277
+Villanueva de las Torres||37.557|-3.089
+Pozo de Guadalajara||40.495|-3.181
+Ariany||39.650|3.111
+Fuendejalón||41.761|-1.472
+Cantavieja||40.526|-0.406
+Aguilafuente||41.227|-4.112
+Manchita||38.814|-6.020
+Villar del Pedroso||39.706|-5.196
+Albánchez||37.284|-2.182
+Murillo el Fruto||42.393|-1.460
+Sorvilán||36.795|-3.268
+Aldea del Cano||39.289|-6.318
+San Martín de Montalbán||39.702|-4.388
+Quesa||39.120|-0.740
+Escúzar||37.062|-3.761
+Válor||36.996|-3.083
+Saucedilla||39.853|-5.678
+Mirabel||39.862|-6.233
+Aldeire||37.160|-3.072
+Vilviestre del Pinar||41.950|-3.078
+Bercianos del Páramo||42.380|-5.708
+Santiuste de San Juan Bautista||41.156|-4.572
+Geldo||39.833|-0.467
+Alcoba||39.260|-4.477
+Fuenterrobles||39.583|-1.350
+Sos del Rey Católico||42.497|-1.215
+Villarejo de Fuentes||39.788|-2.697
+Cardenete||39.767|-1.683
+Molinaseca||42.538|-6.520
+Villalobón||42.030|-4.503
+Esplús||41.799|0.276
+Aldeanueva de Barbarroya||39.759|-5.023
+Navezuelas||39.509|-5.438
+Palomas||38.693|-6.135
+Valdealgorfa||40.991|-0.034
+Mosqueruela||40.361|-0.449
+Villamuelas||39.818|-3.735
+Jubrique||36.565|-5.216
+Santorcaz||40.472|-3.235
+Benaocaz||36.701|-5.422
+Paniza||41.284|-1.212
+Cogollos de Guadix||37.225|-3.161
+Garriguella||42.344|3.065
+Igea||42.068|-2.011
+Berbinzana||42.528|-1.834
+Villamiel de Toledo||39.965|-4.126
+Roperuelos del Páramo||42.238|-5.782
+Malpartida de la Serena||38.675|-5.641
+Peñalba||41.501|-0.038
+Gallegos del Río||41.735|-6.174
+Cabezuela||41.236|-3.932
+Valdeverdeja||39.796|-5.245
+Garlitos||38.880|-5.048
+Murtas||36.885|-3.109
+Castellnou de Seana||41.648|0.971
+Villargordo del Cabriel||39.533|-1.433
+Bèlgida||38.850|-0.467
+Muniesa||41.033|-0.811
+Benuza||42.399|-6.710
+Sotoserrano||40.435|-6.033
+Cetina||41.292|-1.963
+Gestalgar||39.600|-0.833
+Chañe||41.338|-4.428
+Hinojosas de Calatrava||38.614|-4.140
+Mondariz-Balneario||42.227|-8.467
+Destriana||42.327|-6.096
+Valencia de las Torres||38.405|-6.004
+Loranca de Tajuña||40.444|-3.111
+Alcazarén||41.371|-4.673
+Higuera de Calatrava||37.798|-4.157
+Casas de Millán||39.818|-6.330
+Agres||38.783|-0.517
+Horcajo de las Torres||41.065|-5.091
+Valverde de la Vera||40.123|-5.495
+Táliga||38.529|-7.017
+Torrecilla de los Ángeles||40.248|-6.416
+Carboneros||38.230|-3.631
+Navamorcuende||40.157|-4.786
+Colera||42.404|3.152
+Acebo||40.201|-6.717
+Villagatón||42.634|-6.162
+Dicastillo||42.596|-2.027
+Aguilar del Río Alhama||41.962|-1.993
+Fornalutx||39.782|2.741
+Almedina||38.625|-2.954
+Badarán||42.368|-2.811
+Montalbo||39.880|-2.670
+Villafranca de Ebro||41.575|-0.650
+Carbajales de Alba||41.653|-5.997
+Nogales||38.586|-6.749
+Fariza||41.417|-6.267
+Alcabón||40.002|-4.369
+Saceruela||38.944|-4.608
+Gavilanes||40.278|-4.853
+Alcubillas||38.753|-3.134
+Monzón de Campos||42.116|-4.493
+Cardeñadijo||42.302|-3.668
+Maello||40.809|-4.512
+Calzada de Valdunciel||41.087|-5.702
+Alhabia||36.990|-2.587
+Topas||41.158|-5.634
+Matilla de los Caños del Río||40.825|-5.943
+Osa de la Vega||39.660|-2.760
+Manganeses de la Lampreana||41.751|-5.710
+Alloza||40.969|-0.529
+Adsubia||38.848|-0.153
+Mas de Barberans||40.733|0.367
+Boceguillas||41.336|-3.638
+Santa María del Campo||42.133|-3.973
+Culla||40.337|-0.166
+Ampudia||41.916|-4.780
+Ventalló||42.149|3.026
+Castejón de Monegros||41.618|-0.240
+Valoria la Buena||41.800|-4.531
+Medinaceli||41.172|-2.435
+Guijo de Granadilla||40.194|-6.163
+Pozuelo||38.810|-2.101
+Montichelvo||38.891|-0.341
+Quintana y Congosto||42.256|-6.036
+Puebla de Lillo||43.007|-5.274
+Monterrubio de Armuña||41.027|-5.644
+Azuara||41.258|-0.871
+Villaluenga de la Vega||42.524|-4.765
+Sardón de Duero||41.608|-4.434
+Calvarrasa de Arriba||40.907|-5.592
+Magacela||38.896|-5.734
+Albarreal de Tajo||39.897|-4.229
+Carcelén||39.102|-1.309
+Alcóntar||37.336|-2.597
+San Vitero||41.777|-6.349
+Espinosa de Henares||40.901|-3.070
+Aguaviva||40.822|-0.195
+Fuentespina||41.631|-3.685
+Torre de Santa María||39.254|-6.116
+Jorba||41.602|1.548
+Villamanrique de Tajo||40.066|-3.237
+Robres||41.867|-0.461
+Novillas||41.933|-1.394
+Rubielos de Mora||40.189|-0.653
+Arcicóllar||40.055|-4.116
+Casas del Castañar||40.108|-5.905
+Picón||39.051|-4.061
+Pereruela||41.416|-5.878
+Camós||42.088|2.763
+Ventas de Huelma||37.068|-3.820
+Villalba de la Sierra||40.234|-2.089
+Val de San Lorenzo||42.418|-6.124
+Nívar||37.259|-3.578
+Villalba del Rey||40.347|-2.639
+Bernardos||41.128|-4.351
+Villazanzo de Valderaduey||42.536|-4.965
+Deià||39.748|2.648
+Saelices||39.921|-2.805
+Cobreros||42.073|-6.701
+Cardeñajimeno||42.330|-3.621
+Benavites||39.733|-0.250
+Villaobispo de Otero||42.501|-6.058
+Encinas de Abajo||40.935|-5.470
+Alfambra||40.546|-1.033
+Truchas||42.261|-6.436
+Torrejoncillo del Rey||40.008|-2.571
+Rena||39.053|-5.809
+Toral de los Guzmanes||42.243|-5.568
+Bicorp||39.132|-0.787
+Herrera de los Navarros||41.210|-1.083
+Pradilla de Ebro||41.861|-1.263
+Almanza||42.658|-5.036
+Sella||38.609|-0.273
+Baños de Montemayor||40.317|-5.860
+Sanet y Negrals||38.820|-0.034
+Tardajos||42.349|-3.817
+Navajas||39.883|-0.500
+Castilleja del Campo||37.386|-6.334
+Mucientes||41.743|-4.762
+Carucedo||42.490|-6.766
+Cútar||36.831|-4.227
+Santa Cruz de los Cáñamos||38.638|-2.866
+Povedilla||38.700|-2.602
+Sant Jordi||40.510|0.332
+Nuez de Ebro||41.590|-0.668
+Gordoncillo||42.136|-5.402
+Fresno de la Vega||42.345|-5.536
+Ardón||42.436|-5.560
+Sanzoles||41.432|-5.567
+San Pedro de Ceque||42.043|-6.072
+Pitillas||42.422|-1.620
+Guisando||40.222|-5.139
+Cogolludo||40.947|-3.089
+Cebrones del Río||42.257|-5.826
+Buenache de Alarcón||39.650|-2.167
+Olius||42.010|1.565
+Crespos||40.871|-4.971
+Villares del Saz||39.841|-2.504
+Valdaracete||40.208|-3.191
+Vara de Rey||39.426|-2.294
+Villafáfila||41.847|-5.615
+Vezdemarbán||41.655|-5.366
+Aceituna||40.150|-6.333
+Escalona del Prado||41.167|-4.123
+Cervera del Maestre||40.454|0.277
+Sotresgudo||42.579|-4.177
+San Juan de la Nava||40.479|-4.682
+Don Álvaro||38.848|-6.275
+San Silvestre de Guzmán||37.388|-7.349
+Santa María de la Isla||42.355|-5.929
+Navasfrías||40.297|-6.820
+Cañamares||40.452|-2.240
+Carmonita||39.155|-6.339
+Salobre||38.593|-2.550
+Jaraicejo||39.666|-5.813
+Covarrubias||42.059|-3.520
+Cabanillas de la Sierra||40.820|-3.624
+Almarza||41.947|-2.469
+Torija||40.743|-3.028
+Villamayor de Calatrava||38.788|-4.138
+Ferreras de Abajo||41.897|-6.079
+Torremenga||40.047|-5.775
+Poyales del Hoyo||40.173|-5.166
+Villa del Campo||40.142|-6.427
+Cimanes de la Vega||42.116|-5.599
+Villarroya de la Sierra||41.463|-1.784
+Villalcampo||41.522|-6.048
+Torrequemada||39.367|-6.221
+Villamiel||40.186|-6.784
+San Pedro de Latarce||41.736|-5.326
+Ontiñena||41.677|0.089
+Perdiguera||41.755|-0.631
+Alaraz||40.749|-5.288
+Beneixida||39.067|-0.550
+Zarza de Montánchez||39.258|-6.032
+Torre de Don Miguel||40.223|-6.577
+Montamarta||41.647|-5.804
+Aiguaviva||41.938|2.762
+Villaharta||38.133|-4.900
+Santibáñez de Béjar||40.488|-5.611
+Palmera||38.939|-0.154
+Castrillo de la Vega||41.652|-3.781
+Alpartir||41.423|-1.381
+Lucainena de las Torres||37.040|-2.201
+Villalba de Duero||41.682|-3.744
+Sotillo de la Ribera||41.777|-3.825
+Aizarnazabal||43.256|-2.236
+Coll de Nargó||42.175|1.317
+Espinoso del Rey||39.653|-4.784
+Ruidera||38.978|-2.883
+Villaverde de Medina||41.307|-5.026
+Tardelcuende||41.594|-2.644
+Pozuelo de Zarzón||40.148|-6.415
+Ojós||38.147|-1.343
+Torrecilla en Cameros||42.255|-2.631
+Casares de las Hurdes||40.433|-6.283
+Cañizares||40.519|-2.192
+Urdiales del Páramo||42.370|-5.773
+Génave||38.431|-2.733
+Santibáñez de Tera||41.986|-5.923
+Entrín Bajo||38.719|-6.713
+Oristà||41.933|2.067
+Torrelobatón||41.649|-5.025
+Orihuela del Tremedal||40.550|-1.650
+Cañizal||41.167|-5.368
+Villaminaya||39.712|-3.871
+Torrejón el Rubio||39.771|-6.013
+Canfranc||42.716|-0.526
+Senija||38.728|0.042
+Ibahernando||39.325|-5.918
+Peñaranda de Duero||41.688|-3.479
+Rielves||39.962|-4.193
+Valverde del Majano||40.957|-4.235
+Capileira||36.961|-3.359
+Alatoz||39.095|-1.361
+Partaloa||37.408|-2.225
+Benimuslem||39.132|-0.493
+Santa Colomba de Curueño||42.751|-5.412
+Cubillas de Rueda||42.656|-5.175
+Borrassà||42.223|2.926
+Lladó||42.248|2.814
+Ferreruela||41.767|-6.072
+San Pedro del Romeral||43.115|-3.819
+San Felices de los Gallegos||40.850|-6.708
+Oencia||42.548|-6.969
+Garcihernández||40.861|-5.436
+Mazaleón||41.051|0.103
+Beade||42.331|-8.130
+Lagunilla del Jubera||42.334|-2.321
+Castellanos de Villiquera||41.051|-5.695
+Berrobi||43.145|-2.026
+Cedillo||39.651|-7.498
+Vinaixa||41.433|0.983
+Zotes del Páramo||42.273|-5.736
+Barásoain||42.603|-1.647
+Arredondo||43.273|-3.600
+Micereces de Tera||41.989|-5.871
+Valdeaveruelo||40.635|-3.314
+Ledrada||40.469|-5.720
+Cuevas del Valle||40.294|-5.009
+Paradinas de San Juan||40.983|-5.154
+Almuniente||41.949|-0.412
+Llocnou de Sant Jeroni||38.917|-0.283
+Domeño||39.661|-0.671
+Cristina||38.837|-6.099
+Banyalbufar||39.687|2.514
+Murias de Paredes||42.850|-6.192
+Lozoya||40.949|-3.791
+Millares||39.250|-0.767
+Villamantilla||40.338|-4.130
+Valderrey||42.394|-6.022
+San Cristóbal de la Cuesta||41.029|-5.618
+Carrascal de Barregas||40.979|-5.762
+Alicún de Ortega||37.609|-3.136
+Mohedas de la Jara||39.604|-5.142
+Santa Eulalia de Oscos||43.260|-7.019
+Illano||43.334|-6.866
+Canicosa de la Sierra||41.937|-3.041
+Vilaplana||41.228|1.033
+Castrejón de la Peña||42.808|-4.599
+Boca de Huérgano||42.973|-4.924
+Villarrín de Campos||41.795|-5.639
+Villanueva de la Sierra||40.202|-6.406
+Fuentes de Ropel||42.004|-5.545
+Dehesas de Guadix||37.589|-3.103
+Cevico de la Torre||41.851|-4.410
+Hinojosa del Valle||38.483|-6.183
+Aldealengua||40.981|-5.549
+Quintana Redonda||41.639|-2.614
+Carrocera||42.796|-5.744
+Miranda del Castañar||40.484|-5.996
+Jarque||41.556|-1.676
+Fortià||42.243|3.039
+Albons||42.104|3.084
+Puebla del Prior||38.570|-6.196
+Villamor de los Escuderos||41.252|-5.575
+Lagunilla||40.325|-5.971
+Villanueva de las Manzanas||42.473|-5.480
+Fuentes Claras||40.864|-1.323
+Calicasas||37.271|-3.613
+Zarzuela del Pinar||41.260|-4.185
+Cadalso||40.237|-6.541
+Arroyomolinos de la Vera||40.053|-5.851
+Somontín||37.392|-2.388
+Genalguacil||36.545|-5.236
+Motilleja||39.183|-1.783
+Huécija||36.968|-2.609
+Benarrabá||36.551|-5.276
+Langa||41.005|-4.859
+Ibdes||41.217|-1.833
+Siete Iglesias de Trabancos||41.352|-5.185
+Valdelosa||41.172|-5.784
+Samboal||41.258|-4.417
+Corpa||40.423|-3.260
+Bohonal de Ibor||39.785|-5.485
+Castellcir||41.761|2.161
+Figueroles||40.117|-0.233
+Titaguas||39.867|-1.083
+Plasenzuela||39.382|-6.048
+San Vicente de la Cabeza||41.807|-6.250
+Cisneros||42.220|-4.858
+Garbayuela||39.050|-4.999
+Prádena||41.139|-3.688
+Ibarrangelu||43.390|-2.634
+Torrijo del Campo||40.826|-1.338
+Sacramenia||41.494|-3.962
+Anchuelo||40.465|-3.268
+Torremocha de Jarama||40.841|-3.497
+Rollán||40.962|-5.918
+Pozuelo del Páramo||42.171|-5.768
+Galindo y Perahuy||40.944|-5.874
+San Pedro Manrique||42.029|-2.231
+Cornago||42.064|-2.095
+Villanueva de Sigena||41.716|-0.009
+Robleda||40.385|-6.607
+Castrogonzalo||41.991|-5.603
+Pobladura de Pelayo García||42.306|-5.686
+Forcall||40.645|-0.200
+Cardeñosa||40.742|-4.746
+Albares||40.307|-3.009
+Riaño||42.977|-5.004
+Galinduste||40.663|-5.540
+Anguiano||42.264|-2.765
+Villalba de los Alcores||41.864|-4.861
+Muñana||40.590|-5.014
+Aldeaquemada||38.412|-3.371
+Madridanos||41.480|-5.605
+Loporzano||42.161|-0.323
+Casas de los Pinos||39.334|-2.370
+Vilvestre||41.106|-6.727
+Ojos Negros||40.737|-1.499
+Huecas||40.012|-4.195
+Chera||39.600|-0.967
+Moros||41.398|-1.828
+Manzaneque||39.635|-3.792
+Almonacid del Marquesado||39.823|-2.768
+Cabañas de Ebro||41.800|-1.200
+Instinción||36.993|-2.660
+Alcalá de la Selva||40.372|-0.720
+Pomar de Valdivia||42.774|-4.168
+Herreruela de Oropesa||39.889|-5.243
+Villafrechós||41.893|-5.219
+Higueruelas||39.783|-0.850
+Saro||43.260|-3.843
+Barruecopardo||41.072|-6.664
+Ansó||42.758|-0.829
+Murla||38.760|-0.082
+Cabañas del Castillo||39.548|-5.512
+Navas de Jorquera||39.283|-1.717
+Benicolet||38.920|-0.347
+Aldeanueva de San Bartolomé||39.636|-5.113
+Siétamo||42.124|-0.281
+Machacón||40.926|-5.524
+Monegrillo||41.639|-0.416
+Yebra||40.357|-2.966
+Terrer||41.328|-1.713
+Martín de Yeltes||40.776|-6.292
+Cedrillas||40.437|-0.852
+Barrado||40.085|-5.881
+Villardeciervos||41.942|-6.286
+Tordillos||40.853|-5.353
+Santa María del Berrocal||40.508|-5.405
+Paracuellos de Jiloca||41.314|-1.640
+Melgar de Tera||41.966|-6.014
+Darnius||42.367|2.833
+Marugán||40.899|-4.384
+Maqueda||40.066|-4.371
+La Iglesuela del Cid||40.483|-0.319
+Ferreras de Arriba||41.899|-6.195
+Castrillo del Val||42.314|-3.585
+Almodóvar del Pinar||39.717|-1.883
+Cinctorres||40.583|-0.217
+Camarenilla||40.017|-4.076
+Villarejo-Periesteban||39.872|-2.441
+Cabrejas del Pinar||41.796|-2.849
+Zarzuela del Monte||40.809|-4.336
+Santa Colomba de Somoza||42.445|-6.245
+Cabreros del Río||42.402|-5.542
+Abertura||39.244|-5.814
+Gomecello||41.043|-5.536
+Broto||42.604|-0.124
+Arapiles||40.894|-5.645
+Aldearrubia||41.008|-5.498
+Rubite||36.809|-3.348
+Santervás de la Vega||42.507|-4.800
+Olivares de Júcar||39.761|-2.356
+Garray||41.816|-2.446
+Pozal de Gallinas||41.318|-4.839
+Sot de Ferrer||39.800|-0.400
+Otos||38.854|-0.444
+Jorquera||39.167|-1.517
+Fuentes||39.967|-2.017
+Villastar||40.281|-1.151
+Quintana del Marco||42.207|-5.850
+Posada de Valdeón||43.152|-4.921
+Palomero||40.247|-6.277
+Hernán-Pérez||40.212|-6.465
+Àger||42.000|0.767
+Domingo Pérez||39.977|-4.506
+Arrúbal||42.435|-2.251
+Valdelacasa de Tajo||39.726|-5.283
+Lújar||36.788|-3.404
+Cabezamesada||39.816|-3.102
+Torres del Carrizal||41.617|-5.672
+Buenaventura||40.177|-4.850
+Montearagón||39.964|-4.632
+San Pedro del Arroyo||40.802|-4.871
+Rajadell||41.728|1.706
+Montanejos||40.067|-0.517
+Tordehumos||41.815|-5.158
+Pedrosa de Duero||41.713|-3.988
+Hinojares||37.716|-2.998
+Valbuena de Duero||41.643|-4.293
+Pedraza||41.131|-3.811
+Faramontanos de Tábara||41.835|-5.889
+Venialbo||41.390|-5.536
+Garcia||41.133|0.650
+Villaluenga del Rosario||36.696|-5.386
+Pajares de la Lampreana||41.716|-5.694
+Algerri||41.815|0.636
+Conquista||38.400|-4.500
+Milagros||41.575|-3.699
+Amusco||42.173|-4.470
+Casillas de Coria||39.965|-6.637
+Santa Cruz del Valle||40.252|-5.001
+Hormigos||40.098|-4.445
+Larva||37.761|-3.203
+Villasbuenas de Gata||40.179|-6.626
+Palaciosrubios||41.052|-5.195
+Navalmoral||40.460|-4.769
+Serrejón||39.817|-5.803
+Peñausende||41.287|-5.868
+Lanteira||37.169|-3.138
+Alfara de Algimia||39.767|-0.350
+Tórtola de Henares||40.704|-3.123
+Santibáñez el Alto||40.185|-6.548
+Hinojosa de San Vicente||40.105|-4.723
+Capmany||42.374|2.920
+Caleruega||41.825|-3.486
+Villaconejos de Trabaque||40.401|-2.320
+Villabáñez||41.631|-4.522
+Palacios de la Valduerna||42.328|-5.938
+Malcocinado||38.117|-5.683
+Lucillos||39.985|-4.613
+Arnedillo||42.212|-2.236
+Castell de Castells||38.726|-0.192
+Pareja||40.556|-2.649
+Villar de Cañas||39.779|-2.564
+Pezuela de las Torres||40.416|-3.174
+Brea de Tajo||40.233|-3.100
+Arándiga||41.509|-1.501
+Almegíjar||36.903|-3.301
+Losa del Obispo||39.700|-0.867
+Santa María de la Vega||42.085|-5.809
+Villamayor de Campos||41.899|-5.360
+Vegaquemada||42.819|-5.332
+Figueruela de Arriba||41.869|-6.445
+Villarejo del Valle||40.286|-4.997
+Mahide||41.869|-6.378
+Calzadilla||40.060|-6.533
+Cabrillas||40.740|-6.179
+Viveros||38.773|-2.574
+Mascaraque||39.716|-3.813
+Robleda-Cervantes||42.082|-6.594
+Grisén||41.745|-1.163
+Paterna del Madera||38.598|-2.344
+Torrecilla de Alcañiz||40.961|-0.091
+Oliete||40.998|-0.674
+Ituren||43.132|-1.721
+Geria||41.579|-4.877
+Costur||40.120|-0.174
+Cirauqui||42.676|-1.891
+Chillarón de Cuenca||40.105|-2.222
+Buendía||40.366|-2.756
+Botorrita||41.507|-1.031
+Puebla de Almenara||39.784|-2.814
+Ulldemolins||41.322|0.876
+Santiago de la Puebla||40.801|-5.281
+Moreruela de Tábara||41.796|-5.868
+Martín del Río||40.845|-0.895
+San Martín de Oscos||43.266|-6.962
+Cepeda||40.466|-6.041
+Benalauría||36.594|-5.261
+Lastras de Cuéllar||41.298|-4.107
+Sellent||39.032|-0.588
+Benimarfull||38.776|-0.391
+Albuñán||37.227|-3.133
+Regumiel de la Sierra||41.956|-2.988
+Mingorría||40.752|-4.666
+Villalmanzo||42.048|-3.742
+Sestrica||41.486|-1.595
+Pancorbo||42.634|-3.112
+Robledillo de Trujillo||39.270|-5.980
+Garínoain||42.600|-1.644
+Bielsa||42.633|0.219
+Castellolí||41.598|1.701
+Muga de Sayago||41.388|-6.198
+Manzanera||40.050|-0.833
+Huélago||37.420|-3.262
+Galisancho||40.744|-5.555
+Calzadilla de Tera||41.979|-6.082
+Bonastre||41.220|1.439
+San Bartolomé de las Abiertas||39.830|-4.719
+Padules||36.998|-2.774
+Hinojal||39.709|-6.356
+Villademor de la Vega||42.270|-5.568
+Mengabril||38.936|-5.933
+Vega de Tera||41.998|-6.125
+Ortigosa del Monte||40.842|-4.177
+Codorniz||41.067|-4.600
+Berbegal||41.960|-0.003
+Enguídanos||39.667|-1.600
+Benimantell||38.677|-0.211
+Berantevilla||42.683|-2.858
+Hoyos del Espino||40.356|-5.175
+Sierro||37.322|-2.398
+San Cebrián de Campos||42.201|-4.531
+Bronchales||40.512|-1.588
+Borrenes||42.490|-6.723
+Nueno||42.267|-0.439
+Torroella de Fluvià||42.175|3.040
+Mañaria||43.138|-2.661
+Candasnos||41.502|0.064
+Vinebre||41.185|0.589
+Valero||40.535|-5.943
+Magaz de Cepeda||42.540|-6.072
+Terque||36.984|-2.597
+Palacios de Goda||41.118|-4.785
+Castejón del Puente||41.962|0.159
+Valle de Matamoros||38.379|-6.804
+Tabuenca||41.695|-1.543
+Pau||42.316|3.116
+Sangarcía||40.950|-4.411
+Graja de Iniesta||39.517|-1.667
+Rábano de Aliste||41.744|-6.433
+Gargantilla||40.248|-5.921
+Pont de Molins||42.314|2.930
+Cabeza del Caballo||41.130|-6.557
+Zarra||39.092|-1.075
+Pozorrubio||39.816|-2.949
+Lantadilla||42.341|-4.279
+Canencia||40.907|-3.735
+Dos Aguas||39.283|-0.800
+Castellanos de Moriscos||41.019|-5.591
+Almaraz de Duero||41.475|-5.917
+Peñaparda||40.321|-6.669
+Tresjuncos||39.701|-2.755
+Fuente la Lancha||38.417|-5.033
+Alfafara||38.773|-0.556
+Ribatejada||40.664|-3.390
+Cabezabellosa||40.138|-6.001
+Villalar de los Comuneros||41.550|-5.138
+Sena de Luna||42.929|-5.953
+Munébrega||41.252|-1.706
+Farlete||41.681|-0.507
+Muñogalindo||40.603|-4.899
+Megeces||41.408|-4.562
+Hormilla||42.438|-2.774
+Esponellà||42.167|2.800
+Prioro||42.895|-4.963
+Atienza||41.197|-2.871
+Alacón||41.026|-0.698
+Árchez||36.840|-3.992
+Villoldo||42.248|-4.596
+Villahermosa del Río||40.203|-0.420
+San Román de Hornija||41.481|-5.285
+Erla||42.117|-0.950
+Alcubierre||41.808|-0.453
+Jimera de Líbar||36.651|-5.274
+Valdepiélago||42.869|-5.398
+San Martín de Unx||42.525|-1.561
+Buenavista de Valdavia||42.638|-4.614
+Navalvillar de Ibor||39.584|-5.413
+Santa Fe de Mondújar||36.975|-2.531
+Manzanal de Arriba||41.992|-6.440
+Guijo de Santa Bárbara||40.154|-5.654
+Gea de Albarracín||40.411|-1.348
+Montesclaros||40.106|-4.938
+Sagra||38.811|-0.066
+Hontanaya||39.716|-2.835
+Corral-Rubio||38.835|-1.460
+Morcillo||40.019|-6.397
+Cármenes||42.959|-5.573
+Puerto de Béjar||40.351|-5.838
+Alcolea del Pinar||41.036|-2.466
+Belver de los Montes||41.723|-5.452
+Alesanco||42.414|-2.817
+Malón||41.952|-1.672
+Espirdo||40.998|-4.073
+Ayoó de Vidriales||42.130|-6.066
+Corduente||40.843|-1.978
+Arlanzón||42.323|-3.458
+Robledo||38.758|-2.450
+Moreruela de los Infanzones||41.631|-5.706
+Martín Muñoz de las Posadas||40.995|-4.597
+Vera de Moncayo||41.824|-1.688
+Cabezas del Villar||40.716|-5.210
+Angüés||42.111|-0.153
+Villanueva de las Cruces||37.628|-7.024
+Santa Ana de Pusa||39.762|-4.709
+Paterna del Río||37.022|-2.953
+Vistabella del Maestrazgo||40.296|-0.294
+Viguera||42.309|-2.533
+Letux||41.255|-0.803
+Gómara||41.623|-2.225
+Fresno de la Ribera||41.529|-5.567
+Illar||36.986|-2.639
+Villaseco de los Reyes||41.163|-6.184
+San Esteban de la Sierra||40.507|-5.906
+Mombuey||42.023|-6.330
+Villanueva de San Carlos||38.622|-3.909
+Villariezo||42.270|-3.733
+Villagarcía de Campos||41.780|-5.192
+Valjunquera||40.953|0.026
+Valdepiélagos||40.758|-3.462
+Masueco||41.204|-6.589
+Villaverde y Pasaconsol||39.771|-2.266
+Casas de Lázaro||38.771|-2.240
+Morés||41.473|-1.565
+Baños de Valdearados||41.770|-3.556
+Ciruelos||39.939|-3.614
+Vadocondes||41.639|-3.574
+Mota del Marqués||41.632|-5.177
+Loarre||42.314|-0.626
+Berlanga del Bierzo||42.731|-6.606
+Villanueva de Oscos||43.311|-6.986
+Villanúa||42.680|-0.538
+Navarrevisca||40.364|-4.894
+Bolaños de Campos||42.007|-5.284
+Puerto de Santa Cruz||39.316|-5.859
+Peñaflor de Hornija||41.712|-4.983
+Pajares de los Oteros||42.330|-5.473
+Villaverde de Guadalimar||38.455|-2.518
+Castañares de Rioja||42.512|-2.931
+Pórtugos||36.942|-3.311
+Parrillas||40.062|-5.064
+Abejar||41.808|-2.784
+Tébar||39.500|-2.167
+Villaviudas||41.962|-4.342
+Castroverde de Campos||41.970|-5.314
+Santa María de Huerta||41.267|-2.167
+Pampliega||42.206|-3.987
+Navalosa||40.402|-4.930
+Joarilla de las Matas||42.288|-5.179
+Fayón||41.239|0.333
+Alió||41.294|1.306
+Villota del Páramo||42.552|-4.849
+Bohoyo||40.316|-5.443
+Beteta||40.572|-2.076
+Pedrosillo de los Aires||40.715|-5.705
+Ocón||42.299|-2.240
+Castiliscar||42.377|-1.273
+Aldea del Obispo||40.707|-6.793
+Mozárbez||40.857|-5.651
+Antigüedad||41.947|-4.121
+Santa Croya de Tera||41.983|-5.977
+Benegiles||41.627|-5.635
+Totanés||39.711|-4.227
+Villoslada de Cameros||42.114|-2.674
+Flores de Ávila||40.934|-5.079
+Canalejas del Arroyo||40.368|-2.494
+Alfarnatejo||36.996|-4.261
+Valdecarros||40.770|-5.422
+Tarazona de Guareña||41.172|-5.250
+Cogollos||42.200|-3.700
+Ciguñuela||41.641|-4.857
+Cañaveras||40.360|-2.396
+Igriés||42.214|-0.432
+Ancín||42.660|-2.189
+Balboa||42.706|-6.922
+Báguena||41.042|-1.358
+Villafranca de Duero||41.433|-5.302
+Mandayona||40.956|-2.750
+Cortes de Arenoso||40.188|-0.542
+Candín||42.817|-6.728
+Aranzueque||40.491|-3.074
+Terrateig||38.895|-0.320
+Tahal||37.228|-2.285
+Navas de Estena||39.495|-4.522
+Langayo||41.570|-4.199
+Cubillos||41.574|-5.739
+Villaflores||41.084|-5.234
+Ráfol de Salem||38.867|-0.400
+Viloria||41.446|-4.384
+Cubells||41.851|0.959
+Castromonte||41.774|-5.039
+Villalengua||41.435|-1.841
+Espot||42.578|1.087
+Cerecinos de Campos||41.900|-5.486
+Aliaga||40.674|-0.703
+Tiedra||41.652|-5.267
+Serradilla del Arroyo||40.521|-6.360
+Cosuenda||41.366|-1.299
+San Juan de Énova||39.071|-0.487
+Estellencs||39.653|2.481
+Nueva Villa de las Torres||41.268|-5.057
+Capella||42.196|0.396
+Guadasequies||38.925|-0.486
+Espolla||42.391|3.001
+Aldea Real||41.186|-4.166
+Santa Cruz de Moya||39.950|-1.267
+Calles||39.721|-0.971
+Andilla||39.833|-0.800
+Torreiglesias||41.102|-4.033
+Saucelle||41.048|-6.753
+Nuévalos||41.212|-1.790
+Miranda de Azán||40.888|-5.682
+Iturmendi||42.890|-2.119
+Bellús||38.946|-0.487
+Poza de la Sal||42.665|-3.501
+Modúbar de la Emparedada||42.261|-3.660
+Portaje||39.918|-6.562
+San Miguel de Valero||40.544|-5.923
+Isar||42.361|-3.930
+Hontalbilla||41.346|-4.121
+Garcillán||40.978|-4.266
+Sot de Chera||39.633|-0.900
+Alfauir||38.933|-0.250
+Muñopedro||40.888|-4.472
+Gotor||41.546|-1.649
+Ambite||40.332|-3.180
+Robledollano||39.610|-5.509
+Rágol||36.995|-2.682
+Peleagonzalo||41.482|-5.483
+Morasverdes||40.600|-6.275
+Mansilla Mayor||42.509|-5.443
+Santa Cruz de Paniagua||40.192|-6.340
+Fuentespalda||40.807|0.065
+Bobadilla del Campo||41.204|-5.023
+Patones||40.856|-3.485
+Mañeru||42.670|-1.863
+Fuentenovilla||40.362|-3.091
+Albalate de las Nogueras||40.366|-2.277
+Marchal||37.296|-3.204
+Beas de Guadix||37.279|-3.206
+Valdefuentes del Páramo||42.324|-5.831
+Tudelilla||42.300|-2.117
+Bargota||42.560|-2.311
+Albaladejo del Cuende||39.807|-2.229
+Villabrázaro||42.054|-5.727
+Cipérez||40.962|-6.266
+Alberuela de Tubo||41.908|-0.214
+Fresnillo de las Dueñas||41.647|-3.646
+Almendral de la Cañada||40.185|-4.742
+Calzada de los Molinos||42.327|-4.653
+Tricio||42.402|-2.719
+Cabezarados||38.845|-4.298
+Wamba||41.675|-4.917
+Burón||43.025|-5.051
+San Miguel de la Ribera||41.333|-5.577
+Luesia||42.370|-1.024
+Argelaguer||42.216|2.642
+Guimerà||41.565|1.185
+Salvatierra de Santiago||39.304|-6.032
+Berrocal||37.609|-6.541
+Tinajas||40.325|-2.582
+Monreal||42.704|-1.508
+Igúzquiza||42.645|-2.086
+Fuentespreadas||41.326|-5.628
+Casaseca de las Chanas||41.439|-5.675
+Herguijuela||39.375|-5.760
+Villalazán||41.494|-5.589
+San Pedro de Gaíllos||41.227|-3.809
+Olmillos de Castro||41.732|-5.968
+Lubián||42.036|-6.905
+Jafre||42.073|3.011
+Alcalá del Obispo||42.077|-0.291
+Zambrana||42.661|-2.879
+Tornadizos de Ávila||40.628|-4.614
+Hermisende||41.969|-6.896
+Cidones||41.814|-2.640
+Lugros||37.229|-3.241
+Plasencia de Jalón||41.682|-1.230
+Urrácal||37.397|-2.365
+Layos||39.777|-4.064
+Villafranca del Campo||40.695|-1.347
+Leaburu||43.122|-2.054
+Hoyocasero||40.399|-4.975
+Garganta de los Montes||40.920|-3.684
+Santa María de Ordás||42.727|-5.823
+Pelahustán||40.176|-4.598
+Matamala de Almazán||41.506|-2.641
+Amoroto||43.326|-2.513
+Sanlúcar de Guadiana||37.473|-7.465
+Cotes||39.070|-0.574
+Cabrero||40.113|-5.893
+Santiurde de Reinosa||43.061|-4.084
+Villel||40.235|-1.186
+Pedrosa de la Vega||42.482|-4.747
+Martiago||40.454|-6.490
+Basconcillos del Tozo||42.702|-3.989
+Grañón||42.450|-3.028
+Driebes||40.245|-3.042
+Serranillos||40.336|-4.912
+Mazuecos||40.260|-3.008
+Gallegos de Argañán||40.631|-6.702
+Casasola de Arión||41.578|-5.241
+Bustillo de la Vega||42.456|-4.741
+Boada||40.816|-6.306
+Becilla de Valderaduey||42.099|-5.218
+Baterno||38.956|-4.910
+Regueras de Arriba||42.294|-5.860
+Navales||40.789|-5.479
+Azuébar||39.833|-0.367
+Sorihuela||40.444|-5.678
+Salas Altas||42.114|0.068
+Escarabajosa de Cabezas||41.105|-4.194
+Villamandos||42.181|-5.594
+Herce||42.214|-2.165
+Belinchón||40.046|-3.055
+Bañobárez||40.848|-6.613
+Bolulla||38.675|-0.112
+Villanázar||41.974|-5.780
+Used||41.056|-1.560
+Chiprana||41.263|-0.127
+Barjas||42.612|-6.980
+Villar del Humo||39.867|-1.633
+Santovenia||41.879|-5.710
+Frías||42.762|-3.294
+Arauzo de Miel||41.859|-3.388
+Casas de Don Gómez||40.009|-6.601
+Campins||41.717|2.467
+Pinarejo||39.616|-2.426
+Bañares||42.468|-2.910
+Pozoamargo||39.366|-2.196
+Vadillo de la Guareña||41.282|-5.353
+San Esteban de Nogales||42.160|-5.931
+Salinas de Pisuerga||42.850|-4.378
+Arrabalde||42.108|-5.894
+Campo de San Pedro||41.430|-3.546
+Fresnedoso de Ibor||39.684|-5.509
+Villar de Ciervo||40.738|-6.739
+Piña de Esgueva||41.728|-4.428
+Nieva||41.082|-4.425
+Checa||40.586|-1.791
+Villamesías||39.246|-5.873
+Peraleda de San Román||39.741|-5.387
+Vall de Ebo||38.806|-0.159
+Valverde de Alcalá||40.417|-3.296
+Peguerinos||40.626|-4.232
+Cervera de los Montes||40.052|-4.811
+Castronuevo de Esgueva||41.682|-4.589
+Bello||40.923|-1.498
+Tendilla||40.544|-2.958
+Navafría||41.055|-3.825
+Melgar de Yuso||42.254|-4.254
+Valdeltormo||40.987|0.083
+Argujillo||41.312|-5.588
+Urrea de Jalón||41.667|-1.234
+Trigueros del Valle||41.830|-4.652
+San Pedro de Rozados||40.790|-5.737
+Deza||41.464|-2.020
+Vilanova de Sau||41.947|2.384
+Moralina||41.490|-6.137
+Esguevillas de Esgueva||41.750|-4.381
+Encinas de Esgueva||41.757|-4.104
+Salomó||41.230|1.374
+Salillas de Jalón||41.568|-1.323
+Moral de Sayago||41.470|-6.101
+Liédena||42.619|-1.276
+Altarejos||39.913|-2.357
+Villahoz||42.076|-3.913
+Santiago Millas||42.384|-6.105
+Borobia||41.665|-1.896
+Chóvar||39.850|-0.317
+Busquístar||36.938|-3.294
+Pobladura del Valle||42.103|-5.733
+Eulate||42.776|-2.206
+Castronuevo||41.720|-5.543
+Almenar de Soria||41.682|-2.201
+Torrubia del Campo||39.897|-2.961
+Atalaya||38.333|-6.467
+Torrijo de la Cañada||41.473|-1.874
+Tordómar||42.046|-3.865
+Gualta||42.030|3.103
+Betelu||43.026|-1.980
+Becedas||40.404|-5.636
+Cáñar||36.927|-3.428
+Valcabado||41.549|-5.749
+San Pedro Bercianos||42.391|-5.713
+Salvacañete||40.100|-1.500
+Ferreira||37.172|-3.035
+Algadefe||42.219|-5.584
+Aldehuela de la Bóveda||40.851|-6.053
+Vegacervera||42.888|-5.535
+Rodezno||42.526|-2.846
+Linares de Mora||40.322|-0.575
+Anguciana||42.574|-2.901
+Pinilla de Toro||41.628|-5.364
+Montemayor del Río||40.348|-5.894
+Mesones de Isuela||41.551|-1.539
+Foixà||42.036|3.000
+Cervatos de la Cueza||42.291|-4.769
+Burbáguena||41.018|-1.338
+Santa Ana||39.308|-5.990
+Torres de Barbués||41.961|-0.433
+Pozuelo de Aragón||41.764|-1.423
+Montán||40.033|-0.550
+Ambel||41.795|-1.615
+Yecla de Yeltes||40.959|-6.489
+Peranzanes||42.877|-6.634
+Lentegí||36.836|-3.674
+Enix||36.877|-2.602
+Remondo||41.341|-4.484
+Granja de Moreruela||41.810|-5.739
+Santa Cristina de Valmadrigal||42.354|-5.309
+San Justo||42.133|-6.624
+Ordis||42.218|2.907
+Cervera de la Cañada||41.433|-1.736
+Brazuelo||42.497|-6.157
+Vilanant||42.255|2.889
+Valseca||40.999|-4.175
+Querol||41.423|1.397
+Oseja de Sajambre||43.137|-5.038
+Garrigàs||42.193|2.954
+Asturianos||42.052|-6.489
+Aldeaseca de la Frontera||40.942|-5.207
+Aguilar de Campos||41.984|-5.181
+Torrecilla de la Orden||41.219|-5.224
+San Cebrián de Castro||41.706|-5.756
+Pueyo de Santa Cruz||41.858|0.157
+Olivares de Duero||41.638|-4.365
+Valverde de Burguillos||38.327|-6.536
+Mieza||41.164|-6.691
+Pampaneira||36.940|-3.361
+Azután||39.786|-5.127
+Sobradillo||40.918|-6.797
+Pozuelo del Rey||40.365|-3.317
+Sahún||42.576|0.465
+Santiago del Campo||39.628|-6.364
+Torregamones||41.487|-6.183
+Jaulín||41.452|-0.993
+Cañada del Hoyo||39.967|-1.900
+Santa María del Monte de Cea||42.491|-5.117
+Samaniego||42.569|-2.680
+Pueyo||42.565|-1.648
+Palacios de Sanabria||42.059|-6.524
+Adanero||40.945|-4.606
+Benissoda||38.833|-0.517
+Torrecilla de la Abadesa||41.485|-5.088
+Fuensanta||39.233|-2.067
+Molinos||40.821|-0.450
+Beire||42.454|-1.621
+Villar de Peralonso||41.032|-6.223
+Torrecilla de la Jara||39.704|-4.772
+Valdelacasa||40.506|-5.764
+Valdastillas||40.133|-5.879
+Pujerra||36.613|-5.150
+Santa Colomba de las Monjas||41.958|-5.684
+San Muñoz||40.783|-6.128
+Regencós||41.953|3.170
+Monroyo||40.788|-0.035
+Mancera de Abajo||40.840|-5.199
+Mata de Alcántara||39.717|-6.818
+Armuña de Almanzora||37.350|-2.412
+Villangómez||42.180|-3.774
+Torrellas||41.894|-1.771
+San Juan del Molinillo||40.459|-4.817
+Castillejo de Martín Viejo||40.697|-6.638
+Alcañizo||39.903|-5.106
+Tierz||42.134|-0.355
+Robledillo de la Vera||40.101|-5.589
+Hernialde||43.154|-2.085
+Cañizo||41.770|-5.502
+Alfés||41.521|0.621
+Portezuelo||39.812|-6.474
+Gobernador||37.478|-3.321
+Villamoronta||42.403|-4.699
+Fuentelespino de Haro||39.689|-2.669
+Carriches||39.964|-4.459
+Estercuel||40.855|-0.632
+Castejón de Valdejasa||41.982|-0.994
+Bárboles||41.709|-1.186
+Santa Cruz de la Sierra||39.336|-5.846
+Eskuernaga / Villabuena de Álava||42.548|-2.666
+Plan||42.581|0.337
+Parada de Rubiales||41.148|-5.436
+Jaraba||41.191|-1.884
+Espino de la Orbada||41.107|-5.425
+Alcocer||40.470|-2.609
+Villanueva de Azoague||41.976|-5.664
+Moyuela||41.128|-0.922
+Fuentesaúco de Fuentidueña||41.424|-4.062
+Chimillas||42.170|-0.452
+Arcenillas||41.456|-5.685
+Fiscal||42.496|-0.121
+Collsuspina||41.826|2.175
+Canalejas de Peñafiel||41.525|-4.115
+Aldeaseca||41.049|-4.817
+Tormos||38.801|-0.072
+Òrrius||41.550|2.350
+Galilea||42.347|-2.236
+Alquézar||42.173|0.026
+Viandar de la Vera||40.122|-5.536
+Mariana||40.167|-2.146
+Aspariegos||41.675|-5.600
+Trescasas||40.964|-4.036
+Barcial del Barco||41.934|-5.663
+Armenteros||40.593|-5.448
+Rubí de Bracamonte||41.214|-4.925
+Muruzábal||42.691|-1.769
+Cirat||40.050|-0.450
+Ábalos||42.572|-2.710
+Sarracín||42.258|-3.686
+San Millán de la Cogolla||42.330|-2.862
+Poveda de las Cintas||41.046|-5.260
+Perales del Alfambra||40.634|-1.002
+Aldeanueva de Figueroa||41.148|-5.524
+Vecinos||40.779|-5.878
+Navatalgordo||40.415|-4.872
+Revellinos||41.890|-5.569
+Gordaliza del Pino||42.344|-5.157
+Marjaliza||39.563|-3.935
+Benizalón||37.212|-2.242
+Alcollarín||39.245|-5.739
+Agrón||37.030|-3.829
+Lizoáin||42.799|-1.468
+Hita||40.821|-3.045
+Higuera de las Dueñas||40.239|-4.604
+Fuentes de Jiloca||41.229|-1.536
+Almonacid de la Cuba||41.281|-0.793
+Vilamacolum||42.196|3.057
+Sebúlcor||41.271|-3.884
+Ollauri||42.543|-2.834
+Albiztur||43.129|-2.136
+Castrillo de Don Juan||41.791|-4.070
+Areso||43.082|-1.952
+Valdefuentes de Sangusín||40.466|-5.833
+Metauten||42.677|-2.130
+Bureta||41.816|-1.488
+Caleruela||39.875|-5.257
+Bayárcal||37.031|-2.996
+Villanueva de Alcorón||40.680|-2.251
+Veganzones||41.193|-3.993
+Morata de Jiloca||41.248|-1.587
+Mata de Cuéllar||41.397|-4.472
+Casbas de Huesca||42.156|-0.140
+Daya Vieja||38.105|-0.738
+Naval||42.195|0.152
+Alcalá de Gurrea||42.067|-0.685
+Cervera del Llano||39.783|-2.420
+Villavicencio de los Caballeros||42.059|-5.236
+Valverdón||41.047|-5.770
+Herguijuela de la Sierra||40.445|-6.074
+Fuentecén||41.629|-3.869
+Escurial de la Sierra||40.617|-5.955
+Coomonte||42.115|-5.813
+Escorca||39.821|2.869
+Pozoantiguo||41.597|-5.437
+Zubieta||43.125|-1.742
+Villalba de la Lampreana||41.743|-5.641
+Papatrigo||40.868|-4.834
+Cubillas de Santa Marta||41.834|-4.615
+Fontanarejo||39.220|-4.518
+Cerdà||38.983|-0.567
+Santiz||41.206|-5.897
+Losacino||41.681|-6.080
+Endrinal||40.591|-5.804
+Molacillos||41.583|-5.660
+Bóveda del Río Almar||40.857|-5.210
+Abiego||42.121|-0.069
+Dúdar||37.186|-3.483
+Fuentes de Béjar||40.508|-5.693
+Foz-Calanda||40.922|-0.265
+Florida de Liébana||41.024|-5.763
+Puerto de San Vicente||39.523|-5.114
+Villalobos||41.946|-5.475
+Moraleja de Sayago||41.169|-6.004
+Hontanares de Eresma||40.983|-4.204
+Aguilón||41.295|-1.046
+Abadía||40.259|-5.978
+Rasueros||41.023|-5.074
+Olmos de Ojeda||42.723|-4.424
+Mezalocha||41.426|-1.083
+Vega de Tirados||41.025|-5.887
+Sierra de Luna||42.048|-0.910
+Santo Domingo de Silos||41.964|-3.417
+Confrides||38.685|-0.269
+Chercos||37.255|-2.267
+Alpandeire||36.634|-5.202
+Villanueva de Gumiel||41.738|-3.627
+Torrecilla del Pinar||41.374|-4.038
+San Mamés de Burgos||42.337|-3.794
+Fresno de Cantespino||41.368|-3.499
+Descargamaría||40.304|-6.487
+Maleján||41.828|-1.549
+Castielfabib||40.131|-1.304
+Calzada del Coto||42.386|-5.078
+Bretocino||41.884|-5.755
+Encinacorba||41.285|-1.275
+Cilleruelo de Abajo||41.884|-3.797
+Sanchotello||40.438|-5.754
+Palau-sator||41.989|3.110
+Fuentearmegil||41.715|-3.184
+Herrera de Alcántara||39.639|-7.406
+Villasrubias||40.338|-6.639
+Piña de Campos||42.213|-4.437
+Marchagaz||40.268|-6.275
+Torás||39.917|-0.683
+Tirgo||42.546|-2.949
+Fuente el Sol||41.176|-4.934
+Azofra||42.424|-2.801
+Royuela de Río Franco||42.002|-3.955
+Pedraza de Alba||40.755|-5.375
+Sangarrén||42.019|-0.433
+Mecerreyes||42.095|-3.574
+Bercial de Zapardiel||41.047|-4.969
+Alustante||40.614|-1.659
+San Lorenzo de Calatrava||38.477|-3.826
+Cabañas de Yepes||39.891|-3.535
+Matadeón de los Oteros||42.338|-5.369
+Larrodrigo||40.737|-5.449
+Ituero de Azaba||40.485|-6.693
+Anaya de Alba||40.728|-5.493
+Uclés||39.979|-2.861
+Velayos||40.842|-4.623
+Bentarique||36.988|-2.620
+Moreda Araba / Moreda de Álava||42.526|-2.408
+Grajal de Campos||42.321|-5.019
+Encinas de Arriba||40.771|-5.557
+Campo de Villavidel||42.439|-5.528
+Fuenllana||38.756|-2.958
+Santa Eufemia del Barco||41.678|-5.898
+San Martín del Pimpollar||40.368|-5.054
+Castilruiz||41.877|-2.059
+Arcos de la Polvorosa||41.944|-5.697
+Soportújar||36.929|-3.405
+Puebla del Salvador||39.567|-1.667
+Leiva||42.503|-3.047
+Guadalaviar||40.388|-1.718
+Fanzara||40.017|-0.317
+Codos||41.293|-1.374
+Ceinos de Campos||42.033|-5.150
+Aspa||41.495|0.673
+Villar de Domingo García||40.237|-2.291
+San Martín del Castañar||40.523|-6.064
+Murieta||42.656|-2.155
+Laspaúles||42.471|0.597
+Espeja||40.566|-6.716
+Quicena||42.148|-0.360
+Navalacruz||40.440|-4.931
+Gema||41.419|-5.649
+Budia||40.627|-2.758
+Puente del Congosto||40.490|-5.526
+Laspuña||42.504|0.154
+Juarros de Voltoya||41.031|-4.519
+Bardallur||41.684|-1.212
+Zazuar||41.695|-3.555
+Villasbuenas||41.063|-6.597
+Villar de la Yegua||40.726|-6.704
+Villadepera||41.547|-6.133
+Navarredonda de la Rinconada||40.607|-6.012
+Ladrillar||40.466|-6.224
+Hoyales de Roa||41.659|-3.862
+Cantallops||42.422|2.925
+Buniel||42.312|-3.822
+Brañosera||42.936|-4.308
+Alcalá de Ebro||41.815|-1.194
+Valdeolivas||40.506|-2.445
+Rágama||40.998|-5.127
+Mazariegos||42.027|-4.715
+Castroverde de Cerrato||41.756|-4.222
+Torralba de Oropesa||39.934|-5.154
+Almedíjar||39.867|-0.400
+Algimia de Almonacid||39.917|-0.433
+Zarza de Tajo||40.016|-3.129
+Trabanca||41.233|-6.385
+Sotalbo||40.542|-4.845
+Salvatierra de Esca||42.670|-1.005
+Pueblica de Valverde||41.918|-5.900
+Moral de la Reina||41.986|-5.072
+Monleras||41.187|-6.226
+Tamurejo||38.983|-4.933
+Gorga||38.719|-0.356
+Poza de la Vega||42.578|-4.798
+Palenzuela||42.095|-4.130
+Morales de Valverde||41.936|-5.893
+Izurtza||43.150|-2.633
+Arcones||41.118|-3.724
+Tagamanent||41.737|2.267
+Retortillo||40.801|-6.360
+Pino del Río||42.645|-4.808
+Villavaliente||39.126|-1.457
+Navalpino||39.226|-4.591
+Corcos||41.809|-4.693
+Orea||40.557|-1.727
+Milles de la Polvorosa||41.923|-5.733
+Clavijo||42.349|-2.427
+Puente la Reina de Jaca||42.559|-0.788
+Almiserà||38.917|-0.283
+Zarzuela||40.259|-2.110
+Villaveza del Agua||41.919|-5.679
+Monteagudo de las Vicarías||41.365|-2.170
+Fuenterroble de Salvatierra||40.565|-5.734
+Vall de Almonacid||39.900|-0.450
+Emperador||39.550|-0.333
+Cartajima||36.645|-5.154
+Velilla de Ebro||41.374|-0.435
+Santoyo||42.215|-4.343
+Oliva de Plasencia||40.112|-6.086
+Narros de Matalayegua||40.699|-5.927
+Corera||42.343|-2.220
+Castromocho||42.031|-4.824
+Banastás||42.181|-0.452
+Almenara de Tormes||41.064|-5.824
+Yesa||42.620|-1.204
+Villar de Torre||42.371|-2.864
+Vegas de Matute||40.795|-4.278
+Melgar de Arriba||42.268|-5.097
+Bisaurri||42.497|0.506
+Albalatillo||41.735|-0.151
+Montejo de Arévalo||41.140|-4.664
+Mamblas||41.019|-5.009
+Lucena de Jalón||41.553|-1.313
+Ilche||41.957|0.057
+Bayarque||37.331|-2.436
+Santiago del Collado||40.433|-5.356
+Salmoral||40.801|-5.219
+Quemada||41.701|-3.575
+Odón||40.884|-1.568
+Lezáun||42.777|-1.994
+Huerto||41.931|-0.167
+Blascomillán||40.801|-5.087
+Zorita de la Frontera||41.015|-5.197
+Renedo de la Vega||42.453|-4.703
+Peñarandilla||40.883|-5.394
+Hontoria de Valdearados||41.745|-3.520
+Frades de la Sierra||40.657|-5.782
+Cuenca de Campos||42.059|-5.055
+Ciutadilla||41.561|1.139
+Alba de Yeltes||40.672|-6.317
+Adrada de Haza||41.595|-3.823
+Villarrubio||39.945|-2.894
+Villaherreros||42.390|-4.463
+Peleas de Abajo||41.393|-5.690
+Navianos de Valverde||41.953|-5.818
+Guijo de Coria||40.101|-6.464
+Auñón||40.518|-2.792
+Argente||40.688|-1.162
+Anguita||41.027|-2.368
+Puebla de Azaba||40.447|-6.746
+Encinasola de los Comendadores||41.031|-6.533
+Corbillos de los Oteros||42.408|-5.460
+Sorzano||42.343|-2.529
+Casarejos||41.797|-3.033
+Carcedo de Burgos||42.287|-3.623
+Arenzana de Abajo||42.386|-2.719
+Cóbdar||37.262|-2.211
+Alicún||36.966|-2.602
+Trefacio||42.122|-6.654
+Torremocha del Campo||40.978|-2.619
+Cevico Navero||41.861|-4.185
+Alcanó||41.481|0.617
+La Yesa||39.883|-0.950
+Villalube||41.610|-5.545
+Poleñino||41.870|-0.310
+Montejo de Tiermes||41.368|-3.200
+Frechilla||42.138|-4.841
+Tobed||41.339|-1.400
+Rábano||41.533|-4.062
+Neila||42.060|-2.997
+Collado de Contreras||40.887|-4.931
+Carpio||41.213|-5.109
+Alba||40.618|-1.347
+Santa Marta de Magasca||39.511|-6.099
+Carbajo||39.603|-7.196
+Zarratón||42.516|-2.881
+Villafruela||41.916|-3.914
+San Martín del Río||41.066|-1.387
+Monreal de Ariza||41.292|-2.105
+Castrillo de la Reina||41.987|-3.236
+Cantagallo||40.372|-5.819
+Abusejo||40.709|-6.141
+Turrillas||37.029|-2.266
+Villatoro||40.556|-5.113
+Muelas de los Caballeros||42.128|-6.337
+Bierge||42.162|-0.083
+Berge||40.858|-0.427
+Barbolla||41.326|-3.674
+Velefique||37.194|-2.402
+Aljucén||39.044|-6.331
+Yebes||40.532|-3.108
+Retortillo de Soria||41.311|-2.982
+Portell de Morella||40.533|-0.262
+Morón de Almazán||41.414|-2.413
+Laluenga||42.007|-0.047
+Parauta||36.656|-5.129
+Rapariegos||41.095|-4.653
+Fombellida||41.767|-4.184
+Escobar de Polendos||41.091|-4.131
+Castrillo de Villavega||42.455|-4.481
+Cantaracillo||40.904|-5.163
+Campillo de Azaba||40.510|-6.687
+Henarejos||39.867|-1.483
+Balsa de Ves||39.267|-1.200
+Villanueva de los Caballeros||41.759|-5.248
+Valdemaluque||41.674|-3.046
+Maranchón||41.048|-2.205
+Leganiel||40.166|-2.950
+Carenas||41.278|-1.798
+Armuña||41.077|-4.319
+San Martín de la Vega del Alberche||40.431|-5.155
+Quintana del Puente||42.085|-4.206
+Matilla de Arzón||42.105|-5.642
+Casas Bajas||40.017|-1.267
+Carbellino||41.230|-6.149
+Bercero||41.564|-5.056
+Bailo||42.509|-0.811
+Almaluez||41.289|-2.269
+Aldehuela de Yeltes||40.663|-6.243
+Faraján||36.617|-5.188
+Villarrabé||42.421|-4.784
+Villar de Plasencia||40.138|-6.028
+Santibáñez de la Sierra||40.495|-5.916
+Olba||40.133|-0.617
+Alhóndiga||40.527|-2.824
+Benasau||38.690|-0.343
+Pozán de Vero||42.082|0.031
+Beniatjar||38.848|-0.417
+Sando||40.968|-6.111
+Nava de Roa||41.613|-3.964
+Morille||40.807|-5.698
+Friera de Valverde||41.912|-5.842
+Autilla del Pino||41.992|-4.634
+Valdemorales||39.206|-6.066
+Ujué||42.500|-1.500
+Sotillo del Rincón||41.932|-2.603
+Montferri||41.265|1.365
+Colmenar de Montemayor||40.400|-5.956
+Conquista de la Sierra||39.351|-5.735
+Cástaras||36.932|-3.254
+Beniflá||38.928|-0.178
+Sesa||41.995|-0.245
+San Morales||40.994|-5.502
+Tornos||40.962|-1.434
+Parada de Arriba||40.987|-5.793
+Huerta del Marquesado||40.150|-1.683
+Fuentelencina||40.518|-2.882
+Espeja de San Marcelino||41.802|-3.222
+Bayubas de Abajo||41.527|-2.896
+Lles de Cerdanya||42.390|1.687
+La Ginebrosa||40.870|-0.135
+Grávalos||42.108|-1.999
+Cardiel de los Montes||40.063|-4.655
+Cabañes de Esgueva||41.830|-3.788
+Bretó||41.879|-5.739
+Villasandino||42.371|-4.110
+Palazuelo de Vedija||41.930|-5.145
+Monterde||41.174|-1.735
+Fréscano||41.883|-1.450
+Castillazuelo||42.068|0.065
+Aguilar de Segarra||41.748|1.629
+Sequeros||40.513|-6.025
+Forfoleda||41.098|-5.750
+Alerre||42.165|-0.464
+Villagonzalo de Tormes||40.892|-5.497
+Pitiegua||41.062|-5.466
+Cistella||42.269|2.848
+Biscarrués||42.229|-0.750
+Villalba de Guardo||42.722|-4.823
+Tubilla del Agua||42.709|-3.801
+San Vicente del Palacio||41.219|-4.852
+Santa Clara de Avedillo||41.339|-5.677
+Fuentes de Valdepero||42.075|-4.500
+Fresno de Sayago||41.318|-5.971
+Castrillo-Tejeriego||41.703|-4.371
+Bulbuente||41.820|-1.602
+Toril||39.897|-5.779
+Congosto de Valdavia||42.716|-4.634
+Cerralbo||40.973|-6.587
+Briñas||42.601|-2.832
+Tardáguila||41.115|-5.574
+Quintanilla de Arriba||41.620|-4.218
+Pradosegar||40.550|-5.070
+Nogueruelas||40.236|-0.636
+Polícar||37.258|-3.234
+Leza||42.566|-2.633
+Hontoba||40.454|-3.039
+Elgorriaga||43.139|-1.687
+Ejulve||40.776|-0.553
+Carrascal del Obispo||40.764|-5.999
+Suflí||37.339|-2.388
+Chueca||39.732|-3.944
+Villamediana||42.050|-4.361
+Treviana||42.559|-3.050
+Garcibuey||40.516|-5.994
+Castrodeza||41.649|-4.959
+Otero||40.001|-4.515
+Ayódar||40.000|-0.367
+Zugarramurdi||43.270|-1.541
+Redueña||40.817|-3.598
+Maire de Castroponce||42.113|-5.785
+Ares del Maestre||40.457|-0.133
+Sauquillo de Cabezas||41.194|-4.069
+Puértolas||42.547|0.132
+Almendra||41.229|-6.341
+Videmala||41.613|-6.041
+Palacios del Pan||41.602|-5.878
+Cubo de la Solana||41.602|-2.422
+Villar del Cobo||40.395|-1.673
+Tosos||41.315|-1.073
+Presencio||42.187|-3.901
+Granucillo||42.052|-5.928
+Crespià||42.183|2.800
+Arenys de Lledó / Arens de Lledó||40.992|0.271
+San Vicente de Arévalo||40.968|-4.802
+Paracuellos de la Ribera||41.423|-1.562
+Hernansancho||40.858|-4.730
+Camporrells||41.959|0.521
+Villanueva del Conde||40.510|-6.012
+Valdeavellano de Tera||41.942|-2.576
+Royuela||40.378|-1.513
+Mayalde||41.251|-5.798
+Luelmo||41.440|-6.133
+Escariche||40.406|-3.053
+Casillas de Flores||40.381|-6.756
+Villel de Mesa||41.126|-1.991
+Tortuera||40.972|-1.798
+Samir de los Caños||41.673|-6.164
+Robliza de Cojos||40.868|-5.978
+Montejo||40.632|-5.623
+Matabuena||41.096|-3.758
+Lupiana||40.608|-3.051
+Espinosa de Villagonzalo||42.479|-4.372
+Cebanico||42.725|-5.026
+Calzada de Don Diego||40.905|-5.903
+Barromán||41.065|-4.931
+Aras||42.562|-2.356
+Villaturde||42.378|-4.671
+Valbona||40.229|-0.811
+Quintanilla de Onsoña||42.469|-4.664
+Padiernos||40.622|-4.845
+Ossó de Sió||41.755|1.159
+Madrigal del Monte||42.145|-3.676
+Gósol||42.237|1.660
+Villafeliche||41.195|-1.510
+Valdenebro de los Valles||41.857|-4.970
+Respenda de la Peña||42.765|-4.685
+Perilla de Castro||41.725|-5.876
+Peral de Arlanza||42.076|-4.077
+Otero de Bodas||41.939|-6.150
+Monasterio de Rodilla||42.458|-3.470
+Enériz||42.671|-1.728
+Berlangas de Roa||41.689|-3.873
+Villasarracino||42.412|-4.496
+Villamayor de los Montes||42.106|-3.765
+Palomar de Arroyos||40.779|-0.751
+Ojacastro||42.347|-3.005
+Gallifa||41.692|2.113
+Villar de la Encina||39.637|-2.522
+Salares||36.855|-4.024
+Serradilla del Llano||40.500|-6.357
+Salmerón||40.545|-2.493
+Puebla de Yeltes||40.625|-6.181
+Pedrosa del Rey||41.556|-5.205
+Cordovín||42.386|-2.815
+Alameda del Valle||40.919|-3.842
+Villamol||42.428|-5.048
+Tamajón||40.999|-3.247
+Pedrosillo de Alba||40.823|-5.395
+Fresneda de Cuéllar||41.319|-4.449
+Castellfort||40.502|-0.191
+Olmeda del Rey||39.800|-2.083
+Sotillo de las Palomas||40.104|-4.827
+Fortanete||40.505|-0.523
+Biel||42.388|-0.942
+Vertavillo||41.833|-4.327
+Torralba de los Sisones||40.891|-1.459
+Pesoz||43.250|-6.867
+Aranda de Moncayo||41.577|-1.792
+Santa Cruz de Grío||41.370|-1.430
+Jambrina||41.392|-5.664
+Itero de la Vega||42.288|-4.257
+Cobos de Cerrato||42.028|-4.003
+Busto de Bureba||42.659|-3.265
+Alcázar del Rey||40.063|-2.808
+Erustes||39.957|-4.497
+Villarmayor||41.015|-5.972
+Villarluengo||40.648|-0.531
+Villardefrades||41.724|-5.255
+San Miguel del Pino||41.509|-4.911
+San Martín de Rubiales||41.642|-3.991
+Olóriz||42.635|-1.613
+Noviercas||41.712|-2.034
+Madrigalejo del Monte||42.124|-3.725
+Castiello de Jaca||42.630|-0.550
+Barillas||41.967|-1.633
+Aldea de San Miguel||41.461|-4.616
+Albornos||40.838|-4.881
+Albillos||42.277|-3.789
+Villavaquerín||41.664|-4.463
+Valdesamario||42.721|-5.951
+Urueña||41.727|-5.203
+Pozuelo de Tábara||41.785|-5.895
+Navahondilla||40.325|-4.497
+Moradillo de Roa||41.552|-3.791
+Uña de Quintana||42.087|-6.145
+Rupià||42.017|3.017
+Olmos de Esgueva||41.688|-4.523
+Cristóbal||40.469|-5.890
+Casas de Don Antonio||39.236|-6.291
+Casasbuenas||39.761|-4.126
+Villalcázar de Sirga||42.317|-4.543
+Pontós||42.187|2.917
+Valverde-Enrique||42.305|-5.300
+Narros del Castillo||40.859|-5.060
+Espinosa de Cerrato||41.967|-3.953
+Valdehúncar||39.837|-5.523
+Torresmenudas||41.102|-5.785
+Tenebrón||40.624|-6.354
+Soto de Cerrato||41.953|-4.430
+Navaridas||42.546|-2.627
+Malva||41.655|-5.487
+Izagre||42.224|-5.257
+Mesas de Ibor||39.756|-5.546
+Carataunas||36.922|-3.408
+Alcudia de Veo||39.917|-0.350
+Tapioles||41.857|-5.496
+Santa Cecília de Voltregà||42.000|2.233
+San Agustín del Pozo||41.886|-5.594
+Pedrosa del Príncipe||42.249|-4.198
+Valdecañas de Tajo||39.759|-5.620
+Gaibiel||39.933|-0.483
+Lazagurría||42.493|-2.240
+Fuentelcésped||41.592|-3.641
+Bercianos del Real Camino||42.387|-5.145
+Valdunquillo||42.042|-5.313
+Sargentes de la Lora||42.769|-3.873
+Prádanos de Ojeda||42.682|-4.347
+Peñalver||40.581|-2.889
+Nuño Gómez||40.114|-4.620
+Mura||41.699|1.976
+La Frontera||40.402|-2.217
+Villaverde de Guareña||41.064|-5.525
+Villaseco de los Gamitos||41.036|-6.113
+Brime de Sog||42.062|-6.048
+Alconada||40.911|-5.363
+Yanguas de Eresma||41.072|-4.239
+Orpí||41.519|1.575
+Martiherrero||40.674|-4.782
+Goñi||42.852|-1.904
+Bahabón||41.481|-4.279
+Belmontejo||39.822|-2.345
+San Cristóbal de Cuéllar||41.406|-4.404
+Medrano||42.384|-2.554
+Ludiente||40.083|-0.367
+Atapuerca||42.378|-3.508
+Husillos||42.091|-4.527
+Espejón||41.830|-3.259
+Escorihuela||40.544|-0.971
+Cerezo de Abajo||41.218|-3.591
+Camporredondo||41.473|-4.505
+Anento||41.070|-1.334
+Bufali||38.868|-0.516
+Sotragero||42.410|-3.713
+Campillo de Ranas||41.086|-3.314
+Gabaldón||39.617|-1.933
+Torre Val de San Pedro||41.075|-3.871
+Novales||42.032|-0.287
+Navascués||42.718|-1.117
+Fresno de la Polvorosa||42.083|-5.770
+Candilichera||41.704|-2.301
+Arija||42.993|-3.945
+Villatoya||39.333|-1.300
+Villavieja del Lozoya||41.004|-3.669
+Villavendimio||41.578|-5.343
+Villarreal de Huerva||41.190|-1.290
+Tormantos||42.494|-3.074
+Pujalt||41.717|1.421
+Puertomingalvo||40.264|-0.458
+Nava de Sotrobal||40.890|-5.286
+Lagrán||42.626|-2.584
+Estada||42.072|0.232
+Cerezo||40.237|-6.228
+Cañaveruelas||40.400|-2.637
+Arbancón||40.964|-3.115
+Rugat||38.879|-0.361
+Casas de Miravete||39.727|-5.744
+Zucaina||40.117|-0.417
+Santa Cruz de Pinares||40.543|-4.580
+Salduero||41.889|-2.797
+Quintanas de Gormaz||41.509|-2.976
+Muñoveros||41.172|-3.952
+Málaga del Fresno||40.787|-3.245
+Horcajo de Montemayor||40.423|-5.894
+Colldejou||41.100|0.887
+Báscones de Ojeda||42.671|-4.527
+Autillo de Campos||42.087|-4.834
+Zaorejas||40.762|-2.201
+Castillejo de Iniesta||39.533|-1.767
+Benisuera||38.913|-0.478
+Segura de Toro||40.224|-5.948
+Mara||41.289|-1.518
+Manzanal del Barco||41.635|-5.947
+Bogajo||40.907|-6.531
+Azara||42.070|-0.029
+Júzcar||36.624|-5.170
+Ultramort||42.036|3.035
+Torrevelilla||40.902|-0.110
+Riodeva||40.117|-1.150
+Pelarrodríguez||40.887|-6.213
+Palacios del Arzobispo||41.167|-5.889
+Braojos||41.040|-3.643
+Pinet||38.982|-0.339
+Juviles||36.949|-3.226
+Casas de Reina||38.200|-5.967
+Capilla||38.820|-5.084
+San Cebrián de Mazote||41.680|-5.148
+Litago||41.814|-1.753
+Huélaga||40.056|-6.616
+Zúñiga||42.692|-2.300
+Valdescorriel||42.022|-5.510
+Santa María de las Hoyas||41.771|-3.142
+Préjano||42.186|-2.180
+Herreros de Suso||40.804|-5.039
+Guadramiro||41.017|-6.494
+Cubel||41.096|-1.637
+Cabezas de Alambre||40.942|-4.842
+Agón||41.856|-1.452
+Zamayón||41.149|-5.831
+Vallanca||40.067|-1.333
+Terriente||40.297|-1.504
+Santibáñez de Valcorba||41.570|-4.449
+Garralda||42.948|-1.286
+Bermellar||40.999|-6.670
+Amavida||40.574|-5.065
+Reina||38.183|-5.950
+Alcocer de Planes||38.795|-0.402
+Valsalabroso||41.110|-6.503
+Piñel de Abajo||41.675|-4.147
+Monsagro||40.503|-6.271
+Gotarrendura||40.827|-4.741
+Aldeanueva del Codonal||41.082|-4.544
+Aldeacipreste||40.381|-5.898
+Castillo de Garcimuñoz||39.659|-2.380
+Velascálvaro||41.230|-4.972
+Dehesa de Montejo||42.819|-4.510
+Castrillo de la Valduerna||42.324|-6.135
+Arandilla||41.738|-3.429
+Alcubilla de Avellaneda||41.726|-3.305
+Alarcón||39.550|-2.083
+Villarroya de los Pinares||40.529|-0.669
+Valdepeñas de la Sierra||40.906|-3.384
+Martínez||40.630|-5.348
+Gemuño||40.592|-4.782
+Gajates||40.783|-5.365
+Condemios de Arriba||41.216|-3.125
+Arañuel||40.067|-0.483
+Beniardá||38.684|-0.216
+Visiedo||40.686|-1.097
+Villar de Gallimazo||40.954|-5.288
+Salvador de Zapardiel||41.117|-4.875
+Peralejos de Abajo||41.005|-6.362
+Olmedillo de Roa||41.784|-3.934
+Molinos de Duero||41.886|-2.787
+Martín Muñoz de la Dehesa||41.067|-4.687
+Juzbado||41.078|-5.861
+Formiche Alto||40.324|-0.892
+Cerezo de Arriba||41.239|-3.558
+Cárdenas||42.375|-2.767
+Campillo de Aranda||41.610|-3.730
+Arellano||42.606|-2.047
+Pajares de Adaja||40.924|-4.640
+Espadañedo||42.116|-6.394
+Cubillas de los Oteros||42.372|-5.509
+Almajano||41.851|-2.338
+Torralba de Ribota||41.418|-1.684
+Tejado||41.589|-2.267
+Santa Cruz de la Salceda||41.596|-3.593
+San Cebrián de Mudá||42.893|-4.387
+Peñacaballera||40.344|-5.861
+Larraul||43.188|-2.102
+Herrín de Campos||42.125|-4.952
+Durón||40.625|-2.727
+Berzosa del Lozoya||40.973|-3.520
+Aldearrodrigo||41.110|-5.807
+Estubeny||39.018|-0.624
+Vilopriu||42.100|3.000
+Santa Inés||42.040|-3.703
+Peraltilla||42.054|-0.018
+Montejo de la Vega de la Serrezuela||41.550|-3.654
+Lledó||40.955|0.277
+Cantiveros||40.952|-4.955
+Barracas||40.017|-0.683
+Alcubilla de Nogales||42.128|-5.922
+Alconaba||41.724|-2.385
+Millanes||39.849|-5.581
+Villalba de los Llanos||40.800|-5.976
+Valdorros||42.172|-3.709
+Hacinas||41.985|-3.287
+Golpejas||41.000|-5.907
+Algodre||41.566|-5.604
+Torralba||40.303|-2.285
+Quintana del Pidio||41.759|-3.751
+Alocén||40.575|-2.750
+Abia de las Torres||42.420|-4.421
+Villamartín de Don Sancho||42.569|-5.061
+Revillarruz||42.230|-3.652
+Benafigos||40.276|-0.208
+Agallas||40.449|-6.442
+Villarta-Quintana||42.430|-3.048
+Serra de Daró||42.029|3.072
+Revenga de Campos||42.284|-4.482
+Loscos||41.081|-1.044
+Hormilleja||42.456|-2.732
+Bañón||40.838|-1.191
+Valdezate||41.602|-3.930
+Orrios||40.589|-0.986
+Niharra||40.589|-4.839
+Matillas||40.944|-2.836
+Martín Miguel||40.952|-4.272
+Manzanal de los Infantes||42.054|-6.383
+Llimiana||42.075|0.916
+Gascones||41.018|-3.642
+Benagéber||39.717|-1.100
+Santurdejo||42.377|-2.954
+Ribas de Campos||42.152|-4.516
+Riba de Saelices||40.911|-2.297
+Pinedas||40.445|-5.960
+Montorio||42.585|-3.777
+Malpartida de Corneja||40.522|-5.350
+Langa del Castillo||41.212|-1.399
+Beleña||40.751|-5.627
+Montalbanejo||39.734|-2.499
+Tejadillos||40.133|-1.633
+Rubena||42.387|-3.575
+Rabós||42.379|3.028
+Herrera de Valdecañas||42.048|-4.200
+Basardilla||41.027|-4.026
+Adrados||41.368|-4.112
+Alcudia de Monteagud||37.235|-2.267
+Villar del Río||42.076|-2.351
+Villaquirán de los Infantes||42.227|-4.009
+Trasobares||41.643|-1.642
+Sotobañado y Priorato||42.590|-4.442
+Ráfales||40.838|0.019
+Morentin||42.613|-2.014
+Garde||42.789|-0.926
+Fuendetodos||41.342|-0.960
+Villán de Tordesillas||41.593|-4.922
+Villalba de Rioja||42.610|-2.887
+Soto en Cameros||42.286|-2.426
+San Miguel de Serrezuela||40.671|-5.289
+Mollet de Peralada||42.360|3.000
+Dios le Guarde||40.643|-6.315
+Cuevas de Provanco||41.542|-3.962
+Casla||41.166|-3.656
+Millena||38.731|-0.363
+Valderrodrigo||41.065|-6.509
+Torrecilla del Rebollar||40.910|-1.072
+Sinlabajos||41.077|-4.832
+San Millán de los Caballeros||42.285|-5.561
+Saelices de Mayorga||42.212|-5.205
+Poveda de la Sierra||40.643|-2.029
+Población de Campos||42.270|-4.447
+Humada||42.667|-4.083
+Gusendos de los Oteros||42.378|-5.431
+Fuentes de Año||41.018|-4.899
+Cisla||40.967|-5.014
+Cernadilla||42.021|-6.417
+Castroponce||42.126|-5.182
+Castellonet de la Conquesta||38.917|-0.267
+Alconchel de la Estrella||39.720|-2.574
+Villamoratiel de las Matas||42.398|-5.301
+Villafranca de la Sierra||40.498|-5.230
+Tartanedo||40.993|-1.925
+Morales de Campos||41.861|-5.173
+Frumales||41.383|-4.186
+Cabañas de Sayago||41.333|-5.783
+Torres del Río||42.552|-2.273
+Peque||42.073|-6.275
+Migueláñez||41.122|-4.364
+Huerta de Arriba||42.117|-3.082
+Atea||41.161|-1.555
+Pescueza||39.918|-6.646
+Atajate||36.640|-5.246
+Vilamaniscle||42.375|3.068
+Uterga||42.710|-1.760
+Sigüés||42.630|-1.012
+San Llorente||41.686|-4.066
+Lapoblación||42.605|-2.460
+Frías de Albarracín||40.338|-1.615
+Cuevas Labradas||40.453|-1.050
+Cihuri||42.565|-2.923
+Barrachina||40.897|-1.139
+Zafra de Záncara||39.892|-2.558
+Balones||38.737|-0.343
+Mantinos||42.753|-4.842
+Irañeta||42.923|-1.946
+Campillo de Aragón||41.126|-1.844
+Adahuesca||42.146|-0.008
+Valdemoro-Sierra||40.100|-1.767
+Tubilla del Lago||41.802|-3.586
+Santa Gadea del Cid||42.715|-3.059
+San Juan del Monte||41.683|-3.523
+San Esteban del Molar||41.937|-5.552
+Rebolledo de la Torre||42.689|-4.227
+Antillón||42.036|-0.162
+Boniches||39.983|-1.617
+Almócita||37.003|-2.791
+Villanueva de Campeán||41.354|-5.770
+Vilanova de Prades||41.349|0.957
+Seira||42.477|0.431
+San Pablo de la Moraleja||41.161|-4.778
+Pinarejos||41.260|-4.294
+Peralejos de las Truchas||40.593|-1.910
+Alcoroches||40.627|-1.746
+Torrella||38.984|-0.567
+Valpalmas||42.158|-0.855
+Torrescárcela||41.485|-4.319
+Torre del Compte||40.936|0.109
+Piedratajada||42.121|-0.804
+Melgar de Abajo||42.243|-5.142
+Fuentelahiguera de Albatages||40.783|-3.305
+Camarena de la Sierra||40.150|-1.033
+Barbadillo del Mercado||42.039|-3.357
+Aldeanueva de Santa Cruz||40.382|-5.421
+Yebra de Basa||42.486|-0.282
+Villanueva del Campillo||40.576|-5.180
+Vidrà||42.123|2.310
+Quintanavides||42.481|-3.424
+Millana||40.507|-2.571
+Fuentesoto||41.457|-3.918
+Fuentenebro||41.529|-3.754
+Blancas||40.814|-1.482
+Beizama||43.134|-2.200
+Villanueva del Aceral||41.041|-4.854
+Orendain||43.079|-2.112
+Matute||42.299|-2.796
+Maraña||43.050|-5.177
+Mainar||41.193|-1.303
+Labuerda||42.452|0.136
+Ahigal de los Aceiteros||40.872|-6.747
+Fuentelespino de Moya||39.917|-1.467
+Cotillas||38.431|-2.506
+Vellisca||40.130|-2.814
+Laguna de Cameros||42.175|-2.543
+Fonzaleche||42.581|-3.012
+Constanzana||40.938|-4.875
+Albeta||41.826|-1.499
+Villares de Yeltes||40.866|-6.413
+Pinilla del Valle||40.924|-3.817
+Amusquillo||41.749|-4.301
+Villanueva de las Peras||41.935|-5.979
+Vallesa de la Guareña||41.135|-5.326
+Medinilla||40.440|-5.618
+Gallegos del Pan||41.600|-5.581
+Cozuelos de Fuentidueña||41.391|-4.096
+Bonilla de la Sierra||40.531|-5.265
+Arama||43.063|-2.165
+Adiós||42.686|-1.735
+Monteagudo de las Salinas||39.800|-1.900
+Huerta de la Obispalía||39.989|-2.479
+Arguisuelas||39.833|-1.817
+Villaverde del Monte||42.161|-3.814
+Vega de Valdetronco||41.594|-5.113
+Santa Cruz de la Serós||42.523|-0.675
+Salas Bajas||42.100|0.083
+Madroñal||40.464|-6.063
+la Morera de Montsant||41.265|0.842
+Gargüera||40.061|-5.928
+Espronceda||42.597|-2.305
+Boadilla del Camino||42.259|-4.345
+Albendea||40.488|-2.417
+Fuente de Santa Cruz||41.210|-4.635
+Entrala||41.430|-5.756
+Ejeme||40.767|-5.538
+Segart||39.683|-0.367
+Romangordo||39.742|-5.701
+Castro de Filabres||37.185|-2.440
+Villardiegua de la Ribera||41.535|-6.183
+Tordesilos||40.671|-1.594
+Santa María de Sando||40.979|-6.129
+Quintanaortuño||42.450|-3.683
+Pinarnegrillo||41.191|-4.210
+Gistaín||42.591|0.335
+Fuentidueña||41.442|-3.979
+Coruña del Conde||41.766|-3.391
+Casas Altas||40.033|-1.267
+Paracuellos||39.717|-1.783
+Zapardiel de la Cañada||40.606|-5.338
+Valtiendas||41.479|-3.918
+Collazos de Boedo||42.620|-4.483
+Cerecinos del Carrizal||41.684|-5.653
+Castrillo de Duero||41.575|-4.015
+Buenavista||40.768|-5.611
+Armiñón||42.723|-2.872
+Piedras Albas||39.784|-6.926
+Valgañón||42.318|-3.067
+Nieva de Cameros||42.218|-2.667
+Chodes||41.487|-1.480
+Chalamera||41.666|0.163
+Castrillo de Cabrera||42.340|-6.545
+Becedillas||40.538|-5.326
+Puebla de Arenoso||40.100|-0.583
+Navacepedilla de Corneja||40.486|-5.184
+Montón||41.207|-1.516
+Mohernando||40.801|-3.172
+Mahamud||42.120|-3.941
+Gallipienzo||42.525|-1.411
+Siurana||42.209|2.994
+Capdesaso||41.843|-0.183
+Arquillinos||41.710|-5.657
+Villaferrueña||42.098|-5.858
+San Román de Cameros||42.233|-2.474
+Riumors||42.227|3.042
+Rábanos||42.320|-3.270
+Mutiloa||43.023|-2.273
+Laguna de Contreras||41.495|-4.029
+Herguijuela de Ciudad Rodrigo||40.459|-6.521
+Eslava||42.565|-1.459
+Alcalá de la Vega||40.033|-1.517
+Agüero||42.355|-0.793
+Tavertet||41.996|2.419
+Saldeana||41.021|-6.640
+Saelices el Chico||40.670|-6.633
+Sacecorbo||40.833|-2.418
+Quintanilla de la Mata||41.989|-3.768
+Iglesias||42.298|-3.989
+Gallegos de Hornija||41.610|-5.098
+Cubo de Benavente||42.125|-6.163
+Castrillo de Onielo||41.858|-4.301
+Castillejo de Mesleón||41.281|-3.601
+Villalbarba||41.604|-5.213
+Pozo de Almoguera||40.340|-3.026
+Hinojosa de Jarque||40.690|-0.785
+Collado Hermoso||41.039|-3.919
+Camañas||40.643|-1.138
+Buenamadre||40.857|-6.250
+Barcial de la Loma||41.951|-5.284
+Alcalá de Moncayo||41.786|-1.695
+Abanto||41.138|-1.698
+Monterrubio de la Sierra||40.756|-5.693
+Gaztelu||43.116|-2.024
+Campazas||42.142|-5.493
+Barbadillo de Herreros||42.150|-3.177
+Azlor||42.094|-0.046
+Allepuz||40.493|-0.725
+Botija||39.345|-6.073
+Vega de Villalobos||41.971|-5.463
+Robledillo de Gata||40.322|-6.471
+Puebla de Albortón||41.385|-0.856
+Gascueña||40.299|-2.519
+Enciso||42.149|-2.270
+Bugedo||42.649|-3.018
+Bergasa||42.253|-2.132
+Valdenebro||41.572|-2.964
+Valdelinares||40.391|-0.606
+Umbrías||40.315|-5.580
+Setiles||40.734|-1.617
+Santa Cecilia del Alcor||41.932|-4.655
+Revilla del Campo||42.211|-3.543
+Prados Redondos||40.785|-1.793
+Nava de Francia||40.536|-6.116
+Olula de Castro||37.175|-2.474
+Hontanar||39.613|-4.497
+San Pelayo de Guareña||41.116|-5.857
+San Miguel de Aguayo||43.054|-4.026
+Labajos||40.843|-4.520
+Justel||42.149|-6.296
+Gallocanta||40.996|-1.508
+Castillejo de Robledo||41.559|-3.497
+Sacañet||39.867|-0.717
+Vegalatrave||41.700|-6.107
+Libros||40.163|-1.234
+Castrillo de la Guareña||41.230|-5.325
+Brime de Urz||42.038|-5.873
+Villodrigo||42.144|-4.095
+Rabé de las Calzadas||42.341|-3.834
+Pina de Montalgrao||40.017|-0.650
+Pajares de la Laguna||41.088|-5.509
+Manchones||41.150|-1.467
+Hueva||40.462|-2.960
+Olmedilla de Alarcón||39.617|-2.100
+Villar de los Navarros||41.159|-1.042
+Villafuerte||41.734|-4.324
+Vallecillo||42.356|-5.211
+Urones de Castroponce||42.099|-5.282
+Puerto Castilla||40.288|-5.624
+Peromingo||40.464|-5.772
+Villamayor de Monjardín||42.629|-2.105
+Valle de Tabladillo||41.363|-3.840
+Santervás de Campos||42.218|-5.100
+Rabanera del Pinar||41.894|-3.197
+Blesa||41.051|-0.885
+Montalvos||39.167|-2.017
+Villaflor||40.759|-4.874
+Unzué||42.653|-1.626
+Redecilla del Camino||42.438|-3.065
+Navacarros||40.398|-5.714
+Meneses de Campos||41.941|-4.919
+Lascuarre||42.196|0.520
+Hiendelaencina||41.084|-3.003
+Fuentepinilla||41.567|-2.763
+Castel de Cabra||40.803|-0.696
+Aragüés del Puerto||42.706|-0.670
+Villanueva de Gómez||40.883|-4.716
+Narros de Saldueña||40.873|-4.869
+Fuentepiñel||41.399|-4.043
+Cantalojas||41.235|-3.246
+Cañas||42.392|-2.846
+Bordón||40.687|-0.322
+Avellanosa de Muñó||41.983|-3.826
+Laroya||37.298|-2.334
+Carrascosa de Haro||39.598|-2.542
+Villabraz||42.247|-5.446
+Torres de Albarracín||40.427|-1.532
+Reyero||42.949|-5.199
+Maderuelo||41.486|-3.522
+Hontoria de la Cantera||42.189|-3.643
+Alarba||41.205|-1.613
+Tabanera de Cerrato||42.025|-4.124
+Secastilla||42.181|0.267
+Salas de Bureba||42.692|-3.474
+Muñosancho||40.921|-5.036
+Malpartida||40.763|-5.231
+Larraona||42.780|-2.257
+Griegos||40.427|-1.712
+Fompedraza||41.535|-4.145
+Duruelo||41.236|-3.649
+Villa del Rey||39.660|-6.821
+Velliza||41.579|-4.947
+Santa Eufemia del Arroyo||41.895|-5.266
+San Cristóbal de la Vega||41.112|-4.644
+Quintanilla de Urz||42.033|-5.849
+Murero||41.160|-1.483
+Gimileo||42.550|-2.822
+Ciruelos de Cervera||41.906|-3.530
+Uña||40.224|-1.978
+Sanchorreja||40.665|-4.915
+Población de Cerrato||41.793|-4.429
+Jasa||42.695|-0.666
+Castellanos de Zapardiel||41.084|-4.910
+Anguix||41.753|-3.931
+Ablanque||40.898|-2.225
+Villeguillo||41.253|-4.580
+Villameriel||42.528|-4.476
+Ventosa||42.405|-2.627
+Olmedo de Camaces||40.880|-6.624
+Navalilla||41.341|-3.932
+Galve||40.656|-0.882
+Cervillego de la Cruz||41.188|-4.950
+Anaya||40.992|-4.309
+Almazul||41.574|-2.146
+Zamarra||40.519|-6.452
+Vadillo||41.791|-3.008
+Tramacastilla||40.431|-1.575
+Piñel de Arriba||41.699|-4.128
+Pineda de Gigüela||40.085|-2.544
+Nava del Barco||40.293|-5.540
+Narrillos del Álamo||40.567|-5.466
+Mironcillo||40.554|-4.824
+Malaguilla||40.820|-3.255
+Lagartos||42.406|-4.905
+Bobadilla||42.319|-2.760
+San García de Ingelmos||40.769|-5.115
+Sagàs||42.050|1.967
+Cimballa||41.101|-1.774
+Bustillo del Oro||41.675|-5.462
+Benimassot||38.750|-0.283
+Vega de Ruiponce||42.188|-5.115
+Sartajada||40.213|-4.794
+Pinilla de los Barruecos||41.918|-3.304
+Piedrahita de Castro||41.681|-5.729
+Navalperal de Tormes||40.353|-5.301
+Blascosancho||40.877|-4.637
+Todolella||40.647|-0.247
+Santa Eulalia de Gállego||42.287|-0.761
+Mambrilla de Castrejón||41.666|-3.984
+Galve de Sorbe||41.217|-3.183
+Cordovilla||40.951|-5.407
+Colungo||42.171|0.068
+Matet||39.933|-0.467
+Campillos-Paravientos||39.983|-1.550
+Zorita del Maestrazgo||40.728|-0.167
+Orera||41.298|-1.478
+Olocau del Rey||40.638|-0.340
+Mirambel||40.587|-0.343
+Fuentes Calientes||40.700|-0.967
+Cuelgamures||41.307|-5.658
+Sayatón||40.376|-2.853
+Romanones||40.571|-2.991
+Prado de la Guzpeña||42.783|-5.026
+Pelayos||40.650|-5.576
+Lumbreras||42.105|-2.622
+Hervías||42.448|-2.887
+Cillán||40.707|-4.981
+Casaseca de Campeán||41.374|-5.746
+Aldeavieja de Tormes||40.583|-5.617
+Casas de Guijarro||39.350|-2.167
+Villalba de Perejil||41.327|-1.548
+Velilla||41.559|-5.005
+Santa Eulalia Bajera||42.210|-2.192
+Rebollo||41.193|-3.858
+Peñalba de Ávila||40.773|-4.746
+Olvés||41.240|-1.646
+Malanquilla||41.569|-1.875
+Lagunaseca||40.531|-2.020
+Herramélluri||42.503|-3.020
+Cervera de Buitrago||40.920|-3.527
+Abizanda||42.242|0.197
+Graja de Campalbo||39.900|-1.267
+Yanguas||42.102|-2.340
+Villaveza de Valverde||41.945|-5.848
+Villamartín de Campos||42.016|-4.664
+Villaescusa de Roa||41.727|-4.017
+Ventosa de la Cuesta||41.411|-4.829
+Terradillos de Esgueva||41.819|-3.843
+Sesué||42.551|0.472
+San Adrián del Valle||42.130|-5.729
+Quintanilla del Monte||41.868|-5.349
+Navares de Enmedio||41.381|-3.723
+Muduex||40.829|-2.959
+Hontangas||41.582|-3.796
+Fuentes de Rubielos||40.167|-0.617
+Fresnedoso||40.436|-5.710
+Estollo||42.330|-2.851
+Armuña de Tajuña||40.529|-3.028
+Ventosa del Río Almar||40.927|-5.348
+Saldaña de Burgos||42.258|-3.697
+Roda de Eresma||41.029|-4.181
+Margalef||41.285|0.753
+Fuente Encalada||42.110|-5.996
+Donjimeno||40.960|-4.846
+Bocigas||41.231|-4.681
+Alborge||41.334|-0.357
+Masegoso||38.718|-2.316
+Alsodux||37.002|-2.595
+Villarmentero de Esgueva||41.685|-4.546
+Salce||41.270|-6.219
+Plenas||41.112|-0.964
+Pertusa||42.002|-0.127
+Navamorales||40.476|-5.479
+Manjarrés||42.392|-2.675
+Huérmeces||42.523|-3.771
+Coscurita||41.435|-2.476
+Cerezal de Peñahorcada||41.131|-6.654
+Cayuela||42.272|-3.819
+Benifallim||38.663|-0.400
+Arcos de las Salinas||39.983|-1.033
+Zafrilla||40.200|-1.617
+Zael||42.106|-3.826
+Vega de Santa María||40.836|-4.643
+Samper del Salz||41.235|-0.825
+Pineda de la Sierra||42.216|-3.297
+Muñico||40.707|-5.027
+Hortigüela||42.068|-3.426
+Fuertescusa||40.476|-2.176
+Cabra de Mora||40.317|-0.807
+Lobras||36.928|-3.212
+Villanueva de San Mancio||41.928|-5.012
+San Pedro del Valle||41.033|-5.860
+Peñalén||40.666|-2.070
+Pancrudo||40.762|-1.030
+Legarda||42.712|-1.768
+Huélamo||40.277|-1.810
+Argavieso||42.053|-0.278
+Valverdejo||39.617|-2.017
+Tribaldos||39.973|-2.898
+Campillo de Deleitosa||39.703|-5.574
+Villanueva de Argaño||42.380|-3.934
+Urueñas||41.356|-3.774
+Pedrosillo el Ralo||41.063|-5.548
+Pardilla||41.552|-3.711
+Munilla||42.189|-2.295
+Lituénigo||41.835|-1.762
+Ledanca||40.869|-2.843
+Lagata||41.240|-0.805
+Grijalba||42.430|-4.119
+Coca de Alba||40.878|-5.365
+Castelflorite||41.803|-0.022
+Añe||41.037|-4.295
+Alconchel de Ariza||41.204|-2.122
+Zapardiel de la Ribera||40.356|-5.328
+Valdeande||41.833|-3.528
+Torres de Alcanadre||41.967|-0.111
+Legaria||42.649|-2.174
+Hérmedes de Cerrato||41.820|-4.174
+Desojo||42.588|-2.274
+Cuevas de Almudén||40.713|-0.830
+Calahorra de Boedo||42.574|-4.385
+Cabezabellosa de la Calzada||41.044|-5.489
+Cabañas de Polendos||41.067|-4.110
+Benafarces||41.621|-5.293
+Velamazán||41.449|-2.699
+Torre del Burgo||40.792|-3.077
+San Torcuato||42.482|-2.889
+Robledillo de Mohernando||40.851|-3.232
+Mozota||41.484|-1.068
+Marazoleja||40.961|-4.339
+Encina de San Silvestre||41.014|-6.093
+Cinco Olivas||41.340|-0.371
+Cabizuela||40.901|-4.802
+Berninches||40.571|-2.801
+Belascoáin||42.756|-1.832
+Aldealafuente||41.672|-2.325
+Villar del Pozo||38.850|-3.964
+Torregalindo||41.583|-3.752
+Santa Coloma||42.367|-2.656
+San Juan de la Encinilla||40.830|-4.840
+Saldías||43.089|-1.779
+Sajazarra||42.589|-2.961
+Rillo||40.722|-0.996
+Renieblas||41.820|-2.372
+Muñomer del Peco||40.859|-4.880
+Honrubia de la Cuesta||41.510|-3.705
+Alarilla||40.847|-3.103
+Beires||37.012|-2.791
+Villardondiego||41.585|-5.377
+Villalbilla de Gumiel||41.806|-3.626
+Valverde de Campos||41.835|-5.037
+Solanillos del Extremo||40.751|-2.698
+Quintanilla de Trigueros||41.854|-4.659
+Ibieca||42.161|-0.209
+Chillarón del Rey||40.598|-2.691
+Canredondo||40.813|-2.494
+Cabezas del Pozo||41.001|-4.955
+Berrocal de Salvatierra||40.633|-5.690
+Bahabón de Esgueva||41.862|-3.730
+Argelita||40.050|-0.350
+Garaballa||39.817|-1.367
+Yélamos de Arriba||40.640|-2.843
+Vadillo de la Sierra||40.606|-5.125
+San Agustín||40.059|-0.693
+Moriscos||41.008|-5.582
+Monleón||40.582|-5.843
+Mazuecos de Valdeginate||42.168|-4.841
+Hornillos de Cerrato||41.988|-4.272
+Henche||40.715|-2.707
+Gutierre-Muñoz||40.983|-4.638
+Cubo de Bureba||42.640|-3.206
+Albero Alto||42.050|-0.337
+Reíllo||39.900|-1.867
+Pedroso de Acim||39.825|-6.413
+Berrocalejo||39.819|-5.350
+Susinos del Páramo||42.471|-3.926
+Sotosalbos||41.035|-3.941
+Salobral||40.612|-4.810
+Pitarque||40.648|-0.593
+Negrilla de Palencia||41.092|-5.592
+Mezquita de Jarque||40.721|-0.867
+Alesón||42.406|-2.689
+Viñuelas||40.792|-3.340
+Villahán||42.050|-4.131
+Valtorres||41.299|-1.741
+Santa Cecilia||42.052|-3.803
+Herguijuela del Campo||40.631|-5.864
+Fuente el Olmo de Fuentidueña||41.379|-4.001
+Castigaleu||42.204|0.579
+Barbuñales||42.026|-0.087
+Alfántega||41.828|0.148
+Villaciervos||41.762|-2.627
+Tramaced||41.973|-0.298
+Talamanca||41.737|1.978
+Quintanapalla||42.409|-3.533
+Puentedura||42.041|-3.582
+Pedraza de Campos||41.984|-4.735
+Milmarcos||41.086|-1.877
+Matalebreras||41.841|-2.046
+Masegosa||40.547|-2.026
+Mancera de Arriba||40.791|-5.148
+Languilla||41.449|-3.424
+Fuentelsaz||41.074|-1.831
+Corrales de Duero||41.672|-4.048
+Bercial||40.907|-4.436
+Almadrones||40.901|-2.774
+Aldeanueva de Guadalajara||40.680|-3.044
+Barchín del Hoyo||39.667|-2.067
+Atalaya del Cañavate||39.519|-2.252
+Tramacastiel||40.188|-1.241
+Susqueda||41.978|2.517
+Prádena del Rincón||41.044|-3.541
+Moneva||41.128|-0.836
+Layana||42.295|-1.245
+Cordovilla la Real||42.080|-4.260
+Cirueña||42.412|-2.896
+Bisimbre||41.856|-1.443
+Barca||41.455|-2.622
+Aldeanueva de la Sierra||40.616|-6.100
+Villalgordo del Marquesado||39.682|-2.509
+Golosalvo||39.233|-1.633
+Villar de Samaniego||41.117|-6.433
+Vallclara||41.380|0.983
+Santa María de los Caballeros||40.389|-5.451
+Romanos||41.126|-1.275
+Recuerda||41.474|-2.995
+Moronta||40.977|-6.431
+Fulleda||41.463|1.024
+Chía||42.521|0.466
+Casa de Uceda||40.841|-3.368
+Pajarón||39.950|-1.783
+Almudaina||38.760|-0.351
+Villaco||41.740|-4.268
+Torreadrada||41.445|-3.840
+Torralba de Aragón||41.935|-0.511
+Tejeda y Segoyuela||40.632|-6.023
+Sojuela||42.370|-2.545
+Santa Cruz del Valle Urbión||42.306|-3.221
+Salillas||41.995|-0.223
+Matilla de los Caños||41.548|-4.968
+Loscorrales||42.255|-0.643
+Fuentemolinos||41.605|-3.850
+Fresneda de la Sierra Tirón||42.315|-3.136
+Carrascosa||40.591|-2.163
+Aguilar de Codés||42.612|-2.390
+Villegas||42.469|-4.018
+Valle de Cerrato||41.880|-4.362
+Santo Tomé de Zabarcos||40.787|-4.910
+Santa Cruz de Moncayo||41.882|-1.756
+Salinas de Oro||42.775|-1.890
+Olmeda de Cobeta||40.860|-2.183
+Ituero y Lama||40.801|-4.379
+Zarapicos||41.038|-5.845
+Villalonso||41.598|-5.298
+Velilla de Jiloca||41.275|-1.604
+Valderrodilla||41.563|-2.808
+Urzainqui||42.830|-0.946
+Pozuel del Campo||40.771|-1.506
+Nava de Béjar||40.475|-5.679
+Membrillera||40.948|-2.980
+Hontoria de Cerrato||41.911|-4.442
+Cobeta||40.866|-2.142
+Castillo de Villamalefa||40.133|-0.383
+Viniegra de Abajo||42.151|-2.889
+Valdearcos de la Vega||41.643|-4.048
+Sanchón de la Ribera||41.088|-6.413
+Páramo de Boedo||42.578|-4.400
+Crivillén||40.883|-0.577
+Castelnou||41.229|-0.364
+Cañizar del Olivar||40.816|-0.646
+Monasterio de Vega||42.230|-5.181
+Membribe de la Sierra||40.691|-5.806
+Guijo de Ávila||40.531|-5.640
+Fuentelisendo||41.623|-3.901
+Caltojar||41.402|-2.764
+Caballar||41.122|-3.964
+Aveinte||40.782|-4.836
+Arcos de la Sierra||40.347|-2.113
+Algora||40.963|-2.667
+Villasexmir||41.639|-5.065
+Villanuño de Valdavia||42.508|-4.519
+Valdehijaderos||40.419|-5.848
+Tronchón||40.621|-0.398
+San Román de la Cuba||42.263|-4.857
+San Martín de Valvení||41.753|-4.567
+Peracense||40.641|-1.471
+Mediana de Voltoya||40.701|-4.563
+Gimialcón||40.877|-5.123
+Castejón de Henares||40.938|-2.787
+Campillo de Dueñas||40.884|-1.685
+Arancón||41.800|-2.281
+Villahermosa del Campo||41.109|-1.247
+Tolbaños||40.752|-4.582
+Salvadiós||40.878|-5.096
+Salinas del Manzano||40.083|-1.550
+Robledo de Corpes||41.118|-2.950
+Paredes de Escalona||40.205|-4.431
+Oncala||41.970|-2.315
+Huesa del Común||41.011|-0.919
+Hoyorredondo||40.463|-5.411
+Grajera||41.373|-3.613
+Gargallo||40.836|-0.584
+Cortes de Aragón||40.974|-0.836
+Cañada de Calatrava||38.854|-4.021
+Valdelageve||40.369|-5.991
+Tulebras||41.977|-1.676
+Tajueco||41.536|-2.848
+Robladillo||41.608|-4.910
+Muñotello||40.542|-5.042
+Mirabueno||40.945|-2.724
+Marracos||42.088|-0.776
+Fresneña||42.414|-3.135
+Cepeda la Mora||40.458|-5.048
+Cabredo||42.630|-2.411
+Bonansa||42.427|0.667
+Arauzo de Torre||41.798|-3.423
+Abánades||40.893|-2.485
+Villamalur||39.967|-0.400
+Villovieco||42.295|-4.481
+Villanueva del Rebollar||42.241|-4.743
+Ortigosa de Pestaño||41.087|-4.395
+Medranda||40.983|-2.937
+Luzaga||40.973|-2.445
+Gamones||41.467|-6.176
+Fórnoles||40.894|-0.004
+Farrera||42.497|1.272
+Cedillo de la Torre||41.425|-3.606
+Berrocal de Huebra||40.719|-6.001
+Barbués||41.981|-0.419
+Badules||41.139|-1.254
+Garvín||39.720|-5.347
+Villaverde-Mogina||42.160|-4.050
+Villanueva de Cameros||42.167|-2.650
+Valdeavellano||40.666|-2.970
+Tabera de Abajo||40.910|-6.002
+Retascón||41.144|-1.384
+Quintanilla del Coco||41.983|-3.517
+Moncalvillo||41.954|-3.199
+Magaña||41.901|-2.163
+Itero del Castillo||42.290|-4.244
+Escamilla||40.550|-2.563
+Cañizar||40.768|-3.064
+Canillas de Esgueva||41.755|-4.125
+Baliarrain||43.069|-2.128
+Arcediano||41.094|-5.561
+Aldeaseca de Alba||40.819|-5.447
+Valluércanes||42.572|-3.121
+Renau||41.224|1.311
+Piracés||42.004|-0.318
+Perales||42.194|-4.581
+Orés||42.278|-1.002
+Miraveche||42.674|-3.199
+Miedes de Atienza||41.267|-2.964
+Laperdiguera||41.991|-0.047
+Fuencemillán||40.921|-3.098
+Foncea||42.615|-3.039
+Arruazu||42.922|-2.002
+Alberite de San Juan||41.820|-1.471
+Villar del Salz||40.682|-1.500
+Villacid de Campos||42.083|-5.125
+Valverde de los Arroyos||41.129|-3.233
+Valmadrid||41.444|-0.885
+Valdunciel||41.085|-5.672
+Solarana||41.972|-3.659
+Robledillo de la Jara||40.951|-3.522
+Padilla de Arriba||42.438|-4.191
+Padilla de Abajo||42.408|-4.177
+Orbita||40.998|-4.648
+Muñopepe||40.634|-4.819
+Micieces de Ojeda||42.691|-4.462
+Hurtumpascual||40.692|-5.114
+Cueva de Ágreda||41.763|-1.888
+Celada del Camino||42.264|-3.934
+Berrueces||41.946|-5.097
+Narboneta||39.750|-1.467
+Villafrades de Campos||42.079|-4.971
+Saceda-Trasierra||40.155|-2.854
+Pozalmuro||41.774|-2.102
+Portilla||40.290|-2.082
+Peralveche||40.611|-2.450
+Moratilla de los Meleros||40.502|-2.943
+Castrobol||42.137|-5.314
+Canillas de Abajo||40.923|-5.929
+Camarillas||40.612|-0.754
+Benquerencia||39.310|-6.085
+Villárdiga||41.819|-5.464
+Vidayanes||41.910|-5.574
+Valles de Palenzuela||42.120|-4.077
+Torrechiva||40.050|-0.400
+San Miguel de Corneja||40.487|-5.287
+Pozondón||40.561|-1.470
+Mudá||42.875|-4.394
+Genevilla||42.645|-2.390
+Gallegos||41.075|-3.786
+Ciria||41.618|-1.966
+Capillas||42.014|-4.891
+Bárcabo||42.242|0.069
+Barbalos||40.677|-5.943
+Artazu||42.692|-1.840
+Añover de Tormes||41.137|-5.916
+Abáigar||42.648|-2.142
+Zorita de los Canes||40.331|-2.888
+Puerto Seguro||40.827|-6.761
+Pedroso||42.300|-2.719
+Pedrosa del Páramo||42.442|-3.972
+Neila de San Miguel||40.424|-5.651
+Manzanares de Rioja||42.396|-2.896
+Fresnedilla||40.232|-4.622
+Clarés de Ribota||41.530|-1.838
+Bijuesca||41.541|-1.920
+Barbadillo del Pez||42.119|-3.228
+Alpanseque||41.265|-2.671
+Alba de Cerrato||41.813|-4.365
+Hontecillas||39.700|-2.183
+Torrehermosa||41.238|-2.128
+Doñinos de Ledesma||41.013|-6.034
+Cosa||40.834|-1.137
+Contreras||42.020|-3.411
+Ciruelas||40.750|-3.086
+Centenera||40.651|-3.051
+Carpio de Azaba||40.596|-6.647
+Bustares||41.133|-3.067
+Argecilla||40.882|-2.822
+Ameyugo||42.656|-3.062
+Alcantud||40.548|-2.333
+Higuera||39.726|-5.667
+Facheca||38.735|-0.268
+Ucero||41.717|-3.052
+Torre los Negros||40.853|-1.098
+Torre de Esgueva||41.768|-4.200
+Singra||40.655|-1.312
+Muriel de la Fuente||41.723|-2.860
+Montenegro de Cameros||42.089|-2.754
+Espinosa de Cervera||41.897|-3.469
+Cereceda de la Sierra||40.566|-6.091
+Pajaroncillo||39.950|-1.733
+Vita||40.812|-5.006
+Valdemora||42.195|-5.427
+Valdemeca||40.224|-1.744
+Torre de Arcas||40.751|-0.069
+Santa María del Val||40.504|-2.041
+Guirguillano||42.717|-1.878
+Garcirrey||40.900|-6.131
+Fuentes de Ayódar||40.033|-0.417
+Corral de Ayllón||41.391|-3.459
+Castejón de Alarba||41.184|-1.636
+Caspueñas||40.695|-2.979
+Cascante del Río||40.197|-1.114
+Campolara||42.120|-3.427
+Bustillo de Chaves||42.131|-5.092
+Vallés||38.985|-0.557
+Villadoz||41.162|-1.288
+Tamariz de Campos||41.977|-5.023
+Mesegar de Corneja||40.502|-5.301
+Masegoso de Tajuña||40.826|-2.695
+Frandovínez||42.310|-3.838
+Etayo||42.617|-2.154
+Arévalo de la Sierra||41.947|-2.400
+Rozalén del Monte||39.991|-2.805
+Villasayas||41.353|-2.610
+Villar de Fallaves||41.925|-5.340
+Vierlas||41.927|-1.681
+Jarque de la Val||40.703|-0.801
+Huérguina||40.033|-1.600
+Hornos de Moncalvillo||42.392|-2.586
+Castejón de las Armas||41.310|-1.811
+Beamud||40.186|-1.829
+Abezames||41.626|-5.426
+Benillup||38.754|-0.380
+Valfermoso de Tajuña||40.619|-2.954
+Torlengua||41.455|-2.162
+Sarratella||40.313|0.032
+Santo Domingo de las Posadas||40.812|-4.634
+Santa María de Valverde||41.935|-5.936
+Muñogrande||40.822|-4.922
+Donhierro||41.116|-4.697
+Curiel de Duero||41.643|-4.101
+Ciadoncha||42.158|-3.932
+Baños de Rioja||42.512|-2.946
+Aldeonte||41.351|-3.678
+Barcience||39.984|-4.234
+Tórtoles||40.561|-5.261
+Torrecilla del Monte||42.095|-3.694
+San Pedro Palmiches||40.430|-2.406
+Sales de Llierca||42.233|2.650
+Nigüella||41.536|-1.524
+Nebreda||41.969|-3.634
+Ledigos||42.355|-4.865
+Bordalba||41.417|-2.067
+Ababuj||40.549|-0.808
+Higueras||39.983|-0.500
+Villasila de Valdavia||42.532|-4.559
+Villamayor de Treviño||42.460|-4.119
+Villalobar de Rioja||42.491|-2.964
+Toga||40.050|-0.367
+Ródenas||40.641|-1.516
+Monforte de la Sierra||40.483|-6.057
+Gallegos de Sobrinos||40.717|-5.112
+Castejón de Tornos||40.997|-1.428
+Bubierca||41.315|-1.854
+Valdefinjas||41.452|-5.452
+Puebla de Pedraza||41.206|-3.914
+Canales de la Sierra||42.142|-3.025
+San Martín de Boniches||39.900|-1.567
+Valdearenas||40.809|-2.992
+San Mamés de Campos||42.355|-4.566
+Ibrillos||42.454|-3.082
+Bellprat||41.517|1.433
+Albero Bajo||42.024|-0.380
+Valdecasa||40.659|-5.012
+Tormellas||40.304|-5.512
+Sediles||41.346|-1.532
+Riberos de la Cueza||42.279|-4.725
+Nolay||41.527|-2.351
+Lastras del Pozo||40.879|-4.347
+Encinillas||41.018|-4.158
+Cucalón||41.086|-1.215
+Cazurra||41.416|-5.705
+Cachorrilla||39.916|-6.669
+Población de Arroyo||42.337|-4.874
+Peralejos||40.484|-1.034
+Monterrubio||40.849|-4.350
+Jirueque||40.964|-2.903
+Fuentestrún||41.875|-2.083
+Brincones||41.113|-6.349
+Brazacorta||41.717|-3.367
+Anquela del Ducado||40.971|-2.131
+Valfarta||41.557|-0.133
+Quintanilla del Molar||41.989|-5.449
+Mochales||41.096|-2.016
+Corbalán||40.403|-0.985
+Castilfalé||42.220|-5.421
+Argañín||41.439|-6.208
+Alobras||40.182|-1.387
+Fresneda de Altarejos||39.926|-2.315
+Villagómez la Nueva||42.156|-5.142
+Villagalijo||42.349|-3.192
+Villacarralón||42.190|-5.043
+Torrijas||40.017|-0.950
+Ruesca||41.283|-1.481
+Castil de Vela||41.985|-4.959
+Bercimuel||41.399|-3.571
+Vivel del Río Martín||40.871|-0.939
+Villalcón||42.293|-4.855
+Villaconancio||41.872|-4.224
+Vallibona||40.603|0.046
+Valdeolmillos||42.041|-4.400
+Torralba de los Frailes||41.036|-1.660
+Sardón de los Frailes||41.214|-6.271
+Pesquera||43.082|-4.079
+Payo de Ojeda||42.719|-4.478
+Cabreros del Monte||41.849|-5.270
+Alaminos||40.863|-2.726
+Adradas||41.351|-2.474
+Villamuriel de Campos||41.947|-5.207
+Val de San Martín||41.058|-1.449
+San Millán de Lara||42.136|-3.345
+Puertas||41.097|-6.288
+Orísoain||42.601|-1.604
+Fresno de la Fuente||41.392|-3.645
+Ajamil||42.167|-2.488
+Villarroya del Campo||41.143|-1.324
+Villaprovedo||42.517|-4.396
+Triollo||42.925|-4.681
+Santibáñez de Ecla||42.708|-4.373
+Osornillo||42.370|-4.292
+Nepas||41.526|-2.399
+Fuentesecas||41.631|-5.473
+Aranarache||42.780|-2.229
+Alforque||41.329|-0.385
+Alcohujate||40.418|-2.615
+Piqueras del Castillo||39.717|-2.067
+Yélamos de Abajo||40.631|-2.858
+Viñegra de Moraña||40.851|-4.921
+Villavellid||41.692|-5.276
+Rojas||42.578|-3.442
+Quintanaélez||42.669|-3.299
+Paredes||40.066|-2.854
+Navatejares||40.336|-5.532
+Molezuelas de la Carballeda||42.082|-6.187
+Llano de Bureba||42.624|-3.459
+Junciana||40.411|-5.557
+Jabaloyas||40.240|-1.409
+Herbés||40.721|-0.004
+Ruanes||39.328|-6.013
+Villavelayo||42.131|-2.986
+Villanueva de Jiloca||41.076|-1.390
+Tobía||42.298|-2.814
+Poveda||40.568|-5.079
+Pinilla de Jadraque||41.020|-2.943
+Luzón||41.027|-2.277
+Gúdar||40.441|-0.720
+Granera||41.727|2.059
+Fuentes de Magaña||41.935|-2.179
+Cihuela||41.407|-2.000
+Casafranca||40.593|-5.760
+Bujalaro||40.937|-2.883
+Berberana||42.918|-3.061
+Belbimbre||42.169|-4.013
+Aldealengua de Santa María||41.462|-3.467
+Carrícola||38.841|-0.473
+Valdemorillo de la Sierra||40.033|-1.783
+San Andrés del Congosto||40.998|-3.024
+Redecilla del Campo||42.467|-3.115
+Pizarral||40.614|-5.652
+Olmos de Peñafiel||41.571|-4.043
+Nafría de Ucero||41.723|-3.095
+Llano de Olmedo||41.267|-4.614
+Castromembibre||41.672|-5.305
+Bustillo del Páramo de Carrión||42.355|-4.740
+Villa de Ves||39.200|-1.233
+Villaverde de Rioja||42.321|-2.814
+Valdelcubo||41.226|-2.676
+Torremormojón||41.960|-4.778
+Riaguas de San Bartolomé||41.426|-3.489
+Pozuelo de la Orden||41.821|-5.259
+Lidón||40.717|-1.113
+Calmarza||41.158|-1.912
+Cabrejas del Campo||41.681|-2.270
+Bezas||40.331|-1.325
+Armañanzas||42.560|-2.285
+Villazopeque||42.198|-4.017
+Villaseca de Uceda||40.818|-3.349
+Revilla de Collazos||42.630|-4.503
+Beuda||42.237|2.709
+Aldeasoña||41.473|-4.057
+Aguilar del Alfambra||40.590|-0.796
+Villarejo de Montalbán||39.769|-4.573
+Yésero||42.619|-0.250
+Ventrosa||42.157|-2.850
+Tabanera la Luenga||41.096|-4.239
+Sigeres||40.799|-4.934
+Sienes||41.201|-2.653
+Rucandio||42.751|-3.542
+Ochánduri||42.525|-3.004
+Moratinos||42.362|-4.928
+Monforte de Moyuela||41.055|-1.014
+Miño de San Esteban||41.536|-3.346
+Cubillas de Cerrato||41.798|-4.467
+Campillos-Sierra||40.100|-1.700
+Arauzo de Salce||41.819|-3.412
+Alcubilla de las Peñas||41.251|-2.527
+Torrubia de Soria||41.630|-2.092
+Taroda||41.348|-2.433
+Santed||41.032|-1.510
+Polentinos||42.939|-4.529
+Oquillas||41.831|-3.706
+Mazuela||42.208|-3.919
+Lerga||42.568|-1.501
+Hoz de Jaca||42.690|-0.306
+Embid de Ariza||41.378|-1.974
+Barrios de Colina||42.396|-3.460
+Monreal del Llano||39.569|-2.760
+Villalaco||42.156|-4.259
+San Millán de Yécora||42.547|-3.097
+San Bartolomé de Corneja||40.493|-5.385
+Majaelrayo||41.113|-3.303
+Laguna del Marquesado||40.177|-1.672
+Ferreruela de Huerva||41.063|-1.234
+Escopete||40.413|-3.005
+Cubillo del Campo||42.169|-3.610
+Borau||42.659|-0.588
+Viana de Duero||41.534|-2.461
+Rillo de Gallo||40.866|-1.937
+Navaescurial||40.472|-5.278
+Mantiel||40.619|-2.663
+Fresneda de la Sierra||40.391|-2.142
+Calomarde||40.373|-1.574
+Bueña||40.709|-1.267
+Adobes||40.676|-1.679
+Villar de Corneja||40.475|-5.433
+Villacidaler||42.222|-4.977
+Santibáñez del Val||41.974|-3.481
+Riocavado de la Sierra||42.152|-3.198
+Palazuelos de la Sierra||42.212|-3.460
+Jatiel||41.220|-0.382
+Hontanas||42.313|-4.045
+Fuentebureba||42.634|-3.235
+Brieva de Cameros||42.165|-2.795
+Brabos||40.778|-4.939
+Bocos de Duero||41.623|-4.070
+Algar de Mesa||41.135|-1.960
+Villaeles de Valdavia||42.566|-4.583
+Ramiro||41.228|-4.786
+Oco||42.638|-2.165
+Navares de Ayuso||41.374|-3.707
+Hurones||42.406|-3.616
+Aladrén||41.249|-1.156
+Aguilar de Bureba||42.590|-3.329
+Navalmoralejo||39.739|-5.144
+Villoruebo||42.169|-3.442
+Valleruela de Sepúlveda||41.188|-3.773
+Vallejera de Riofrío||40.409|-5.719
+Torralbilla||41.210|-1.338
+Talamantes||41.731|-1.679
+Saúca||41.031|-2.529
+Santa María del Invierno||42.443|-3.438
+Saelices de la Sal||40.907|-2.323
+Obón||40.904|-0.723
+Hornillos del Camino||42.339|-3.926
+Escobar de Campos||42.313|-4.966
+Ciriza||42.790|-1.828
+Monteagudo del Castillo||40.457|-0.818
+Monsalupe||40.770|-4.781
+Leza de Río Leza||42.330|-2.406
+Guaza de Campos||42.134|-4.909
+Galbárruli||42.622|-2.961
+Encinas||41.375|-3.668
+Donvidas||41.090|-4.806
+Castro de Fuentidueña||41.420|-3.855
+Bayubas de Arriba||41.557|-2.887
+Villanueva de Viver||40.050|-0.650
+Villaldemiro||42.247|-3.985
+Puebla de San Miguel||40.050|-1.133
+Pálmaces de Jadraque||41.056|-2.911
+Miralrío||40.889|-2.943
+Martinamor||40.807|-5.599
+Mambrillas de Lara||42.094|-3.462
+Javier||42.591|-1.209
+Cilleruelo de Arriba||41.905|-3.661
+Berdejo||41.561|-1.944
+Aria||42.953|-1.266
+Chumillas||39.767|-2.033
+Sotodosos||40.921|-2.392
+Salvatierra de Tormes||40.590|-5.598
+Muriel Viejo||41.783|-2.915
+Molinillo||40.469|-5.945
+Mengamuñoz||40.500|-5.000
+Cañada de Benatanduz||40.579|-0.537
+Campisábalos||41.267|-3.133
+Valbuena de Pisuerga||42.146|-4.240
+Mazarete||41.001|-2.159
+Lobera de Onsella||42.478|-1.022
+La Bouza||40.836|-6.796
+Huertahernando||40.823|-2.287
+Calcena||41.655|-1.718
+Cabolafuente||41.211|-2.041
+Brieva||41.035|-4.054
+Rada de Haro||39.570|-2.621
+Villaescusa la Sombría||42.415|-3.418
+Valsalobre||40.617|-2.093
+Valleruela de Pedraza||41.179|-3.807
+Trasmoz||41.826|-1.723
+Santo Domingo de Pirón||41.041|-3.989
+Renera||40.490|-3.014
+Narrillos del Rebollar||40.665|-4.966
+Fontioso||41.943|-3.739
+Castildelgado||42.438|-3.084
+Ayuela||42.626|-4.660
+Ausejo de la Sierra||41.895|-2.374
+Adalia||41.649|-5.121
+Benitagla||37.231|-2.239
+Valverde de Valdelacasa||40.482|-5.781
+Valdeprados||40.818|-4.257
+Tosantos||42.414|-3.243
+Selas||40.952|-2.102
+Rubiales||40.276|-1.272
+Gajanejos||40.841|-2.892
+Cendejas de la Torre||40.979|-2.851
+Cebrecos||41.984|-3.597
+Castellanos de Castro||42.328|-4.034
+Cabezón de la Sierra||41.934|-3.242
+Villatuelda||41.815|-3.881
+Valdegrudas||40.711|-3.012
+Undués de Lerda||42.566|-1.169
+Taravilla||40.697|-1.968
+Santa Cruz de Yanguas||42.062|-2.449
+Reinoso de Cerrato||41.976|-4.383
+Pradillo||42.177|-2.642
+Piqueras||40.664|-1.722
+Navalmoral de Béjar||40.423|-5.783
+Moraleja de Matacabras||41.107|-4.957
+Marzales||41.586|-5.135
+Torralba del Pinar||39.983|-0.433
+Puras||41.183|-4.650
+Pozos de Hinojo||40.913|-6.411
+Pobladura de Valderaduey||41.700|-5.542
+Pleitas||41.711|-1.203
+Pelayos del Arroyo||41.051|-3.941
+Marcilla de Campos||42.318|-4.397
+Marañón||42.629|-2.439
+Manquillos||42.205|-4.568
+Mamolar||41.928|-3.362
+Collado del Mirón||40.553|-5.354
+Buciegas||40.336|-2.462
+Berzosilla||42.781|-4.038
+Alcaine||40.953|-0.706
+Famorca||38.731|-0.247
+Zuñeda||42.605|-3.226
+Viloria de Rioja||42.426|-3.101
+Villamuera de la Cueza||42.258|-4.689
+San Vicente del Valle||42.338|-3.162
+Sant Ferriol||42.200|2.667
+Retuerta||42.029|-3.507
+Prádanos de Bureba||42.503|-3.348
+Piedramillera||42.632|-2.204
+Irueste||40.612|-2.891
+Bascuñana||42.425|-3.082
+Vallarta de Bureba||42.589|-3.205
+Valderrábano||42.607|-4.656
+Purujosa||41.683|-1.765
+Peralejos de Arriba||41.004|-6.334
+Mirafuentes||42.623|-2.280
+Matilla la Seca||41.579|-5.500
+Iglesiarrubia||41.974|-3.847
+Calatañazor||41.699|-2.818
+Armallones||40.736|-2.303
+Arguis||42.315|-0.440
+Altable||42.603|-3.077
+Tordellego||40.722|-1.670
+Romanillos de Atienza||41.267|-2.900
+Pradales||41.456|-3.708
+Nogal de las Huertas||42.393|-4.642
+Muro de Aguas||42.134|-2.112
+Liceras||41.379|-3.244
+Grisel||41.871|-1.728
+Embid||40.973|-1.712
+Cubillo||41.121|-3.909
+Cubilla||41.749|-2.937
+Bárcena de Campos||42.484|-4.499
+Baides||41.007|-2.776
+Arbeteta||40.670|-2.402
+Tolocirio||41.134|-4.651
+San Lorenzo de Tormes||40.370|-5.488
+Padrones de Bureba||42.706|-3.533
+Ojos-Albos||40.706|-4.516
+Espadilla||40.033|-0.350
+Arahuetes||41.138|-3.857
+Pavías||39.967|-0.483
+Mota de Altarejos||39.882|-2.310
+Yelo||41.217|-2.517
+Orbara||42.967|-1.242
+Nazar||42.637|-2.280
+Navadijos||40.425|-5.083
+Monterde de Albarracín||40.497|-1.492
+Membibre de la Hoz||41.450|-4.096
+Matarrubia||40.865|-3.289
+Marazuela||40.979|-4.365
+Longás||42.481|-0.934
+Lechón||41.086|-1.285
+Huelves||40.043|-2.884
+Blacos||41.681|-2.858
+Alconada de Maderuelo||41.450|-3.486
+Villaverde de Montejo||41.522|-3.655
+Villaseca de Henares||40.961|-2.798
+Villanueva de Teba||42.649|-3.163
+Villageriz||42.119|-5.956
+Urriés||42.519|-1.130
+Torremocha del Pinar||40.890|-2.045
+Sisamón||41.171|-2.004
+Oseja||41.596|-1.700
+Oronz||42.869|-1.097
+Fuentecantos||41.849|-2.428
+Cuevas de San Clemente||42.130|-3.568
+Cobos de Fuentidueña||41.383|-3.927
+Cerratón de Juarros||42.422|-3.373
+Castraz||40.705|-6.334
+Borjabad||41.552|-2.366
+Rueda de la Sierra||40.918|-1.854
+Puebla de Beleña||40.888|-3.216
+Olejua||42.623|-2.142
+Godojos||41.268|-1.864
+Garganta del Villar||40.450|-5.104
+Buitrago||41.847|-2.409
+Vizcaínos||42.104|-3.267
+Villar del Ala||41.916|-2.567
+Villaquirán de la Puebla||42.283|-4.100
+Torre de Peñafiel||41.536|-4.088
+Tirapu||42.657|-1.703
+Navardún||42.513|-1.148
+Megina||40.639|-1.870
+Lomas||42.274|-4.551
+Lagueruela||41.042|-1.193
+Iruelos||41.141|-6.328
+Gascueña de Bornova||41.142|-3.019
+Fuentelviejo||40.526|-2.984
+Fuentecambrón||41.506|-3.329
+Cigudosa||41.933|-2.050
+Canales||41.003|-4.902
+Zorraquín||42.326|-3.039
+Torrecilla sobre Alesanco||42.408|-2.834
+Santa Marta del Cerro||41.218|-3.686
+Rubielos de la Cérida||40.771|-1.213
+Puebla de San Medel||40.511|-5.737
+Manjabálago||40.664|-5.077
+Cascajares de Bureba||42.679|-3.238
+Barceo||41.061|-6.452
+Alcocero de Mola||42.472|-3.358
+Villores||40.675|-0.200
+Utande||40.848|-2.928
+Semillas||41.059|-3.119
+San Bartolomé de Béjar||40.408|-5.663
+San Adrián de Juarros||42.274|-3.476
+Narros||41.849|-2.295
+Jaramillo de la Fuente||42.115|-3.312
+Huérmeces del Cerro||41.053|-2.797
+Establés||41.008|-2.024
+Esplegares||40.856|-2.371
+Castroserracín||41.393|-3.802
+Castilforte||40.557|-2.432
+Cabezón de Valderaduey||42.168|-5.159
+Villarmuerto||41.056|-6.363
+Villares de Jadraque||41.102|-3.026
+Villanueva del Rebollar de la Sierra||40.891|-1.008
+Villalán de Campos||42.015|-5.236
+Torrecuadradilla||40.854|-2.532
+Salinillas de Bureba||42.552|-3.388
+Pozanco||40.801|-4.668
+Morenilla||40.787|-1.707
+Isuerre||42.487|-1.054
+Cardeñosa de Volpejera||42.232|-4.702
+Villar del Infantado||40.455|-2.479
+Villabaruz de Campos||42.011|-4.996
+Tierzo||40.749|-1.931
+Ribota||41.365|-3.430
+Hoyos de Miguel Muñoz||40.392|-5.067
+Gejuelo del Barro||41.076|-6.123
+Fuentelsaz de Soria||41.866|-2.415
+Cueva del Hierro||40.583|-2.036
+Cañada Vellida||40.708|-0.915
+Berrocalejo de Aragona||40.694|-4.595
+Arraya de Oca||42.415|-3.398
+Arconada||42.328|-4.496
+Zarzuela de Jadraque||41.068|-3.044
+Valdehorna||41.073|-1.424
+Valdeconcha||40.456|-2.877
+Santa Cruz de Boedo||42.525|-4.374
+Sanchón de la Sagrada||40.743|-6.025
+Rollamienta||41.926|-2.531
+Plou||40.993|-0.854
+Moscardón||40.333|-1.537
+Cubla||40.210|-1.079
+Almochuel||41.280|-0.551
+Villanueva de Argecilla||40.903|-2.914
+Valdecuenca||40.298|-1.408
+Tabanera de Valdavia||42.647|-4.694
+Senés de Alcubierre||41.907|-0.489
+San Pascual||40.881|-4.756
+Prádena de Atienza||41.172|-3.007
+Leache||42.607|-1.407
+Domingo García||41.115|-4.379
+Corporales||42.432|-2.995
+Congostrina||41.037|-2.986
+Valdemierque||40.822|-5.582
+Retiendas||40.968|-3.272
+Quintanilla del Olmo||41.906|-5.407
+Nombrevilla||41.107|-1.359
+Navaquesera||40.426|-4.911
+Hombrados||40.801|-1.686
+Espadaña||41.061|-6.285
+Contamina||41.305|-1.917
+Beratón||41.717|-1.811
+Alentisque||41.421|-2.332
+Aldealseñor||41.879|-2.316
+Valderrebollo||40.810|-2.729
+Seno||40.812|-0.338
+San Andrés del Rey||40.638|-2.820
+Pastores||40.515|-6.510
+Monasterio de la Sierra||42.052|-3.193
+Manzanillo||41.586|-4.188
+Jalón de Cameros||42.218|-2.490
+Fuenferrada||40.869|-1.012
+Encío||42.671|-3.087
+Castroserna de Abajo||41.208|-3.734
+Berzosa de Bureba||42.627|-3.267
+Viniegra de Arriba||42.095|-2.833
+Villanueva de la Condesa||42.149|-5.096
+Villalba de la Loma||42.175|-5.190
+Pozo de Urama||42.254|-4.894
+Navas de Bureba||42.681|-3.327
+Mianos||42.585|-0.955
+Cilleruelo de San Mamés||41.432|-3.566
+Cerbón||41.929|-2.169
+Carcedo de Bureba||42.578|-3.498
+Carazo||41.968|-3.353
+Valhermoso de la Fuente||39.567|-2.017
+Vozmediano||41.838|-1.856
+Fresno de Rodilla||42.421|-3.485
+Castillejo-Sierra||40.375|-2.140
+Valhermoso||40.786|-1.961
+Tamarón||42.274|-3.992
+Rublacedo de Abajo||42.553|-3.502
+Olmeda de la Cuesta||40.311|-2.476
+Narros del Puerto||40.541|-4.993
+Grisaleña||42.591|-3.264
+Gatón de Campos||42.050|-4.981
+Fontihoyuelo||42.162|-5.058
+Cañamaque||41.445|-2.238
+Buberos||41.647|-2.194
+Azuelo||42.608|-2.350
+Adrada de Pirón||41.053|-4.051
+Viana de Jadraque||41.026|-2.770
+Torrelapaja||41.581|-1.952
+Sequera de Fresno||41.366|-3.546
+Reznos||41.591|-2.028
+Pinilla de los Moros||42.068|-3.327
+Pazuengos||42.318|-2.925
+Paredes de Sigüenza||41.243|-2.734
+Olea de Boedo||42.610|-4.450
+Fuente la Reina||40.067|-0.600
+Dehesa de Romanos||42.639|-4.435
+Bliecos||41.528|-2.271
+Bagüés||42.549|-0.946
+Arroyo de las Fraguas||41.102|-3.130
+Ahigal de Villarino||41.158|-6.380
+Villarejo||42.374|-2.887
+Tormón||40.203|-1.354
+Tobar||42.484|-3.940
+Tiurana||41.975|1.256
+Tejada||41.952|-3.535
+Montarrón||40.907|-3.115
+Luesma||41.166|-1.146
+Castellar de la Muela||40.819|-1.759
+Berceruelo||41.580|-5.033
+Barcones||41.291|-2.816
+Bañuelos de Bureba||42.503|-3.280
+Arevalillo de Cega||41.162|-3.889
+Velilla de los Ajos||41.491|-2.256
+San Pelayo||41.680|-5.034
+Hinojosa del Campo||41.738|-2.099
+Cirujales del Río||41.867|-2.325
+Carrias||42.481|-3.283
+Almenara de Adaja||41.214|-4.678
+Torrubia del Castillo||39.659|-2.312
+Villaseca de Arciel||41.624|-2.162
+Villamiel de la Sierra||42.191|-3.418
+Torrubia||40.966|-1.901
+Taragudo||40.821|-3.077
+Robres del Castillo||42.276|-2.292
+Requena de Campos||42.308|-4.343
+Olmillos de Muñó||42.203|-3.939
+Maicas||40.967|-0.890
+Cogollor||40.848|-2.744
+Cincovillas||41.205|-2.818
+Bea||41.036|-1.147
+Arrancacepas||40.303|-2.359
+Tortuero||40.934|-3.350
+Sotillo||41.258|-3.637
+Sorlada||42.615|-2.215
+Soliedra||41.469|-2.382
+Rabanera||42.190|-2.487
+Piérnigas||42.590|-3.413
+Jorcas||40.543|-0.753
+Hoyos del Collado||40.359|-5.200
+Fresno de Caracena||41.452|-3.091
+Castrojimeno||41.397|-3.847
+Amayuelas de Arriba||42.211|-4.489
+Alique||40.587|-2.644
+Algarra||40.000|-1.433
+Torre de las Arcas||40.842|-0.718
+Tajahuerce||41.740|-2.151
+San Cristóbal de Boedo||42.542|-4.353
+Quintanabureba||42.587|-3.367
+Pajarejos||41.390|-3.590
+Cantabrana||42.734|-3.467
+Albendiego||41.227|-3.052
+Abajas||42.623|-3.581
+Vizmanos||42.023|-2.409
+Villar del Campo||41.789|-2.150
+Tremedal de Tormes||41.074|-6.182
+Somolinos||41.246|-3.060
+Segura de los Baños||40.941|-0.951
+San Esteban de los Patos||40.747|-4.624
+Orcajo||41.110|-1.489
+Ocentejo||40.772|-2.398
+Momblona||41.444|-2.347
+Haza||41.617|-3.817
+Escobosa de Almazán||41.486|-2.371
+Bascuñana de San Pedro||40.213|-2.228
+Arandilla del Arroyo||40.511|-2.384
+Casas de Garcimolina||40.000|-1.417
+Pomer||41.638|-1.841
+Espinosa del Camino||42.406|-3.280
+Cilleros de la Bastida||40.576|-6.061
+Sempere||38.920|-0.481
+Villodre||42.212|-4.245
+Villarejo de la Peñuela||40.087|-2.410
+Saldón||40.325|-1.428
+Muro en Cameros||42.225|-2.530
+Moraleja de las Panaderas||41.276|-4.825
+Frechilla de Almazán||41.427|-2.514
+Vistabella||41.218|-1.154
+Herrería||40.888|-1.960
+Fago||42.734|-0.881
+Cidamón||42.495|-2.878
+Belmonte de Campos||41.943|-4.987
+Barriopedro||40.790|-2.752
+Valmala||42.306|-3.255
+Ujados||41.235|-3.005
+Torreblacos||41.669|-2.879
+Sordillos||42.462|-4.107
+Roturas||41.668|-4.119
+Rello||41.333|-2.749
+Rebollosa de Jadraque||41.090|-2.842
+Petilla de Aragón||42.450|-1.117
+Manciles||42.457|-3.945
+Cerveruela||41.216|-1.215
+Casas de San Galindo||40.872|-2.958
+Carrascosa de Abajo||41.423|-3.090
+Barrio de Muñó||42.176|-4.007
+Arenzana de Arriba||42.387|-2.695
+Tollos||38.756|-0.275
+Santa Olalla de Bureba||42.477|-3.441
+Pozuel de Ariza||41.350|-2.150
+Carabantes||41.552|-1.998
+Bergasillas Bajera||42.245|-2.158
+Aliud||41.654|-2.253
+Aldehuela de Liestos||41.064|-1.701
+Vindel||40.587|-2.381
+Torrecilla de la Torre||41.667|-5.050
+Suellacabras||41.853|-2.224
+Santa Cruz de Nogueras||41.115|-1.089
+Olmedilla de Eliz||40.302|-2.420
+Galbarros||42.527|-3.438
+Condemios de Abajo||41.217|-3.100
+Baños de Tajo||40.717|-1.967
+Vileña||42.622|-3.323
+Terroba||42.258|-2.444
+Palo||42.323|0.244
+Palanques||40.718|-0.179
+Navares de las Cuevas||41.414|-3.751
+Lanzuela||41.099|-1.206
+Cascajares de la Sierra||42.062|-3.399
+Arenillas||41.347|-2.846
+Valtajeros||41.938|-2.223
+Valdevacas de Montejo||41.521|-3.636
+Valdarachas||40.517|-3.127
+Josa||40.956|-0.767
+Cabezón de Cameros||42.197|-2.520
+Torrelara||42.167|-3.517
+Terzaga||40.695|-1.904
+Monasterio||40.985|-3.097
+Almarza de Cameros||42.217|-2.599
+Yémeda||39.767|-1.717
+Valacloche||40.191|-1.091
+Pinilla de Molina||40.680|-1.880
+Castilfrío de la Sierra||41.919|-2.305
+Castil de Peones||42.483|-3.385
+Alpeñés||40.800|-1.066
+Almohaja||40.605|-1.438
+Aldealpozo||41.783|-2.204
+Torrecuadrada de Molina||40.749|-1.807
+Perosillo||41.393|-4.141
+Ledesma de la Cogolla||42.320|-2.719
+Villanueva de Carazo||41.983|-3.324
+Rezmondo||42.516|-4.239
+Estriégana||41.058|-2.524
+Aguasal||41.275|-4.653
+Villamedianilla||42.161|-4.146
+Valdesotos||40.955|-3.325
+Santiuste||41.085|-2.810
+Gallinero de Cameros||42.172|-2.618
+Centenera de Andaluz||41.507|-2.718
+Cellorigo||42.627|-3.000
+Baquerín de Campos||42.016|-4.782
+Alcolea de las Peñas||41.210|-2.785
+Aguatón||40.672|-1.235
+Villanueva de Gormaz||41.467|-3.062
+Veguillas de la Sierra||40.150|-1.400
+Torremocha de Jadraque||41.019|-2.899
+Castillo-Albaráñez||40.299|-2.393
+Boada de Campos||41.990|-4.877
+Villaespasa||42.100|-3.404
+Valdeprado||41.938|-2.109
+Torremontalbo||42.500|-2.683
+Reinoso||42.509|-3.385
+Pinillos||42.200|-2.597
+Pinilla del Campo||41.717|-2.083
+Negredo||41.027|-2.859
+Copernal||40.865|-3.054
+Castillonuevo||42.683|-1.031
+Anquela del Pedregal||40.743|-1.737
+Valtablado del Río||40.714|-2.402
+Hijes||41.251|-3.000
+Herrera de Soria||41.763|-3.012
+Castell de Cabres||40.661|0.042
+Bañuelos||41.286|-2.915
+Bádenas||41.092|-1.122
+Aldealcorvo||41.244|-3.791
+Torremochuela||40.765|-1.842
+Gormaz||41.492|-3.005
+Chequilla||40.606|-1.828
+Anadón||40.982|-0.984
+Villasdardo||41.004|-6.163
+Navajún||41.967|-2.100
+Portillo de Soria||41.635|-2.121
+Nogueras||41.135|-1.067
+Caracena||41.383|-3.091
+Villarmentero de Campos||42.298|-4.500
+Iniéstola||40.994|-2.371
+Valdelagua del Cerro||41.888|-2.115
+Torre en Cameros||42.241|-2.518
+Maján||41.469|-2.303
+Jaramillo Quemado||42.086|-3.359
+Hornillos de Cameros||42.210|-2.420
+Balconchán||41.087|-1.460
+Zarzosa||42.183|-2.343
+Fuembellida||40.756|-1.999
+Carrascosa de la Sierra||41.895|-2.280
+Fombuena||41.144|-1.193
+Tordelrábano||41.218|-2.758
+Allueva||40.985|-1.043
+Estepa de San Juan||41.927|-2.333
+Castilnuevo||40.814|-1.858
+Valdemadera||41.984|-2.074
+Villarroya||42.131|-2.069
+Illán de Vacas||39.971|-4.557
+Salcedillo||40.962|-1.004
+Zufre||37.833|-6.333
+Villarta de los Montes||39.214|-4.792
+Villanueva de Mesía||37.215|-4.014
+Valderrubio||37.234|-3.820
+Valdemanco del Esteras||38.939|-4.829
+Valdelarco||37.949|-6.682
+Trasierra||38.183|-6.000
+Talayuelas||39.850|-1.283
+Siles||38.390|-2.582
+Serrato||36.885|-4.981
+San Vicente de Alcántara||39.361|-7.138
+Es Migjorn Gran||39.947|4.051
+Santa Olalla del Cala||37.900|-6.217
+Santa Maria del Camí||39.651|2.773
+Santa Bárbara de Casa||37.797|-7.187
+Santa Ana la Real||37.862|-6.724
+San Nicolás del Puerto||38.000|-5.650
+Sant Llorenç des Cardassar||39.610|3.284
+Sant Joan||39.596|3.039
+Puebla de Don Fadrique||37.962|-2.440
+Pechina||36.916|-2.437
+Montecorto||36.816|-5.298
+Linares de la Sierra||37.880|-6.623
+Jun||37.221|-3.594
+Jabugo||37.916|-6.730
+Hinojales||38.000|-6.583
+Higuera de la Sierra||37.833|-6.450
+Guadalmez||38.727|-4.971
+Guadalcanal||38.100|-5.817
+Galaroza||37.929|-6.707
+Fuenteheridos||37.905|-6.661
+Encinasola||38.134|-6.867
+Dehesas Viejas||37.474|-3.552
+Cumbres Mayores||38.062|-6.646
+Cortelazor||37.936|-6.625
+Cortegana||37.911|-6.820
+Corteconcepción||37.900|-6.500
+Chillón||38.796|-4.866
+Cazalla de la Sierra||37.933|-5.750
+Carrascalejo||39.633|-5.217
+Cañaveral de León||38.017|-6.517
+Cañada||38.674|-0.813
+Campofrío||37.767|-6.574
+Callosa d'En Sarrià||38.650|-0.117
+Cala||37.967|-6.317
+Bubión||36.949|-3.356
+Bonrepòs i Mirambell||39.517|-0.367
+Benimeli||38.824|-0.042
+Benatae||38.353|-2.651
+Arroyomolinos de León||38.017|-6.417
+Aroche||37.942|-6.958
+Anchuras||39.481|-4.834
+Almadén de la Plata||37.872|-6.081
+Almadén||38.775|-4.832
+Alanís||38.033|-5.717
+Alamillo||38.678|-4.790
+Alájar||37.874|-6.665
+Agudo||38.982|-4.871
+Aigües||38.500|-0.350
+Zas||43.099|-8.916
+Zaldibia||43.037|-2.151
+Zaldibar||43.167|-2.533
+Iurreta||43.183|-2.633
+Igantzi||43.225|-1.700
+Biure||42.337|2.895
+Viñas||41.773|-6.471
+Vimianzo||43.110|-9.034
+Vilobí d'Onyar||41.883|2.750
+Vilobí del Penedès||41.383|1.650
+Villaselán||42.561|-5.048
+Urretxu||43.091|-2.317
+Areatza||43.117|-2.767
+Vilariño de Conso||42.167|-7.183
+Vilamarín||42.465|-7.891
+Vilalba dels Arcs||41.117|0.417
+Ordizia||43.054|-2.176
+Vila-sacra||42.266|3.018
+Vilanova d'Escornalbou||41.117|0.933
+Viladasens||42.083|2.933
+Viladecavalls||41.550|1.950
+Vilada||42.137|1.932
+Vidreres||41.783|2.783
+Viana||42.516|-2.371
+Balmaseda||43.200|-3.200
+Vallromanes||41.533|2.300
+Vallfogona de Riucorb||41.563|1.237
+Vallcebre||42.203|1.818
+Vallbona de les Monges||41.526|1.089
+Ullastret||42.000|3.067
+Tresviso||43.258|-4.668
+Trabazos||41.748|-6.491
+Trabadelo||42.649|-6.880
+Toses||42.322|2.016
+Torrebesses||41.433|0.600
+Tivissa||41.033|0.733
+Terrades||42.310|2.839
+Sunyer||41.523|0.592
+Sunbilla||43.167|-1.667
+Sora||42.112|2.161
+Somosierra||41.133|-3.582
+Sidamon||41.633|0.833
+Senan||41.470|1.085
+Sant Julià de Vilatorta||41.922|2.324
+Santiso||42.874|-8.055
+Sant Aniol de Finestres||42.090|2.587
+Santa Coloma de Queralt||41.533|1.383
+Sansol||42.554|-2.267
+San Sadurniño||43.533|-8.067
+San Salvador||41.621|-5.087
+Sant Quirze Safaja||41.733|2.150
+Sant Pere Pescador||42.188|3.082
+Sant Pere de Vilamajor||41.683|2.383
+Sant Mori||42.156|2.989
+Sant Miquel de Fluvià||42.172|2.993
+Sant Miquel de Campmajor||42.133|2.683
+Sant Martí Vell||42.017|2.933
+San Martín de Valderaduey||41.814|-5.472
+Sant Martí de Tous||41.550|1.517
+Sant Llorenç de la Muga||42.320|2.789
+Sant Llorenç d'Hortons||41.467|1.833
+San Julián de Muskiz||43.333|-3.100
+Sant Joan de Mollet||42.050|2.950
+Sant Jordi Desvalls||42.067|2.950
+Sant Jaume dels Domenys||41.300|1.567
+Sant Hilari Sacalm||41.883|2.517
+Sant Gregori||41.983|2.733
+Sant Fruitós de Bages||41.750|1.867
+Sant Feliu Sasserra||41.950|2.033
+Sant Feliu de Pallerols||42.077|2.509
+Sant Feliu de Codines||41.700|2.167
+San Felices||41.937|-2.026
+Sancedo||42.667|-6.635
+Sant Boi de Lluçanès||42.050|2.150
+Sant Andreu Salou||41.867|2.833
+Sant Iscle de Vallalta||41.617|2.567
+Santpedor||41.783|1.847
+Leintz-Gatzaga||42.987|-2.569
+Saldes||42.233|1.733
+Rozas de Puerto Real||40.317|-4.483
+Rois||42.763|-8.705
+Robregordo||41.107|-3.594
+Roales||41.552|-5.772
+Rivilla de Barajas||40.902|-4.988
+Riudecanyes||41.133|0.967
+Riudarenes||41.817|2.717
+Errigoiti||43.317|-2.717
+Riells i Viabrea||41.783|2.517
+Requejo||42.030|-6.742
+Errezil||43.165|-2.174
+Punxín||42.371|-8.011
+Puig-reig||41.967|1.883
+Portomarín||42.806|-7.616
+Ponte Caldelas||42.389|-8.502
+Pravia||43.489|-6.112
+Prats de Lluçanès||42.017|2.033
+Prado||41.921|-5.420
+Prades||41.310|0.989
+Porto||42.167|-6.899
+Porqueres||42.117|2.741
+Porqueira||42.017|-7.850
+Pontils||41.477|1.388
+Pol||43.149|-7.330
+la Pobla de Massaluca||41.183|0.350
+el Poal||41.683|0.867
+Plentzia||43.405|-2.948
+Planoles||42.317|2.100
+el Pla del Penedès||41.417|1.717
+Piñor||42.501|-8.002
+Pías||42.083|-7.000
+Peralada||42.308|3.009
+Penelles||41.750|0.967
+Pascualcobo||40.656|-5.277
+Parlavà||42.022|3.032
+Pardos||40.948|-1.926
+Palol de Revardit||42.067|2.800
+Palencia de Negrilla||41.094|-5.602
+Palazuelos de Muñó||42.197|-3.990
+Palafolls||41.667|2.750
+Paderne||43.286|-8.174
+Oia||42.000|-8.867
+Oteiza||42.619|-1.954
+Ortigosa||42.176|-2.705
+Ormaiztegi||43.043|-2.257
+Orís||42.060|2.221
+Orexa||43.094|-2.011
+Olvan||42.067|1.900
+Oitz||43.117|-1.683
+Otxandio||43.033|-2.650
+Noia||42.786|-8.887
+Nestares||42.270|-2.620
+Navarrete||42.431|-2.565
+Navarredondilla||40.454|-4.822
+Nava||43.358|-5.511
+Nalec||41.550|1.117
+Mont-ral||41.283|1.100
+Montesquiu||42.117|2.217
+Montejo de la Sierra||41.060|-3.530
+Monteagudo||41.967|-1.683
+Muntanyola||41.883|2.183
+Mogarraz||40.493|-6.053
+Melque de Cercos||41.052|-4.469
+Melide||42.914|-8.015
+Maials||41.367|0.500
+Maçanet de la Selva||41.783|2.733
+Maçanet de Cabrenys||42.386|2.748
+Massanes||41.765|2.653
+el Masroig||41.133|0.733
+Masarac||42.351|2.973
+Markina-Xemein||43.267|-2.500
+Meranges||42.445|1.788
+Mañón||43.650|-7.733
+Madremanya||41.983|2.967
+Losacio||41.711|-6.041
+Llívia||42.465|1.981
+Lliçà de Vall||41.591|2.241
+Llinars del Vallès||41.633|2.400
+Llambilles||41.921|2.851
+Lizartza||43.102|-2.035
+Lesaka||43.250|-1.700
+Leitza||43.083|-1.917
+Legazpi||43.053|-2.337
+Lekunberri||43.001|-1.893
+Lazkao||43.032|-2.186
+la Tallada d'Empordà||42.080|3.056
+les Llosses||42.150|2.117
+la Cellera de Ter||41.969|2.624
+Lantz||43.000|-1.617
+Lanestosa||43.220|-3.439
+Lalueza||41.840|-0.255
+la Jonquera||42.417|2.874
+A Guarda||41.901|-8.874
+Laxe||43.220|-9.006
+Lakuntza||42.922|-2.023
+La Carrera||40.348|-5.555
+l'Ametlla de Mar||40.900|0.800
+Juià||42.017|2.917
+Juncosa||41.370|0.776
+Xove||43.687|-7.511
+Jarilla||40.172|-6.003
+Isòvol||42.378|1.818
+Itsasondo||43.069|-2.165
+Irurtzun||42.917|-1.833
+Irixoa||43.285|-8.059
+Ikaztegieta||43.094|-2.124
+Ivorra||41.767|1.400
+Ivars d'Urgell||41.680|0.987
+Ibarra||43.131|-2.065
+Huerta||40.968|-5.468
+Horta de Sant Joan||40.950|0.317
+Horcajuelo de la Sierra||41.060|-3.546
+Horcajo de la Sierra||41.067|-3.585
+Guntín||42.887|-7.693
+Guils de Cerdanya||42.447|1.880
+Guardiola de Berguedà||42.235|1.877
+la Granja d'Escarp||41.417|0.367
+Ger||42.411|1.845
+Gabiria||43.049|-2.280
+Garrigoles||42.100|3.033
+Garaioa||42.933|-1.233
+Gaintza||43.053|-2.133
+Fuentes de Carbajal||42.178|-5.446
+Fresno del Río||42.682|-4.817
+Frades||43.050|-8.294
+Forès||41.483|1.233
+Fontcoberta||42.133|2.800
+Fontanilles||42.011|3.108
+Fogars de Montclús||41.733|2.450
+Flaçà||42.067|2.967
+la Fatarella||41.167|0.483
+Ezkurra||43.083|-1.817
+Eratsun||43.083|-1.800
+Entrambasaguas||43.378|-3.681
+Elgeta||43.137|-2.489
+Elduain||43.140|-2.001
+El Castellar||40.365|-0.817
+Elantxobe||43.402|-2.639
+Echarri||42.780|-1.825
+Etxalar||43.234|-1.637
+Duesaigües||41.150|0.933
+Das||42.361|1.871
+Cuzcurrita de Río Tirón||42.542|-2.964
+Curtis||43.124|-8.148
+Kortezubi||43.333|-2.650
+Cortes||41.923|-1.420
+Cortegada||42.210|-8.168
+Corçà||41.983|3.017
+Cornellà del Terri||42.083|2.817
+Conesa||41.517|1.300
+Colomers||42.083|2.983
+Collado||40.057|-5.721
+el Cogul||41.467|0.683
+Zizurkil||43.199|-2.074
+Ziordia||42.871|-2.230
+Zestoa||43.240|-2.258
+Cerezo de Río Tirón||42.491|-3.136
+Cerceda||43.183|-8.483
+Zerain||43.012|-2.273
+Cenicientos||40.265|-4.467
+Zegama||42.976|-2.291
+el Catllar||41.167|1.317
+Castropol||43.528|-7.030
+Castellterçol||41.750|2.117
+Castelló de Farfanya||41.817|0.733
+Castellfollit de Riubregós||41.767|1.433
+Castellfollit del Boix||41.667|1.700
+Caseres||41.033|0.250
+Cascante||41.998|-1.681
+Carrascal del Río||41.368|-3.898
+Carballedo||42.522|-7.828
+Capafonts||41.300|1.033
+Canillas de Río Tuerto||42.400|-2.841
+Camproviín||42.354|-2.723
+Campo||42.410|0.396
+Camaleño||43.151|-4.694
+Caldes de Malavella||41.833|2.817
+Caldes d'Estrac||41.567|2.533
+Cadalso de los Vidrios||40.301|-4.433
+Cabra del Camp||41.400|1.283
+Cabezón de Liébana||43.134|-4.576
+Cabanillas||42.032|-1.526
+Cabanelles||42.231|2.820
+Brunyola||41.900|2.683
+Bóveda||42.625|-7.477
+Borredà||42.136|1.994
+Bolvir||42.418|1.880
+Bovera||41.317|0.650
+la Bisbal del Penedès||41.283|1.483
+Biescas||42.629|-0.321
+Bezares||42.370|-2.671
+Berceo||42.339|-2.852
+Berastegi||43.124|-1.980
+Belauntza||43.136|-2.052
+Barro||42.555|-8.622
+Baells||41.953|0.460
+Bakaiku||42.892|-2.103
+Aia||43.237|-2.148
+Avinyonet del Penedès||41.350|1.783
+Avinyonet de Puigventós||42.250|2.915
+Avià||42.067|1.850
+Aulesti||43.300|-2.567
+Artieda||42.585|-0.984
+Arnuero||43.478|-3.570
+Aribe||42.950|-1.250
+Arcos||42.267|-3.755
+Arbúcies||41.817|2.517
+Arano||43.200|-1.896
+Arantza||43.196|-1.725
+Antzuola||43.097|-2.380
+Añorbe||42.657|-1.715
+Anoeta||43.162|-2.071
+Amezketa||43.048|-2.085
+Altzaga||43.065|-2.154
+Alkiza||43.173|-2.109
+Alpens||42.119|2.101
+Alp||42.373|1.887
+Alonsotegi||43.245|-2.988
+Almoguera||40.297|-2.982
+Alegia||43.101|-2.096
+Aldehuela del Codonal||41.055|-4.539
+Albinyana||41.250|1.483
+Aduna||43.204|-2.050
+Acebedo||43.040|-5.116
+Ablitas||41.974|-1.641
+Abaltzisketa||43.047|-2.105
+Abadiño||43.151|-2.609
+Blancafort||41.437|1.160
+Areny de Noguera / Arén||42.258|0.721
+Sopeira||42.316|0.746
+Riu de Cerdanya||42.345|1.826
+Urús||42.351|1.853
+el Pont de Bar||42.371|1.605
+Ballesteros de Calatrava||38.835|-3.945
+Forcarei||42.592|-8.351
+Sedella||36.862|-4.033
+San José del Valle||36.606|-5.799
+Camarles||40.782|0.655
+Vall de Gallinera||38.823|-0.242
+Sondika||43.300|-2.924
+Sant Guim de Freixenet||41.656|1.420
+Castrillón||43.548|-5.994
+Novés||40.047|-4.275
+Taberno||37.469|-2.077
+Vega del Codorno||40.425|-1.913
+Barreiros||43.533|-7.233
+Navarredonda de Gredos||40.361|-5.133
+Castellar del Riu||42.123|1.774
+Senterada||42.325|0.936
+Mendexa||43.346|-2.484
+Capolat||42.077|1.754
+Jete||36.797|-3.667
+Atanzón||40.667|-2.997
+Etxebarria||43.254|-2.478
+Bakio||43.429|-2.809
+Pueblonuevo de Miramontes||40.061|-5.378
+Les Franqueses del Vallès||41.619|2.298
+San Tirso de Abres||43.409|-7.143
+Santiago de Alcántara||39.607|-7.244
+Moriles||37.437|-4.608
+Castroviejo||42.329|-2.661
+Daroca de Rioja||42.371|-2.582
+Liendo||43.401|-3.370
+Villanova||42.547|0.462
+Gordexola||43.179|-3.076
+Liérganes||43.346|-3.747
+Sant Julià de Ramis||42.029|2.853
+Muxika||43.289|-2.689
+Castellnou de Bages||41.834|1.837
+Callús||41.781|1.784
+Ubide||43.024|-2.688
+Font-Rubí||41.434|1.591
+Balanegra||36.749|-2.910
+Tiétar||40.029|-5.482
+Rayaces||41.921|-4.714
+Asin||42.283|-1.047
+Albentosa||40.103|-0.768
+Vilarnaz||42.401|-7.863
+Beranuy||42.367|0.594
+Acered||41.171|-1.604
+Argensola||41.598|1.445

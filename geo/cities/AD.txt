@@ -1,0 +1,10 @@
+Andorra la Vella||42.508|1.521
+les Escaldes||42.507|1.534
+Encamp||42.535|1.580
+Sant Julià de Lòria||42.464|1.491
+la Massana||42.545|1.515
+Canillo||42.568|1.598
+Ordino||42.556|1.533
+Pas de la Casa||42.543|1.734
+Arinsal||42.572|1.485
+El Tarter||42.580|1.654

@@ -1,0 +1,9 @@
+Serravalle||43.969|12.482
+Borgo Maggiore||43.942|12.447
+San Marino||43.937|12.446
+Domagnano||43.950|12.468
+Fiorentino||43.910|12.457
+Acquaviva||43.946|12.418
+Faetano||43.928|12.498
+Poggio di Chiesanuova||43.905|12.421
+Monte Giardino||43.909|12.482

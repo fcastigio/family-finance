@@ -1,0 +1,53 @@
+Vientiane||17.967|102.600
+Pakse||15.120|105.799
+Thakhèk||17.410|104.831
+Savannakhet||16.570|104.762
+Luang Prabang||19.886|102.135
+Xam Nua||20.416|104.045
+Muang Phônsavan||19.449|103.192
+Muang Xay||20.692|101.984
+Vangviang||18.924|102.448
+Pakxan||18.394|103.661
+Ban Houakhoua||20.247|100.454
+Muang Không||14.118|105.855
+Phôngsali||21.681|102.100
+Sainyabuli||19.258|101.710
+Champasak||14.892|105.878
+Ban Houayxay||20.270|100.418
+Muang Phôn-Hông||18.495|102.415
+Salavan||15.717|106.417
+Pakxong||15.182|106.230
+Lamam||15.417|106.695
+Attapeu||14.811|106.832
+Ban Nahin||18.243|104.213
+Luang Namtha||20.949|101.402
+Ban Thatèng||15.433|106.383
+Pakkading||18.325|103.994
+Ban Xiang-Ngeun||19.759|102.182
+Muang Sing||21.192|101.148
+Muang Sanakham||17.910|101.673
+Phônthong||15.101|105.654
+Muang Phin||16.534|106.024
+Muang Mok||18.910|104.006
+Muang Long||20.965|100.821
+Ban Pakla||20.869|102.112
+Khoa||21.078|102.506
+Muang Kènthao||17.733|101.398
+Muang Kasi||19.229|102.253
+Muang Hinboun||17.591|104.604
+Muang Khamkeut||18.226|104.731
+Ban Dônghén||16.703|105.282
+Borikhan||18.563|103.727
+Ban Hatgnao||14.680|106.582
+Ban Fangdèng||14.813|106.934
+Ban Namnga||21.172|102.726
+Viangxai||20.407|104.224
+Muang Nalè||20.532|101.447
+Dak Cheung||15.467|107.267
+Sanaxy||15.022|107.260
+Huameung||20.149|103.859
+Viengxay||20.342|104.345
+Xamtay||19.945|104.517
+Viengthong||20.328|103.409
+Xaysetha||14.814|106.934
+Sekong||15.346|106.724

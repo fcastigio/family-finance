@@ -1,0 +1,388 @@
+Tegucigalpa||14.082|-87.207
+San Pedro Sula||15.504|-88.025
+Choloma||15.614|-87.953
+La Ceiba||15.760|-86.782
+El Progreso||15.400|-87.800
+Ciudad Choluteca||13.300|-87.191
+Comayagua||14.451|-87.638
+Puerto Cortez||15.826|-87.930
+La Lima||15.433|-87.917
+Danlí||14.033|-86.583
+Siguatepeque||14.600|-87.833
+Juticalpa||14.667|-86.219
+Villanueva||15.317|-88.000
+Tocoa||15.683|-86.000
+Tela||15.774|-87.467
+Santa Rosa de Copán||14.767|-88.779
+Olanchito||15.481|-86.574
+San Lorenzo||13.424|-87.447
+Cofradía||15.400|-88.150
+El Paraíso||13.867|-86.550
+La Paz||14.319|-87.679
+Yoro||15.137|-87.128
+Potrerillos||15.233|-87.967
+Santa Bárbara||14.919|-88.236
+La Entrada||15.050|-88.733
+Nacaome||13.536|-87.487
+Intibucá||14.317|-88.167
+Talanga||14.400|-87.083
+Guaimaca||14.533|-86.817
+Santa Rita||15.167|-87.283
+Morazán||15.317|-87.600
+Santa Cruz de Yojoa||14.983|-87.900
+Marcala||14.150|-88.033
+Sabá||15.467|-86.250
+Trujillo||15.917|-85.954
+El Negrito||15.317|-87.700
+Baracoa||15.767|-87.850
+San Marcos de Colón||13.433|-86.800
+Nueva Ocotepeque||14.433|-89.183
+Pimienta Vieja||15.233|-87.967
+Gracias||14.590|-88.582
+Agua Blanca Sur||15.250|-87.883
+Coxen Hole||16.318|-86.538
+Las Vegas, Santa Barbara||14.876|-88.075
+El Triunfo||13.117|-87.000
+Jesús de Otoro||14.483|-87.983
+La Alianza||13.512|-87.724
+Monjarás||13.201|-87.374
+Campamento||14.550|-86.650
+San Manuel||15.333|-87.917
+Copán||14.833|-89.150
+Mezapa||15.583|-87.650
+Las Trojes||14.067|-85.983
+Azacualpa||15.343|-88.551
+Villa de San Francisco||14.167|-86.967
+San Juan Pueblo||15.583|-87.233
+San Luis||15.083|-88.383
+San Francisco de la Paz||14.900|-86.200
+Villa de San Antonio||14.317|-87.617
+Ajuterique||14.383|-87.700
+San Marcos||14.400|-88.950
+Florida||15.033|-88.833
+La Esperanza||14.311|-88.181
+Cuyamel||15.667|-88.200
+San Antonio de Cortés||15.117|-88.033
+Puerto Lempira||15.267|-83.772
+Omoa||15.767|-88.033
+Corquín||14.567|-88.867
+La Libertad||14.750|-87.617
+Taulabé||14.700|-87.967
+Valle de Ángeles||14.150|-87.033
+Santa María del Real||14.767|-85.950
+Arizona||15.633|-87.317
+Trinidad||15.133|-88.233
+Teupasenti||14.217|-86.700
+La Jutosa||15.633|-88.000
+Tras Cerros||15.300|-88.667
+Brus Laguna||15.750|-84.483
+La Masica||15.617|-87.117
+San José de Colinas||15.033|-88.300
+Naco||15.383|-88.183
+Zambrano||14.267|-87.400
+Lejamaní||14.367|-87.700
+Naranjito||14.950|-88.683
+Pinalejo||15.383|-88.400
+Bonito Oriental||15.748|-85.736
+Langue||13.621|-87.653
+San Juan de Flores||14.267|-87.033
+Gualaco||15.025|-86.071
+Dulce Nombre||14.850|-88.833
+Jutiquile||14.717|-86.083
+Santa Ana||15.650|-87.067
+Pueblo Nuevo||15.283|-88.017
+Minas de Oro||14.800|-87.350
+Peña Blanca||15.533|-88.050
+San Nicolás||14.933|-88.317
+Quimistán||15.350|-88.400
+Río Lindo||15.033|-87.983
+San Esteban||15.212|-85.770
+Agua Fría||13.469|-87.551
+Pespire||13.592|-87.362
+El Porvenir||13.762|-87.346
+Lepaera||14.783|-88.583
+Elíxir||15.483|-86.300
+Yarumela||14.333|-87.633
+La Unión||14.817|-88.400
+Casa Quemada||15.117|-88.083
+Flores||14.283|-87.567
+Las Lajas||14.783|-87.750
+El Pino||15.700|-86.933
+Zamora||15.633|-86.067
+Armenta||15.500|-88.050
+Morocelí||14.117|-86.867
+El Ciruelo||15.300|-88.500
+Cucuyagua||14.650|-88.867
+Arada||14.850|-88.300
+Victoria||15.504|-87.826
+Corocito||15.750|-85.783
+Salamá||14.833|-86.583
+Jutiapa||15.767|-86.517
+San Francisco||15.650|-87.050
+Ojojona||13.934|-87.296
+Sulaco||14.917|-87.267
+Barra Patuca||15.800|-84.283
+Quebrada de Arena||15.767|-85.917
+Güinope||13.883|-86.933
+Santa Rita, Copan||14.867|-89.100
+French Harbor||16.350|-86.433
+La Mina||15.317|-87.833
+Támara||14.150|-87.333
+Jacaleapa||14.017|-86.667
+El Rosario||14.800|-87.767
+Sambo Creek||15.817|-86.683
+Toyós||15.550|-87.650
+La Guacamaya||15.250|-87.800
+El Zapotal del Norte||15.517|-88.050
+Sula||15.250|-88.567
+La Ermita||14.467|-87.067
+El Níspero||14.767|-88.333
+Río Blanquito||15.733|-87.900
+Santiago Puringla||14.350|-87.900
+San Vicente Centenario||14.883|-88.283
+San Francisco de Becerra||14.633|-86.100
+Sinuapa||14.450|-89.183
+San Jerónimo||13.177|-87.136
+Yuscarán||13.944|-86.853
+Jericó||15.950|-85.967
+Belén Gualcho||14.483|-88.800
+Orica||14.700|-86.950
+San Ignacio||14.650|-87.033
+Ojo de Agua||14.017|-86.350
+Guaimitas||15.500|-87.717
+Villa Nueva||14.033|-87.133
+Santa Lucía||14.100|-87.117
+Corozal||15.800|-86.717
+Quebrada Seca||15.667|-87.950
+Monterrey||15.583|-87.883
+Trinidad de Copán||14.950|-88.750
+El Triunfo de la Cruz||15.767|-87.433
+Cane||14.283|-87.667
+La Sarrosa||15.233|-87.833
+El Plan||15.283|-87.967
+Yorito||15.067|-87.283
+Cañaveral||14.983|-88.017
+La Flecha||15.283|-88.483
+Amapala||13.292|-87.654
+Nueva Esperanza||15.267|-87.600
+Protección||15.033|-88.650
+Nuevo Chamelecón||15.383|-88.017
+Dulce Nombre de Culmí||15.100|-85.533
+Lepaterique||14.067|-87.467
+Sabanagrande||13.808|-87.259
+Río Abajo||14.167|-87.217
+El Suyatal||14.517|-87.217
+Chalmeca||15.100|-88.683
+Vallecillo||14.517|-87.400
+La Concepción||14.700|-86.233
+El Mochito||14.867|-88.083
+San Francisco de Yojoa||15.017|-87.967
+Guanaja||16.448|-85.894
+Marcovia||13.288|-87.310
+El Tular||13.466|-87.515
+El Llano||15.150|-87.883
+El Milagro||15.400|-87.967
+El Ocote||15.417|-86.567
+Punuare||14.733|-85.967
+San José||15.317|-87.167
+Erandique||14.233|-88.467
+San Francisco del Valle||14.433|-88.950
+San Pedro de Tutule||14.250|-87.850
+Antigua Ocotepeque||14.400|-89.200
+El Marañón||15.400|-88.050
+Santa Ana de Yusguare||13.301|-87.114
+El Guapinol||13.767|-87.467
+Arimís||14.783|-86.000
+Ilama||15.067|-88.217
+Namasigüe||13.205|-87.139
+Lamaní||14.200|-87.617
+San José de Copán||14.900|-88.717
+Atenas de San Cristóbal||15.683|-87.317
+San Agustín||14.817|-88.933
+Agualote||15.335|-88.553
+El Bálsamo||15.067|-87.467
+Jocón||15.283|-86.967
+Arenal||15.350|-86.833
+San Antonio||15.333|-87.150
+Guayape||14.717|-86.833
+El Obraje||14.000|-86.433
+Atima||14.933|-88.483
+Ocote Paulino||15.417|-87.600
+Los Naranjos||14.900|-88.050
+El Chichicaste||14.067|-86.300
+La Estancia||15.283|-87.550
+Orocuina||13.482|-87.105
+El Pedernal||14.700|-87.117
+Tepusteca||15.417|-86.317
+San Juan de Opoa||14.783|-88.700
+San José de Tarros||15.300|-88.700
+Cuyalí||13.883|-86.550
+Chotepe||15.417|-87.983
+Ayapa||15.112|-87.176
+Lomitas||15.100|-87.217
+La Rosa||15.350|-87.067
+Sensenti||14.483|-88.933
+La Sabana||15.367|-87.933
+Marale||14.883|-87.150
+El Rincón||14.583|-87.933
+Iralaya||15.000|-83.233
+Auas||15.483|-84.333
+Mojimán||15.267|-87.600
+Armenia||15.467|-86.367
+La Encarnación||14.667|-89.083
+El Rancho||14.683|-87.500
+Wawina||15.417|-84.433
+San Sebastián||14.250|-87.633
+Concepción de Guasistagua||14.600|-87.650
+Bálsamo Oriental||15.483|-86.333
+Laguna Verde||15.200|-88.167
+Tornabé||15.750|-87.550
+San Buenaventura||15.017|-88.000
+Lucerna||14.550|-88.933
+Yaguacire||14.017|-87.217
+Cusuna||15.850|-85.233
+El Lolo||14.117|-87.267
+El Tigre||14.933|-87.983
+San José del Boquerón||15.483|-87.867
+Gualjoco||14.950|-88.233
+Santa Cruz||13.867|-86.633
+Los Tangos||15.150|-88.683
+La Labor||14.483|-89.000
+Oropolí||13.817|-86.817
+Río Chiquito||15.633|-88.250
+Quebradas||14.500|-87.350
+El Guayabito||14.833|-86.033
+Punta Ocote||15.200|-87.283
+Nueva Armenia||15.796|-86.498
+El Sauce||14.528|-87.666
+Puerto Alto||15.700|-87.867
+Jícaro Galán||13.532|-87.439
+Subirana||15.200|-87.450
+Santa Elena||15.383|-88.133
+Goascorán||13.583|-87.617
+Ojos de Agua||14.700|-88.817
+Esquías||14.733|-87.367
+Oropéndolas||15.017|-87.933
+Francia||15.850|-85.583
+San Francisco de Coray||13.661|-87.533
+El Puente||13.283|-87.117
+Los Planes||14.050|-88.017
+Camalote||15.333|-88.333
+La Virtud||14.050|-88.700
+La Trinidad||15.100|-87.200
+Las Vegas||15.017|-87.450
+San Lucas||13.733|-86.950
+San Diego||14.050|-86.467
+Santa Rosa de Aguán||15.950|-85.717
+Zopilotepe||14.600|-86.267
+Guarizama||14.917|-86.333
+El Juncal||15.450|-86.433
+El Cubolero||13.467|-87.667
+La Playona||15.117|-88.983
+Travesía||15.867|-87.900
+El Olivar||15.083|-87.883
+Bejuco||15.133|-87.933
+Concordia||14.617|-86.650
+Taujica||15.700|-85.917
+Mangulile||15.067|-86.800
+Auka||14.941|-83.832
+San Matías||13.983|-86.633
+Nombre de Jesús||15.350|-86.683
+Guacamaya||15.017|-88.150
+Jiquinlaca||14.000|-88.350
+Paujiles||15.100|-87.350
+La Guama||14.883|-87.933
+Ceguaca||14.800|-88.200
+Paptalaya||15.500|-84.317
+El Guantillo||14.600|-87.300
+Puerto Castilla||16.017|-85.967
+Quebrada Larga||14.100|-86.367
+La Guata||15.083|-86.383
+El Achiotal||14.083|-88.750
+Río Esteban||15.833|-86.300
+Joconal||15.354|-88.636
+Corpus||13.289|-87.035
+El Corpus||14.700|-88.917
+Punta Piedra||15.900|-85.283
+Yamaranguila||14.283|-88.250
+El Escanito||14.667|-87.100
+Cerro Blanco||14.667|-87.783
+Duyure||13.633|-86.817
+Correderos||15.417|-88.450
+Araulí||13.950|-86.550
+Mata de Plátano||14.600|-87.283
+Camasca||14.000|-88.383
+Los Caminos||14.950|-87.967
+El Chimbo||14.133|-87.117
+Coyoles Central||15.400|-86.667
+El Perico||15.083|-88.100
+Las Tejeras||14.800|-88.600
+La Huesa||15.583|-87.883
+Laguna Seca||14.700|-86.100
+Buenos Aires||15.033|-88.967
+San Joaquín||15.050|-88.900
+El Tablón||14.033|-87.167
+Teguajinal||15.367|-86.600
+Las Ánimas||14.250|-86.567
+Quezailica||14.883|-88.733
+Silca||14.833|-86.533
+San Luis de Planes||14.983|-88.133
+Jamalteca||14.700|-87.583
+Dolores||14.867|-88.833
+Yaruchel||14.533|-88.817
+Aguas del Padre||14.567|-87.883
+Prieta||15.581|-86.137
+Carbajales||15.517|-86.350
+El Benque||14.033|-86.467
+Manto||14.917|-86.383
+Reitoca||13.826|-87.465
+Nueva Jalapa||14.917|-88.333
+Cerro Grande||13.817|-87.250
+El Socorro||14.633|-87.917
+San José del Potrero||14.833|-87.283
+El Terrero||14.067|-87.067
+La Zumbadora||15.017|-88.900
+San José de Las Conchas||13.325|-87.396
+El Guante||14.550|-87.100
+Agua Azul||14.917|-87.967
+Agua Caliente||14.883|-88.817
+Sandy Bay||16.329|-86.564
+San José de Río Tinto||14.933|-85.700
+Aramecina||13.742|-87.710
+Trojas||15.350|-86.700
+Petoa||15.267|-88.283
+Loma Alta||15.397|-88.560
+San José de Comayagua||14.733|-88.033
+San Francisco de Cones||14.517|-88.900
+San Pedro Zacapa||14.750|-88.117
+Baja Mar||15.889|-87.855
+La Brea||15.800|-85.967
+Río Bonito||14.767|-87.883
+Berlín||14.833|-88.500
+Concepción del Sur||14.800|-88.167
+San Juan de Planes||14.933|-88.783
+Veracruz||14.917|-88.783
+Taragual||14.750|-88.483
+Agua Azul Rancho||14.900|-87.950
+Cedros||14.600|-87.117
+Tepanguare||14.333|-87.750
+Los Llanitos||13.287|-87.334
+El Corozal||15.067|-88.617
+El Ocotón||15.033|-88.883
+San Antonio de la Cuesta||14.633|-87.600
+Callejones||15.167|-88.650
+Savannah Bight||16.450|-85.850
+Agalteca||14.450|-87.267
+San Fernando||14.683|-89.117
+El Escaño de Tepale||14.750|-87.067
+El Tránsito||14.383|-88.917
+Liure||13.536|-87.092
+Mateo||14.083|-87.317
+Chivana||15.750|-87.983
+El Agua Dulcita||14.700|-87.750
+El Rusio||14.467|-86.367
+Concepción de la Barranca||15.167|-88.717
+Cololaca||14.300|-88.883
+Texíguat||13.650|-87.022
+San Antonio del Norte||13.884|-87.703
+La Criba||13.454|-87.413

@@ -1,0 +1,259 @@
+Algiers||36.732|3.087
+Boumerdas||36.766|3.477
+Oran||35.699|-0.636
+Tébessa||35.404|8.124
+Constantine||36.365|6.615
+Biskra||34.850|5.728
+Sétif||36.191|5.414
+Batna||35.556|6.174
+Bab Ezzouar||36.726|3.183
+Annaba||36.900|7.767
+Sidi Bel Abbès||35.190|-0.631
+Blida||36.470|2.828
+Tiaret||35.371|1.317
+Chlef||36.165|1.335
+Bordj Bou Arreridj||36.073|4.761
+Ech Chettia||36.196|1.255
+Bejaïa||36.756|5.084
+Skikda||36.876|6.909
+El Achir||36.064|4.627
+Souk Ahras||36.286|7.951
+Djelfa||34.673|3.263
+Mascara||35.397|0.140
+Jijel||36.821|5.764
+Médéa||36.264|2.754
+Tizi Ouzou||36.712|4.046
+Béchar||31.617|-2.217
+El Oued||33.356|6.863
+Tlemcen||34.878|-1.315
+Relizane||35.737|0.556
+Mostaganem||35.931|0.089
+Ouargla||31.949|5.325
+El Eulma||36.153|5.690
+Saïda||34.830|0.152
+Guelma||36.462|7.426
+Bordj el Kiffan||36.749|3.192
+Aïn Oussera||35.451|2.906
+Khenchela||35.436|7.143
+Laghouat||33.800|2.865
+Aïn Beïda||35.796|7.393
+Baraki||36.667|3.096
+Oum el Bouaghi||35.875|7.114
+M’Sila||35.706|4.542
+Messaad||34.154|3.503
+Barika||35.389|5.366
+Ghardaïa||32.491|3.673
+Beni Mered||36.524|2.861
+Aflou||34.113|2.102
+El Khroub||36.263|6.694
+Rouissat||31.924|5.350
+Berrouaghia||36.135|2.911
+Ksar el Boukhari||35.889|2.749
+Khemis Miliana||36.261|2.220
+Azzaba||36.739|7.105
+Tamanrasset||22.785|5.523
+Aïn Touta||35.377|5.900
+Cheria||35.273|7.752
+Birkhadem||36.715|3.050
+Chelghoum el Aïd||36.163|6.167
+Sidi Aïssa||35.885|3.772
+Larbaâ||36.565|3.154
+Mila||36.450|6.264
+Bir el Ater||34.745|8.060
+Sougueur||35.186|1.496
+Aïn Fakroun||35.971|6.874
+Tolga||34.722|5.378
+Es Senia||35.648|-0.624
+Bir el Djir||35.720|-0.545
+Akbou||36.458|4.535
+Besbes||36.702|7.847
+El Bayadh||33.683|1.019
+Sidi Khaled||34.387|4.988
+Aïn Sefra||32.750|-0.583
+Frenda||35.065|1.049
+Bougara||36.542|3.081
+Hamma Bouziane||36.412|6.596
+Reguiba||33.564|6.703
+Tissemsilt||35.607|1.811
+Meftah||36.620|3.222
+Oued Rhiou||35.961|0.919
+Boufarik||36.574|2.912
+Sig||35.528|-0.194
+Ksar Chellala||35.212|2.319
+Sidi Moussa||36.606|3.088
+Aïn Temouchent||35.297|-1.140
+Râs el Oued||35.944|5.031
+Lakhdaria||36.565|3.593
+Drean||36.685|7.751
+Reghaïa||36.736|3.340
+Boghni||36.542|3.953
+Dar Chioukh||34.896|3.485
+Sedrata||36.129|7.534
+Hassi Messaoud||31.680|6.073
+Djamaa||33.534|5.993
+Bouïra||36.375|3.902
+Mansoûra||34.862|-1.339
+Aïn Defla||36.264|1.968
+Telerghma||36.117|6.354
+Remchi||35.062|-1.434
+Birine||35.635|3.225
+Sour el Ghozlane||36.148|3.691
+Metlili Chaamba||32.267|3.633
+Khemis el Khechna||36.650|3.331
+Timimoun||29.264|0.231
+I-n-Salah||27.194|2.461
+Touggourt||33.105|6.058
+Merouana||35.631|5.912
+Karkira||36.929|6.586
+El Hadjar||36.804|7.737
+Beni Saf||35.301|-1.382
+Tindouf||27.671|-8.147
+’Aïn el Turk||35.744|-0.769
+Boudouaou||36.727|3.410
+Berriane||32.826|3.767
+Oued Fodda||36.185|1.533
+Boû Arfa||36.463|2.815
+Adrar||27.874|-0.294
+El Attaf||36.224|1.672
+El Affroun||36.470|2.625
+‘Aïn el Hadjel||35.670|3.882
+Hennaya||34.951|-1.368
+Tazoult-Lambese||35.482|6.261
+Draa el Mizan||36.536|3.833
+Timizart||36.800|4.267
+Sebdou||34.637|-1.331
+Tebesbest||33.117|6.083
+Souma||36.518|2.905
+Azazga||36.745|4.372
+Rouached||36.458|6.043
+Héliopolis||36.504|7.443
+Chetouane||34.921|-1.295
+’Aïn el Melh||34.841|4.164
+El Hadjira||32.613|5.513
+El Abiodh Sidi Cheikh||32.893|0.548
+Mehdia daira de meghila||35.431|1.757
+El Idrissia||34.445|2.527
+Bougaa||36.333|5.088
+Draa Ben Khedda||36.734|3.962
+Dar el Beïda||36.713|3.212
+Aïn el Bya||35.804|-0.302
+Nedroma||35.014|-1.748
+Debila||33.517|6.950
+Arris||35.259|6.347
+’Aïn Deheb||34.842|1.547
+Hammam Bou Hadjar||35.379|-0.968
+Sidi ech Chahmi||35.659|-0.522
+El Kala||36.896|8.443
+Aïn Arnat||36.187|5.313
+Sidi Okba||34.745|5.898
+Makouda||36.786|4.063
+’Aïn Merane||36.163|0.970
+Râs el Aïoun||35.674|5.645
+Bordj Ghdir||35.901|4.898
+Ouled Mimoun||34.905|-1.034
+Beni Douala||36.620|4.083
+BABOR - VILLE||36.490|5.539
+Mouzaïa||36.467|2.690
+Reggane||26.716|0.171
+El Aouinet||35.867|7.887
+Tamalous||36.838|6.640
+Aïn Kercha||35.925|6.695
+Djidiouia||35.930|0.829
+Barbacha||36.567|4.967
+’Aïn el Bell||34.344|3.225
+el hed||36.650|4.774
+Kolea||36.639|2.768
+Megarine||33.192|6.087
+’Aïn Benian||36.803|2.922
+Sfizef||35.235|-0.244
+Freha||36.752|4.316
+L’Arbaa Naït Irathen||36.631|4.199
+Oued Sly||36.101|1.199
+Robbah||33.280|6.910
+Bouinan||36.532|2.992
+Meskiana||35.631|7.666
+Lardjem||35.749|1.548
+Sidi Amrane||33.499|6.008
+Mekla||36.682|4.264
+’Aïn Abid||36.232|6.943
+Aïn Bessem||36.293|3.673
+Aïn Smara||36.267|6.501
+El Abadia||36.270|1.686
+Hammamet||35.449|7.952
+Ben Mehidi||36.770|7.906
+’Aïn el Hammam||36.565|4.306
+Tizi Gheniff||36.588|3.774
+Cheraga||36.768|2.959
+Charef||34.621|2.795
+Theniet el Had||35.871|2.028
+Bou Hanifia el Hamamat||35.315|-0.050
+Hadjout||36.513|2.414
+Douera||36.670|2.944
+Boukadir||36.066|1.126
+Sidi Akkacha||36.465|1.303
+El Amria||35.524|-1.016
+Dellys||36.917|3.913
+Tirmitine||36.654|3.981
+Bou Tlelis||35.573|-0.900
+El Kseur||36.679|4.856
+Amizour||36.640|4.901
+Didouche Mourad||36.453|6.636
+Melouza||35.980|4.187
+Tipasa||36.590|2.447
+Sidi Mérouane||36.521|6.261
+Aoulef||26.967|1.083
+Abou el Hassan||36.417|1.196
+Arhribs||36.794|4.312
+Sidi Abdelli||35.069|-1.137
+Salah Bey||35.855|5.291
+Chiffa||36.463|2.739
+Zeribet el Oued||34.683|6.511
+Boumahra Ahmed||36.458|7.514
+Ammi Moussa||35.868|1.111
+Oued el Abtal||35.456|0.688
+Bou Ismaïl||36.643|2.690
+Tizi-n-Tleta||36.546|4.057
+Mazouna||36.122|0.899
+Mansourah||36.087|4.452
+Aïn Taya||36.793|3.287
+Zemoura||35.723|0.755
+Feraoun||36.560|4.855
+Chemini||36.600|4.617
+Bensekrane||35.075|-1.224
+Oued el Alleug||36.555|2.790
+Taïbet||33.085|6.389
+Tadmaït||36.744|3.900
+Rouiba||36.738|3.281
+Boudjima||36.802|4.152
+Chorfa||36.365|4.326
+El Tarf||36.767|8.314
+Mers el Kebir||35.728|-0.708
+Chebli||36.577|3.009
+Seddouk||36.547|4.686
+Beni Mester||34.870|-1.423
+Bordj Zemoura||36.275|4.857
+Chabet el Ameur||36.637|3.695
+El Malah||35.391|-1.092
+Berrahal||36.835|7.453
+Brezina||33.099|1.261
+Beni Amrane||36.668|3.591
+Tizi Rached||36.672|4.192
+Zeralda||36.712|2.842
+Arbatache||36.638|3.371
+Saoula||36.705|3.025
+’Aïn el Berd||35.364|-0.513
+Thenia||36.725|3.557
+Naciria||36.746|3.832
+Ighram||36.463|4.505
+Ouled Moussa||36.684|3.367
+’Aïn el Hadjar||34.758|0.145
+’Aïn Boucif||35.891|3.159
+Oumache||34.693|5.681
+Boumagueur||35.505|5.553
+Naama||33.267|-0.317
+Sidi Senoussi سيدي سنوسي||34.997|-1.094
+Illizi||26.483|8.467
+Draa Klalouche||35.792|5.977
+Djebilet Rosfa||34.864|0.835
+Smala||35.717|0.754
+Ait Yahia||36.589|4.335

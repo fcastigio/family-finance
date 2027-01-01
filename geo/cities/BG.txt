@@ -1,0 +1,288 @@
+Sofia||42.698|23.324
+Plovdiv||42.150|24.750
+Varna||43.217|27.917
+Burgas||42.506|27.468
+Ruse||43.849|25.953
+Stara Zagora||42.433|25.642
+Pleven||43.417|24.617
+Sliven||42.686|26.329
+Dobrich||43.567|27.833
+Shumen||43.271|26.923
+Pernik||42.600|23.033
+Yambol||42.483|26.500
+Haskovo||41.934|25.556
+Pazardzhik||42.200|24.333
+Blagoevgrad||42.017|23.100
+Veliko Tŭrnovo||43.081|25.629
+Gabrovo||42.875|25.334
+Vratsa||43.210|23.562
+Kazanlak||42.617|25.400
+Vidin||43.992|22.882
+Asenovgrad||42.017|24.867
+Kardzhali||41.650|25.367
+Kyustendil||42.284|22.691
+Montana||43.413|23.225
+Dimitrovgrad||42.050|25.600
+Lovech||43.133|24.717
+Silistra||44.117|27.261
+Razgrad||43.533|26.517
+Targovishte||43.251|26.572
+Dupnitsa||42.267|23.117
+Gorna Oryahovitsa||43.128|25.702
+Svishtov||43.619|25.350
+Smolyan||41.574|24.712
+Petrich||41.398|23.207
+Asparuhovo||43.181|27.888
+Samokov||42.337|23.553
+Lom||43.821|23.237
+Sandanski||41.567|23.283
+Sevlievo||43.026|25.114
+Nova Zagora||42.483|26.017
+Velingrad||42.028|23.992
+Troyan||42.894|24.716
+Aytos||42.700|27.250
+Botevgrad||42.900|23.783
+Gotse Delchev||41.567|23.733
+Karlovo||42.633|24.800
+Karnobat||42.650|26.983
+Panagyurishte||42.495|24.190
+Svilengrad||41.767|26.200
+Harmanli||41.933|25.900
+Peshtera||42.034|24.300
+Chirpan||42.200|25.333
+Parvomay||42.100|25.217
+Popovo||43.350|26.233
+Rakovski||42.274|24.941
+Berkovitsa||43.236|23.127
+Radomir||42.546|22.966
+Kozloduy||43.779|23.721
+Radnevo||42.300|25.933
+Ihtiman||42.433|23.817
+Tryavna||42.867|25.500
+Provadia||43.183|27.433
+Pomorie||42.563|27.630
+Byala Slatina||43.467|23.933
+Novi Pazar||43.350|27.200
+Cherven Bryag||43.279|24.083
+Balchik||43.422|28.158
+Razlog||41.886|23.467
+Pavlikeni||43.243|25.322
+Kostinbrod||42.817|23.217
+Stamboliyski||42.133|24.533
+Mezdra||43.150|23.700
+Levski||43.367|25.133
+Kavarna||43.436|28.340
+Elhovo||42.167|26.567
+Etropole||42.833|24.000
+Teteven||42.917|24.267
+Tutrakan||44.049|26.612
+Lukovit||43.200|24.167
+Belene||43.646|25.126
+Zlatni Pyasatsi||43.285|28.042
+Isperih||43.717|26.833
+Sredets||42.347|27.179
+Veliki Preslav||43.167|26.817
+Bansko||41.838|23.489
+Omurtag||43.100|26.417
+Kubrat||43.797|26.501
+Svoge||42.967|23.350
+Septemvri||42.211|24.129
+Krichim||42.050|24.467
+Lyaskovets||43.111|25.728
+Gŭlŭbovo||42.133|25.850
+Rakitovo||41.990|24.087
+Dryanovo||42.979|25.479
+Devnya||43.222|27.569
+Pirdop||42.700|24.183
+Lyubimets||41.833|26.083
+Beloslav||43.190|27.704
+Hisarya||42.500|24.700
+General Toshevo||43.701|28.038
+Slivnitsa||42.852|23.038
+Varshets||43.194|23.287
+Devin||41.743|24.400
+Simeonovgrad||42.033|25.833
+Elin Pelin||42.667|23.600
+Zlatograd||41.380|25.096
+Dolni Chiflik||42.993|27.716
+Aksakovo||43.256|27.821
+Knezha||43.500|24.083
+Tervel||43.748|27.409
+Dulovo||43.817|27.150
+Simitli||41.883|23.117
+Tvarditsa||42.700|25.900
+Topolovgrad||42.083|26.333
+Saedinenie||42.267|24.550
+Kotel||42.883|26.450
+Nesebar||42.659|27.736
+Bobov Dol||42.363|23.003
+Tsarevo||42.170|27.845
+Elena||42.933|25.883
+Yakoruda||42.025|23.684
+Straldzha||42.600|26.683
+Zlatitsa||42.717|24.133
+Strazhitsa||43.233|25.967
+Oryahovo||43.736|23.961
+Belogradchik||43.627|22.684
+Polski Trambesh||43.372|25.635
+Madan||41.499|24.940
+Chepelare||41.733|24.683
+Perushtitsa||42.050|24.550
+Dalgopol||43.050|27.350
+Krumovgrad||41.471|25.655
+Dolni Dabnik||43.400|24.433
+Valchedram||43.693|23.445
+Vetovo||43.700|26.267
+Godech||43.017|23.049
+Nedelino||41.456|25.080
+Dolna Banya||42.300|23.767
+Kameno||42.571|27.299
+Slavyanovo||43.467|24.867
+Sapareva Banya||42.283|23.267
+Bratsigovo||42.017|24.367
+Suvorovo||43.331|27.599
+Strelcha||42.500|24.317
+Dve Mogili||43.593|25.875
+Sozopol||42.418|27.696
+Debelets||43.033|25.617
+Pravets||42.883|23.917
+Bozhurishte||42.750|23.200
+Iskar||43.450|24.267
+Smyadovo||43.067|27.017
+Belovo||42.212|24.021
+Nikopol||43.705|24.895
+Kresna||41.733|23.150
+Breznik||42.741|22.907
+Tsar Kaloyan||43.617|26.250
+Ivaylovgrad||41.527|26.125
+Batak||41.942|24.218
+Shabla||43.540|28.534
+Sveti Vlas||42.714|27.759
+Apriltsi||42.841|24.918
+Sungurlare||42.767|26.783
+Dragoman||42.922|22.931
+Varbitsa||43.000|26.633
+Rudozem||41.488|24.849
+Kula||43.888|22.521
+Mizia||43.686|23.854
+Valchidol||43.400|27.550
+Krivodol||43.374|23.484
+Maglizh||42.600|25.550
+Kaspichan||43.317|27.167
+Zavet||43.760|26.681
+Gulyantsi||43.641|24.694
+Stara Kresna||41.800|23.183
+Roman||43.150|23.917
+Ardino||41.583|25.133
+Letnitsa||43.312|25.073
+Dolna Mitropolia||43.467|24.533
+Dunavtsi||43.921|22.821
+Malko Tarnovo||41.980|27.525
+Dzhebel||41.496|25.304
+Sarafovo||42.561|27.522
+Buhovo||42.767|23.567
+Laki||41.850|24.817
+Slivo Pole||43.942|26.205
+Kalofer||42.617|24.983
+Yablanitsa||43.031|24.113
+Pavel Banya||42.600|25.200
+Hadzhidimovo||41.522|23.869
+Belitsa||41.957|23.573
+Nikolaevo||42.633|25.800
+Tran||42.835|22.652
+Borino||41.684|24.293
+Byala Cherkva||43.200|25.300
+Rila||42.133|23.133
+Opaka||43.450|26.167
+Loznitsa||43.367|26.600
+Ugarchin||43.100|24.417
+Borovan||43.433|23.750
+Koynare||43.350|24.133
+Bregovo||44.152|22.642
+Gurkovo||42.667|25.800
+Koprivshtitsa||42.633|24.350
+Kocherinovo||42.084|23.057
+Parvomaytsi||43.150|25.650
+Dospat||41.645|24.159
+Primorsko||42.268|27.756
+Kaloyanovo||42.350|24.733
+Medkovets||43.624|23.169
+Yakimovo||43.635|23.354
+Sadovo||42.132|24.940
+Topolovo||41.900|25.000
+Ravda||42.642|27.677
+Batanovtsi||42.597|22.956
+Kilifarevo||42.983|25.633
+Zlataritsa||43.050|25.900
+Borovo||43.501|25.810
+Satovcha||41.617|23.983
+Suhindol||43.192|25.181
+Ruen||42.800|27.283
+Byala||42.874|27.889
+Samuil||43.517|26.750
+Pordim||43.383|24.850
+Tsenovo||43.536|25.658
+Hayredin||43.602|23.661
+Kermen||42.500|26.250
+Glavinitsa||43.917|26.833
+Chernomorets||42.444|27.639
+Boychinovtsi||43.472|23.336
+Aheloy||42.650|27.648
+Zemen||42.479|22.749
+Chiprovtsi||43.384|22.881
+Obzor||42.820|27.880
+Brezovo||42.350|25.083
+Alfatar||43.945|27.288
+Mirkovo||42.700|23.983
+Gramada||43.837|22.653
+Garmen||41.600|23.817
+Boboshevo||42.153|23.001
+Chelopech||42.700|24.083
+Brusartsi||43.661|23.067
+Krushari||43.817|27.756
+Kolarovo||41.364|23.107
+Anton||42.750|24.283
+Shipka||42.717|25.333
+Novo Selo||44.162|22.784
+Antonovo||43.150|26.167
+Kaolinovo||43.617|27.117
+Gorna Malina||42.683|23.700
+Klisura||42.700|24.450
+Dimovo||43.742|22.727
+Senovo||43.650|26.367
+Venets||43.550|26.933
+Chavdar||42.650|24.050
+Balgarevo||43.403|28.412
+Vetrino||43.317|27.433
+Bolyarovo||42.150|26.811
+Mineralni Bani||41.917|25.350
+Madzharovo||41.635|25.864
+Gara Hitrino||43.433|26.917
+Banite||41.617|25.017
+Ruzhintsi||43.622|22.833
+Pliska||43.367|27.117
+Bata||42.738|27.496
+Lesichovo||42.356|24.112
+Sitovo||44.027|27.020
+Kiten||43.083|27.317
+Kaynardzha||43.993|27.507
+Ahtopol||42.098|27.940
+Strumyani||41.633|23.200
+Gyovren||41.663|24.376
+Ivanovo||43.686|25.956
+Boynitsa||43.956|22.533
+Chuprene||43.518|22.666
+Nevestino||42.256|22.852
+Kirkovo||41.327|25.364
+Makresh||43.768|22.664
+Zelenikovo||42.400|25.083
+Tochilari||43.850|26.467
+Sarnitsa||41.738|24.024
+Spasovo||43.702|28.304
+Medovene||43.767|26.517
+Lakatnik||43.050|23.400
+Gorichevo||43.850|26.450
+Elkhovo||42.383|25.433
+Drenovets||43.691|22.974
+Bov||43.032|23.378
+Asen||42.650|25.200

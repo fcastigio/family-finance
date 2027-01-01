@@ -1,0 +1,696 @@
+Zagreb||45.814|15.978
+Split||43.509|16.439
+Rijeka||45.327|14.442
+Osijek||45.551|18.694
+Zadar||44.116|15.225
+Slavonski Brod||45.160|18.016
+Pula||44.868|13.848
+Sesvete||45.831|16.116
+Karlovac||45.492|15.550
+Varaždin||46.304|16.338
+Stenjevec||45.808|15.882
+Šibenik||43.734|15.894
+Centar||45.813|15.978
+Sisak||45.466|16.378
+Velika Gorica||45.712|16.076
+Vinkovci||45.288|18.805
+Vukovar||45.352|19.002
+Dubrovnik||42.641|18.109
+Bjelovar||45.899|16.849
+Koprivnica||46.163|16.828
+Požega||45.340|17.685
+Solin||43.543|16.493
+Zaprešić||45.856|15.808
+Đakovo||45.308|18.411
+Čakovec||46.384|16.434
+Virovitica||45.832|17.384
+Samobor||45.803|15.718
+Kutina||45.475|16.782
+Metković||43.054|17.648
+Petrinja||45.438|16.290
+Županja||45.078|18.698
+Rovinj||45.083|13.635
+Makarska||43.297|17.018
+Nova Gradiška||45.255|17.383
+Popovača||45.570|16.625
+Križevci||46.022|16.543
+Sinj||43.704|16.639
+Knin||44.041|16.197
+Slatina||45.703|17.703
+Trogir||43.513|16.252
+Brezovica||45.729|15.911
+Poreč||45.226|13.595
+Daruvar||45.591|17.225
+Čepin||45.524|18.563
+Podstrana||43.487|16.550
+Ogulin||45.266|15.229
+Beli Manastir||45.770|18.604
+Našice||45.489|18.088
+Valpovo||45.661|18.419
+Labin||45.095|14.120
+Opatija||45.337|14.308
+Umag||45.431|13.524
+Drenova||45.350|14.430
+Tenja||45.498|18.747
+Novska||45.341|16.977
+Belišće||45.680|18.406
+Crikvenica||45.177|14.693
+Kaštel Stari||43.550|16.350
+Ivankovo||45.289|18.684
+Višnjevac||45.569|18.614
+Omiš||43.445|16.689
+Kaštel Novi||43.550|16.333
+Đurđevac||46.041|17.070
+Mursko Središće||46.509|16.441
+Vodice||43.761|15.783
+Gospić||44.546|15.375
+Buzet||45.409|13.967
+Ilok||45.222|19.377
+Otok||45.147|18.884
+Pitomača||45.951|17.229
+Senj||44.989|14.906
+Ivanec||46.223|16.120
+Jastrebarsko||45.668|15.649
+Kaštel Lukšić||43.555|16.367
+Darda||45.628|18.700
+Biograd na Moru||43.943|15.452
+Novi Vinodolski||45.128|14.789
+Gunja||44.880|18.853
+Borovo||45.376|18.967
+Kaštel Kambelovac||43.550|16.383
+Pazin||45.240|13.937
+Jankomir||45.792|15.900
+Novi Zagreb||45.783|15.983
+Vrbovec||45.883|16.422
+Kaštel Gomilica||43.550|16.400
+Pakrac||45.436|17.189
+Krapina||46.161|15.879
+Bošnjaci||45.050|18.756
+Delnice||45.401|14.800
+Nedelišće||46.376|16.387
+Vela Luka||42.963|16.723
+Otočac||44.869|15.238
+Imotski||43.447|17.217
+Prelog||46.335|16.616
+Orahovica||45.540|17.885
+Garešnica||45.574|16.941
+Cerna||45.182|18.689
+Lepoglava||46.211|16.036
+Josipovac||45.583|18.581
+Bibinje||44.073|15.284
+Dalj||45.484|18.986
+Marinići||45.365|14.394
+Preko||44.081|15.188
+Privlaka||45.195|18.837
+Pleternica||45.289|17.806
+Sračinec||46.329|16.279
+Krk||45.027|14.575
+Virje||46.067|16.990
+Hvar||43.172|16.443
+Nuštar||45.333|18.841
+Blato||42.941|16.792
+Matulji||45.362|14.325
+Podvinje||45.190|18.027
+Bedekovčina||46.041|15.996
+Ludbreg||46.252|16.615
+Vodnjan||44.959|13.852
+Mali Lošinj||44.531|14.469
+Gradište||45.148|18.707
+Oroslavje||45.997|15.915
+Kotoriba||46.355|16.818
+Drniš||43.862|16.156
+Velika Mlaka||45.736|16.031
+Mirkovci||45.270|18.851
+Bilje||45.607|18.744
+Lovran||45.292|14.274
+Brnaze||43.680|16.650
+Žrnovnica||43.521|16.559
+Goričan||46.384|16.681
+Korčula||42.960|17.135
+Glina||45.338|16.088
+Okrug Gornji||43.495|16.265
+Viškovo||45.376|14.384
+Fažana||44.927|13.803
+Kaštel Štafilić||43.550|16.333
+Supetar||43.384|16.551
+Strmec||45.708|15.917
+Buje||45.410|13.662
+Ston||42.839|17.696
+Stobreč||43.502|16.522
+Vrbanja||44.981|18.927
+Pribislavec||46.392|16.483
+Baška Voda||43.357|16.950
+Zlatar||46.094|16.071
+Čazma||45.748|16.614
+Grubišno Polje||45.702|17.173
+Suhopolje||45.800|17.499
+Zabok||46.029|15.915
+Kraljevica||45.274|14.568
+Lučko||45.761|15.870
+Kutjevo||45.426|17.883
+Lipovljani||45.397|16.890
+Strizivojna||45.226|18.424
+Hrvatska Kostajnica||45.232|16.539
+Opuzen||43.015|17.566
+Strahoninec||46.369|16.415
+Sibinj||45.192|17.908
+Pag||44.445|15.057
+Gračac||44.299|15.848
+Dugopolje||43.581|16.603
+Rešetari||45.262|17.423
+Novigrad||45.315|13.558
+Jarmina||45.318|18.729
+Jakovlje||45.936|15.856
+Benkovac||44.034|15.613
+Štitar||45.096|18.640
+Medulin||44.822|13.935
+Klis||43.559|16.519
+Brodarica||43.680|15.920
+Davor||45.115|17.516
+Belica||46.404|16.518
+Veliki Drvenik||43.450|16.150
+Petrijevci||45.613|18.535
+Bregana||45.840|15.688
+Bestovje||45.808|15.817
+Trilj||43.618|16.724
+Šenkovec||46.409|16.422
+Čačinci||45.604|17.870
+Tovarnik||45.165|19.152
+Brdovec||45.867|15.771
+Lipik||45.411|17.152
+Gundinci||45.158|18.491
+Rakitje||45.794|15.822
+Antunovac||45.491|18.675
+Cres||44.961|14.412
+Bizovac||45.593|18.459
+Velika||45.454|17.661
+Hreljin||45.282|14.599
+Vrgorac||43.206|17.371
+Andrijaševci||45.225|18.738
+Donji Vinjani||43.446|17.241
+Marčelji||45.396|14.389
+Zmijavci||43.411|17.206
+Vođinci||45.276|18.610
+Pakoštane||43.912|15.509
+Vrpolje||45.211|18.406
+Ivanovec||46.368|16.477
+Dražice||45.391|14.470
+Jesenice||43.462|16.602
+Novalja||44.558|14.887
+Runović||43.377|17.237
+Murter||43.820|15.590
+Kastav||45.375|14.349
+Brodski Varoš||45.181|17.979
+Oriovac||45.166|17.760
+Rokovci||45.231|18.744
+Cavtat||42.581|18.218
+Jakšić||45.358|17.764
+Ferdinandovac||46.050|17.200
+Mala Subotica||46.376|16.529
+Sikirevci||45.109|18.464
+Bijelo Brdo||45.517|18.871
+Orebić||42.977|17.186
+Šodolovci||45.400|18.620
+Okučani||45.260|17.199
+Mokošica||42.676|18.090
+Nijemci||45.140|19.036
+Lički Osik||44.604|15.425
+Križ||45.665|16.523
+Piškorevci||45.255|18.404
+Banjol||44.750|14.783
+Stari Grad||44.430|15.062
+Vrbovsko||45.369|15.078
+Sarvaš||45.527|18.837
+Vrsar||45.149|13.605
+Domašinec||46.432|16.600
+Voloder||45.548|16.679
+Omišalj||45.211|14.555
+Bukovlje||45.185|18.070
+Lekenik||45.586|16.211
+Feričanci||45.529|17.976
+Gradići||45.700|16.050
+Cernik||45.289|17.382
+Trpinja||45.419|18.899
+Stubičke Toplice||45.976|15.932
+Repušnica||45.493|16.731
+Gornja Bistra||45.917|15.900
+Sali||43.940|15.163
+Jelsa||43.161|16.693
+Punat||45.015|14.629
+Vis||43.062|16.183
+Slunj||45.115|15.585
+Tučepi||43.272|17.054
+Kamen||43.514|16.515
+Bribir||45.161|14.765
+Kistanje||43.983|15.965
+Košute||43.631|16.695
+Kali||44.063|15.206
+Donja Lomnica||45.712|16.027
+Rubeši||45.367|14.348
+Brinje||45.002|15.134
+Koška||45.545|18.286
+Orehovica||46.332|16.507
+Budaševo||45.475|16.437
+Pregrada||46.164|15.751
+Raša||45.080|14.079
+Bol||43.262|16.655
+Komletinci||45.150|18.949
+Hrvace||43.763|16.615
+Gornji Kneginec||46.251|16.376
+Sveti Filip i Jakov||43.965|15.430
+Primošten||43.586|15.923
+Čibača||42.629|18.171
+Mravince||43.533|16.522
+Brela||43.369|16.934
+Valbandon||44.919|13.813
+Vir||44.303|15.085
+Pirovac||43.819|15.673
+Sirač||45.523|17.255
+Bistrinci||45.692|18.399
+Ladimirevci||45.626|18.449
+Markovac Našički||45.494|18.126
+Kuršanec||46.330|16.402
+Vidovci||45.333|17.715
+Kalinovac||46.029|17.116
+Plaški||45.076|15.368
+Kaptol||45.435|17.726
+Korenica||45.225|18.166
+Bakar||45.309|14.530
+Semeljci||45.361|18.544
+Duće||43.443|16.668
+Slobodnica||45.162|17.933
+Selce||45.156|14.721
+Podturen||46.465|16.543
+Molve||46.109|17.032
+Podgora||42.849|17.836
+Peteranec||46.192|16.892
+Tribunj||43.755|15.744
+Vratišinec||46.478|16.458
+Komiža||43.043|16.093
+Pučišća||43.348|16.734
+Buzdohanj||45.345|14.488
+Vrsi||44.265|15.232
+Reka||46.130|16.767
+Odra||45.730|15.992
+Kašina||45.911|16.124
+Bobota||45.421|18.854
+Karojba||45.301|13.823
+Nedeljanec||46.288|16.283
+Grabovci||43.493|17.201
+Rabac||45.079|14.158
+Remetinec||46.185|16.328
+Horvati||45.700|15.817
+Jagodnjak||45.699|18.577
+Negoslavci||45.279|18.997
+Petrijanec||46.349|16.225
+Pridraga||44.167|15.567
+Cerić||45.311|18.856
+Kuče||45.677|16.145
+Podhum||45.387|14.479
+Oštarije||45.225|15.273
+Novo Selo Rok||46.428|16.462
+Donja Bistra||45.908|15.854
+Kerestinec||45.770|15.809
+Postira||43.376|16.631
+Ždralovi||45.876|16.875
+Sunja||45.368|16.567
+Kućan Marof||46.289|16.372
+Tisno||43.804|15.643
+Mihovljan||46.409|16.448
+Jablanovec||45.876|15.854
+Donji Stupnik||45.740|15.860
+Žrnovo||42.951|17.114
+Novoselec||45.653|16.536
+Veliki Grđevac||45.750|17.047
+Galižana||44.932|13.869
+Krasica||45.310|14.556
+Rezovac||45.783|17.417
+Viljevo||45.751|18.063
+Prigorje Brdovečko||45.879|15.738
+Škrljevo||45.321|14.533
+Bršadin||45.363|18.911
+Sveta Nedjelja||45.798|15.781
+Mačkovec||46.424|16.434
+Dvor||45.073|16.371
+Gvozd||45.353|15.866
+Jalkovec||46.281|16.320
+Ljubešćica||46.167|16.383
+Radoboj||46.166|15.924
+Gornje Vratno||46.359|16.154
+Hlebine||46.157|16.963
+Posedarje||44.214|15.477
+Osljak||44.077|15.207
+Mičevec||45.750|16.067
+Hrašćica||46.325|16.294
+Dubrava||45.834|16.064
+Ugljan||44.131|15.103
+Rovišće||45.945|16.735
+Vinica||46.336|16.149
+Hercegovac||45.659|17.014
+Velika Ostrna||45.788|16.281
+Jelisavac||45.529|18.156
+Retkovci||45.233|18.653
+Budrovci||45.271|18.449
+Novo Čiče||45.700|16.117
+Predavac||45.936|16.783
+Hodošan||46.395|16.644
+Čavle||45.352|14.484
+Brckovljani||45.833|16.300
+Vladislavci||45.459|18.574
+Soljani||44.950|18.970
+Komin||43.041|17.537
+Lumbarda||42.923|17.167
+Legrad||46.297|16.857
+Jadranovo||45.231|14.618
+Vinež||45.098|14.107
+Peklenica||46.495|16.476
+Pojatno||45.905|15.801
+Viškovci||45.345|18.462
+Sigetec||46.188|16.936
+Turanj||43.971|15.411
+Zdenci Brdovečki||45.867|15.750
+Srinjine||43.483|16.600
+Lopar||44.833|14.730
+Galovac||44.071|15.393
+Brijest||45.521|18.672
+Klana||45.447|14.377
+Ježdovec||45.783|15.850
+Gorjani||45.399|18.372
+Lovas||45.226|19.171
+Kruševica||45.078|18.483
+Kampor||44.775|14.719
+Ozalj||45.607|15.462
+Voćin||45.618|17.548
+Zadvorsko||45.720|15.909
+Markušica||45.374|18.706
+Donje Ladanje||46.300|16.167
+Vojnić||45.324|15.699
+Rogoznica||43.525|15.970
+Ernestinovo||45.452|18.659
+Drnje||46.207|16.917
+Poličnik||44.178|15.376
+Starigrad||44.296|15.439
+Lukavec||45.704|15.990
+Turjaci||43.650|16.669
+Ruščica||45.147|18.079
+Rakov Potok||45.738|15.797
+Nin||44.241|15.178
+Rude||45.767|15.667
+Velimirovac||45.524|18.109
+Gračec||45.833|16.317
+Gornji Karin||44.136|15.634
+Stari Perkovci||45.218|18.349
+Polača||44.018|15.518
+Marina||43.515|16.106
+Njivice||45.158|14.539
+Čeminac||45.686|18.668
+Kruševo||44.183|15.650
+Vranjic||43.533|16.467
+Marija Bistrica||46.006|16.111
+Slatine||43.499|16.333
+Supetarska Draga||44.797|14.725
+Gudovac||45.880|16.781
+Lupoglav||45.796|16.346
+Brezovac||45.867|16.841
+Laslovo||45.415|18.696
+Martin||45.492|18.067
+Mraclin||45.667|16.096
+Karanac||45.761|18.684
+Jalžabet||46.261|16.475
+Velika Pisanica||45.802|17.066
+Vuka||45.434|18.505
+Zdenci||45.589|17.950
+Obrovac||44.201|15.682
+Beretinec||46.250|16.300
+Lužani||45.168|17.707
+Dežanovac||45.571|17.087
+Klenovnik||46.270|16.070
+Mihotići||45.361|14.306
+Garčin||45.183|18.183
+Orešje||45.816|15.802
+Kuševac||45.348|18.429
+Seget Vranjica||43.510|16.187
+Gala||43.715|16.727
+Marčana||44.955|13.954
+Lonjica||45.855|16.330
+Karlobag||44.528|15.074
+Smokvica||42.931|16.896
+Tužno||46.257|16.235
+Sveti Lovreč||45.176|13.742
+Greda||43.615|16.694
+Široko Polje||45.405|18.473
+Grubine||43.430|17.163
+Donja Zdenčina||45.667|15.767
+Ražanac||44.282|15.348
+Batrina||45.189|17.666
+Gola||46.196|17.058
+Josipdol||45.185|15.287
+Ližnjan||44.828|13.957
+Končanica||45.636|17.166
+Gradina||45.855|17.507
+Zagvozd||43.398|17.057
+Erdut||45.526|19.060
+Rasinja||46.184|16.707
+Perušić||44.649|15.383
+Podgorač||45.459|18.223
+Oprisavci||45.151|18.230
+Selca||43.297|16.851
+Lopatinec||46.433|16.383
+Vrbnik||45.076|14.672
+Marjanci||45.667|18.292
+Mrkopalj||45.316|14.855
+Mikleuš||45.619|17.804
+Baška||44.970|14.753
+Breznica||46.071|16.271
+Tar||45.301|13.625
+Bale||45.041|13.784
+Luka||45.958|15.820
+Milna||43.327|16.451
+Lovreć||43.488|16.986
+Šandrovac||45.906|17.021
+Ivanska||45.779|16.812
+Vidovec||46.283|16.241
+Tordinci||45.370|18.795
+Skrad||45.428|14.911
+Dekanovec||46.449|16.585
+Funtana||45.175|13.605
+Brtonigla||45.381|13.629
+Fužine||45.305|14.716
+Bogdanovci||45.341|18.931
+Petlovac||45.758|18.528
+Grožnjan||45.379|13.724
+Žminj||45.143|13.909
+Prgomet||43.606|16.229
+Skradin||43.820|15.924
+Lasinja||45.528|15.859
+Klanjec||46.050|15.744
+Rab||44.757|14.761
+Kanfanar||45.122|13.839
+Motovun||45.337|13.829
+Cestica||46.372|16.125
+Gradec||45.911|16.483
+Lastovo||42.768|16.897
+Velika Kopanica||45.156|18.393
+Stari Jankovci||45.262|18.914
+Kneževi Vinogradi||45.750|18.733
+Ðurđenovac||45.543|18.046
+Drenovci||44.921|18.912
+Donji Miholjac||45.761|18.167
+Donji Andrijevci||45.188|18.300
+Babina Greda||45.117|18.537
+Borovo Selo||45.405|18.976
+Žumberak||45.750|15.433
+Sveti Ivan Zelina||45.956|16.246
+Žakanje||45.600|15.350
+Zadvarje||43.431|16.890
+Sveti Križ Začretje||46.081|15.911
+Sveti Ivan Žabno||45.946|16.613
+Vrhovine||44.852|15.419
+Vrbje||45.188|17.419
+Vižinada||45.329|13.759
+Visoko||46.090|16.325
+Visignano||45.276|13.721
+Veliko Trojstvo||45.936|16.934
+Veliko Trgovišće||46.000|15.850
+Veliki Bukovec||46.294|16.713
+Velika Trnovitica||45.682|16.954
+Velika Ludina||45.600|16.600
+Varaždinske Toplice||46.209|16.419
+Unešić||43.741|16.190
+Udbina||44.531|15.766
+Tuhelj||46.077|15.747
+Trpanj||43.008|17.275
+Trnovec Bartolovečki||46.295|16.399
+Trnava||45.261|18.253
+Tounj||45.251|15.325
+Topusko||45.293|15.972
+Tompojevci||45.233|19.092
+Tinjan||45.218|13.839
+Svetvinčenat||45.088|13.884
+Sveti Petar u Šumi||45.184|13.868
+Sveti Martin na Muri||46.527|16.375
+Sveti Ilija||46.247|16.325
+Sveti Ðurđ||46.284|16.604
+Sveta Marija||46.336|16.742
+Sutivan||43.386|16.477
+Sukošan||44.050|15.317
+Sućuraj||43.125|17.186
+Štrigova||46.502|16.288
+Štefanje||45.805|16.720
+Staro Petrovo Selo||45.231|17.520
+Stari Mikanovci||45.282|18.543
+Stara Gradiška||45.149|17.247
+Stankovci||43.910|15.700
+Srebreno||42.623|18.196
+Špišić-Bukovica||45.857|17.299
+Sopje||45.801|17.742
+Sokolovac||46.111|16.706
+Slano||42.786|17.892
+Škabrnje||44.091|15.454
+Šestanovac||43.454|16.911
+Selnica||46.493|16.389
+Satnica Ðakovačka||45.356|18.378
+Slavonski Šamac||45.067|18.489
+Saborsko||44.983|15.478
+Ružić||43.824|16.257
+Rugvica||45.736|16.233
+Ribnik||45.579|15.351
+Ravna Gora||45.373|14.935
+Rakovica||44.993|15.650
+Rakovec||45.930|16.323
+Punitovci||45.433|18.416
+Primorski Dolac||43.631|16.176
+Povljana||44.347|15.116
+Popovac||45.809|18.658
+Poljanica Bistranska||45.901|15.876
+Pokupsko||45.487|15.993
+Podravske Sesvete||46.005|17.212
+Podcrkavlje||45.224|18.010
+Ploče||43.056|17.433
+Pisarovina||45.586|15.859
+Pićan||45.206|14.043
+Petrovsko||46.168|15.841
+Pašman||43.958|15.385
+Orle||45.683|16.233
+Sveti Petar Orehovec||46.076|16.452
+Oprtalj||45.382|13.826
+Oklaj||43.951|16.082
+Novi Marof||46.162|16.330
+Novigrad Podravski||46.078|16.954
+Novi Golubovec||46.173|15.981
+Nova Rača||45.797|16.954
+Nova Kapela||45.199|17.639
+Nova Bukovica||45.665|17.767
+Nerežišće||43.331|16.579
+Nedeščina||45.140|14.112
+Mošćenička Draga||45.238|14.252
+Ðulovac||45.666|17.433
+Maruševec||46.289|16.183
+Martijanec||46.266|16.540
+Marija Gorica||45.911|15.728
+Mali Bukovec||46.283|16.739
+Mače||46.095|16.035
+Lukač||45.873|17.419
+Lovinac||44.391|15.686
+Lokvičič||43.463|17.092
+Lokve||45.359|14.749
+Lobor||46.153|16.068
+Lišane Ostrovičke||43.969|15.774
+Martinska Ves||45.584|16.376
+Levanjska Varoš||45.316|18.184
+Lećevica||43.642|16.350
+Lanišće||45.407|14.116
+Kumrovec||46.078|15.676
+Kula Norinska||43.031|17.605
+Kršan||45.173|14.139
+Krnjak||45.333|15.600
+Kravarsko||45.583|16.050
+Krašić||45.656|15.518
+Krapinske Toplice||46.093|15.843
+Kraljevec na Sutli||45.991|15.725
+Kostrena||45.301|14.506
+Majur||45.255|16.532
+Kolan||44.494|14.961
+Kloštar Podravski||45.981|17.156
+Kloštar Ivanić||45.741|16.424
+Klinča Sela||45.690|15.741
+Klakar||45.099|18.132
+Kijevo||43.977|16.357
+Kaštel Sućurac||43.550|16.426
+Kaštelir||45.303|13.685
+Kapela||45.988|16.851
+Kamanje||45.635|15.396
+Kalnik||46.128|16.462
+Jelenje||45.386|14.451
+Jasenovac||45.272|16.912
+Janjina||42.925|17.428
+Ivanić-Grad||45.708|16.397
+Hum na Sutli||46.211|15.691
+Breznički Hum||46.107|16.277
+Hrašćina||46.112|16.227
+Gradac||43.106|17.342
+Gračišće||45.219|14.011
+Gornji Mihaljevec||46.429|16.333
+Gornji Bogičevci||45.259|17.236
+Podbablje||43.393|17.180
+Gornje Jesenje||46.206|15.912
+Gornja Vrba||45.155|18.066
+Gornja Stubica||45.975|16.019
+Generalski Stol||45.348|15.383
+Ervenik||44.099|15.945
+Ðurmanec||46.196|15.841
+Dugo Selo||45.806|16.244
+Dugi Rat||43.446|16.640
+Duga Resa||45.429|15.488
+Dubravica||45.950|15.733
+Hrvatska Dubica||45.191|16.800
+Novo Virje||46.091|17.152
+Drenje||45.381|18.282
+Draž||45.842|18.789
+Draganići||45.600|15.600
+Dragalić||45.244|17.289
+Zemunik Donji||44.107|15.381
+Donji Vidovec||46.329|16.787
+Donji Seget||43.517|16.233
+Donji Proložac||43.470|17.156
+Donji Lapac||44.553|15.962
+Donji Kraljevec||46.366|16.653
+Donja Voća||46.301|16.105
+Donja Stubica||45.983|15.967
+Donja Pušća||45.917|15.778
+Donja Motičina||45.495|18.024
+Donja Dubrava||46.315|16.812
+Dobrinj||45.127|14.603
+Desinić||46.149|15.669
+Ðelekovec||46.249|16.867
+Crnac||45.696|17.937
+Civljane||43.950|16.400
+Cista Provo||43.503|16.948
+Cetingrad||45.160|15.739
+Cerovlje||45.278|14.012
+Čaglin||45.350|17.990
+Čađavica||45.744|17.855
+Budinšćina||46.129|16.206
+Brodski Stupnik||45.168|17.804
+Brod Moravice||45.465|14.974
+Brestovac||45.331|17.597
+Koprivnički Bregi||46.139|16.906
+Bosiljevo||45.401|15.288
+Biskupija||44.011|16.237
+Bilice||43.789|15.875
+Berek||45.738|16.830
+Bednja||46.231|15.983
+Bedenica||46.033|16.243
+Bebrina||45.098|17.834
+Barilović||45.383|15.550
+Barban||45.064|14.014
+Babino Polje||42.733|17.562
+Zagorska Sela||46.097|15.635
+Otrić-Seoci||43.159|17.451
+Netretić||45.509|15.413
+Donji Kukuruzari||45.266|16.483
+Kukljica||44.035|15.246
+Koprivnički Ivanec||46.203|16.817
+Farkaševac||45.879|16.641
+Vlaka||42.999|17.524
+Konjšćina||46.052|16.173

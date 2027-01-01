@@ -1,0 +1,258 @@
+Casablanca||33.588|-7.611
+Rabat||34.013|-6.833
+Fès||34.033|-5.000
+Sale||34.053|-6.798
+Marrakesh||31.634|-8.000
+Agadir||30.420|-9.598
+Tangier||35.767|-5.800
+Meknès||33.894|-5.547
+Oujda-Angad||34.681|-1.909
+Al Hoceïma||35.252|-3.937
+Kenitra||34.261|-6.580
+Tétouan||35.578|-5.368
+Temara||33.929|-6.907
+Safi||32.299|-9.237
+Salé Al Jadida||33.997|-6.740
+Mohammedia||33.686|-7.383
+Khouribga||32.881|-6.906
+Beni Mellal||32.337|-6.350
+Fès al Bali||34.070|-4.955
+El Jadid||33.257|-8.509
+Taza||34.210|-4.010
+Nador||35.168|-2.934
+Settat||33.001|-7.617
+Larache||35.193|-6.156
+Ksar El Kebir||35.000|-5.904
+Khemisset||33.824|-6.066
+Guelmim||28.987|-10.057
+Berrechid||33.266|-7.588
+Errachidia||31.931|-4.427
+Oued Zem||32.863|-6.574
+Al Fqih Ben Çalah||32.502|-6.688
+Taourirt||34.407|-2.897
+Berkane||34.920|-2.320
+Sidi Slimane||34.265|-5.926
+Sidi Qacem||34.221|-5.708
+Khenifra||32.935|-5.662
+Ifrane||33.527|-5.110
+Taroudant||30.470|-8.877
+Essaouira||31.512|-9.770
+Tiflet||33.895|-6.306
+Oulad Teïma||30.395|-9.209
+Sefrou||33.832|-4.828
+Youssoufia||32.246|-8.529
+Tan-Tan||28.438|-11.103
+Ouezzane||34.796|-5.578
+Guercif||34.226|-3.354
+Ouarzazat||30.919|-6.893
+Tirhanimîne||35.236|-3.955
+Dakhla||30.411|-9.556
+Tiznit||29.697|-9.732
+Fnidek||35.849|-5.357
+Azrou||33.434|-5.221
+Midelt||32.685|-4.745
+Skhirate||33.853|-7.032
+Souq Larb’a al Gharb||34.687|-6.003
+Jerada||34.310|-2.160
+Smara||26.738|-11.672
+Kasba Tadla||32.598|-6.268
+Sidi Bennour||32.652|-8.428
+Imzouren||35.146|-3.851
+Martil||35.617|-5.275
+Azemmour||33.290|-8.342
+Tinghir||31.515|-5.533
+Chefchaouene||35.169|-5.264
+Al Aaroui||35.011|-3.009
+El Aïoun||34.583|-2.506
+Zagora||30.332|-5.838
+Taounate||34.537|-4.640
+Sidi Yahia El Gharb||34.305|-6.304
+Zaïo||34.943|-2.733
+Asilah||35.465|-6.034
+Bouarfa||32.534|-1.962
+El Hajeb||33.688|-5.371
+Mechraa Bel Ksiri||34.574|-5.956
+Bouznika||33.789|-7.160
+Tahla||34.050|-4.422
+Arfoud||31.435|-4.233
+Setti Fatma||31.225|-7.678
+Reçani||31.283|-4.266
+Sidi Ifni||29.380|-10.173
+Ahfir||34.954|-2.100
+Oulmes||33.426|-6.001
+Bni Bouayach||35.105|-3.840
+Aïn Beni Mathar||34.010|-2.032
+Boujniba||32.900|-6.775
+Kelaat Mgouna||31.246|-6.133
+Zawyat an Nwaçer||33.380|-7.619
+Figuig (Centre)||32.109|-1.229
+Targuist||34.938|-4.319
+Midar||34.940|-3.533
+Mhamid||29.820|-5.720
+Cap Negro II||35.660|-5.285
+Zag||28.022|-9.294
+Gueltat Zemmour||25.143|-12.372
+Oualidia||32.734|-9.031
+Tarfaya||27.939|-12.926
+Aïn Leuh||33.290|-5.339
+Taghazout||30.543|-9.711
+Tafraout||29.724|-8.975
+Oukaïmedene||31.206|-7.861
+Sidi Smai’il||32.825|-8.511
+Saidia||35.082|-2.229
+Mosquée||34.806|-2.413
+Imlili||22.656|-15.607
+Zawyat ech Cheïkh||32.644|-5.918
+Akhfennir||28.095|-12.052
+Tmourghout||33.907|-4.027
+Jebel Tiskaouine||31.027|-5.116
+Oulad Tayeb||33.946|-4.995
+Zoumi||34.803|-5.345
+Zinat||35.430|-5.400
+Saddina||35.614|-5.452
+Touama||31.535|-7.493
+Tiztoutine||34.972|-3.153
+Tizguine||31.228|-8.316
+Tit Mellil||33.558|-7.486
+Tissa||34.288|-4.664
+Tiout||30.389|-8.696
+Tiouli||34.367|-1.837
+Timoulilt||32.204|-6.467
+Timezgana||34.580|-4.730
+Timezgadiouine||30.884|-9.045
+Tilmi||31.818|-5.768
+Tifni||31.628|-6.941
+Telouet||31.289|-7.238
+Tazouta||33.670|-4.634
+Taznakht||30.578|-7.203
+Tazemmourt||30.409|-8.829
+Tazarine||33.883|-4.186
+Tata||29.744|-7.973
+Tarsouat||29.582|-9.027
+Teroual||34.675|-5.273
+Taounza||32.094|-6.606
+Taouloukoult||31.222|-9.079
+Taouima||35.130|-2.928
+Tanalt||29.775|-9.168
+Tamorot||34.936|-4.779
+Tamanar||31.001|-9.678
+Talzemt||33.590|-4.190
+Talmest||31.810|-9.330
+Taliouine||30.529|-7.913
+Tadrart||30.775|-9.460
+Tabouda||34.719|-5.140
+Tabia||32.030|-6.800
+Tabant||31.653|-6.410
+Senada||35.075|-4.216
+Skoura||31.063|-6.553
+Sidi Yahya Ou Saad||32.680|-5.577
+Sidi Redouane||34.687|-5.445
+Sidi Rahhal||31.650|-7.473
+Sidi Moussa||32.272|-7.201
+Sidi Lamine||32.908|-6.051
+Sidi Jaber||32.390|-6.421
+Sidi Harazem||34.027|-4.883
+Sidi Bousber||34.563|-5.362
+Sidi Bou Othmane||31.902|-7.942
+Sidi Amar||32.950|-5.832
+Sidi Abdallah||32.535|-7.832
+Selouane||35.073|-2.942
+Rouadi||35.141|-4.136
+Rislane||34.770|-2.460
+Ghouazi||34.477|-5.302
+Reggada||29.580|-9.701
+Ratba||34.778|-4.940
+Ourtzagh||34.535|-4.969
+Oulad Daoud||34.404|-4.693
+Oulad Ayad||32.200|-6.800
+Ouijjane||29.628|-9.540
+Oued Laou||35.448|-5.096
+Oued Amlil||34.200|-4.280
+Moulay Yacoub||34.088|-5.182
+Moulay Brahim||31.288|-7.968
+Moulay Bouchta||34.489|-5.130
+Moulay Abdallah||33.197|-8.588
+Missour||33.049|-3.989
+Mediouna||33.452|-7.520
+Mdiq||35.683|-5.329
+Matmata||34.099|-4.552
+Madagh||35.010|-2.337
+Lalla Mimouna||34.846|-6.066
+Kerrouchen||32.796|-5.319
+Kariat Arkmane||35.107|-2.747
+Karia Ba Mohamed||34.371|-5.214
+Jorf||31.494|-4.406
+Itzer||32.878|-5.051
+Isseksi||32.230|-6.277
+Inezgane||30.355|-9.536
+Imider||31.373|-5.794
+Imilchil||32.153|-5.625
+Iguidi||30.838|-7.903
+Hassi Berkane||34.839|-2.867
+Zerkten||31.445|-7.392
+Had Kourt||34.616|-5.740
+Oulad Frej||32.960|-8.227
+Guisser||32.766|-7.498
+Guenfouda||34.484|-2.046
+Goulmima||31.692|-4.953
+Galaz||34.544|-4.804
+Fifi||34.949|-5.248
+Fezna||31.529|-4.456
+Ezzhiliga||33.300|-6.530
+El Ksiba||32.573|-6.019
+Ouaoula||31.870|-6.750
+Derdara||35.110|-5.290
+Demnate||31.734|-7.005
+Debdou||33.982|-3.043
+Riah||33.151|-7.375
+Dar Ould Zidouh||32.312|-6.905
+Dar Bouazza||33.515|-7.817
+Dar Chaoui||35.538|-5.717
+Chichaoua||31.544|-8.763
+Bzou||32.092|-7.048
+Brikcha||34.967|-5.573
+Bouskoura||33.450|-7.652
+Boumia||32.724|-5.103
+Boulemane||33.364|-4.729
+Boulaouane||32.860|-8.056
+Boudinar||35.156|-3.624
+Bouabout||31.266|-9.179
+Bigoudine||30.724|-9.211
+Bhalil||33.852|-4.872
+Bab Taza||35.062|-5.198
+Azilal||31.962|-6.571
+Azgour||31.138|-8.315
+Assoul||31.953|-5.208
+Assads||30.230|-8.860
+Argana||30.782|-9.120
+Arbaoua||34.902|-5.949
+Arazane||30.503|-8.606
+Aourir||30.492|-9.636
+Aoulouz||30.673|-8.181
+Aoufous||31.680|-4.170
+Amouguer||32.275|-4.935
+Amizmiz||31.217|-8.232
+Amerzgane||31.044|-7.210
+Amersid||32.750|-4.471
+Amalou||30.192|-8.749
+Alnif||31.114|-5.172
+Almis Marmoucha||33.320|-4.180
+Aknoul||34.654|-3.868
+Ajdir||34.743|-3.976
+Anergui||32.069|-5.940
+Aguelmous||33.161|-5.846
+Agdz||30.694|-6.446
+Agadir Melloul||30.225|-7.796
+Adassil||31.108|-8.491
+Adar||30.141|-8.372
+Abadou||31.579|-7.313
+Mellila||33.380|-7.140
+Tidili Mesfioua||31.466|-7.612
+Tamri||30.696|-9.830
+Smimou||31.210|-9.709
+Tizgane||35.412|-5.068
+Bouarouss||34.360|-4.810
+Azla||35.553|-5.245
+Boukhalef||35.733|-5.900
+Sidi Abdallah Ghiat||31.523|-7.833
+Zawit Al Bour||30.675|-8.174

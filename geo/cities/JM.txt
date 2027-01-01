@@ -1,0 +1,90 @@
+Kingston||17.997|-76.794
+New Kingston||18.007|-76.783
+Spanish Town||17.991|-76.957
+Portmore||17.950|-76.882
+Montego Bay||18.471|-77.919
+Mandeville||18.042|-77.507
+May Pen||17.965|-77.245
+Old Harbour||17.941|-77.109
+Linstead||18.137|-77.032
+Half Way Tree||18.012|-76.799
+Savanna-la-Mar||18.219|-78.133
+Port Antonio||18.176|-76.451
+Saint Ann’s Bay||18.436|-77.201
+Bog Walk||18.102|-77.005
+Constant Spring||18.051|-76.794
+Ewarton||18.183|-77.085
+Hayes||17.876|-77.237
+Ocho Rios||18.408|-77.103
+Morant Bay||17.881|-76.409
+Stony Hill||18.079|-76.785
+Santa Cruz||18.053|-77.698
+Old Harbour Bay||17.909|-77.097
+Port Maria||18.368|-76.889
+Falmouth||18.494|-77.656
+Yallahs||17.875|-76.562
+Bull Savanna||17.887|-77.590
+Runaway Bay||18.460|-77.336
+Lucea||18.451|-78.174
+Porus||18.035|-77.412
+Annotto Bay||18.272|-76.765
+Lionel Town||17.810|-77.241
+Point Hill||18.090|-77.108
+Seaforth||17.936|-76.457
+Sandy Bay||18.449|-78.073
+Chapelton||18.083|-77.267
+Bamboo||18.392|-77.264
+Black River||18.026|-77.849
+Anchovy||18.410|-77.932
+Oracabessa||18.403|-76.946
+Riversdale||18.166|-76.964
+Cambridge||18.313|-77.903
+Coleyville||18.208|-77.508
+Albert Town||18.294|-77.542
+Port Royal||17.937|-76.841
+Moneague||18.276|-77.112
+Gayle||18.326|-77.010
+Malvern||17.967|-77.700
+Williamsfield||18.067|-77.467
+Lacovia||18.072|-77.751
+Lluidas Vale||18.126|-77.148
+Rocky Point||17.774|-77.261
+Maroon Town||18.345|-77.795
+Golden Grove||17.934|-76.273
+Bethel Town||18.295|-77.951
+Dalvey||17.912|-76.249
+Negril||18.268|-78.348
+Race Course||17.840|-77.282
+Islington||18.309|-76.855
+Trinity Ville||17.961|-76.514
+Mona Heights||18.014|-76.752
+Balaclava||18.172|-77.644
+Bluefields||18.166|-78.027
+Wakefield||18.412|-77.722
+Buff Bay||18.233|-76.661
+Siloah||18.167|-77.703
+Southfield||17.888|-77.667
+Easington||17.924|-76.588
+Kellits||18.162|-77.270
+Discovery Bay||18.459|-77.400
+Nain||17.965|-77.605
+Bath||17.948|-76.349
+Manchioneal||18.044|-76.277
+Limit||18.153|-77.471
+Petersfield||18.262|-78.071
+Richmond||18.255|-76.888
+Alexandria||18.308|-77.353
+Duncans||18.468|-77.536
+Mavis Bank||18.033|-76.667
+Alligator Pond||17.869|-77.568
+Hope Bay||18.199|-76.565
+Darliston||18.237|-77.976
+Ulster Spring||18.315|-77.521
+Maggotty||18.161|-77.763
+Cascade||18.397|-78.103
+Moore Town||18.078|-76.426
+Gordon Town||18.036|-76.718
+Rock Spring||18.301|-77.553
+Mocho||18.040|-77.330
+Mt Peto||18.364|-78.037
+Quickstep||18.262|-77.646

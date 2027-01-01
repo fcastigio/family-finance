@@ -1,0 +1,179 @@
+Havana||23.133|-82.383
+Santiago de Cuba||20.021|-75.827
+Camagüey||21.381|-77.917
+Holguín||20.887|-76.263
+Guantánamo||20.144|-75.209
+Santa Clara||22.407|-79.965
+Diez de Octubre||23.088|-82.360
+Arroyo Naranjo||23.038|-82.377
+Las Tunas||20.962|-76.951
+Bayamo||20.374|-76.644
+Boyeros||23.007|-82.402
+Pinar del Río||22.417|-83.697
+Cienfuegos||22.150|-80.447
+Ciudad Camilo Cienfuegos||23.161|-82.328
+San Miguel del Padrón||23.095|-82.327
+Centro Habana||23.138|-82.364
+Matanzas||23.041|-81.578
+Ciego de Ávila||21.840|-78.762
+Cerro||23.108|-82.387
+Manzanillo||20.342|-77.121
+Sancti Spíritus||21.930|-79.442
+Guanabacoa||23.125|-82.301
+Palma Soriano||20.211|-75.994
+Alamar||23.158|-82.278
+Cárdenas||23.037|-81.206
+La Habana Vieja||23.130|-82.353
+Moa||20.658|-74.951
+Puerto Padre||21.195|-76.604
+Contramaestre||20.299|-76.245
+Güira de Melena||22.796|-82.507
+Consolación del Sur||22.504|-83.514
+Güines||22.837|-82.026
+Artemisa||22.817|-82.759
+San Luis||20.188|-75.850
+Morón||22.108|-78.627
+Colón||22.721|-80.905
+Florida||21.525|-78.226
+Sagua la Grande||22.807|-80.076
+Trinidad||21.802|-79.985
+San Cristobal||22.717|-83.056
+Placetas||22.312|-79.654
+San José de las Lajas||22.961|-82.151
+Jagüey Grande||22.527|-81.129
+Nuevitas||21.546|-77.265
+Banes||20.961|-75.722
+Bartolomé Masó||20.166|-76.943
+Corralillo||22.982|-80.586
+Jesús Menéndez||21.161|-76.479
+Jobabo||20.907|-77.282
+Baracoa||20.347|-74.496
+Jovellanos||22.804|-81.191
+Bauta||22.982|-82.547
+Santo Domingo||22.587|-80.243
+Cabaiguán||22.079|-79.497
+Regla||23.125|-82.332
+San Germán||20.600|-76.134
+Ranchuelo||22.373|-80.150
+San Antonio de los Baños||22.890|-82.501
+Cacocum||20.738|-76.326
+Yaguajay||22.327|-79.236
+Manicaragua||22.150|-79.979
+Amancio||20.819|-77.580
+Jiguaní||20.368|-76.427
+Cifuentes||22.649|-80.049
+Guáimaro||21.052|-77.350
+Caibarién||22.520|-79.466
+Cumanayagua||22.152|-80.204
+Condado||21.877|-79.840
+Camajuaní||22.483|-79.750
+Santiago de las Vegas||22.970|-82.387
+Santa Cruz del Sur||20.716|-77.998
+Minas de Matahambre||22.587|-83.946
+Remedios||22.495|-79.545
+Madruga||22.910|-81.856
+Unión de Reyes||22.795|-81.536
+Vertientes||21.258|-78.150
+Ciro Redondo||22.019|-78.704
+Mariel||22.989|-82.754
+Yara||20.275|-76.951
+La Salud||22.872|-82.423
+Maisí||20.247|-74.152
+Gibara||21.110|-76.131
+Viñales||22.619|-83.707
+Pedro Betancourt||22.727|-81.290
+Cueto||20.649|-75.930
+Encrucijada||22.618|-79.866
+Río Guayabal de Yateras||20.367|-75.017
+Los Palacios||22.589|-83.247
+Limonar||22.950|-81.411
+Guanajay||22.926|-82.688
+Campechuela||20.233|-77.280
+Cruces||22.342|-80.270
+Chambas||22.195|-78.912
+Perico||22.770|-81.018
+Río Cauto||20.560|-76.917
+Aguada de Pasajeros||22.385|-80.848
+Calimete||22.534|-80.911
+Palmira||22.241|-80.391
+Lajas||22.415|-80.293
+Jimaguayú||21.242|-77.826
+Cauto Cristo||20.557|-76.473
+Minas||21.488|-77.610
+Esmeralda||21.851|-78.117
+Nueva Gerona||21.887|-82.806
+Jaruco||23.044|-82.009
+Colombia||20.988|-77.426
+Varadero||23.157|-81.244
+Fomento||22.105|-79.721
+Bahía Honda||22.903|-83.160
+Florencia||22.146|-78.973
+Jatibonico||21.943|-79.169
+Rodas||22.342|-80.556
+Niquero||20.047|-77.581
+Guisa||20.255|-76.539
+Santa Cruz del Norte||23.154|-81.926
+Sagua de Tánamo||20.583|-75.241
+Bejucal||22.929|-82.389
+Primero de Enero||21.945|-78.431
+La Sierpe||21.772|-79.268
+Sibanicú||21.236|-77.526
+Media Luna||20.143|-77.435
+Abreus||22.278|-80.569
+Venezuela||21.737|-78.793
+Guane||22.202|-84.085
+Alquízar||22.805|-82.584
+Baraguá||21.682|-78.626
+Jamaica||22.976|-82.169
+Guayos||22.050|-79.461
+San Nicolás de Bari||22.784|-81.913
+Batabanó||22.718|-82.290
+Martí||22.947|-80.919
+Manatí||21.311|-76.934
+Quivicán||22.823|-82.356
+Quemado de Güines||22.788|-80.252
+Candelaria||22.741|-82.959
+Los Arabos||22.730|-80.721
+Mantua||22.291|-84.286
+Esperanza||22.447|-80.097
+Calabazar de Sagua||22.645|-79.895
+Topes de Collantes||21.915|-80.019
+Zaza del Medio||21.997|-79.367
+Soroa||22.800|-83.017
+Bolondrón||22.763|-81.448
+Cabañas||22.979|-82.922
+Alacranes||22.767|-81.568
+El Cobre||20.049|-75.946
+El Caney||21.300|-78.483
+Rancho Veloz||22.880|-80.391
+Puerto Esperanza||22.770|-83.731
+Isabela de Sagua||22.939|-80.012
+Manguito||22.587|-80.915
+San Diego de Los Baños||22.647|-83.370
+Taguasco||22.002|-79.264
+San Juan y Martínez||22.280|-83.840
+San Antonio del Sur||20.058|-74.811
+Santa Lucía||21.029|-75.994
+Pilón||19.906|-77.322
+Palenque||20.364|-74.970
+Nueva Paz||22.763|-81.756
+Najasa||21.073|-77.745
+Melena del Sur||22.788|-82.151
+Mayarí||20.654|-75.679
+Majagua||21.917|-79.003
+La Palma||22.750|-83.554
+Imías||20.069|-74.631
+Guara||22.810|-82.203
+Mañalich||22.811|-82.147
+Gaspar||21.739|-78.544
+Cayo Mambí||20.664|-75.269
+Carlos Manuel de Céspedes||21.576|-78.283
+Calixto||20.920|-76.871
+Caimito||22.951|-82.594
+Buey Arriba||20.172|-76.757
+Bolivia||22.084|-78.339
+Báguanos||20.751|-76.026
+Antilla||20.831|-75.736
+Segundo Frente||20.414|-75.496
+Cubitas||21.712|-77.761
+La Máquina||20.192|-74.227

@@ -1,0 +1,155 @@
+Bratislava||48.148|17.107
+Košice||48.714|21.258
+Prešov||48.998|21.234
+Nitra||48.308|18.085
+Žilina||49.223|18.739
+Banská Bystrica||48.739|19.153
+Trnava||48.377|17.587
+Trenčín||48.895|18.044
+Poprad||49.061|20.298
+Martin||49.067|18.924
+Prievidza||48.774|18.628
+Zvolen||48.574|19.153
+Považská Bystrica||49.122|18.422
+Nové Zámky||47.985|18.162
+Michalovce||48.754|21.919
+Spišská Nová Ves||48.945|20.562
+Levice||48.216|18.607
+Komárno||47.764|18.123
+Humenné||48.937|21.916
+Bardejov||49.292|21.273
+Liptovský Mikuláš||49.081|19.622
+Ružomberok||49.075|19.308
+Piešťany||48.595|17.826
+Lučenec||48.332|19.667
+Dubnica nad Váhom||48.960|18.166
+Rimavská Sobota||48.383|20.022
+Čadca||49.435|18.789
+Šaľa||48.151|17.881
+Partizánske||48.629|18.385
+Hlohovec||48.432|17.803
+Dunajská Streda||47.993|17.612
+Vranov nad Topľou||48.888|21.685
+Trebišov||48.629|21.720
+Snina||48.989|22.151
+Senica||48.679|17.367
+Nové Mesto nad Váhom||48.758|17.831
+Pezinok||48.290|17.267
+Brezno||48.804|19.636
+Žiar nad Hronom||48.592|18.850
+Rožňava||48.660|20.538
+Dolný Kubín||49.210|19.303
+Bánovce nad Bebravou||48.721|18.258
+Púchov||49.125|18.326
+Handlová||48.728|18.760
+Malacky||48.436|17.022
+Kysucké Nové Mesto||49.300|18.783
+Kežmarok||49.136|20.434
+Galanta||48.190|17.727
+Stará Ľubovňa||49.299|20.686
+Zlaté Moravce||48.386|18.401
+Detva||48.561|19.420
+Skalica||48.845|17.226
+Senec||48.220|17.400
+Levoča||49.022|20.592
+Revúca||48.683|20.117
+Myjava||48.759|17.569
+Veľký Krtíš||48.211|19.350
+Svidník||49.308|21.570
+Nová Dubnica||48.935|18.146
+Sabinov||49.103|21.099
+Šamorín||48.030|17.310
+Štúrovo||47.795|18.718
+Holíč||48.811|17.162
+Bytča||49.224|18.559
+Stropkov||49.202|21.652
+Kolárovo||47.923|17.985
+Šurany||48.086|18.184
+Stará Turá||48.777|17.694
+Fiľakovo||48.268|19.825
+Banská Štiavnica||48.449|18.910
+Tvrdošín||49.337|19.556
+Moldava nad Bodvou||48.614|21.000
+Vráble||48.244|18.308
+Veľký Meder||47.858|17.769
+Krompachy||48.914|20.875
+Modra||48.334|17.307
+Hriňová||48.578|19.526
+Hurbanovo||47.870|18.192
+Námestovo||49.408|19.480
+Stupava||48.275|17.032
+Šahy||48.074|18.949
+Chlmec||48.886|21.939
+Krupina||48.355|19.065
+Turzovka||49.404|18.623
+Sečovce||48.701|21.661
+Liptovský Hrádok||49.040|19.723
+Želiezovce||48.051|18.654
+Nová Baňa||48.423|18.640
+Trstená||49.361|19.612
+Svit||49.060|20.207
+Vrútky||49.113|18.917
+Medzilaborce||49.272|21.901
+Žarnovica||48.481|18.716
+Gelnica||48.856|20.937
+Rajec||49.089|18.640
+Sobrance||48.745|22.181
+Vrbové||48.620|17.723
+Ivanka pri Dunaji||48.187|17.255
+Spišská Belá||49.187|20.459
+Nemšová||48.967|18.119
+Lipany||49.154|20.964
+Poltár||48.431|19.794
+Sládkovičovo||48.201|17.639
+Brezová pod Bradlom||48.663|17.539
+Bratislava - Vajnory||48.206|17.208
+Ilava||48.998|18.235
+Kremnica||48.705|18.918
+Gabčíkovo||47.892|17.579
+Čierny Balog||48.747|19.651
+Gbely||48.718|17.116
+Bojnice||48.785|18.586
+Dobšiná||48.821|20.370
+Vysoké Tatry||49.136|20.244
+Čierna nad Tisou||48.417|22.089
+Svätý Jur||48.252|17.215
+Dunajská Lužná||48.083|17.261
+Strážske||48.873|21.837
+Trenčianske Teplice||48.911|18.167
+Nováky||48.711|18.534
+Tlmače||48.289|18.532
+Tisovec||48.677|19.944
+Giraltovce||49.114|21.517
+Terchová||49.259|19.029
+Nižná||49.310|19.524
+Ľubica||49.117|20.450
+Leopoldov||48.446|17.765
+Lehota pod Vtáčnikom||48.691|18.599
+Spišské Podhradie||49.001|20.753
+Medzev||48.700|20.894
+Čachtice||48.712|17.787
+Štrba||49.059|20.080
+Oravská Lesná||49.367|19.181
+Smolenice||48.505|17.431
+Podolínec||49.259|20.536
+Svodín||47.911|18.500
+Žehra||48.980|20.792
+Lúčky||49.129|19.402
+Marianka||48.249|17.064
+Vinné||48.810|21.968
+Kováčová||48.601|19.103
+Hybe||49.044|19.829
+Nová Lesná||49.123|20.267
+Dudince||48.171|18.888
+Hrochoť,Slovakia||48.656|19.313
+Vrbov||49.088|20.425
+Pribylina||49.099|19.794
+Ždiar||49.271|20.262
+Oravský Podzámok||49.259|19.357
+Vinosady||48.311|17.290
+Vyšné Ružbachy||49.304|20.566
+Kavečany||48.776|21.206
+Krasňany||49.215|18.887
+Svätý Anton||48.419|18.940
+Turčianske Teplice||48.862|18.860
+Topoľčany||48.564|18.167

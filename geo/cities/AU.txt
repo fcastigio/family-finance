@@ -1,0 +1,3638 @@
+Sydney||-33.868|151.207
+Melbourne||-37.814|144.963
+Brisbane||-27.468|153.028
+Perth||-31.952|115.861
+Adelaide||-34.929|138.599
+Gold Coast||-28.000|153.431
+Canberra||-35.283|149.128
+Newcastle||-32.930|151.780
+Wollongong||-34.424|150.893
+Logan City||-27.639|153.109
+Geelong||-38.147|144.361
+Hobart||-42.879|147.329
+Townsville||-19.266|146.806
+Cairns||-16.924|145.766
+Toowoomba||-27.561|151.954
+Darwin||-12.461|130.842
+Rockingham||-32.277|115.730
+Launceston||-41.439|147.135
+Bendigo||-36.758|144.280
+Ballarat||-37.566|143.850
+Mandurah||-32.527|115.722
+Mackay||-21.153|149.166
+Bundaberg||-24.866|152.348
+Bunbury||-33.327|115.641
+Maitland||-32.733|151.557
+Rockhampton||-23.380|150.506
+Adelaide Hills||-34.911|138.707
+Melbourne City Centre||-37.815|144.967
+Hervey Bay||-25.288|152.769
+Reservoir||-37.717|145.000
+Craigieburn||-37.600|144.950
+Point Cook||-37.915|144.751
+Tamworth||-31.090|150.929
+Berwick||-38.033|145.350
+Blacktown||-33.767|150.917
+Pakenham||-38.070|145.474
+Port Macquarie||-31.431|152.909
+Glen Waverley||-37.878|145.165
+Werribee||-37.900|144.667
+Dubbo||-32.243|148.605
+Castle Hill||-33.733|151.000
+Orange||-33.284|149.100
+Hoppers Crossing||-37.883|144.700
+St Albans||-37.745|144.800
+Auburn||-33.850|151.033
+Baulkham Hills||-33.759|150.993
+Frankston||-38.145|145.123
+Sunbury||-37.577|144.726
+Saint Albans||-37.733|144.800
+Frankston East||-38.133|145.133
+Tarneit||-37.836|144.660
+Albany||-35.027|117.884
+Rowville||-37.933|145.233
+Mount Waverley||-37.877|145.129
+Bathurst||-33.417|149.581
+Southport||-27.967|153.398
+Mildura||-34.186|142.163
+Epping||-37.650|145.033
+Canning Vale||-32.058|115.918
+Preston||-37.750|145.017
+Bankstown||-33.917|151.033
+Shepparton||-36.380|145.399
+Surfers Paradise||-28.003|153.430
+Noble Park||-37.967|145.167
+Randwick||-33.914|151.249
+Gladstone||-23.849|151.258
+Baldivis||-32.329|115.830
+Kwinana||-32.230|115.781
+Maroubra||-33.950|151.233
+Dandenong||-37.983|145.200
+Narre Warren South||-38.044|145.292
+Hurstville||-33.968|151.101
+Merrylands||-33.833|150.983
+Mill Park||-37.667|145.067
+Warrnambool||-38.382|142.488
+Bundoora||-37.698|145.060
+Buderim||-26.684|153.057
+Doncaster East||-37.788|145.149
+Richmond||-37.818|145.002
+Mosman||-33.839|151.240
+Kellyville||-33.710|150.951
+Liverpool||-33.919|150.926
+Bentleigh East||-37.919|145.053
+Quakers Hill||-33.733|150.883
+Parramatta||-33.818|151.003
+Geraldton||-28.779|114.615
+Coffs Harbour||-30.296|153.114
+Croydon||-37.800|145.283
+Narre Warren||-38.033|145.300
+Ryde||-33.819|151.106
+Caboolture||-27.085|152.951
+Marrickville||-33.907|151.155
+Ferntree Gully||-37.885|145.295
+Coburg||-37.750|144.967
+Strathfield||-33.881|151.080
+Sydney Central Business District||-33.865|151.208
+Keysborough||-37.991|145.174
+Hampton Park||-38.033|145.250
+South Yarra||-37.838|144.991
+Alice Springs||-23.697|133.884
+Chatswood||-33.800|151.183
+Mount Gambier||-37.832|140.779
+Palmerston||-12.486|130.983
+Upper Coomera||-27.877|153.286
+Glen Iris||-37.867|145.067
+Traralgon||-38.195|146.542
+Kew||-37.806|145.031
+Campsie||-33.913|151.103
+Greenacre||-33.900|151.056
+Brunswick||-37.767|144.967
+Carlingford||-33.783|151.049
+Endeavour Hills||-37.977|145.259
+Northcote||-37.767|145.000
+Caroline Springs||-37.741|144.736
+South Morang||-37.650|145.100
+Ashfield||-33.888|151.123
+Armidale||-30.501|151.666
+Mornington||-38.218|145.039
+Robina||-28.071|153.393
+Wyndham Vale||-37.891|144.624
+Hawthorn||-37.820|145.036
+Dianella||-31.888|115.872
+Granville||-33.841|151.007
+Glenmore Park||-33.791|150.669
+Morphett Vale||-35.133|138.517
+Mount Isa||-20.725|139.497
+Thornlie||-32.060|115.955
+Brighton||-37.906|145.003
+Goulburn||-34.752|149.721
+Greystanes||-33.823|150.946
+Forest Lake||-27.626|152.969
+Lalor||-37.667|145.017
+Southbank||-37.823|144.964
+Hornsby||-33.702|151.099
+Dandenong North||-37.966|145.208
+Ellenbrook||-31.767|115.969
+Langwarrin||-38.167|145.167
+Glenroy||-37.700|144.933
+Busselton||-33.652|115.346
+Boronia||-37.867|145.283
+Cheltenham||-37.969|145.048
+Camberwell||-37.842|145.069
+Roxburgh Park||-37.626|144.926
+Cabramatta||-33.897|150.934
+Springvale||-37.949|145.153
+Mooroolbark||-37.782|145.317
+Malvern East||-37.874|145.043
+North Lakes||-27.224|153.021
+Morayfield||-27.109|152.949
+Hawthorn South||-37.833|145.037
+Glenferrie||-37.833|145.050
+Dee Why||-33.751|151.289
+Morley||-31.888|115.910
+Kirwan||-19.303|146.725
+Doreen||-37.600|145.150
+Doncaster||-37.788|145.124
+Truganina||-37.817|144.750
+Carrum Downs||-38.100|145.172
+Thomastown||-37.683|145.017
+Saint Kilda||-37.868|144.981
+Greensborough||-37.705|145.103
+Essendon||-37.750|144.911
+Kallangur||-27.252|152.992
+Punchbowl||-33.929|151.051
+Clayton||-37.917|145.117
+Balwyn North||-37.791|145.094
+Gawler||-34.603|138.749
+Burnie||-41.056|145.904
+Gosnells||-32.081|116.005
+Cranbourne North||-38.078|145.299
+St Clair||-33.797|150.785
+Cranbourne||-38.113|145.283
+Adelaide city centre||-34.929|138.603
+Lidcombe||-33.864|151.040
+Bexley||-33.950|151.117
+Deception Bay||-27.194|153.026
+Wheelers Hill||-37.900|145.183
+Seven Hills||-33.783|150.933
+Wollongong city centre||-34.428|150.893
+Redbank Plains||-27.646|152.860
+Wantirna South||-37.883|145.217
+Altona Meadows||-37.884|144.784
+Carlton||-37.800|144.967
+Cherrybrook||-33.722|151.046
+Wodonga||-36.122|146.888
+Sunshine West||-37.791|144.816
+Ballajura||-31.841|115.895
+Highton||-38.171|144.311
+Maroochydore||-26.660|153.100
+Labrador||-27.944|153.398
+Thornbury||-37.758|145.006
+Narangba||-27.203|152.959
+Griffith||-34.289|146.051
+Broken Hill||-31.965|141.451
+Deer Park||-37.767|144.767
+Fairfield||-33.867|150.950
+Yagoona||-33.905|151.020
+Wangaratta||-36.358|146.321
+Willetton||-32.053|115.888
+Sunnybank Hills||-27.610|153.054
+Westmead||-33.804|150.988
+Eltham||-37.733|145.150
+Frankston South||-38.166|145.136
+Eastwood||-33.792|151.081
+Mount Martha||-38.267|145.017
+Cronulla||-34.063|151.150
+Wahroonga||-33.718|151.116
+Mulgrave||-37.928|145.177
+Earlwood||-33.921|151.125
+Melton West||-37.679|144.569
+Mount Eliza||-38.183|145.083
+Ringwood||-37.817|145.233
+Engadine||-34.066|151.013
+Carnegie||-37.894|145.055
+Saint Ives||-33.730|151.160
+Capalaba||-27.543|153.203
+Hillside||-37.690|144.742
+Calamvale||-27.623|153.048
+Lakemba||-33.920|151.076
+Parafield Gardens||-34.783|138.611
+Pascoe Vale||-37.733|144.933
+Helensvale||-27.918|153.333
+Nerang||-27.989|153.336
+Bracken Ridge||-27.317|153.031
+Mount Druitt||-33.767|150.817
+Pacific Pines||-27.940|153.314
+Footscray||-37.800|144.900
+Surry Hills||-33.884|151.213
+Umina Beach||-33.523|151.313
+Paralowie||-34.757|138.608
+The Gap||-27.442|152.939
+Mernda||-37.601|145.096
+Taree||-31.911|152.454
+Templestowe||-37.754|145.149
+Lilydale||-37.750|145.350
+Manly||-33.798|151.288
+West Pennant Hills||-33.746|151.048
+Seaford||-38.100|145.133
+Alexandra Hills||-27.532|153.229
+Glenwood||-33.733|150.933
+Cranbourne East||-38.115|145.298
+Mascot||-33.926|151.193
+Coorparoo||-27.493|153.058
+Burwood||-33.883|151.100
+Lara||-38.024|144.406
+Bentleigh||-37.918|145.035
+Banora Point||-28.213|153.536
+Mitcham||-37.817|145.200
+Port Melbourne||-37.840|144.942
+Kogarah||-33.968|151.136
+Casula||-33.952|150.899
+Cranebrook||-33.706|150.709
+Brighton East||-37.902|145.017
+Albany Creek||-27.354|152.968
+Maryborough||-25.541|152.705
+Rockdale||-33.950|151.133
+Taylors Lakes||-37.699|144.786
+Carindale||-27.506|153.102
+North Melbourne||-37.798|144.945
+Eight Mile Plains||-27.583|153.100
+Greenvale||-37.633|144.867
+Kingsford||-33.924|151.227
+Coogee||-33.920|151.255
+Prestons||-33.942|150.872
+Warragul||-38.159|145.931
+Scarborough||-31.896|115.764
+Corio||-38.083|144.383
+Palm Beach||-28.117|153.466
+Elwood||-37.882|144.982
+Miranda||-34.039|151.100
+Springfield Lakes||-27.668|152.925
+Cessnock||-32.832|151.356
+Rochedale South||-27.595|153.123
+Kensington||-33.920|151.222
+Ingleburn||-34.000|150.867
+Duncraig||-31.833|115.776
+Cranbourne West||-38.096|145.267
+Caulfield North||-37.874|145.025
+Inala||-27.597|152.974
+Rooty Hill||-33.767|150.833
+Newtown||-33.898|151.178
+Taylors Hill||-37.710|144.755
+Meadow Heights||-37.651|144.919
+Varsity Lakes||-28.089|153.412
+Yarraville||-37.817|144.900
+Victoria Point||-27.583|153.312
+Redland Bay||-27.611|153.300
+Ascot Vale||-37.780|144.923
+Byford||-32.221|116.009
+Cleveland||-27.527|153.265
+Kambah||-35.386|149.058
+Emerald||-23.523|148.158
+Perth city centre||-31.953|115.852
+Murray Bridge||-35.120|139.273
+Bossley Park||-33.862|150.884
+Thornlands||-27.558|153.265
+Runcorn||-27.598|153.077
+Leichhardt||-33.883|151.156
+Concord||-33.847|151.104
+Keilor East||-37.733|144.865
+West Wodonga||-36.123|146.852
+Bayswater||-31.917|115.918
+Horsham||-36.711|142.200
+Toongabbie||-33.783|150.950
+Birkdale||-27.483|153.217
+Ormeau||-27.768|153.243
+Burleigh Waters||-28.100|153.425
+Hawthorn East||-37.825|145.046
+Revesby||-33.950|151.017
+Moonee Ponds||-37.767|144.917
+Rockingham city centre||-32.284|115.735
+Fawkner||-37.717|144.967
+Wantirna||-37.850|145.217
+Como||-31.991|115.863
+Australind||-33.279|115.715
+Echuca||-36.141|144.752
+Marsden||-27.673|153.097
+Grovedale||-38.200|144.350
+Brunswick West||-37.765|144.944
+Williamstown||-37.863|144.899
+Port Lincoln||-34.726|135.874
+Burpengary||-27.157|152.958
+Belmont||-38.175|144.343
+Blackburn||-37.819|145.153
+Macquarie Fields||-33.992|150.893
+Forster||-32.181|152.517
+Morwell||-38.235|146.395
+Mount Barker||-35.067|138.867
+Pyrmont||-33.870|151.194
+Dulwich Hill||-33.904|151.139
+Ocean Grove||-38.258|144.519
+Mudgeeraba||-28.083|153.367
+Sale||-38.111|147.068
+Armadale||-32.146|116.009
+North Parramatta||-33.794|151.001
+Devonport||-41.177|146.352
+Doonside||-33.767|150.867
+Penrith||-33.750|150.700
+Yeppoon||-23.127|150.744
+Frenchs Forest||-33.748|151.223
+West Ryde||-33.805|151.074
+Surrey Hills||-37.817|145.100
+Port Kennedy||-32.373|115.751
+Templestowe Lower||-37.767|145.117
+Padstow||-33.957|151.032
+Mawson Lakes||-34.816|138.608
+Marsfield||-33.778|151.106
+Port Pirie||-33.192|138.017
+Eagleby||-27.683|153.217
+Campbelltown||-34.067|150.817
+Coomera||-27.843|153.339
+Halls Head||-32.543|115.697
+Redfern||-33.893|151.204
+Albion Park||-34.571|150.776
+Butler||-31.643|115.704
+Prospect||-34.882|138.593
+St Kilda East||-37.866|145.000
+Jimboomba||-27.831|153.027
+Beaumaris||-37.985|145.034
+Balwyn||-37.809|145.079
+Rosebud||-38.355|144.907
+Torquay||-38.331|144.326
+Prahran||-37.851|144.993
+Kingsley||-31.810|115.801
+Goonellabah||-28.817|153.317
+Chester Hill||-33.879|150.999
+Newport||-37.844|144.885
+Ashgrove||-27.446|152.992
+Paddington||-33.884|151.232
+Penshurst||-33.967|151.083
+Springvale South||-37.967|145.150
+Wynnum||-27.445|153.158
+Dalby||-27.182|151.262
+Raymond Terrace||-32.760|151.750
+Mentone||-37.983|145.067
+Clarkson||-31.683|115.725
+Belmore||-33.919|151.089
+Clayton South||-37.933|145.117
+Toorak||-37.842|145.014
+Docklands||-37.815|144.951
+Hampton||-37.950|145.000
+Green Valley||-33.903|150.867
+Forrestfield||-31.983|116.007
+Minto||-34.033|150.850
+Balga||-31.855|115.840
+Woodridge||-27.633|153.100
+Kingsgrove||-33.939|151.099
+Leopold||-38.190|144.468
+Panania||-33.954|150.997
+Wallsend||-32.901|151.664
+Lavington||-36.040|146.940
+Newman||-23.356|119.736
+New Farm||-27.468|153.048
+Warwick||-28.219|152.034
+Ivanhoe||-37.769|145.043
+Potts Point||-33.867|151.226
+Muswellbrook||-32.261|150.890
+Maylands||-31.931|115.895
+Maribyrnong||-37.772|144.884
+Donvale||-37.789|145.175
+Altona North||-37.835|144.847
+Darlinghurst||-33.879|151.219
+Moranbah||-22.002|148.047
+Crestmead||-27.688|153.084
+Riverwood||-33.947|151.050
+Elanora||-28.136|153.449
+Wellington Point||-27.483|153.250
+Landsdale||-31.808|115.866
+Caringbah South||-34.057|151.121
+Wynnum West||-27.458|153.153
+Broadmeadows||-37.680|144.919
+Waikiki||-32.316|115.755
+Aspley||-27.367|153.017
+Fitzroy North||-37.789|144.979
+Mermaid Waters||-28.049|153.431
+Drouin||-38.137|145.858
+High Wycombe||-31.944|116.003
+Indooroopilly||-27.503|152.975
+Hallett Cove||-35.079|138.515
+Woonona||-34.349|150.914
+Carrara||-28.022|153.366
+South Perth||-31.983|115.867
+Bateau Bay||-33.383|151.467
+Ashmore||-27.989|153.376
+Smithfield||-33.850|150.933
+Caringbah||-34.035|151.125
+Rhodes||-33.827|151.088
+Nundah||-27.403|153.062
+Kingswood Park||-33.767|150.714
+Oxenford||-27.890|153.313
+Box Hill||-37.819|145.125
+Rutherford||-32.717|151.533
+Bondi Beach||-33.891|151.279
+Karratha||-20.738|116.846
+Sandy Bay||-42.894|147.324
+Charlestown||-32.968|151.693
+Wanneroo||-31.750|115.800
+Manly West||-27.474|153.166
+Drummoyne||-33.852|151.155
+Box Hill North||-37.803|145.127
+South Penrith||-33.773|150.695
+Turramurra||-33.733|151.128
+Gladesville||-33.833|151.133
+Mount Gravatt East||-27.541|153.082
+Sunshine North||-37.770|144.828
+Nunawading||-37.820|145.173
+The Ponds||-33.702|150.911
+Caulfield South||-37.896|145.026
+Inverell||-29.774|151.112
+Mount Annan||-34.053|150.760
+Winston Hills||-33.776|150.981
+East Maitland||-32.750|151.583
+Secret Harbour||-32.406|115.759
+East Perth||-31.959|115.871
+Avondale Heights||-37.762|144.863
+Happy Valley||-35.083|138.533
+Roselands||-33.933|151.073
+Glebe||-33.879|151.184
+Condell Park||-33.925|151.011
+Shailer Park||-27.650|153.178
+Parkdale||-37.992|145.081
+Vermont South||-37.857|145.183
+Nambour||-26.626|152.959
+Diamond Creek||-37.667|145.150
+Fairfield West||-33.867|150.917
+Melton South||-37.708|144.575
+Bowen||-20.014|148.248
+Figtree||-34.436|150.858
+Nollamara||-31.880|115.845
+Yokine||-31.901|115.853
+West Footscray||-37.797|144.877
+Lane Cove North||-33.805|151.166
+Mareeba||-16.991|145.423
+Camperdown||-33.890|151.176
+Wentworthville||-33.807|150.968
+Brunswick East||-37.773|144.972
+Terrigal||-33.448|151.447
+Parkes||-33.137|148.176
+Fitzroy||-37.798|144.978
+Hinchinbrook||-33.919|150.863
+Warner||-27.312|152.950
+Maddington||-32.050|115.983
+Annerley||-27.512|153.032
+Tewantin||-26.391|153.034
+Hope Island||-27.870|153.352
+Wembley||-31.933|115.818
+Mountain Creek||-26.703|153.101
+Cremorne||-33.827|151.226
+Somerville||-38.217|145.167
+Northmead||-33.784|150.999
+Gracemere||-23.438|150.457
+Mudgee||-32.594|149.587
+Mount Lawley||-31.934|115.872
+Burleigh Heads||-28.100|153.450
+Wallan||-37.416|144.979
+Nedlands||-31.982|115.807
+Woodcroft||-35.102|138.563
+Regents Park||-27.677|153.042
+Canley Heights||-33.883|150.924
+Pymble||-33.744|151.142
+Camp Hill||-27.494|153.076
+Swan Hill||-35.338|143.554
+Casino||-28.858|153.047
+North Ryde||-33.797|151.124
+Gympie||-26.190|152.665
+Aberfoyle Park||-35.077|138.592
+Toowong||-27.483|152.983
+Hallam||-38.017|145.267
+Urangan||-25.292|152.905
+South Melbourne||-37.833|144.967
+Bulleen||-37.767|145.083
+Craigmore||-34.701|138.710
+Brassall||-27.598|152.748
+Botany||-33.946|151.196
+Sydenham||-37.700|144.767
+Parkinson||-27.643|153.030
+Woy Woy||-33.484|151.325
+Sutherland||-34.031|151.055
+Edmonton||-17.019|145.744
+Glenorchy||-42.833|147.276
+Lane Cove||-33.816|151.167
+Kilsyth||-37.800|145.317
+Forest Hill||-37.833|145.183
+Blackburn South||-37.840|145.155
+Hillarys||-31.807|115.740
+Bellevue Hill||-33.879|151.251
+Harrington Park||-34.024|150.735
+Tarragindi||-27.527|153.046
+Dapto||-34.504|150.794
+Altona||-37.870|144.830
+Merewether||-32.948|151.743
+Ermington||-33.815|151.055
+Mona Vale||-33.678|151.303
+Arncliffe||-33.936|151.148
+Kingston||-27.667|153.117
+Grafton||-29.681|152.934
+Murrumba Downs||-27.267|153.011
+Leeming||-32.075|115.866
+Marangaroo||-31.827|115.838
+Wishart||-27.554|153.101
+Killara||-33.766|151.162
+Peakhurst||-33.963|151.052
+Goodna||-27.610|152.899
+Warnbro||-32.340|115.747
+Sylvania||-34.012|151.097
+Kellyville Ridge||-33.702|150.918
+South Hedland||-20.407|118.601
+Slacks Creek||-27.650|153.150
+Ringwood East||-37.817|145.250
+Highett||-37.950|145.050
+Aldinga Beach||-35.278|138.458
+Clayfield||-27.419|153.058
+Mortdale||-33.969|151.072
+Balmain||-33.855|151.183
+Oatley||-33.980|151.072
+Kelso||-19.389|146.719
+Kelmscott||-32.124|116.026
+Coombabah||-27.911|153.371
+Zetland||-33.907|151.209
+Ngunnawal||-35.173|149.111
+Neutral Bay||-33.838|151.218
+Sans Souci||-33.990|151.133
+Rivervale||-31.955|115.913
+Bowral||-34.477|150.420
+Vermont||-37.836|145.194
+Seaton||-34.900|138.517
+Menai||-34.017|151.017
+Wendouree||-37.531|143.828
+Balcatta||-31.875|115.828
+Dingley Village||-37.983|145.134
+Hamilton Hill||-32.085|115.779
+Morningside||-27.462|153.075
+Sippy Downs||-26.718|153.055
+Canley Vale||-33.887|150.948
+Young||-34.313|148.301
+Elsternwick||-37.886|145.002
+Malvern||-37.863|145.028
+Bassendean||-31.909|115.944
+Moorooka||-27.534|153.025
+Chermside||-27.385|153.031
+Southern River||-32.107|115.959
+Burwood East||-37.850|145.150
+Bray Park||-27.292|152.968
+Wiley Park||-33.924|151.067
+Beverly Hills||-33.948|151.080
+Kangaroo Flat||-36.800|144.250
+Arundel||-27.938|153.363
+Seville Grove||-32.136|115.989
+Benalla||-36.551|145.984
+Kingaroy||-26.540|151.837
+Golden Grove||-34.783|138.733
+New Lambton||-32.928|151.708
+Sandringham||-37.952|145.011
+Kurunjang||-37.676|144.597
+Cowra||-33.836|148.697
+Norman Gardens||-23.330|150.527
+West Hoxton||-33.934|150.832
+Little Mountain||-26.784|153.092
+Aveley||-31.781|115.990
+Pascoe Vale South||-37.740|144.946
+Wyoming||-33.404|151.363
+Mount Pritchard||-33.903|150.905
+Rose Bay||-33.869|151.271
+Roseville||-33.783|151.183
+Success||-32.143|115.850
+Bondi||-33.894|151.264
+Sebastopol||-37.585|143.840
+Keilor Downs||-37.723|144.808
+Spearwood||-32.105|115.778
+Chapel Hill||-27.503|152.950
+East Victoria Park||-31.989|115.904
+Noosaville||-26.400|153.067
+Moree||-29.463|149.842
+Matraville||-33.963|151.232
+Murrumbeena||-37.900|145.067
+Leumeah||-34.050|150.833
+Gunnedah||-30.981|150.258
+Edensor Park||-33.880|150.878
+Salisbury North||-34.750|138.621
+Hamilton||-37.744|142.022
+Subiaco||-31.948|115.827
+Kippa-Ring||-27.226|153.083
+Redlynch||-16.925|145.696
+Cairnlea||-37.759|144.788
+Bondi Junction||-33.893|151.247
+Stirling||-31.883|115.810
+Flagstaff Hill||-35.049|138.583
+Moorebank||-33.944|150.957
+Greenfields||-32.524|115.763
+Lindfield||-33.783|151.167
+Macleod||-37.733|145.067
+Raceview||-27.635|152.775
+Nowra||-34.884|150.600
+Haymarket||-33.879|151.205
+Chirnside Park||-37.739|145.314
+Charters Towers||-20.077|146.264
+Ringwood North||-37.800|145.233
+Sunshine||-37.783|144.833
+Glenfield||-33.967|150.900
+Kempsey||-31.079|152.831
+Heathmont||-37.833|145.250
+Mooloolaba||-26.682|153.119
+Wavell Heights||-27.394|153.047
+Mount Evelyn||-37.783|145.383
+Hastings||-38.300|145.183
+Portland||-38.346|141.603
+Carseldine||-27.348|153.023
+Pimpama||-27.817|153.300
+Artarmon||-33.817|151.183
+Hunters Hill||-33.834|151.146
+Strathpine||-27.304|152.990
+Coolum Beach||-26.528|153.088
+Greenwood||-31.827|115.802
+Braybrook||-37.787|144.855
+Joondalup||-31.744|115.768
+Medowie||-32.742|151.868
+Doveton||-37.993|145.239
+Beecroft||-33.750|151.065
+Kings Langley||-33.750|150.935
+Lurnea||-33.935|150.897
+West End||-27.479|153.010
+Annandale||-33.883|151.167
+Tapping||-31.719|115.796
+Jerrabomberra||-35.384|149.202
+Bardon||-27.461|152.979
+Bass Hill||-33.899|150.995
+Five Dock||-33.867|151.129
+Mayfield||-32.898|151.736
+Plumpton||-33.752|150.837
+Vaucluse||-33.855|151.278
+Greenslopes||-27.508|153.050
+Parkville||-37.783|144.950
+Oakleigh South||-37.924|145.091
+Boondall||-27.353|153.061
+Banksia Grove||-31.696|115.805
+Brookfield||-37.701|144.560
+Upper Mount Gravatt||-27.561|153.085
+Springwood||-27.612|153.129
+Kirrawee||-34.038|151.069
+Kedron||-27.403|153.030
+Woodvale||-31.789|115.797
+Andergrove||-21.083|149.183
+Stanhope Gardens||-33.722|150.926
+Macquarie Park||-33.781|151.128
+Wollert||-37.583|145.033
+Karrinyup||-31.872|115.777
+Currumbin Waters||-28.154|153.473
+Tweed Heads||-28.177|153.545
+Benowa||-28.008|153.386
+Alfredton||-37.567|143.817
+Georges Hall||-33.909|150.989
+Athelstone||-34.870|138.700
+Chipping Norton||-33.918|150.959
+Berala||-33.872|151.034
+Runaway Bay||-27.914|153.398
+Maidstone||-37.780|144.874
+Beaumont Hills||-33.700|150.941
+Chippendale||-33.887|151.197
+Atwell||-32.143|115.865
+North Bondi||-33.888|151.281
+Ballina||-28.864|153.565
+Beechboro||-31.865|115.937
+Harrisdale||-32.111|115.936
+Piara Waters||-32.133|115.916
+Biggera Waters||-27.932|153.400
+Wattle Grove||-33.954|150.944
+Zillmere||-27.356|153.045
+Ultimo||-33.877|151.197
+Wellard||-32.267|115.833
+Ayr||-19.574|147.407
+Colac||-38.339|143.585
+Salisbury East||-34.791|138.655
+Kenmore||-27.508|152.939
+Greenwith||-34.766|138.714
+Everton Park||-27.407|152.988
+Broadbeach||-28.028|153.433
+Bradbury||-34.085|150.815
+Gisborne||-37.489|144.594
+Belrose||-33.740|151.210
+Dalyellup||-33.408|115.615
+Bonnyrigg||-33.894|150.889
+Golden Square||-36.773|144.253
+Magill||-34.909|138.675
+Ingle Farm||-34.833|138.633
+Girrawheen||-31.841|115.840
+Montmorency||-37.717|145.117
+South Brisbane||-27.480|153.020
+Parkwood||-27.955|153.363
+Bayswater North||-37.826|145.298
+Frenchville||-23.348|150.544
+Leeton||-34.551|146.405
+Sunnybank||-27.580|153.061
+Fremantle||-32.056|115.746
+Moe||-38.178|146.261
+Mount Louisa||-19.274|146.751
+Mansfield||-27.539|153.099
+Freshwater||-33.779|151.286
+Chadstone||-37.888|145.095
+Yanchep||-31.547|115.632
+Mosman Park||-32.005|115.764
+Ferny Hills||-27.396|152.937
+Rozelle||-33.861|151.171
+Kardinya||-32.066|115.815
+Cable Beach||-17.961|122.213
+Huntingdale||-32.083|115.966
+Douglas||-19.324|146.752
+Homebush West||-33.863|151.067
+Brighton-Le-Sands||-33.960|151.151
+North Perth||-31.927|115.853
+Kearneys Spring||-27.605|151.941
+Petrie||-27.267|152.983
+Collingwood||-37.803|144.989
+Victoria Park||-31.976|115.905
+Lynbrook||-38.056|145.256
+Forbes||-33.384|148.008
+Quinns Rocks||-31.674|115.704
+Moss Vale||-34.554|150.371
+Harristown||-27.583|151.933
+Kangaroo Point||-27.477|153.037
+Thornleigh||-33.732|151.079
+Emu Plains||-33.750|150.667
+Thurgoona||-36.036|146.996
+Mitchelton||-27.417|152.967
+Oxley||-27.550|152.983
+Algester||-27.613|153.032
+Wollstonecraft||-33.833|151.190
+Wakerley||-27.483|153.156
+Bentley||-32.002|115.925
+Howrah||-42.887|147.406
+Box Hill South||-37.832|145.121
+Delahey||-37.720|144.777
+Colyton||-33.783|150.797
+Darley||-37.658|144.443
+Bridgeman Downs||-27.355|152.994
+Ararat||-37.285|142.927
+Mango Hill||-27.243|153.024
+Gladstone Park||-37.687|144.887
+Coolangatta||-28.169|153.535
+Port Douglas||-16.484|145.467
+Strathmore||-37.736|144.921
+Hope Valley||-34.833|138.700
+Norlane||-38.101|144.354
+Gorokan||-33.258|151.510
+Tweed Heads South||-28.195|153.540
+Clontarf||-27.253|153.078
+Katoomba||-33.720|150.307
+Derrimut||-37.792|144.770
+Berkeley Vale||-33.350|151.433
+Forestville||-33.767|151.208
+Karabar||-35.376|149.233
+Beenleigh||-27.711|153.203
+Bargara||-24.815|152.463
+Eaton||-33.317|115.705
+Doubleview||-31.896|115.782
+Taringa||-27.491|152.979
+Lesmurdie||-32.002|116.048
+Rangeville||-27.583|151.980
+Salisbury||-34.767|138.633
+Kings Park||-37.734|144.778
+Rye||-38.385|144.812
+Clyde North||-38.117|145.333
+Mount Sheridan||-16.986|145.732
+Horsley||-34.488|150.778
+Abbotsford||-37.800|145.000
+Mirrabooka||-31.860|115.866
+Alexandria||-33.900|151.200
+West Busselton||-33.658|115.323
+South Bunbury||-33.349|115.634
+Bella Vista||-33.741|150.955
+North Sydney||-33.839|151.207
+Tingalpa||-27.474|153.127
+Narrabeen||-33.713|151.297
+Petersham||-33.895|151.155
+Kuraby||-27.607|153.094
+Claremont||-31.980|115.782
+Mordialloc||-38.000|145.083
+Melton||-37.683|144.585
+Innaloo||-31.893|115.795
+Holland Park||-27.517|153.067
+Skye||-38.105|145.216
+Andrews Farm||-34.676|138.662
+Padbury||-31.806|115.769
+Canterbury||-37.825|145.085
+Cloverdale||-31.963|115.944
+Highfields||-27.463|151.954
+North Rocks||-33.772|151.017
+Kosciuszko National Park||-36.264|148.482
+Bentley Park||-17.004|145.738
+Thornton||-32.783|151.633
+Stanmore||-33.894|151.164
+Kingscliff||-28.260|153.578
+Rouse Hill||-33.682|150.915
+Meadow Springs||-32.497|115.753
+Narrabri||-30.325|149.783
+Kilmore||-37.296|144.953
+Erskineville||-33.903|151.186
+Noranda||-31.873|115.899
+Narara||-33.396|151.335
+Alexander Heights||-31.828|115.865
+Broadbeach Waters||-28.035|153.425
+Oakleigh||-37.898|145.088
+Cameron Park||-32.907|151.605
+Eatons Hill||-27.339|152.960
+North Adelaide||-34.907|138.591
+Deniliquin||-35.532|144.954
+Mandurah city centre||-32.526|115.734
+Boronia Heights||-27.689|153.020
+Balgowlah||-33.795|151.257
+Kelvin Grove||-27.448|153.013
+Rosemeadow||-34.104|150.793
+Mooroopna||-36.400|145.350
+Flemington||-37.788|144.930
+Swan View||-31.883|116.050
+Collaroy||-33.732|151.301
+Ormond||-37.900|145.033
+Rosanna||-37.739|145.067
+Floreat||-31.939|115.792
+Wagga Wagga||-35.126|147.354
+Ocean Reef||-31.759|115.736
+Tamborine Mountain||-27.970|153.199
+Marayong||-33.748|150.893
+Croydon North||-37.767|145.291
+Bli Bli||-26.617|153.037
+Rostrevor||-34.894|138.692
+Lalor Park||-33.761|150.931
+Yarrawonga||-36.019|146.000
+Chelsea||-38.050|145.117
+Ashburton||-37.867|145.083
+Bull Creek||-32.056|115.862
+Wynn Vale||-34.799|138.687
+Lilyfield||-33.875|151.165
+Narre Warren North||-37.983|145.317
+Atherton||-17.269|145.475
+Margaret River||-33.955|115.076
+Gordon||-33.755|151.151
+Greenbank||-27.717|152.983
+Coburg North||-37.729|144.961
+Berkeley||-34.483|150.850
+Harrison||-35.199|149.156
+Bairnsdale||-37.823|147.610
+Cromer||-33.731|151.268
+Fairfield Heights||-33.864|150.939
+Warners Bay||-32.973|151.653
+Maryland||-32.879|151.661
+Dural||-33.683|151.017
+Gymea||-34.036|151.085
+Hughesdale||-37.900|145.083
+Clarinda||-37.941|145.102
+Airport West||-37.725|144.881
+Durack||-27.589|152.986
+Mermaid Beach||-28.044|153.435
+Collie||-33.362|116.156
+Noble Park North||-37.950|145.193
+Carnarvon||-24.883|113.657
+Beckenham||-32.025|115.960
+Healesville||-37.654|145.517
+Acacia Ridge||-27.583|153.033
+Patterson Lakes||-38.069|145.143
+Mount Hawthorn||-31.920|115.835
+Bruce||-35.244|149.091
+Chinchilla||-26.738|150.630
+Wanniassa||-35.398|149.091
+Margate||-27.248|153.098
+Cairns North||-16.904|145.757
+Ambarvale||-34.089|150.797
+Blackburn North||-37.809|145.152
+Mindarie||-31.689|115.707
+Yangebup||-32.121|115.816
+Beacon Hill||-33.753|151.259
+Bonnyrigg Heights||-33.891|150.870
+Loganlea||-27.675|153.135
+Beeliar||-32.133|115.806
+Blaxland||-33.750|150.600
+Summer Hill||-33.891|151.138
+Fairy Meadow||-34.393|150.893
+Camira||-27.635|152.921
+Woollahra||-33.888|151.237
+Fortitude Valley||-27.457|153.032
+Warriewood||-33.689|151.295
+Clifton Springs||-38.157|144.555
+Windsor||-37.853|144.992
+Knoxfield||-37.890|145.250
+Spring Hill||-27.461|153.023
+East Fremantle||-32.038|115.768
+Illawong||-34.000|151.033
+Pennant Hills||-33.738|151.072
+Riverstone||-33.683|150.867
+Cornubia||-27.667|153.217
+Miami||-28.072|153.442
+Narellan Vale||-34.050|150.744
+Pooraka||-34.825|138.626
+Pendle Hill||-33.804|150.955
+Sorrento||-31.825|115.752
+Cabramatta West||-33.893|150.912
+Cottesloe||-31.994|115.758
+Safety Bay||-32.305|115.742
+McDowall||-27.383|152.992
+Roma||-26.567|148.788
+Killarney Vale||-33.363|151.458
+Rothwell||-27.214|153.047
+Kyabram||-36.313|145.050
+Mooroobool||-16.935|145.731
+Murwillumbah||-28.327|153.393
+Kaleen||-35.218|149.105
+Phillip Island||-38.483|145.231
+Dunlop||-35.194|149.020
+Officer||-38.059|145.409
+Blakeview||-34.676|138.710
+Noosa Heads||-26.394|153.090
+Collingwood Park||-27.613|152.860
+Sanctuary Point||-35.104|150.627
+Bongaree||-27.084|153.159
+Merrimac||-28.051|153.373
+Gatton||-27.559|152.276
+Carramar||-31.690|115.772
+Urraween||-25.295|152.822
+Seaforth||-33.801|151.240
+Oakhurst||-33.739|150.838
+Mount Colah||-33.683|151.117
+Kooringal||-35.141|147.377
+Darch||-31.813|115.846
+Tugun||-28.150|153.500
+Bathurst city centre||-33.418|149.576
+Wentworth Point||-33.831|151.074
+Middle Ridge||-27.607|151.967
+Cecil Hills||-33.889|150.851
+Heidelberg||-37.750|145.067
+Yamba||-29.438|153.359
+Nicholls||-35.187|149.096
+Kyneton||-37.244|144.451
+Blackmans Bay||-43.003|147.317
+Peregian Springs||-26.488|153.076
+Eastlakes||-33.932|151.212
+Tuart Hill||-31.898|115.835
+Berserker||-23.358|150.520
+Cammeray||-33.821|151.216
+Howard Springs||-12.496|131.044
+Allambie Heights||-33.767|151.250
+Cairns City||-16.921|145.774
+Kununurra||-15.778|128.742
+Kiama||-34.668|150.852
+Dallas||-37.671|144.935
+Albion Park Rail||-34.566|150.792
+Homebush||-33.867|151.083
+Tullamarine||-37.701|144.881
+Ashwood||-37.867|145.106
+Geelong West||-38.139|144.348
+Currambine||-31.733|115.748
+Viewbank||-37.740|145.093
+Whyalla Norrie||-33.029|137.539
+Gordonvale||-17.100|145.780
+Kewdale||-31.979|115.952
+Kalamunda||-31.974|116.058
+Palmyra||-32.045|115.786
+Kinross||-31.719|115.738
+Keperra||-27.414|152.947
+Mount Cotton||-27.633|153.233
+Gymea Bay||-34.052|151.088
+Carina Heights||-27.507|153.091
+Aspendale||-38.029|145.103
+Eltham North||-37.700|145.150
+Beerwah||-26.859|152.961
+Springfield||-27.654|152.917
+Griffin||-27.271|153.039
+Stafford Heights||-27.394|153.011
+Paradise||-34.874|138.669
+Macgregor||-35.210|149.011
+Castlemaine||-37.067|144.217
+Pottsville||-28.387|153.559
+Bonner||-35.162|149.139
+Applecross||-32.017|115.833
+Arana Hills||-27.398|152.958
+Cooloongup||-32.315|115.778
+Cambridge Park||-33.748|150.722
+Bellbird Park||-27.637|152.887
+South Tamworth||-31.110|150.923
+Belconnen||-35.238|149.066
+Cootamundra||-34.641|148.028
+Beaconsfield||-38.050|145.367
+Wolli Creek||-33.931|151.152
+Bulimba||-27.450|153.058
+Kialla||-36.447|145.414
+Williams Landing||-37.862|144.744
+Whyalla Stuart||-33.025|137.525
+Newborough||-38.172|146.293
+Montrose||-37.817|145.350
+Reedy Creek||-28.112|153.396
+Goondiwindi||-28.547|150.305
+Modbury Heights||-34.810|138.685
+Rydalmere||-33.815|151.038
+Lysterfield||-37.933|145.300
+Currimundi||-26.769|153.122
+Flinders||-34.583|150.855
+Daisy Hill||-27.630|153.158
+Cooma||-36.235|149.124
+Bronte||-33.902|151.266
+St Helens Park||-34.105|150.814
+Jindabyne||-36.417|148.623
+Mount Pleasant||-32.040|115.850
+Merrylands West||-33.833|150.969
+Heathridge||-31.762|115.759
+Nambucca Heads||-30.643|153.009
+Queens Park||-32.003|115.946
+Northam||-31.649|116.674
+Sheidow Park||-35.079|138.527
+Upwey||-37.900|145.333
+Bomaderry||-34.850|150.611
+Narraweena||-33.755|151.277
+Kew East||-37.798|145.054
+South Mackay||-21.163|149.178
+Paradise Point||-27.887|153.393
+Newnham||-41.390|147.114
+Taigum||-27.343|153.044
+Port Augusta||-32.496|137.773
+Ulladulla||-35.359|150.472
+Para Hills||-34.812|138.658
+Bald Hills||-27.321|153.009
+Yass||-34.840|148.910
+Willoughby||-33.805|151.199
+City Beach||-31.934|115.762
+Highland Park||-28.014|153.333
+Yeppoon city centre||-23.130|150.736
+Davoren Park||-34.691|138.669
+Highbury||-34.853|138.697
+Oak Flats||-34.562|150.822
+Roleystone||-32.115|116.071
+Corrimal||-34.379|150.904
+Stafford||-27.410|153.011
+Bicton||-32.028|115.783
+Aspendale Gardens||-38.023|145.118
+Glenhaven||-33.700|151.000
+Long Jetty||-33.359|151.488
+Burpengary East||-27.144|153.000
+Erskine Park||-33.813|150.798
+Chermside West||-27.384|153.016
+Wamberal||-33.416|151.446
+Concord West||-33.848|151.086
+Warilla||-34.552|150.858
+Byron Bay||-28.650|153.612
+Bundamba||-27.609|152.811
+Beaudesert||-27.987|152.997
+Yeronga||-27.516|153.016
+Haberfield||-33.883|151.144
+Strathalbyn||-35.260|138.892
+Oakleigh East||-37.900|145.117
+St Leonards||-33.823|151.198
+Carine||-31.852|115.783
+Waterford West||-27.691|153.133
+West Mackay||-21.155|149.162
+South Wentworthville||-33.819|150.963
+Molendinar||-27.974|153.361
+Franklin||-35.199|149.143
+Sinnamon Park||-27.544|152.949
+Bligh Park||-33.640|150.802
+Woolloongabba||-27.489|153.037
+Lennox Head||-28.791|153.592
+Blue Haven||-33.211|151.504
+Bonbeach||-38.065|145.123
+Kariong||-33.440|151.295
+Riverside||-41.421|147.051
+Queanbeyan||-35.355|149.232
+Carlisle||-31.979|115.918
+Belfield||-33.904|151.085
+Wilson||-32.021|115.912
+Underwood||-27.609|153.111
+Bacchus Marsh||-37.673|144.438
+Tuncurry||-32.174|152.499
+Holland Park West||-27.526|153.060
+Wauchope||-31.458|152.726
+Tweed Heads West||-28.187|153.523
+Hamlyn Terrace||-33.251|151.476
+Burton||-34.733|138.602
+Braddon||-35.271|149.136
+Glenvale||-27.568|151.893
+Seymour||-37.027|145.139
+Loganholme||-27.684|153.186
+Helensburgh||-34.178|150.995
+Nuriootpa||-34.468|138.998
+Pelican Waters||-26.834|153.100
+Toormina||-30.354|153.088
+Hornsby Heights||-33.671|151.094
+Attadale||-32.025|115.802
+Auchenflower||-27.474|152.992
+East Melbourne||-37.817|144.988
+Delacombe||-37.589|143.815
+Hillvue||-31.128|150.907
+Caloundra West||-26.806|153.109
+Ulverstone||-41.160|146.182
+Northbridge||-33.813|151.217
+Aubin Grove||-32.167|115.863
+Findon||-34.900|138.533
+Belmont North||-33.021|151.668
+Tumut||-35.306|148.218
+Carlton North||-37.788|144.970
+Narrabundah||-35.336|149.149
+Glenelg North||-34.968|138.518
+South Grafton||-29.708|152.926
+Moama||-36.104|144.761
+Wembley Downs||-31.912|115.774
+Northgate||-34.858|138.629
+Ropes Crossing||-33.733|150.791
+Hamlyn Heights||-38.121|144.328
+Edgeworth||-32.925|151.616
+Blakehurst||-33.992|151.109
+Nambucca||-30.633|152.983
+Oak Park||-37.718|144.919
+Alkimos||-31.630|115.686
+St Johns Park||-33.883|150.902
+Norman Park||-27.479|153.062
+Biloela||-24.396|150.515
+Cannonvale||-20.277|148.698
+Midland||-31.889|116.011
+Wetherill Park||-33.843|150.901
+Nelson Bay||-32.720|152.144
+Bertram||-32.244|115.846
+Gungahlin||-35.187|149.136
+Glen Innes||-29.735|151.738
+Golden Beach||-26.822|153.120
+Blackwater||-23.584|148.879
+Manoora||-16.917|145.737
+Highgate Hill||-27.489|153.019
+Jannali||-34.016|151.061
+Picnic Point||-33.981|150.997
+Villawood||-33.884|150.980
+Westminster||-31.867|115.839
+Trinity Beach||-16.789|145.697
+Winmalee||-33.678|150.612
+Manly Vale||-33.785|151.262
+Fulham Gardens||-34.915|138.513
+Kurri Kurri||-32.819|151.479
+Albert Park||-37.841|144.952
+Bulli||-34.338|150.913
+Klemzig||-34.879|138.636
+Heidelberg Heights||-37.743|145.057
+Valley View||-34.840|138.661
+New Town||-42.858|147.309
+Dudley Park||-32.552|115.731
+Burnside Heights||-37.727|144.752
+Lindisfarne||-42.848|147.362
+Seaford Rise||-35.193|138.482
+Bushland Beach||-19.191|146.677
+Centenary Heights||-27.587|151.962
+East Toowoomba||-27.571|151.974
+Scoresby||-37.900|145.233
+Black Rock||-37.974|145.016
+Madeley||-31.811|115.828
+East Albury||-36.081|146.930
+Heathcote||-34.084|151.013
+Salisbury Downs||-34.768|138.622
+Wentworth Falls||-33.710|150.375
+Thirroul||-34.316|150.921
+Alderley||-27.426|153.001
+Banksia Beach||-27.040|153.144
+Whalan||-33.757|150.804
+North Albury||-36.057|146.930
+Lake Albert||-35.167|147.383
+Cannington||-32.016|115.936
+Adamstown||-32.938|151.725
+Wilsonton||-27.543|151.917
+Logan Central||-27.644|153.107
+Stawell||-37.056|142.781
+Parmelia||-32.258|115.822
+Raby||-34.018|150.818
+Geelong city centre||-38.150|144.362
+Lenah Valley||-42.871|147.275
+Naracoorte||-36.958|140.738
+Waitara||-33.711|151.103
+Warwick Farm||-33.913|150.937
+Greenwich||-33.840|151.183
+North Narrabeen||-33.709|151.296
+South Windsor||-33.618|150.804
+Wurtulla||-26.756|153.128
+Watson||-35.238|149.153
+Henley Beach||-34.920|138.494
+Barrack Heights||-34.565|150.857
+Everton Hills||-27.389|152.971
+Cranbrook||-19.306|146.753
+Moorabbin||-37.941|145.058
+Munno Para West||-34.665|138.681
+Bellmere||-27.084|152.890
+Wynyard||-40.990|145.726
+Bendigo city centre||-36.757|144.280
+West Hobart||-42.877|147.307
+Winthrop||-32.052|115.830
+Norwood||-34.927|138.628
+Cobram||-35.921|145.641
+Mullaloo||-31.779|115.737
+Clifton Hill||-37.798|144.995
+Clinton||-23.875|151.218
+Hocking||-31.770|115.818
+Westmeadows||-37.676|144.887
+Eagle Vale||-34.037|150.814
+Condon||-19.330|146.717
+West Perth||-31.949|115.842
+South Lake||-32.111|115.839
+Ascot||-27.432|153.058
+Naremburn||-33.817|151.201
+Holsworthy||-33.983|150.967
+Grange||-34.902|138.490
+Sefton||-33.888|151.011
+Frankston North||-38.124|145.148
+Bibra Lake||-32.098|115.819
+North Mackay||-21.120|149.179
+Newington||-33.835|151.057
+Harris Park||-33.823|151.008
+East Brisbane||-27.481|153.044
+Caulfield||-37.883|145.023
+Keilor||-37.717|144.833
+Mittagong||-34.450|150.446
+Flinders View||-27.650|152.775
+Banyo||-27.382|153.079
+Craigie||-31.787|115.770
+Woodend||-37.355|144.529
+Fairlight||-33.796|151.273
+Point Vernon||-25.257|152.817
+Kewarra Beach||-16.782|145.685
+Mount Warren Park||-27.731|153.205
+St Andrews||-34.022|150.830
+Edithvale||-38.037|145.110
+Ferny Grove||-27.401|152.935
+Toronto||-33.014|151.594
+Ormiston||-27.517|153.250
+Casey||-35.167|149.095
+Alstonville||-28.842|153.440
+Hebersham||-33.746|150.824
+Dromana||-38.334|144.965
+Kenwick||-32.033|115.967
+Main Beach||-27.979|153.427
+Allawah||-33.973|151.114
+Manunda||-16.917|145.749
+Narwee||-33.947|151.069
+Amaroo||-35.170|149.128
+Minchinbury||-33.787|150.830
+Scone||-32.050|150.869
+West Lakes||-34.873|138.495
+North Nowra||-34.858|150.575
+Hillcrest||-27.669|153.026
+Calwell||-35.440|149.107
+Worongary||-28.050|153.350
+Oatlands||-33.796|151.027
+Coopers Plains||-27.565|153.041
+Southside||-26.210|152.647
+Hadfield||-37.707|144.942
+West Melbourne||-37.810|144.950
+East Ballina||-28.857|153.587
+Melville||-32.040|115.801
+Palmwoods||-26.686|152.961
+Langford||-32.041|115.942
+Fitzgibbon||-27.340|153.029
+Port Hedland||-20.312|118.611
+The Range||-23.392|150.496
+Lawnton||-27.283|152.983
+South Toowoomba||-27.571|151.946
+Strathdale||-36.766|144.315
+McKinnon||-37.917|145.050
+Whittlesea||-37.512|145.118
+Eleebana||-32.990|151.636
+Riverton||-32.035|115.899
+Lockleys||-34.926|138.528
+Kennington||-36.771|144.303
+North Ward||-19.250|146.815
+Ballarat Central||-37.562|143.851
+Burdell||-19.251|146.699
+Girraween||-33.799|150.943
+Sarina||-21.419|149.217
+Inglewood||-31.917|115.880
+Lugarno||-33.983|151.042
+Ruse||-34.070|150.842
+Eaglehawk||-36.716|144.250
+Shell Cove||-34.590|150.862
+Woolgoolga||-30.111|153.201
+Heidelberg West||-37.739|145.040
+Jamisontown||-33.768|150.677
+South Granville||-33.859|151.011
+Cannon Hill||-27.472|153.095
+Brinsmead||-16.899|145.716
+Modbury North||-34.828|138.674
+Dawesville||-32.632|115.629
+Bangor||-34.017|151.033
+Ballarat East||-37.567|143.867
+Maudsland||-27.950|153.267
+North Haven||-34.788|138.492
+Albanvale||-37.746|144.769
+O'Connor||-35.256|149.112
+Bundaberg North||-24.849|152.346
+Niddrie||-37.737|144.892
+Unanderra||-34.453|150.847
+Balgownie||-34.395|150.881
+South Coogee||-33.931|151.256
+City||-35.281|149.129
+Kanahooka||-34.492|150.808
+Valentine||-33.015|151.643
+Elermore Vale||-32.916|151.677
+Telopea||-33.793|151.039
+Hillsdale||-33.952|151.228
+Leongatha||-38.476|145.947
+Tinana||-25.552|152.666
+Mont Albert North||-37.800|145.108
+Red Hill||-20.317|148.500
+Booragoon||-32.039|115.834
+Christies Beach||-35.139|138.472
+Malabar||-33.962|151.248
+Mitchell Park||-35.010|138.563
+Kilburn||-34.860|138.586
+Balaclava||-37.867|145.000
+Oyster Bay||-34.004|151.076
+Stanthorpe||-28.654|151.934
+Cooranbong||-33.076|151.454
+Dundas Valley||-33.788|151.053
+Warrandyte||-37.750|145.233
+New Norfolk||-42.783|147.059
+Bellbowrie||-27.559|152.883
+Somerton Park||-34.997|138.522
+Woree||-16.950|145.750
+East Cannington||-32.010|115.955
+Bedford||-31.911|115.889
+Wingham||-31.867|152.370
+Albury||-36.075|146.924
+Corowa||-35.997|146.386
+Merriwa||-31.665|115.713
+Broome||-17.955|122.239
+Moonah||-42.846|147.302
+Modbury||-34.833|138.683
+Monash||-35.416|149.091
+Aberglasslyn||-32.700|151.533
+Gawler East||-34.599|138.763
+Enfield||-34.853|138.603
+Strathfieldsaye||-36.807|144.355
+Caboolture South||-27.094|152.949
+North Tamworth||-31.079|150.922
+East Tamworth||-31.085|150.937
+Elizabeth Bay||-33.872|151.227
+Darling Heights||-27.597|151.930
+West Tamworth||-31.102|150.914
+Inverloch||-38.627|145.723
+Currans Hill||-34.043|150.773
+Bennett Springs||-31.859|115.945
+Fairfield East||-33.869|150.971
+Redwood Park||-34.812|138.707
+Christie Downs||-35.130|138.496
+South Hobart||-42.895|147.309
+Adamstown Heights||-32.949|151.710
+Chelsea Heights||-38.033|145.133
+West Pymble||-33.767|151.133
+Normanhurst||-33.724|151.096
+Coolbellup||-32.081|115.806
+Bannockburn||-38.049|144.169
+Windsor Gardens||-34.865|138.647
+Waurn Ponds||-38.217|144.283
+Jindalee||-27.534|152.938
+Tannum Sands||-23.947|151.367
+Evatt||-35.212|149.069
+Glengowrie||-34.987|138.537
+Caversham||-31.883|115.967
+Irymple||-34.235|142.171
+Middleton Grange||-33.917|150.842
+Iluka||-31.736|115.731
+Berowra Heights||-33.612|151.138
+Curtin||-35.325|149.078
+Corlette||-32.720|152.108
+Woongarrah||-33.241|151.476
+Watsonia||-37.717|145.083
+Ocean Shores||-28.509|153.538
+Enoggera||-27.428|152.975
+Glendenning||-33.748|150.854
+Lake Munmorah||-33.197|151.582
+Lithgow||-33.484|150.149
+Glenfield Park||-35.137|147.333
+Salisbury Heights||-34.763|138.676
+Jordan Springs||-33.721|150.729
+Bullsbrook||-31.669|116.000
+South Hurstville||-33.978|151.106
+Warradale||-34.997|138.532
+Lyneham||-35.240|149.131
+Greenfield Park||-33.875|150.892
+Singleton||-32.567|151.166
+Seabrook||-37.881|144.759
+Boambee East||-30.347|153.073
+Teneriffe||-27.456|153.047
+Ainslie||-35.263|149.144
+Calliope||-24.007|151.200
+Maffra||-37.971|146.984
+Campbell||-35.289|149.154
+Fletcher||-32.872|151.640
+Seddon||-37.806|144.891
+Chisholm||-35.412|149.128
+Edens Landing||-27.703|153.169
+Kallaroo||-31.791|115.753
+Lisarow||-33.383|151.367
+Campbellfield||-37.664|144.960
+Elizabeth Downs||-34.700|138.691
+East Lismore||-28.826|153.289
+Tahmoor||-34.222|150.595
+Port Kembla||-34.482|150.901
+Laverton||-37.862|144.770
+Park Avenue||-23.353|150.519
+Carey Park||-33.349|115.649
+Glass House Mountains||-26.898|152.953
+Bell Park||-38.108|144.338
+West Beach||-34.946|138.509
+New Auckland||-23.884|151.236
+Kenthurst||-33.655|151.005
+Dunsborough||-33.615|115.104
+Tumbi Vmbi||-33.367|151.450
+Conder||-35.459|149.104
+Gregory Hills||-34.027|150.771
+Swansea||-33.088|151.637
+Pemulwuy||-33.823|150.924
+Robertson||-27.566|153.057
+Worrigee||-34.900|150.633
+Schofields||-33.717|150.867
+Avoca||-24.878|152.308
+Prospect Vale||-41.481|147.104
+Glen Huntly||-37.892|145.041
+Guildford West||-33.849|150.965
+Red Cliffs||-34.309|142.190
+Nairne||-35.035|138.912
+Millicent||-37.594|140.349
+Falcon||-32.582|115.662
+Russell Lea||-33.859|151.141
+North Richmond||-33.581|150.719
+Corinda||-27.544|152.982
+Heritage Park||-27.683|153.061
+Glenbrook||-33.767|150.617
+Aitkenvale||-19.301|146.771
+Redcliffe||-31.938|115.946
+Rosebud West||-38.364|144.877
+West Kempsey||-31.058|152.828
+Karama||-12.402|130.916
+Croydon Hills||-37.777|145.264
+Hazelbrook||-33.724|150.458
+Maiden Gully||-36.754|144.208
+Boulder||-30.782|121.491
+Banks||-35.472|149.100
+Hamersley||-31.849|115.808
+Kiama Downs||-34.633|150.855
+Lakes Entrance||-37.867|148.002
+Augustine Heights||-27.660|152.879
+South West Rocks||-30.886|153.041
+Yamanto||-27.660|152.739
+Sandhurst||-38.081|145.208
+Sandgate||-27.322|153.070
+Junee||-34.868|147.583
+Cashmere||-27.298|152.907
+Lambton||-32.917|151.700
+Newmarket||-27.435|153.008
+Mount Warrigal||-34.548|150.838
+South Kalgoorlie||-30.765|121.473
+St James||-32.000|115.910
+Leura||-33.717|150.333
+Bell Post Hill||-38.096|144.320
+Mont Albert||-37.818|145.108
+Ettalong Beach||-33.511|151.330
+Hawthorne||-27.467|153.058
+Wonthaggi||-38.606|145.594
+Avenell Heights||-24.890|152.368
+Salamander Bay||-32.723|152.079
+Hammond Park||-32.169|115.850
+St Albans Park||-38.188|144.392
+Willagee||-32.052|115.805
+White Rock||-16.974|145.763
+Cowes||-38.452|145.239
+Flinders Park||-34.910|138.543
+Brooklyn Park||-34.928|138.536
+Lethbridge Park||-33.737|150.800
+The Vines||-31.755|116.002
+Warrawong||-34.485|150.888
+Doolandella||-27.613|152.985
+West Wollongong||-34.425|150.864
+Pinjarra||-32.630|115.874
+Wakeley||-33.874|150.910
+Picton||-34.170|150.612
+Newton||-34.882|138.682
+Churchill||-38.308|146.414
+Northfield||-34.850|138.625
+Claremont Meadows||-33.776|150.752
+Oran Park||-34.006|150.740
+Oakey||-27.433|151.721
+Newstead||-41.441|147.162
+Burnside||-37.749|144.753
+Kawungan||-25.299|152.846
+Collaroy Plateau||-33.729|151.291
+Warranwood||-37.776|145.247
+Parkside||-34.945|138.613
+Tanah Merah||-27.672|153.170
+Metford||-32.765|151.609
+Joondanna||-31.908|115.842
+Florey||-35.226|149.050
+West Gladstone||-23.861|151.245
+Boyne Island||-23.948|151.353
+Bega||-36.674|149.842
+Plympton||-34.962|138.555
+Waratah||-32.907|151.726
+Erina||-33.432|151.390
+Reynella||-35.094|138.531
+Renmark||-34.177|140.747
+Crows Nest||-33.825|151.204
+Encounter Bay||-35.574|138.601
+Double Bay||-33.878|151.244
+Nickol||-20.746|116.795
+Caloundra||-26.803|153.122
+Clovelly||-33.912|151.259
+Hurlstone Park||-33.910|151.129
+Hampton East||-37.937|145.029
+Ashtonfield||-32.773|151.606
+Romsey||-37.351|144.743
+Temora||-34.448|147.536
+Wulguru||-19.328|146.818
+Hendra||-27.418|153.070
+Roxby Downs||-30.563|136.895
+Bucasia||-21.035|149.157
+North Strathfield||-33.857|151.091
+Alphington||-37.783|145.033
+Narromine||-32.231|148.241
+Ningi||-27.061|153.079
+Alexandra Headland||-26.672|153.101
+Safety Beach||-38.315|145.000
+Berowra||-33.621|151.151
+Singleton Heights||-32.542|151.161
+Moggill||-27.583|152.867
+Blair Athol||-34.859|138.597
+Mount Low||-19.232|146.670
+Geebung||-27.372|153.047
+Baynton||-20.752|116.801
+Hillbank||-34.736|138.687
+Leanyer||-12.367|130.900
+Ingham||-18.646|146.162
+Crestwood||-35.348|149.218
+Gwelup||-31.872|115.795
+Orelia||-32.233|115.822
+Mount Claremont||-31.962|115.783
+South Launceston||-41.455|147.146
+Toukley||-33.264|151.538
+Ridgewood||-31.662|115.723
+Tanunda||-34.523|138.960
+Holt||-35.224|149.012
+Hassall Grove||-33.733|150.835
+Graceville||-27.522|152.982
+Loxton||-34.450|140.569
+Forest Lodge||-33.881|151.180
+Rural View||-21.064|149.165
+Glen Alpine||-34.086|150.785
+Shenton Park||-31.956|115.798
+Avoca Beach||-33.468|151.434
+Croydon South||-37.812|145.268
+Cordeaux Heights||-34.440|150.837
+Whitsundays||-20.119|148.913
+North Epping||-33.759|151.092
+North Ipswich||-27.603|152.761
+Tatura||-36.440|145.230
+Drewvale||-27.648|153.055
+Monterey||-33.972|151.148
+Camden South||-34.083|150.695
+Bonogin||-28.139|153.353
+Humpty Doo||-12.584|131.137
+Elizabeth Vale||-34.749|138.668
+Shelley||-32.030|115.887
+Bundall||-28.011|153.405
+Newcomb||-38.166|144.394
+Killarney Heights||-33.775|151.220
+Crace||-35.203|149.107
+Broadwater||-33.663|115.284
+Little Bay||-33.979|151.243
+Murdoch||-32.070|115.838
+Numurkah||-36.088|145.442
+Rasmussen||-19.352|146.723
+Narrandera||-34.748|146.551
+Erskine||-32.557|115.707
+Blackheath||-33.636|150.283
+Port Augusta West||-32.486|137.758
+Elizabeth East||-34.725|138.682
+Meadowbank||-33.817|151.089
+Edgewater||-31.765|115.782
+Maida Vale||-31.952|116.028
+Old Bar||-31.969|152.588
+Woody Point||-27.256|153.104
+Parrearra||-26.712|153.122
+Camillo||-32.113|116.002
+Trevallyn||-41.442|147.105
+Mile End||-34.927|138.570
+Kepnock||-24.876|152.375
+Albion||-37.780|144.817
+Isabella Plains||-35.428|149.088
+Bargo||-34.293|150.578
+Westleigh||-33.712|151.071
+Hoxton Park||-33.931|150.854
+Logan Village||-27.768|153.108
+Semaphore Park||-34.851|138.479
+San Remo||-33.215|151.521
+Munster||-32.136|115.783
+The Basin||-37.850|145.317
+Wyong||-33.283|151.423
+Korumburra||-38.432|145.824
+Glenella||-21.118|149.145
+Manjimup||-34.241|116.146
+Bellerive||-42.876|147.370
+Idalia||-19.307|146.814
+Belair||-34.998|138.621
+Stretton||-27.622|153.066
+Elanora Heights||-33.702|151.280
+Darra||-27.567|152.954
+Busby||-33.911|150.881
+Epsom||-36.717|144.317
+Karalee||-27.565|152.824
+Kawana||-23.339|150.505
+California Gully||-36.729|144.261
+Bidwill||-33.730|150.822
+Spring Farm||-34.069|150.712
+George Town||-41.106|146.826
+Elderslie||-34.055|150.714
+Abbotsbury||-33.870|150.861
+Fullarton||-34.951|138.629
+Westlake||-27.549|152.913
+Narrogin||-32.933|117.178
+Larrakeyah||-12.455|130.832
+Edwardstown||-34.980|138.569
+Barden Ridge||-34.034|151.012
+Broadford||-37.203|145.048
+Forde||-35.168|149.146
+North Turramurra||-33.713|151.146
+Deeragun||-19.247|146.676
+Cockatoo||-37.937|145.494
+Ettalong||-33.513|151.338
+Crawley||-31.984|115.816
+Gillen||-23.709|133.866
+East Gosford||-33.439|151.353
+Ferndale||-32.035|115.922
+Murarrie||-27.463|153.098
+Stockton||-32.909|151.784
+Kalgoorlie||-30.746|121.474
+Whitfield||-16.895|145.733
+Evanston Park||-34.623|138.741
+Mount Coolum||-26.566|153.091
+Bayview Heights||-16.962|145.726
+Armstrong Creek||-38.231|144.374
+Woolloomooloo||-33.870|151.220
+Cobar||-31.497|145.834
+Berri||-34.281|140.600
+Earlville||-16.951|145.733
+Garran||-35.342|149.108
+Stuart Park||-12.449|130.842
+Ardross||-32.027|115.835
+Koongal||-23.369|150.549
+Yallambie||-37.725|145.094
+Victor Harbor||-35.550|138.622
+Upper Caboolture||-27.117|152.883
+Darling Point||-33.871|151.239
+Dalkeith||-31.995|115.800
+Ferryden Park||-34.866|138.562
+Mansfield Park||-34.857|138.552
+Rosebery||-12.510|130.988
+Silverwater||-33.833|151.047
+South Plympton||-34.977|138.556
+North Willoughby||-33.796|151.201
+Drysdale||-38.172|144.570
+Flora Hill||-36.781|144.296
+West Croydon||-34.894|138.559
+Derby||-17.303|123.629
+Tenterfield||-29.049|152.020
+Lowood||-27.466|152.576
+Breakfast Point||-33.843|151.111
+Gordon Park||-27.419|153.025
+Rosehill||-33.820|151.024
+Loftus||-34.045|151.046
+Coromandel Valley||-35.050|138.617
+Upper Kedron||-27.419|152.918
+Clear Island Waters||-28.053|153.398
+North Bendigo||-36.744|144.288
+Wellington||-32.556|148.945
+Bexley North||-33.938|151.114
+Kanwal||-33.253|151.491
+Blackwood||-35.021|138.614
+Farmborough Heights||-34.455|150.813
+Bungendore||-35.254|149.440
+Broadview||-34.876|138.615
+Bridgewater||-42.737|147.228
+Putney||-33.826|151.106
+Tallai||-28.064|153.326
+West Ulverstone||-41.147|146.127
+Latrobe||-41.246|146.425
+Werrington||-33.759|150.753
+North Curl Curl||-33.764|151.297
+Beachmere||-27.128|153.052
+West Launceston||-41.451|147.131
+Bowen Hills||-27.444|153.037
+St Agnes||-34.831|138.711
+Dysart||-22.588|148.349
+Wandina||-28.819|114.635
+New Beith||-27.794|152.884
+Middle Park||-37.851|144.962
+Queanbeyan East||-35.346|149.246
+The Entrance||-33.339|151.498
+Calala||-31.174|150.981
+East Devonport||-41.188|146.387
+Largs Bay||-34.826|138.486
+Manning||-32.016|115.867
+Turner||-35.269|149.125
+Huntfield Heights||-35.155|138.514
+Branyan||-24.913|152.273
+Pialba||-25.287|152.844
+Osborne Park||-31.901|115.811
+Heatley||-19.290|146.754
+Riverhills||-27.559|152.911
+Merimbula||-36.889|149.910
+Hobart city centre||-42.883|147.326
+Koondoola||-31.841|115.867
+Thirlmere||-34.205|150.568
+Swanbourne||-31.969|115.767
+Fig Tree Pocket||-27.528|152.962
+Milperra||-33.939|150.981
+Caves Beach||-33.106|151.644
+Moruya||-35.913|150.081
+Elimbah||-27.017|152.950
+Croydon Park||-34.880|138.568
+Tamborine||-27.883|153.133
+Constitution Hill||-33.793|150.976
+Bellambi||-34.367|150.917
+Faulconbridge||-33.700|150.533
+Westcourt||-16.930|145.753
+Torrensville||-34.920|138.561
+Unley||-34.950|138.600
+Shoalwater||-32.291|115.711
+Legana||-41.366|147.046
+Ridgehaven||-34.821|138.705
+Lismore||-28.814|153.277
+Youngtown||-41.483|147.171
+Shortland||-32.879|151.691
+Tregear||-33.746|150.793
+Ourimbah||-33.314|151.330
+Castletown||-33.832|121.916
+West Leederville||-31.941|115.831
+Scarness||-25.284|152.856
+Mount Austin||-35.137|147.353
+West Moonah||-42.850|147.282
+North St Marys||-33.755|150.784
+Woolooware||-34.046|151.143
+Carrum||-38.083|145.133
+Hackham||-35.155|138.525
+Enmore||-33.901|151.173
+Botanic Ridge||-38.139|145.268
+Kingsville||-37.808|144.879
+Edge Hill||-16.900|145.750
+Gerringong||-34.747|150.828
+Aberfeldie||-37.760|144.897
+Peregian Beach||-26.481|153.096
+Hilton||-32.062|115.780
+Beldon||-31.775|115.763
+Elizabeth Park||-34.710|138.686
+Wooloowin||-27.422|153.042
+Belgrave||-37.911|145.354
+Londonderry||-33.647|150.735
+Kotara||-32.943|151.696
+Whittington||-38.181|144.393
+Wandal||-23.369|150.494
+Kerang||-35.735|143.920
+Landsborough||-26.807|152.961
+Lower Plenty||-37.733|145.117
+Mackay City||-21.145|149.187
+Sandstone Point||-27.084|153.132
+Saratoga||-33.476|151.352
+Kirribilli||-33.849|151.216
+Wacol||-27.583|152.933
+Smithton||-40.846|145.125
+Ballarat North||-37.541|143.866
+Eaglemont||-37.764|145.064
+Nightcliff||-12.383|130.852
+Cloncurry||-20.707|140.513
+Watanobbi||-33.268|151.422
+Port Pirie South||-33.198|138.014
+Wilston||-27.432|153.019
+Denistone||-33.798|151.091
+Suffolk Park||-28.688|153.610
+Bellingen||-30.453|152.899
+Coodanup||-32.552|115.754
+Sawtell||-30.365|153.101
+Launceston city centre||-41.434|147.138
+Buddina||-26.696|153.133
+Oaklands Park||-35.007|138.545
+Dernancourt||-34.862|138.677
+Westbrook||-27.617|151.867
+Ashmont||-35.125|147.332
+Balmoral||-27.453|153.067
+Marion||-35.004|138.553
+West Albury||-36.080|146.892
+Gosford||-33.424|151.344
+Acacia Gardens||-33.732|150.916
+Seaford Meadows||-35.173|138.488
+Noarlunga Downs||-35.150|138.504
+Trafalgar||-38.209|146.153
+Somerset||-41.041|145.831
+Longford||-41.605|147.119
+Pagewood||-33.941|151.211
+Lake Heights||-34.484|150.866
+Dover Heights||-33.871|151.279
+Blacks Beach||-21.055|149.190
+Beechworth||-36.358|146.686
+East Geelong||-38.156|144.372
+Karana Downs||-27.549|152.807
+McLaren Vale||-35.219|138.543
+Pearcedale||-38.203|145.235
+Cooroy||-26.418|152.911
+Bonython||-35.433|149.078
+Theodore||-35.450|149.120
+Pearsall||-31.781|115.818
+Clearview||-34.857|138.613
+Kingsbury||-37.714|145.035
+East Bunbury||-33.336|115.660
+Penguin||-41.123|146.073
+North Gosford||-33.414|151.352
+Anna Bay||-32.781|152.086
+Mowbray||-41.402|147.151
+Park Orchards||-37.777|145.215
+Palm Cove||-16.750|145.667
+Laidley||-27.633|152.393
+Watsonia North||-37.700|145.085
+Munno Para||-34.668|138.701
+Horningsea Park||-33.943|150.845
+Thorneside||-27.488|153.198
+Marian||-21.144|148.942
+Tranmere||-34.906|138.662
+Glenelg East||-34.976|138.530
+Ivanhoe East||-37.773|145.062
+Maleny||-26.760|152.849
+Wonga Park||-37.733|145.267
+Exmouth||-21.931|114.121
+Risdon Park||-33.197|137.994
+Longreach||-23.442|144.249
+Meridan Plains||-26.774|153.062
+Barwon Heads||-38.274|144.489
+Point Clare||-33.444|151.327
+Bateman||-32.055|115.847
+Old Beach||-42.778|147.267
+Mount Lofty||-27.546|151.972
+Eastern Heights||-27.628|152.778
+Hectorville||-34.892|138.659
+Katanning||-33.688|117.558
+West Bathurst||-33.409|149.563
+Mardi||-33.294|151.401
+Silverdale||-33.915|150.610
+Koonawarra||-34.502|150.809
+Proserpine||-20.401|148.580
+Mullumbimby||-28.552|153.500
+Oakden||-34.853|138.643
+East Lindfield||-33.767|151.187
+Whyalla||-33.033|137.565
+Glenelg||-34.981|138.515
+Ashcroft||-33.916|150.900
+Werrington County||-33.746|150.739
+Golden Bay||-32.425|115.761
+Tallebudgera||-28.150|153.433
+Keiraville||-34.417|150.867
+Bittern||-38.333|145.167
+Jan Juc||-38.345|144.295
+Yarrabilba||-27.809|153.112
+Warana||-26.723|153.127
+Ravenswood||-41.416|147.183
+Pennington||-34.858|138.532
+Oxley Vale||-31.063|150.901
+Connolly||-31.749|115.751
+Narellan||-34.043|150.732
+North Balgowlah||-33.786|151.248
+Kings Meadows||-41.470|147.162
+Helena Valley||-31.919|116.040
+Gulfview Heights||-34.795|138.669
+Latham||-35.217|149.031
+Nanango||-26.672|152.002
+Buninyong||-37.650|143.884
+Mundingburra||-19.299|146.794
+Downer||-35.245|149.145
+Gilles Plains||-34.850|138.650
+Parramatta Park||-16.926|145.766
+Darlington||-31.919|116.081
+Largs North||-34.821|138.492
+Shellharbour||-34.583|150.867
+Richlands||-27.596|152.953
+Strathfield South||-33.893|151.083
+Deagon||-27.328|153.061
+Wallaroo||-33.939|137.634
+Fairview Park||-34.800|138.729
+East Mackay||-21.150|149.196
+Charleville||-26.405|146.243
+Lake Haven||-33.243|151.504
+Sussex Inlet||-35.157|150.585
+Nudgee||-27.369|153.085
+Tempe||-33.923|151.160
+Burraneer||-34.056|151.138
+Attwood||-37.670|144.887
+Padstow Heights||-33.967|151.040
+Portarlington||-38.115|144.656
+Dakabin||-27.226|152.991
+Weston||-35.336|149.059
+Elizabeth North||-34.707|138.676
+Woodford||-26.953|152.777
+Canadian||-37.576|143.877
+Monbulk||-37.874|145.426
+Bonnells Bay||-33.110|151.532
+Hammondville||-33.948|150.952
+Hackham West||-35.143|138.514
+Mount Hutton||-32.983|151.670
+Cooks Hill||-32.932|151.771
+Parklea||-33.724|150.918
+Logan Reserve||-27.724|153.090
+Walkley Heights||-34.837|138.644
+Condobolin||-33.089|147.151
+Prairiewood||-33.863|150.905
+Shalvey||-33.727|150.805
+Brompton||-34.894|138.578
+Leppington||-33.970|150.797
+Maddingley||-37.685|144.432
+Glenorie||-33.602|151.009
+Bilgola Plateau||-33.648|151.312
+Silkstone||-27.621|152.788
+Geraldton city centre||-28.778|114.615
+Kareela||-34.013|151.083
+Doonan||-26.440|152.992
+Long Gully||-36.743|144.258
+Spencer Park||-35.005|117.900
+Buff Point||-33.223|151.531
+Blackett||-33.738|150.818
+Clermont||-22.824|147.636
+Lynwood||-32.040|115.929
+Nhulunbuy||-12.182|136.778
+Redhead||-33.012|151.711
+Lockridge||-31.882|115.950
+Sunrise Beach||-26.416|153.103
+Jane Brook||-31.864|116.050
+Eden Hill||-31.889|115.947
+Hermit Park||-19.287|146.800
+Turvey Park||-35.128|147.363
+Rokeby||-42.899|147.449
+Lutwyche||-27.423|153.034
+Riverview||-33.825|151.162
+Wannanup||-32.599|115.645
+Hurstbridge||-37.642|145.194
+Herne Hill||-38.134|144.324
+Quirindi||-31.508|150.679
+McKail||-34.985|117.830
+Blayney||-33.532|149.254
+Windale||-32.993|151.682
+Coonabarabran||-31.277|149.279
+Old Reynella||-35.104|138.534
+Asquith||-33.687|151.116
+Lake Cathie||-31.552|152.855
+Banksia||-33.946|151.143
+Marcoola||-26.584|153.095
+Churchlands||-31.921|115.793
+Woodville South||-34.882|138.535
+Tolland||-35.145|147.352
+East Corrimal||-34.376|150.911
+Evans Head||-29.118|153.431
+Tom Price||-22.694|117.793
+Kidman Park||-34.912|138.527
+Mount Clear||-37.600|143.883
+Rockville||-27.536|151.938
+Rapid Creek||-12.380|130.859
+Budgewoi||-33.234|151.554
+Pottsville Beach||-28.389|153.566
+Mount Gravatt||-27.533|153.083
+Willaston||-34.586|138.741
+North Beach||-31.863|115.756
+Eli Waters||-25.279|152.809
+Brahma Lodge||-34.776|138.653
+Falls Creek||-36.865|147.278
+Lathlain||-31.968|115.906
+Port Fairy||-38.385|142.237
+Paynesville||-37.919|147.719
+Ashbury||-33.898|151.120
+Aroona||-26.782|153.117
+Burns Beach||-31.721|115.721
+Blackbutt||-34.572|150.838
+Harvey||-33.079|115.915
+Stratton||-31.868|116.041
+Aldgate||-35.017|138.733
+West Wyalong||-33.924|147.205
+Bilambil Heights||-28.216|153.484
+Tyabb||-38.250|145.183
+Queenscliff||-33.783|151.285
+Kings Beach||-26.802|153.143
+Gray||-12.490|130.982
+Flynn||-35.206|149.044
+Emu Heights||-33.735|150.649
+Balgowlah Heights||-33.807|151.262
+Rossmoyne||-32.040|115.868
+Miller||-33.921|150.885
+South Guildford||-31.912|115.968
+Ascot Park||-34.992|138.558
+Giralang||-35.211|149.096
+Katherine East||-14.466|132.286
+Brabham||-31.827|115.974
+Colonel Light Gardens||-34.986|138.597
+Oberon||-33.704|149.859
+Rosewater||-34.852|138.522
+Camden||-34.054|150.696
+Geographe||-33.640|115.384
+Leda||-32.268|115.799
+Gateshead||-32.982|151.692
+Werrington Downs||-33.742|150.728
+Plympton Park||-34.981|138.549
+Woombye||-26.661|152.969
+Macquarie Hills||-32.951|151.645
+Holden Hill||-34.852|138.672
+Clare||-33.833|138.611
+Bundaberg South||-24.873|152.360
+North Fremantle||-32.033|115.750
+North Lambton||-32.906|151.706
+South Gladstone||-23.862|151.268
+Surrey Downs||-34.800|138.712
+Banksia Park||-34.810|138.736
+Woodroffe||-12.502|130.980
+Fernvale||-27.455|152.653
+Dean Park||-33.735|150.860
+Bellara||-27.064|153.150
+Clifton Beach||-16.763|145.672
+Chifley||-33.967|151.242
+Slade Point||-21.075|149.225
+Clovelly Park||-35.000|138.571
+Walkerston||-21.161|149.058
+Gooseberry Hill||-31.954|116.049
+Saint Peters||-33.917|151.183
+Meadowbrook||-27.664|153.145
+Pittsworth||-27.716|151.634
+Speers Point||-32.964|151.626
+Gwandalan||-33.135|151.583
+Svensson Heights||-24.886|152.332
+Birchgrove||-33.852|151.182
+Morphettville||-34.989|138.540
+Rochedale||-27.567|153.133
+Tea Tree Gully||-34.817|138.733
+Coolaroo||-37.657|144.935
+New Lambton Heights||-32.925|151.694
+Morisset||-33.108|151.487
+Euroa||-36.756|145.571
+Kealba||-37.737|144.828
+Cooktown||-15.466|145.250
+Lota||-27.469|153.186
+Ooralea||-21.174|149.148
+Bohle Plains||-19.314|146.692
+Tennant Creek||-19.650|134.191
+Bogangar||-28.329|153.569
+Creswick||-37.424|143.895
+Mawson||-35.363|149.099
+North Plympton||-34.958|138.553
+Hawthorndene||-35.022|138.630
+White Hills||-36.729|144.305
+Murrumbateman||-34.972|149.030
+Vincentia||-35.068|150.675
+Para Hills West||-34.805|138.643
+East Hills||-33.961|150.988
+Wamuran||-27.039|152.865
+Mickleham||-37.537|144.902
+Galston||-33.653|151.047
+Sylvania Waters||-34.019|151.109
+Brookvale||-33.761|151.274
+North Booval||-27.604|152.795
+St George||-27.948|148.610
+Embleton||-31.904|115.909
+Farrer||-35.377|149.105
+Lake Illawarra||-34.547|150.856
+St Peters||-34.905|138.623
+Eden||-37.067|149.900
+Heckenberg||-33.908|150.890
+Sadleir||-33.917|150.891
+Gillieston Heights||-32.762|151.529
+Lewisham||-33.897|151.149
+St Ives Chase||-33.704|151.165
+Rivett||-35.347|149.038
+Robinvale||-34.584|142.772
+Queanbeyan West||-35.355|149.204
+Allenstown||-23.394|150.504
+Beresfield||-32.800|151.650
+Ardeer||-37.776|144.801
+Mount Tarcoola||-28.799|114.625
+Jesmond||-32.903|151.691
+Tanilba Bay||-32.747|151.997
+Junortoun||-36.771|144.363
+Waverton||-33.839|151.200
+Gilgandra||-31.712|148.663
+Crib Point||-38.350|145.200
+Ormeau Hills||-27.797|153.257
+Bay View||-33.660|151.299
+Mount Helen||-37.625|143.879
+Birrong||-33.893|151.021
+Pullenvale||-27.523|152.887
+Terry Hills||-33.683|151.233
+St Kilda West||-37.860|144.971
+Old Toongabbie||-33.788|150.969
+Myrtleford||-36.561|146.724
+Briar Hill||-37.706|145.121
+Camden Park||-34.969|138.540
+Phillip||-35.350|149.092
+Koo-Wee-Rup||-38.199|145.491
+Oxley Park||-33.771|150.795
+Brown Hill||-37.547|143.916
+Urunga||-30.497|153.014
+Alfords Point||-33.987|151.025
+Grays Point||-34.059|151.086
+Mount Nasura||-32.138|116.025
+Gwynneville||-34.417|150.887
+Towradgi||-34.387|150.903
+Woodville West||-34.886|138.531
+Mount Helena||-31.876|116.210
+North Manly||-33.776|151.269
+Glendale||-32.932|151.641
+Duffy||-35.335|149.032
+Melba||-35.210|149.054
+West Lakes Shore||-34.860|138.490
+Leederville||-31.936|115.842
+Notting Hill||-37.905|145.143
+Trinity Park||-16.807|145.705
+Jamboree Heights||-27.556|152.934
+North Geelong||-38.110|144.351
+South Fremantle||-32.069|115.755
+Bakewell||-12.497|130.993
+Miners Rest||-37.481|143.801
+Invermay||-41.420|147.134
+Summerhill||-41.467|147.128
+Eimeo||-21.038|149.176
+Coconut Grove||-12.396|130.852
+Taperoo||-34.804|138.496
+Bulgarra||-20.726|116.857
+South Turramurra||-33.749|151.113
+Newcastle city centre||-32.929|151.777
+Trott Park||-35.076|138.542
+West Ballina||-28.862|153.533
+Currumbin||-28.136|153.482
+Braitling||-23.680|133.869
+Wilton||-34.241|150.698
+Bonny Hills||-31.591|152.839
+Samford Valley||-27.373|152.867
+Thabeban||-24.900|152.350
+Home Hill||-19.659|147.412
+Lyons||-35.341|149.074
+Kuranda||-16.820|145.638
+Hove||-35.008|138.521
+Lewiston||-34.604|138.591
+Malak||-12.393|130.904
+Tura Beach||-36.864|149.930
+Thursday Island||-10.583|142.219
+Shoalhaven Heads||-34.851|150.745
+Essendon North||-37.742|144.905
+Austral||-33.927|150.808
+Airds||-34.086|150.833
+Pitt Town||-33.587|150.859
+Yowie Bay||-34.051|151.102
+Moulden||-12.506|130.973
+Mount Riverview||-33.731|150.635
+Mundaring||-31.902|116.168
+Wilberforce||-33.563|150.838
+Rochester||-36.364|144.701
+Page||-35.239|149.050
+Royal Park||-34.874|138.512
+Gowrie||-35.412|149.109
+Taroona||-42.945|147.348
+Woodberry||-32.793|151.677
+Wheeler Heights||-33.731|151.280
+Herston||-27.445|153.019
+Higgins||-35.232|149.027
+Hawker||-35.247|149.037
+Seacombe Gardens||-35.023|138.546
+Ipswich||-27.623|152.761
+Richardson||-35.428|149.114
+Tiwi||-12.359|130.878
+Barmera||-34.256|140.461
+Glandore||-34.962|138.568
+North Toowoomba||-27.544|151.961
+South Yunderup||-32.585|115.780
+Hunterview||-32.543|151.177
+East Side||-23.692|133.893
+Charnwood||-35.200|149.034
+Deakin||-35.319|149.103
+Harrington||-31.883|152.659
+Warrawee||-33.729|151.121
+Brookdale||-32.167|116.002
+Geilston Bay||-42.830|147.346
+Lake Wendouree||-37.550|143.847
+Bundaberg West||-24.873|152.336
+Kilsyth South||-37.820|145.316
+Wandin North||-37.783|145.433
+Yarralumla||-35.300|149.106
+Pasadena||-35.003|138.589
+Parap||-12.431|130.841
+East Killara||-33.755|151.182
+Walkervale||-24.883|152.359
+Lakelands||-32.472|115.773
+Ellen Grove||-27.615|152.944
+Bolwarra Heights||-32.701|151.585
+Ballan||-37.600|144.229
+Withers||-33.368|115.630
+Waratah West||-32.900|151.712
+Woodville||-34.877|138.543
+Kapunda||-34.339|138.916
+Woori Yallock||-37.781|145.538
+Goodwood||-34.951|138.592
+Gaythorne||-27.417|152.983
+South Townsville||-19.266|146.833
+Two Rocks||-31.500|115.587
+Hughes||-35.333|149.095
+Chelmer||-27.513|152.975
+Bordertown||-36.308|140.772
+Hackett||-35.249|149.164
+Gloucester||-32.008|151.963
+White Gum Valley||-32.060|115.771
+Para Vista||-34.821|138.661
+Cardiff||-32.942|151.654
+Castlecrag||-33.800|151.223
+Eden Hills||-35.021|138.596
+Yorkeys Knob||-16.803|145.721
+Smithfield Plains||-34.676|138.678
+Chiswick||-33.850|151.138
+Terranora||-28.238|153.501
+Fisher||-35.361|149.057
+North Warrandyte||-37.729|145.216
+Risdon Vale||-42.812|147.357
+Windradyne||-33.405|149.545
+Angle Vale||-34.641|138.646
+Djugun||-17.954|122.228
+Port Noarlunga||-35.148|138.471
+Waroona||-32.843|115.922
+Noraville||-33.268|151.554
+Yarra Glen||-37.658|145.374
+Redan||-37.576|143.839
+Merredin||-31.481|118.274
+Scullin||-35.235|149.039
+Daw Park||-34.990|138.584
+Sorell||-42.782|147.563
+Twin Waters||-26.634|153.081
+Tenambit||-32.740|151.613
+Fadden||-35.405|149.117
+St Helena||-37.690|145.123
+Driver||-12.486|130.975
+Stoneville||-30.867|121.767
+Middle Swan||-31.850|116.017
+Elizabeth South||-34.732|138.662
+Greenacres||-34.869|138.628
+Wadalba||-33.272|151.465
+North Wollongong||-34.406|150.898
+Weipa||-12.623|141.879
+Woronora Heights||-34.036|151.027
+Hollywell||-27.901|153.396
+Myrtle Bank||-34.961|138.634
+Rosewood||-27.634|152.589
+Middlemount||-22.812|148.699
+Park Holme||-34.994|138.553
+Pomona||-26.367|152.856
+Araluen||-23.696|133.854
+Saint Helena||-37.700|145.133
+Greta||-32.678|151.389
+St. Georges Basin||-35.090|150.598
+Tootgarook||-38.378|144.850
+Dover Gardens||-35.024|138.537
+Glossodia||-33.536|150.774
+Connells Point||-33.988|151.091
+Deloraine||-41.525|146.657
+Salter Point||-32.024|115.866
+Windaroo||-27.746|153.193
+Gulliver||-19.288|146.777
+Forresters Beach||-33.407|151.476
+Elliminyt||-38.371|143.580
+Munruben||-27.746|153.031
+Railway Estate||-19.276|146.820
+Hewett||-34.578|138.752
+Tea Gardens||-32.664|152.154
+Joyner||-27.276|152.945
+Cardiff South||-32.955|151.664
+Culburra Beach||-34.928|150.758
+Burswood||-31.959|115.904
+Midway Point||-42.795|147.529
+Dharruk||-33.748|150.816
+Heathwood||-27.634|152.988
+Bedfordale||-32.174|116.050
+Diggers Rest||-37.626|144.719
+Bundaberg East||-24.859|152.380
+Davidson||-33.743|151.201
+Bayonet Head||-34.973|117.934
+Leschenault||-33.245|115.725
+Wandi||-32.194|115.876
+Wollongbar||-28.818|153.397
+Heatherton||-37.967|145.100
+Kurralta Park||-34.951|138.567
+Mangerton||-34.437|150.872
+Wright||-35.322|149.035
+Dayton||-31.853|115.975
+Yakamia||-35.004|117.878
+Beaconsfield Upper||-37.994|145.414
+Soldiers Hill||-37.550|143.859
+Bridgetown||-33.962|116.136
+Bourkelands||-35.156|147.347
+Cedar Vale||-27.889|153.029
+Cook||-35.260|149.066
+Gowanbrae||-37.708|144.891
+Coonamble||-30.954|148.389
+Russell Island||-27.649|153.381
+Tolga||-17.186|145.477
+North Wonthaggi||-38.578|145.593
+St Marys||-35.004|138.580
+Brendale||-27.321|152.984
+Kadina||-33.965|137.716
+Westdale||-31.091|150.857
+Hobartville||-33.604|150.743
+Semaphore||-34.839|138.482
+Woodbine||-34.046|150.821
+Hahndorf||-35.029|138.808
+Niagara Park||-33.376|151.349
+Mudjimba||-26.615|153.099
+Kearns||-34.022|150.801
+Glen Forrest||-31.919|116.107
+Bundanoon||-34.657|150.296
+Waikerie||-34.182|139.986
+Maclean||-29.458|153.198
+Gilmore||-35.420|149.135
+Casuarina||-28.300|153.571
+Uralla||-30.641|151.501
+Howlong||-35.982|146.632
+Yarrawarrah||-34.054|151.036
+Korora||-30.246|153.115
+Bedford Park||-35.022|138.568
+Fannie Bay||-12.423|130.836
+Seventeen Mile Rocks||-27.551|152.959
+Glen Eden||-23.897|151.271
+Rosetta||-42.821|147.253
+Old Guildford||-33.864|150.984
+Mannum||-34.915|139.303
+Blackalls Park||-32.999|151.580
+McKellar||-35.218|149.077
+Edgecliff||-33.880|151.237
+Port Noarlunga South||-35.174|138.469
+Burnett Heads||-24.765|152.413
+Huonville||-43.031|147.048
+Trigg||-31.869|115.757
+Moore Park Beach||-24.711|152.209
+Hurstville Grove||-33.980|151.090
+Keilor Park||-37.720|144.854
+Zilzie||-23.289|150.798
+Donnybrook||-33.571|115.824
+Wangi Wangi||-33.072|151.598
+Copacabana||-33.487|151.436
+Merbein||-34.168|142.066
+Gidgegannup||-31.754|116.187
+Googong||-35.439|149.213
+Fern Bay||-32.864|151.813
+Kalkie||-24.844|152.385
+Berriedale||-42.817|147.250
+Berry||-34.775|150.694
+Greenmount||-31.901|116.049
+Seaview Downs||-35.037|138.538
+Lightning Ridge||-29.427|147.979
+Hill Top||-34.348|150.495
+Macleay Island||-27.611|153.360
+Fulham||-34.927|138.514
+Tocumwal||-35.812|145.569
+Narooma||-36.218|150.132
+Garbutt||-19.266|146.782
+Currajong||-19.276|146.779
+McCrae||-38.350|144.928
+Bungarribee||-33.777|150.868
+Macquarie||-35.251|149.064
+Windang||-34.533|150.867
+Madora Bay||-32.470|115.753
+Kanimbla||-16.923|145.722
+Macksville||-30.708|152.920
+Stirling North||-32.480|137.838
+Lane Cove West||-33.816|151.151
+Wooroloo||-31.804|116.313
+O’Halloran Hill||-35.067|138.550
+Denmark||-34.961|117.353
+Port Pirie West||-33.178|137.999
+Toorak Gardens||-34.935|138.636
+Wilsonton Heights||-27.532|151.924
+Burradoo||-34.503|150.409
+Daylesford||-37.341|144.143
+Wondunna||-25.318|152.859
+Claymore||-34.046|150.811
+Kalbarri||-27.710|114.165
+Airlie Beach||-20.268|148.715
+Wickham||-20.675|117.138
+Henley Beach South||-34.926|138.496
+Oakford||-32.201|115.934
+Nullagine||-21.890|120.111
+Appin||-34.203|150.786
+Booval||-27.613|152.789
+Manifold Heights||-38.138|144.334
+Gunn||-12.488|130.993
+Yarrabah||-16.995|145.897
+Spotswood||-37.830|144.885
+Pimlico||-19.282|146.788
+Crookwell||-34.459|149.471
+Eschol Park||-34.030|150.810
+Alexandra||-37.191|145.711
+Moffat Beach||-26.790|153.140
+Research||-37.700|145.183
+Chapman||-35.356|149.037
+Parkhurst||-23.300|150.517
+Jandakot||-32.102|115.871
+Mount Buller||-37.146|146.437
+Sinagra||-31.743|115.806
+Sunshine Beach||-26.406|153.108
+Molong||-33.092|148.870
+Bellevue Heights||-35.030|138.583
+Torrens Park||-34.976|138.610
+Whitebridge||-32.974|151.716
+Cooloola Cove||-25.986|152.994
+Eynesbury||-37.800|144.575
+Lemon Tree Passage||-32.730|152.039
+Dickson||-35.251|149.139
+Ashby||-31.733|115.798
+Bright||-36.730|146.960
+Battery Hill||-26.779|153.129
+Moana||-35.194|138.476
+Elizabeth Hills||-33.899|150.848
+Holder||-35.334|149.046
+Walcha||-30.985|151.593
+Sellicks Beach||-35.339|138.447
+Lawson||-33.721|150.430
+Bonville||-30.383|153.060
+Menora||-31.919|115.862
+Rushcutters Bay||-33.875|151.228
+Lansvale||-33.901|150.951
+Waramanga||-35.353|149.062
+Millbank||-24.875|152.322
+Tatton||-35.160|147.359
+Minyama||-26.696|153.124
+Yarra Junction||-37.782|145.614
+McGraths Hill||-33.616|150.834
+Boonah||-27.997|152.681
+Agnes Water||-24.212|151.904
+Harlaxton||-27.533|151.967
+Kensington Park||-34.920|138.654
+The Oaks||-34.080|150.570
+Manilla||-30.747|150.720
+Palm Island||-18.736|146.578
+Whyalla Playford||-33.028|137.562
+Two Wells||-34.593|138.514
+Gulgong||-32.363|149.532
+Millner||-12.392|130.863
+Pearce||-31.667|116.017
+Charmhaven||-33.227|151.503
+Stratford||-37.963|147.083
+Woodside||-34.954|138.879
+Beaumont||-34.949|138.662
+Castle Cove||-33.787|151.209
+Spence||-35.199|149.064
+North Hobart||-42.874|147.316
+Turrella||-33.930|151.142
+Hannans||-30.719|121.455
+Kin Kora||-23.877|151.247
+Forestdale||-27.663|153.004
+Westbourne Park||-34.972|138.595
+Point Lonsdale||-38.282|144.611
+Ottoway||-34.848|138.536
+Grenfell||-33.895|148.164
+Glenside||-34.943|138.634
+Park Ridge||-27.717|153.033
+Clarence Park||-34.964|138.581
+Halekulani||-33.219|151.553
+Alfred Cove||-32.033|115.813
+Sutton||-35.167|149.250
+Weetangera||-35.250|149.050
+Lobethal||-34.905|138.875
+Finley||-35.655|145.571
+Anglesea||-38.407|144.186
+York||-31.888|116.768
+Bringelly||-33.933|150.733
+Bensville||-33.498|151.381
+Henley Brook||-31.814|115.988
+Onkaparinga Hills||-35.135|138.567
+Leonay||-33.765|150.648
+Novar Gardens||-34.966|138.533
+Travancore||-37.781|144.935
+Willmot||-33.725|150.793
+Mollymook Beach||-35.330|150.472
+Austinmer||-34.305|150.933
+Gawler South||-34.607|138.744
+South Brighton||-35.028|138.528
+Lancefield||-37.277|144.736
+Tully||-17.933|145.923
+Mannering Park||-33.158|151.535
+Beverley Park||-33.977|151.134
+Cumberland Park||-34.972|138.587
+Waterways||-38.015|145.131
+Warrane||-42.855|147.383
+Mount Nelson||-42.921|147.321
+Glendalough||-31.920|115.819
+Summerland Point||-33.141|151.566
+East Ryde||-33.810|151.132
+Elizabeth Grove||-34.735|138.669
+Woodville North||-34.872|138.543
+Aberdare||-32.841|151.382
+Warrimoo||-33.717|150.600
+Curl Curl||-33.769|151.289
+Bunyip||-38.098|145.716
+Gilston||-28.033|153.300
+Bellamack||-12.517|130.984
+Wulagi||-12.383|130.895
+Rankin Park||-32.925|151.680
+Saint Leonards||-38.171|144.718
+Woodville Gardens||-34.868|138.548
+Kensington Gardens||-34.926|138.661
+Kahibah||-32.962|151.713
+Cremorne Point||-33.840|151.227
+Capel||-33.558|115.563
+Yalyalup||-33.675|115.414
+Murgon||-26.242|151.940
+Seacliff Park||-35.030|138.531
+Dodges Ferry||-42.853|147.623
+Muirhead||-12.359|130.894
+Empire Bay||-33.494|151.363
+Norville||-24.893|152.341
+Tin Can Bay||-25.919|153.003
+Wyee||-33.183|151.488
+Holloways Beach||-16.842|145.739
+Mount Ommaney||-27.546|152.932
+Warracknabeal||-36.253|142.393
+Lutana||-42.835|147.312
+Cartwright||-33.925|150.890
+Kenmore Hills||-27.504|152.932
+East Ipswich||-27.606|152.772
+Hay||-34.509|144.843
+Yandina||-26.562|152.956
+Alice River||-19.334|146.614
+Chain Valley Bay||-33.172|151.571
+Birmingham Gardens||-32.894|151.690
+Davistown||-33.486|151.362
+Lauderdale||-42.914|147.487
+Kuluin||-26.658|153.056
+Acton||-35.278|149.118
+Jewells||-33.014|151.683
+Holmview||-27.716|153.170
+Mount Stuart||-42.872|147.302
+Hemmant||-27.448|153.132
+Craigburn Farm||-35.040|138.605
+Cohuna||-35.807|144.219
+South Kempsey||-31.123|152.833
+New Gisborne||-37.461|144.599
+Medina||-32.234|115.799
+Holtze||-12.448|131.006
+Waggrakine||-28.719|114.639
+Rutherglen||-36.054|146.462
+Gembrook||-37.953|145.555
+Vasse||-33.693|115.268
+Maningrida||-12.048|134.229
+Piccadilly||-30.743|121.464
+Huntly||-36.665|144.334
+Beveridge||-37.483|144.983
+Launching Place||-37.781|145.568
+North Coogee||-32.095|115.760
+Seville||-37.798|145.488
+Plenty||-37.667|145.117
+Peakhurst Heights||-33.977|151.056
+Baranduda||-36.191|146.954
+Aranda||-35.258|149.080
+Vincent||-19.283|146.765
+Anula||-12.391|130.890
+Scottsdale||-41.158|147.517
+Mulwala||-35.985|146.005
+Park Grove||-41.055|145.882
+Milton||-27.470|153.003
+Dudley||-32.994|151.722
+Centennial Park||-33.898|151.234
+Bardwell Valley||-33.933|151.137
+Millbridge||-33.306|115.735
+Chambers Flat||-27.748|153.078
+Belgian Gardens||-19.245|146.795
+Wadeye||-14.238|129.522
+Underdale||-34.918|138.547
+Panorama||-34.991|138.599
+Catalina||-35.730|150.185
+Moonta Bay||-34.050|137.567
+Clarence Gardens||-34.975|138.580
+Telarah||-32.729|151.535
+Sydney Olympic Park||-33.850|151.068
+Abermain||-32.807|151.428
+Emerald Beach||-30.164|153.182
+Marden||-34.896|138.638
+Tara||-27.276|150.457
+Lovely Banks||-38.067|144.333
+Quarry Hill||-36.776|144.280
+Willunga||-35.271|138.554
+Serpentine||-32.361|115.977
+Isaacs||-35.369|149.116
+Esperance||-33.859|121.892
+Waterford||-32.016|115.887
+Canowindra||-33.562|148.664
+Felixstow||-34.889|138.647
+Emu Park||-23.257|150.827
+Regency Downs||-27.534|152.440
+McMahons Point||-33.845|151.203
+Edmondson Park||-33.957|150.861
+Kemps Creek||-33.881|150.788
+Payneham||-34.897|138.641
+Evanston||-34.617|138.734
+Yulara||-25.241|130.989
+Hadspen||-41.501|147.074
+Liberty Grove||-33.841|151.084
+Innes Park||-24.868|152.480
+Rosenthal Heights||-28.240|152.013
+Kurnell||-34.011|151.205
+Parkerville||-31.875|116.138
+Eglinton||-33.377|149.547
+Emerton||-33.744|150.806
+Vale Park||-34.886|138.627
+Marmion||-31.842|115.757
+Sandy Beach||-30.147|153.192
+West Wallsend||-32.900|151.583
+Moura||-24.572|149.967
+Goolwa||-35.502|138.782
+Burrum Heads||-25.185|152.613
+Hotham Heights||-36.993|147.152
+Kirkwood||-23.903|151.235
+Coniston||-34.450|150.883
+Gelorup||-33.424|115.641
+Bardwell Park||-33.935|151.126
+Golden Point||-37.575|143.869
+Jacana||-37.688|144.911
+Freeling||-34.454|138.809
+Nyngan||-31.564|147.194
+Denistone East||-33.796|151.097
+Highgate||-31.940|115.870
+Estella||-35.073|147.357
+Blairgowrie||-38.361|144.780
+Eumundi||-26.477|152.951
+North Brighton||-35.003|138.522
+East Kurrajong||-33.505|150.794
+Terang||-38.241|142.921
+Glenelg South||-34.990|138.514
+Katherine||-14.465|132.263
+Sapphire Beach||-30.226|153.136
+Austins Ferry||-42.767|147.250
+Jindera||-35.955|146.889
+Tuross Head||-36.053|150.133
+Galiwinku||-12.028|135.565
+Balnarring||-38.367|145.133
+Cringila||-34.471|150.868
+Chuwar||-27.566|152.778
+Meringandan West||-27.416|151.887
+Milsons Point||-33.846|151.212
+Bonnet Bay||-34.010|151.053
+Melrose Park||-34.983|138.575
+Pacific Paradise||-26.618|153.078
+Caravonica||-16.871|145.681
+Charters Towers City||-20.078|146.263
+Orbost||-37.696|148.457
+Sunset||-20.710|139.508
+Taranganba||-23.144|150.751
+Virginia||-27.383|153.067
+Larapinta||-23.693|133.831
+Bungalow||-16.939|145.756
+Nhill||-36.333|141.650
+Kyogle||-28.623|152.997
+Birtinya||-26.743|153.119
+Torrens||-35.372|149.088
+Battery Point||-42.890|147.333
+Salisbury Park||-34.762|138.670
+Woronora||-34.024|151.039
+Toogoom||-25.256|152.690
+Pioneer||-20.720|139.508
+Hayborough||-35.531|138.650
+Dayboro||-27.196|152.823
+Coolamon||-34.816|147.196
+Callala Bay||-34.997|150.723
+North Avoca||-33.456|151.435
+Risdon Park South||-33.211|137.995
+Marrara||-12.400|130.893
+Mirboo North||-38.401|146.161
+Berkshire Park||-33.673|150.775
+Brookwater||-27.661|152.897
+Usher||-33.380|115.629
+Llanarth||-33.397|149.551
+Walgett||-30.025|148.116
+Baxter||-38.200|145.150
+Wagaman||-12.381|130.885
+Black Hill||-37.550|143.867
+Magnetic Island||-19.155|146.849
+Coober Pedy||-29.014|134.755
+Lismore Heights||-28.801|153.300
+Kalinga||-27.410|153.051
+Sadadeen||-23.704|133.900
+Kootingal||-31.059|151.054
+Alawa||-12.380|130.873
+Coldstream||-37.725|145.378
+Athol Park||-34.856|138.543
+Ceduna||-32.127|133.673
+Nowra Hill||-34.928|150.572
+Clyde||-38.133|145.333
+Camden Haven||-31.645|152.795
+Marino||-35.045|138.512
+Millswood||-34.955|138.589
+Mossman||-16.463|145.371
+Gumdale||-27.492|153.153
+Tingira Heights||-32.997|151.670
+East Launceston||-41.438|147.151
+Willow Vale||-27.845|153.263
+Lower Mitcham||-34.977|138.605
+Yarram||-38.565|146.676
+Wee Waa||-30.227|149.440
+Dicky Beach||-26.784|153.138
+Townview||-20.733|139.505
+Nailsworth||-34.884|138.606
+Princes Hill||-37.782|144.967
+Karawara||-32.009|115.881
+Gowrie Junction||-27.483|151.883
+Mackenzie||-27.544|153.121
+Lammermoor||-23.161|150.761
+Port Elliot||-35.530|138.679
+Little Hampton||-35.042|138.864
+Bowenfels||-33.483|150.134
+Longueville||-33.833|151.165
+Eumemmerring||-37.998|145.248
+Bolton Point||-33.002|151.610
+Angaston||-34.501|139.046
+Telina||-23.888|151.254
+The Rocks||-33.859|151.208
+One Mile||-27.629|152.738
+Cundletown||-31.894|152.521
+Tarrawanna||-34.382|150.888
+Maitland city centre||-32.733|151.553
+Lower Chittering||-31.583|116.117
+St Helens||-41.320|148.239
+Spalding||-28.735|114.637
+Carnes Hill||-33.938|150.849
+Pegs Creek||-20.738|116.833
+Johnston||-12.488|131.012
+North Boambee Valley||-30.313|153.069
+Tecoma||-37.903|145.345
+Brunswick Heads||-28.540|153.546
+Kogarah Bay||-33.980|151.121
+Balaklava||-34.145|138.411
+Cooroibah||-26.363|152.986
+Miles||-26.658|150.188
+Cobbitty||-34.016|150.679
+Gayndah||-25.625|151.611
+Bourke||-30.090|145.936
+Lamington||-30.734|121.462
+Orana||-34.996|117.859
+Heddon Greta||-32.802|151.513
+Brentwood||-32.043|115.852
+Glen Osmond||-34.960|138.649
+East Bendigo||-36.742|144.319
+Sturt||-35.023|138.555
+Koroit||-38.292|142.367
+Aberdeen||-32.166|150.890
+Dundowran Beach||-25.269|152.762
+Springdale Heights||-36.031|146.948
+Shorewell Park||-41.070|145.877
+Acton Park||-42.879|147.485
+Cedar Grove||-27.867|152.983
+Jubilee Pocket||-20.288|148.729
+Bellbird||-32.860|151.319
+Nakara||-12.371|130.877
+Dutton Park||-27.497|153.028
+Glenunga||-34.950|138.638
+Malanda||-17.352|145.595
+Banjup||-32.142|115.887
+Wyongah||-33.275|151.489
+Cambridge Gardens||-33.738|150.721
+Greenway||-35.418|149.067
+Warburton||-37.754|145.690
+Longwarry||-38.113|145.768
+Guyra||-30.217|151.668
+Guildford||-31.900|115.967
+Buxton||-34.260|150.533
+Chigwell||-42.809|147.245
+Moonee Beach||-30.206|153.153
+Calista||-32.241|115.798
+Chittaway Bay||-33.328|151.430
+Bangalow||-28.686|153.522
+Denham Court||-33.983|150.846
+Dungog||-32.404|151.752
+North Wahroonga||-33.705|151.123
+Deebing Heights||-27.667|152.749
+Goolwa Beach||-35.505|138.773
+Macedon||-37.420|144.562
+South Bowenfels||-33.517|150.117
+Linden Park||-34.943|138.647
+Glenning Valley||-33.354|151.426
+Lyndoch||-34.601|138.891
+Wondai||-26.318|151.872
+Moil||-12.389|130.881
+Fraser||-35.192|149.045
+Freemans Reach||-33.558|150.796
+Branxton||-32.655|151.351
+Shoal Bay||-32.722|152.175
+Kingston Beach||-42.980|147.319
+Desert Springs||-23.716|133.888
+Coppabella||-21.947|148.300
+Heyfield||-37.981|146.786
+Wallerawang||-33.411|150.065
+Clarence Town||-32.584|151.778
+Reynella East||-35.092|138.557
+Westbury||-41.529|146.839
+Wandana Heights||-38.176|144.304
+Woorim||-27.069|153.204
+South Kingsville||-37.830|144.871
+Oakville||-33.616|150.880
+Colebee||-33.728|150.847
+Mount Morgan||-23.645|150.389
+Barton||-35.305|149.141
+Warabrook||-32.889|151.715
+Grasmere||-34.054|150.666
+Dalmeny||-36.166|150.129
+The Gemfields||-23.530|147.797
+Myaree||-32.040|115.818
+Cabarita||-33.847|151.116
+Bilinga||-28.167|153.517
+Mount Richon||-32.173|116.021
+Forrest||-35.315|149.129
+Mayfield West||-32.892|151.727
+Crafers||-35.000|138.700
+Winchelsea||-38.245|143.983
+Wattleglen||-37.667|145.183
+Glynde||-34.896|138.653
+McCracken||-35.536|138.631
+Port Sorell||-41.167|146.553
+Osborne||-34.798|138.498
+Curra||-26.067|152.583
+Black Forest||-34.960|138.577
+Largs||-32.700|151.600
+Georgetown||-32.908|151.731
+Yeerongpilly||-27.531|153.009
+Kilcoy||-26.943|152.565
+Seacliff||-35.035|138.523
+Seaholme||-37.864|144.845
+Tongala||-36.255|144.956
+Nagambie||-36.785|145.154
+Balmain East||-33.857|151.193
+Garden Suburb||-32.944|151.681
+Orchard Hills||-33.782|150.711
+Glenalta||-35.008|138.626
+Carrington||-32.915|151.764
+Gladstone Central||-23.843|151.249
+Gleneagle||-27.933|152.983
+Bahrs Scrub||-27.733|153.167
+Bunya||-27.369|152.943
+Samson||-32.070|115.798
+Queenstown||-34.861|138.510
+Currumbin Valley||-28.208|153.394
+Wanguri||-12.371|130.888
+Bundeena||-34.084|151.150
+Blackwall||-33.503|151.328
+Whyalla Jenkins||-33.022|137.513
+Mulgoa||-33.838|150.650
+Busselton city cenre||-33.651|115.349
+The Hill||-32.931|151.778
+Gailes||-27.611|152.913
+Point Frederick||-33.440|151.343
+Hazelwood Park||-34.939|138.659
+East Innisfail||-17.533|146.035
+Malua Bay||-35.794|150.228
+South Nowra||-34.903|150.598
+Shorncliffe||-27.328|153.082
+Dennington||-38.355|142.434
+Jacobs Well||-27.780|153.362
+Allenby Gardens||-34.898|138.554
+Rathmines||-33.038|151.584
+Floraville||-33.011|151.665
+Healy||-20.746|139.500
+Sandford||-42.933|147.500
+Evanston Gardens||-34.623|138.722
+Nathalia||-36.058|145.204
+Brooklyn||-37.816|144.841
+Rosslea||-19.299|146.798
+Blacksmiths||-33.072|151.655
+Kingsthorpe||-27.476|151.814
+Withcott||-27.554|152.024
+Horsley Park||-33.843|150.849
+South Lismore||-28.816|153.256
+Moora||-30.640|116.004
+Islington||-32.914|151.747
+Marleston||-34.948|138.560
+Kingscote||-35.656|137.639
+O'Sullivan Beach||-35.119|138.473
+Redbank||-27.600|152.867
+Denman||-32.388|150.689
+Mount Crosby||-27.539|152.806
+Rangeway||-28.787|114.631
+Oakdale||-34.079|150.513
+Barooga||-35.906|145.696
+East Branxton||-32.654|151.366
+Katherine South||-14.468|132.258
+Batehaven||-35.738|150.198
+Mitchell||-33.427|149.557
+Kiara||-31.882|115.939
+Cowaramup||-33.850|115.104
+Tumbarumba||-35.778|148.012
+Coombs||-35.316|149.039
+Hillman||-32.283|115.764
+Millars Well||-20.742|116.817
+Alberton||-34.859|138.521
+Upper Burnie||-41.071|145.900
+Wayville||-34.945|138.591
+Werribee South||-37.947|144.717
+Jingili||-12.389|130.873
+Marks Point||-33.056|151.650
+Miandetta||-41.196|146.353
+Fitzroy Crossing||-18.197|125.567
+Chidlow||-31.861|116.272
+West Rockhampton||-23.379|150.482
+Wattle Park||-34.925|138.675
+Wyreema||-27.656|151.855
+Craignish||-25.283|152.724
+Herbert||-12.534|131.162
+Luddenham||-33.879|150.689
+Willoughby East||-33.798|151.205
+Jurien Bay||-30.306|115.038
+Bellfield||-37.753|145.038
+Cobden||-38.329|143.075
+Buccan||-27.750|153.133
+Yackandandah||-36.314|146.840
+Ludmilla||-12.420|130.855
+Lower King||-34.958|117.938
+Netley||-34.949|138.550
+Kambalda West||-31.202|121.631
+Corindi Beach||-30.017|153.186
+College Grove||-33.376|115.659
+Foster||-38.653|146.201
+Paraburdoo||-23.204|117.670
+Garfield||-38.090|145.675
+Halls Creek||-18.225|127.666
+Park Ridge South||-27.727|153.033
+Woodville Park||-34.887|138.546
+Highvale||-27.372|152.802
+Clunes||-37.295|143.786
+Campbells Creek||-37.087|144.202
+Raworth||-32.733|151.617
+Esk||-27.239|152.422
+Shearwater||-41.157|146.532
+Gundagai||-35.064|148.104
+Invermay Park||-37.531|143.858
+Keilor Lodge||-37.700|144.803
+Taren Point||-34.019|151.118
+Olinda||-37.850|145.367
+Kooralbyn||-28.080|152.840
+Barnsley||-32.933|151.583
+Kensington Grove||-27.533|152.472
+Tumby Bay||-34.377|136.101
+Teesdale||-38.033|144.050
+Mount Kuring-Gai||-33.642|151.129
+Wongaling Beach||-17.913|146.096
+Holbrook||-35.721|147.316
+Tieri||-23.038|148.345
+Clemton Park||-33.926|151.104
+Chinderah||-28.255|153.537
+Murray||-19.318|146.795
+Wamboin||-35.251|149.333
+Renown Park||-34.892|138.577
+Granton||-42.751|147.228
+Dimboola||-36.456|142.033
+Batemans Bay||-35.707|150.175
+Cossack||-14.456|132.175
+Bellevue||-31.901|116.028
+Sheldon||-27.584|153.200
+Heywood||-38.133|141.629
+Tathra||-36.731|149.983
+Tailem Bend||-35.252|139.455
+Nelly Bay||-19.158|146.850
+Revesby Heights||-33.967|151.018
+Denham||-25.927|113.533
+Gulmarrad||-29.487|153.233
+Romaine||-41.099|145.894
+Coolbinia||-31.915|115.849
+Voyager Point||-33.959|150.974
+Tamarama||-33.898|151.271
+Dulwich||-34.937|138.627
+Avondale||-34.517|150.750
+Birkenhead||-34.837|138.498
+Drayton||-27.600|151.901
+Tighes Hill||-32.907|151.751
+Mira Mar||-35.015|117.901
+Mayfield East||-32.900|151.750
+Ramsgate Beach||-33.985|151.146
+Crescent Head||-31.189|152.973
+Cape Woolamai||-38.543|145.344
+Broulee||-35.855|150.174
+Primbee||-34.504|150.880
+Oonoonba||-19.297|146.821
+Barcaldine||-23.554|145.285
+Tallebudgera Valley||-28.193|153.355
+Tarro||-32.800|151.667
+Fingal Bay||-32.750|152.171
+Catherine Field||-34.004|150.773
+Wallacia||-33.866|150.640
+Hyde Park||-34.955|138.601
+Pine Mountain||-27.550|152.700
+Kilkenny||-34.879|138.553
+Port Willunga||-35.262|138.464
+Boambee||-30.340|153.068
+Boorowa||-34.437|148.716
+Turners Beach||-41.161|146.232
+Jilliby||-33.226|151.417
+Yarragon||-38.205|146.061
+Rosedale||-38.155|146.789
+Dolls Point||-33.993|151.145
+Spreyton||-41.235|146.351
+Dora Creek||-33.081|151.497
+Childers||-25.237|152.279
+Mount Keira||-34.397|150.853
+Selby||-37.917|145.383
+Llandilo||-33.713|150.746
+Jamestown||-33.205|138.605
+Peppermint Grove||-31.999|115.768
+Cranbourne South||-38.135|145.240
+Belgrave South||-37.933|145.333
+Yennora||-33.862|150.969
+Casterton||-37.585|141.403
+Coal Point||-33.042|151.612
+Cardwell||-18.267|146.028
+Braidwood||-35.441|149.800
+Bardia||-33.978|150.863
+Cooran||-26.337|152.822
+Payneham South||-34.905|138.644
+Millers Point||-33.860|151.204
+Rocklea||-27.539|153.004
+Jamberoo||-34.647|150.775
+Thomson||-38.170|144.379
+Lake Gardens||-37.546|143.817
+Clapham||-34.990|138.602
+Warialda||-29.544|150.575
+Reid||-35.286|149.139
+Normanville||-35.446|138.321
+St Georges||-34.952|138.648
+Roseville Chase||-33.779|151.197
+Garden Island||-32.243|115.695
+Millgrove||-37.755|145.653
+Tascott||-33.450|151.314
+Bow Bowing||-34.017|150.840
+Colo Vale||-34.401|150.486
+Teralba||-32.967|151.600
+Wy Yung||-37.800|147.583
+Apollo Bay||-38.759|143.672
+Yaroomba||-26.551|153.097
+Dynnyrne||-42.905|147.316
+Somers||-38.381|145.159
+Fennell Bay||-32.992|151.600
+Rockbank||-37.734|144.670
+Ross||-23.744|133.904
+Mapleton||-26.624|152.868
+Devon Meadows||-38.167|145.300
+Wurrumiyanga||-11.761|130.626
+Beulah Park||-34.918|138.645
+Plainland||-27.567|152.417
+Mount Ousley||-34.402|150.888
+Broadmeadow||-32.924|151.728
+Chiltern||-36.150|146.608
+Wonthella||-28.767|114.633
+Angle Park||-34.860|138.558
+Caulfield East||-37.881|145.042
+Penola||-37.375|140.837
+Rainbow Beach||-25.904|153.092
+Williamstown North||-37.855|144.883
+Normanton||-17.672|141.077
+Mount Duneed||-38.241|144.337
+Bowen Mountain||-33.572|150.626
+Yea||-37.211|145.428
+Badger Creek||-37.700|145.517
+Kleinton||-27.433|151.950
+Balhannah||-34.991|138.826
+Nimbin||-28.595|153.223
+Gaven||-27.957|153.335
+Millmerran||-27.879|151.271
+Leabrook||-34.930|138.659
+Cambooya||-27.715|151.860
+Lang Lang||-38.266|145.562
+Nichols Point||-34.212|142.214
+Yarrambat||-37.638|145.135
+Wareemba||-33.858|151.131
+Walloon||-27.605|152.664
+Jabiru||-12.670|132.836
+Rosemount||-26.630|153.000
+Cygnet||-43.153|147.073
+Bermagui||-36.419|150.064
+Beaufort||-37.430|143.383
+Barham||-35.626|144.129
+South Bathurst||-33.438|149.572
+King Creek||-31.492|152.757
+Peterborough||-32.972|138.841
+Werris Creek||-31.349|150.649
+Diddillibah||-26.642|153.050
+Callaghan||-32.892|151.705
+Tooradin||-38.215|145.383
+Martin||-32.075|116.045
+Mundoolun||-27.899|153.071
+West Hindmarsh||-34.908|138.564
+Hilbert||-32.178|115.985
+Woodpark||-33.841|150.961
+Nyora||-38.334|145.672
+Hatton Vale||-27.567|152.467
+Crystal Brook||-33.353|138.210
+North Maclean||-27.768|153.016
+Mirani||-21.157|148.862
+Russell Vale||-34.355|150.894
+Farrar||-12.480|130.998
+Port Denison||-29.274|114.921
+Basin View||-35.088|150.555
+Caddens||-33.774|150.741
+Cumbalum||-28.823|153.528
+Booral||-25.360|152.908
+McLaren Flat||-35.217|138.583
+Yallourn North||-38.161|146.364
+Tivoli||-27.593|152.768
+Gol Gol||-34.174|142.222
+Yenda||-34.245|146.203
+Sheffield||-41.399|146.339
+Ferny Creek||-37.883|145.333
+River Heads||-25.416|152.913
+Wentworth||-34.107|141.913
+Kinglake||-37.533|145.340
+Black River||-19.225|146.618
+Bulahdelah||-32.407|152.212
+Ripponlea||-37.883|145.000
+Allansford||-38.386|142.594
+Beverley||-34.895|138.546
+Anstead||-27.538|152.862
+Waverley||-41.436|147.186
+St Morris||-34.911|138.654
+Chatswood West||-33.794|151.165
+Kurraba Point||-33.842|151.223
+Midvale||-31.889|116.033
+Maroochy River||-26.578|153.019
+Donald||-36.369|142.981
+South Albury||-36.087|146.909
+Blackall||-24.423|145.463
+Doomadgee||-17.944|138.827
+Maldon||-36.996|144.068
+Solomontown||-33.185|138.024
+Sunset Beach||-28.719|114.623
+Mount Saint Thomas||-34.443|150.872
+Dampier Peninsula||-16.932|122.866
+Beresford||-28.758|114.620
+Woodgate||-25.108|152.563
+Ravenshoe||-17.609|145.484
+Streaky Bay||-32.796|134.209
+Hillston||-33.483|145.535
+Balranald||-34.636|143.561
+Lake Cargelligo||-33.299|146.373
+Jensen||-19.246|146.653
+Seacombe Heights||-35.033|138.546
+Gilberton||-34.901|138.613
+Kurwongbah||-27.233|152.976
+Gagebrook||-42.748|147.270
+The Entrance North||-33.336|151.503
+Bridport||-41.000|147.392
+Bingara||-29.869|150.572
+Ethelton||-34.849|138.491
+Wagin||-33.309|117.343
+Burrill Lake||-35.387|150.450
+Oakdowns||-42.902|147.456
+Wiluna||-26.592|120.224
+Soldiers Point||-32.711|152.070
+Kallista||-37.898|145.382
+Smythes Creek||-37.600|143.783
+Inverleigh||-38.102|144.051
+Tusmore||-34.939|138.651
+Cardiff Heights||-32.936|151.672
+Culcairn||-35.667|147.038
+Clifton||-27.934|151.907
+Rosslyn Park||-34.922|138.676
+Gooburrum||-24.823|152.332
+Essendon West||-37.755|144.883
+Forest Glen||-26.689|153.005
+Drummond Cove||-28.674|114.613
+Albany city centre||-35.025|117.885
+Hazelwood North||-38.268|146.483
+Thebarton||-34.917|138.567
+Maryville||-32.911|151.755
+Chandler||-27.514|153.149
+Old Noarlunga||-35.182|138.501
+Carwoola||-35.378|149.321
+Little Grove||-35.068|117.872
+Firle||-34.905|138.653
+Macarthur||-35.409|149.127
+Beachlands||-28.786|114.602
+Unley Park||-34.964|138.608
+Stuart||-19.347|146.844
+Bilingurr||-17.909|122.229
+Daglish||-31.952|115.809
+Black Mountain||-26.399|152.876
+Mount Compass||-35.347|138.620
+Karuah||-32.654|151.960
+Point Piper||-33.867|151.250
+Telfer||-21.212|123.262
+Frederickton||-31.037|152.875
+Marong||-36.733|144.133
+West Lamington||-30.747|121.452
+Cranley||-27.515|151.923
+Dongara||-29.258|114.933
+Cowandilla||-34.932|138.559
+Netherby||-34.970|138.625
+West Nowra||-34.886|150.583
+Kilaben Bay||-33.024|151.592
+Metung||-37.892|147.853
+Morpeth||-32.733|151.633
+Merewether Heights||-32.947|151.736
+Hampstead Gardens||-34.874|138.629
+Eulomogo||-32.267|148.683
+Table Top||-35.967|147.000
+Bombala||-36.912|149.237
+Annangrove||-33.658|150.948
+Rodd Point||-33.867|151.140
+Toodyay||-31.550|116.467
+Camp Mountain||-27.400|152.883
+West Gosford||-33.426|151.317
+Roebuck||-18.171|122.501
+Augusta||-34.316|115.159
+Barraba||-30.385|150.609
+Long Beach||-35.708|150.245
+Wallington||-38.226|144.512
+Collinsville||-20.552|147.844
+Argenton||-32.935|151.631
+Silver Sands||-32.509|115.736
+Macquarie Links||-33.985|150.870
+Stanwell Park||-34.226|150.986
+Lilli Pilli||-34.068|151.116
+Yungaburra||-17.271|145.583
+Sadliers Crossing||-27.613|152.746
+Arcadia||-33.617|151.033
+Karnup||-32.419|115.793
+Evandale||-34.906|138.635
+Rose Park||-34.930|138.628
+Peachester||-26.846|152.884
+Buronga||-34.171|142.173
+Warren||-31.702|147.834
+Collinswood||-34.887|138.612
+Utakarra||-28.783|114.650
+Mundubbera||-25.593|151.302
+Douglas Park||-34.185|150.714
+Jolimont||-31.946|115.809
+Hodgson Vale||-27.665|151.933
+Macclesfield||-35.172|138.836
+Meadows||-35.180|138.762
+Berridale||-36.367|148.828
+Hindmarsh Island||-35.510|138.868
+Tarcoola Beach||-28.810|114.622
+Surfside||-35.695|150.199
+Innisfail Estate||-17.518|146.045
+Alligator Creek||-19.392|146.938
+Bagdad||-42.630|147.223
+Coes Creek||-26.647|152.949
+Bokarina||-26.738|153.130
+South Maclean||-27.792|153.016
+Valla Beach||-30.593|153.011
+Junction Hill||-29.641|152.925
+Arcadia vale||-33.061|151.584
+Yatala||-27.717|153.217
+Mortlake||-38.081|142.808
+Leinster||-27.920|120.697
+Howard||-25.319|152.560
+Seven Mile Beach||-42.859|147.505
+Belgrave Heights||-37.926|145.344
+Girards Hill||-28.817|153.278
+Wandong||-37.372|145.032
+Bluff Point||-28.737|114.623
+Berrinba||-27.659|153.079
+Kurrajong Heights||-33.528|150.629
+Waterview Heights||-29.698|152.839
+Holmesville||-32.917|151.583
+Lake Macdonald||-26.385|152.932
+East Kempsey||-31.082|152.853
+Keith||-36.099|140.353
+Moolap||-38.183|144.433
+Kent Town||-34.922|138.620
+Rushworth||-36.587|145.018
+Puckapunyal||-36.995|145.040
+Pokolbin||-32.800|151.283
+Chewton||-37.081|144.257
+Benaraby||-24.004|151.334
+Babinda||-17.344|145.923
+Booker Bay||-33.513|151.346
+Wundowie||-31.762|116.380
+Kingston South East||-36.831|139.852
+Sharon||-24.876|152.270
+Mount Macedon||-37.400|144.584
+Lorn||-32.727|151.572
+Quindalup||-33.636|115.149
+Manningham||-34.878|138.622
+Toogoolawah||-27.087|152.376
+Kandos||-32.858|149.968
+Hawks Nest||-32.668|152.178
+Middle Cove||-33.793|151.212
+Coraki||-28.993|153.284
+Coral Cove||-24.883|152.483
+Birdwood||-34.818|138.965
+Bywong||-35.165|149.329
+Little River||-37.967|144.500
+Aurukun||-13.356|141.727
+Woorree||-28.767|114.658
+Tanawha||-26.720|153.030
+Shelly Beach||-33.370|151.485
+Milingimbi||-12.102|134.919
+Queenton||-20.075|146.282
+Holroyd||-33.831|150.997
+Hmas Cerberus||-38.365|145.200
+Cherbourg||-26.292|151.952
+Coleambally||-34.804|145.880
+North Lake||-32.082|115.836
+Karumba||-17.487|140.843
+Cotswold Hills||-27.522|151.895
+Brinkin||-12.371|130.868
+Neerim South||-38.017|145.954
+Clarendon Vale||-42.890|147.444
+Mission Beach||-17.869|146.104
+Lockyer||-35.006|117.859
+Corryong||-36.197|147.903
+Leonora||-28.885|121.331
+Batlow||-35.520|148.147
+Willowbank||-27.682|152.674
+Boggabri||-30.710|150.041
+Hay Point||-21.296|149.274
+Geeveston||-43.163|146.925
+Booragul||-32.975|151.610
+Carss Park||-33.987|151.117
+Canungra||-28.017|153.165
+Hughenden||-20.844|144.200
+Blind Bight||-38.214|145.338
+Cowell||-33.682|136.921
+Dunedoo||-32.016|149.387
+Wongawallan||-27.876|153.229
+Ranelagh||-43.010|147.038
+Macmasters Beach||-33.497|151.422
+Kapooka||-35.157|147.284
+Tuggerawong||-33.280|151.480
+Innisfail||-17.522|146.031
+Winton||-22.382|143.042
+Haven||-36.761|142.194
+Renmark West||-34.165|140.710
+Bamaga||-10.892|142.389
+St George Ranges||-18.982|125.009
+Yoogali||-34.299|146.084
+Orangeville||-34.031|150.602
+Kojonup||-33.831|117.159
+Cunnamulla||-28.068|145.684
+Narrawallee||-35.312|150.464
+Berrigan||-35.659|145.811
+Coledale||-34.291|150.945
+Alton Downs||-23.300|150.350
+Coolah||-31.828|149.716
+Daceyville||-33.929|151.226
+Watermans Bay||-31.849|115.756
+East Bairnsdale||-37.834|147.655
+Lucknow||-37.817|147.650
+Hanwood||-34.331|146.041
+Sunshine Bay||-35.745|150.208
+Sun Valley||-23.875|151.258
+Monto||-24.865|151.122
+Grose Vale||-33.583|150.674
+Abbey||-33.664|115.256
+Moorak||-37.864|140.743
+Berrimah||-12.435|130.926
+Skennars Head||-28.829|153.602
+Cambridge||-42.833|147.450
+Warragamba||-33.892|150.605
+Trinity Gardens||-34.914|138.641
+Canada Bay||-33.865|151.114
+Nabiac||-32.098|152.376
+Port Broughton||-33.601|137.936
+Mount Dandenong||-37.833|145.367
+Minden||-27.560|152.545
+Henty||-35.521|147.034
+Elliott Heads||-24.916|152.490
+Aldavilla||-31.082|152.768
+Maraylya||-33.592|150.920
+Blackstone Heights||-41.460|147.084
+Wulkuraka||-27.614|152.722
+Cockburn Central||-32.121|115.848
+Millthorpe||-33.446|149.185
+Valley Heights||-33.700|150.583
+The Rock||-35.273|147.114
+Coominya||-27.390|152.501
+Binningup||-33.148|115.695
+Montello||-41.058|145.896
+Millstream||-17.653|145.414
+Snug||-43.067|147.255
+Waterloo Corner||-34.717|138.583
+Mundijong||-32.292|115.986
+Witta||-26.700|152.817
+Kalimna||-37.870|147.967
+Bullaburra||-33.729|150.418
+Smiths Lake||-32.380|152.503
+Salisbury Plain||-34.773|138.663
+Port Adelaide||-34.846|138.503
+Allora||-28.035|151.981
+Vineyard||-33.650|150.853
+Lorne||-38.540|143.976
+Saint Andrews||-37.602|145.272
+Tennyson Point||-33.832|151.117
+Glenview||-26.767|153.017
+Langwarrin South||-38.189|145.194
+Alyangula||-13.854|136.421
+Quorn||-32.347|138.042
+D’Aguilar||-26.983|152.800
+Medindie||-34.896|138.605
+Sefton Park||-34.874|138.603
+Mount Vernon||-33.860|150.810
+Mount Lewis||-33.917|151.048
+Ouyen||-35.071|142.320
+Kalorama||-37.817|145.367
+Beauty Point||-41.162|146.821
+Silvan||-37.817|145.417
+Crafers West||-34.991|138.682
+Carbrook||-27.683|153.250
+Windsor Downs||-33.659|150.811
+Nathan||-27.559|153.062
+Royston Park||-34.898|138.631
+Stonyfell||-34.934|138.677
+Raglan||-33.417|149.667
+Haddon||-37.600|143.717
+Greenwell Point||-34.908|150.731
+Darling Downs||-32.194|115.992
+Dampier||-20.663|116.713
+Mount Nathan||-27.964|153.272
+Jarrahdale||-32.336|116.060
+Bar Beach||-32.941|151.765
+Eden Park||-37.483|145.083
+Boyanup||-33.483|115.728
+Erindale||-34.928|138.663
+Trangie||-32.031|147.983
+Marulan||-34.708|150.010
+Mission River||-12.595|141.958
+Timboon||-38.484|142.980
+Darlington Point||-34.569|145.999
+Onslow||-21.638|115.112
+Kambalda East||-31.206|121.670
+Bindoon||-31.387|116.097
+Cambewarra Village||-34.823|150.559
+Ravenhall||-37.766|144.751
+Ngukurr||-14.731|134.731
+Nulsen||-33.857|121.875
+Boddington||-32.801|116.475
+Woodbridge||-31.887|115.992
+Brewarrina||-29.961|146.860
+Ardrossan||-34.422|137.919
+Dorrigo||-30.341|152.714
+Canton Beach||-33.274|151.546
+Burra||-33.672|138.928
+Aldershot||-25.463|152.663
+Castlereagh||-33.690|150.679
+Yerrinbool||-34.369|150.538
+Menangle||-34.127|150.739
+Gin Gin||-24.994|151.958
+Cleve||-33.700|136.500
+Ashford||-34.949|138.575
+East Carnarvon||-24.864|113.678
+Pakenham Upper||-38.017|145.517
+Jackass Flat||-36.716|144.286
+Saint Andrews Beach||-38.414|144.824
+Joslin||-34.900|138.627
+Bakers Creek||-21.220|149.147
+Woodrising||-32.986|151.607
+Gundaroo||-35.033|149.250
+Wellesley Islands||-16.632|139.401
+Zuccoli||-12.507|131.007
+Paringa||-34.176|140.786
+Lakewood||-31.632|152.758
+Herdsmans Cove||-42.751|147.265
+South Murwillumbah||-28.339|153.400
+Ross Creek||-37.650|143.750
+Winston||-20.704|139.499
+Nanum||-12.645|141.862
+Middleton||-35.510|138.704
+Kinglake West||-37.467|145.233
+Tennyson||-34.886|138.486
+Dinner Plain||-37.024|147.241
+Gunbalanya||-12.325|133.051
+Bluewater||-19.182|146.558
+Eudlo||-26.730|152.954
+Barellan Point||-27.572|152.844
+Springsure||-24.115|148.088
+Maslin Beach||-35.226|138.480
+Champion Lakes||-32.119|115.986
+Bakers Hill||-31.747|116.459
+Barney Point||-23.848|151.266
+Kotara South||-32.953|151.691
+Ridleyton||-34.893|138.572
+Trentham||-37.389|144.322
+Kendall||-31.633|152.704
+Wandoan||-26.123|149.960
+Indented Head||-38.143|144.713
+Ramsgate||-33.982|151.140
+Carisbrook||-37.048|143.817
+Monkland||-26.212|152.682
+Shepparton East||-36.402|145.478
+Salt Ash||-32.783|151.917
+Peak Hill||-32.724|148.191
+Moonbi||-31.018|151.071
+Bowraville||-30.650|152.851
+Craiglie||-16.538|145.470
+Peterhead||-34.831|138.499
+Robe||-37.164|139.760
+Julatten||-16.607|145.341
+Gnangara||-31.776|115.866
+Abercrombie||-33.389|149.546
+Yarravel||-31.043|152.762
+Ironbark||-36.755|144.264
+Mylor||-35.043|138.759
+Williamtown||-32.806|151.844
+Petrie Terrace||-27.463|153.013
+Ellalong||-32.915|151.312
+Belmont South||-33.049|151.657
+Razorback||-34.152|150.653
+Tomakin||-35.823|150.188
+Wattle Ponds||-32.520|151.194
+Nebo||-21.683|148.683
+Meningie||-35.686|139.340
+Rocherlea||-41.381|147.157
+Mollymook||-35.341|150.470
+Menzies||-20.718|139.497
+Port Hacking||-34.068|151.126
+West Haven||-31.636|152.784
+Cardup||-32.258|115.985
+Tinonee||-31.936|152.414
+Cressy||-41.686|147.078
+Wyee Point||-33.146|151.508
+One Tree Hill||-34.700|138.767
+Echunga||-35.104|138.796
+Wurruk||-38.117|147.033
+Brandon||-19.554|147.353
+Mulambin||-23.188|150.789
+Montville||-26.683|152.883
+Kalbar||-27.942|152.624
+Kangaroo Ground||-37.689|145.232
+Moorooduc||-38.217|145.117
+Mallacoota||-37.559|149.754
+St Huberts Island||-33.496|151.346
+Minlaton||-34.771|137.596
+Greenock||-34.457|138.927
+Everard Park||-34.952|138.575
+Cabarlah||-27.433|152.000
+Buttaba||-33.053|151.579
+Briagolong||-37.844|147.073
+South Kolan||-24.932|152.168
+Helidon||-27.553|152.124
+Wahgunyah||-36.012|146.397
+Bouldercombe||-23.571|150.470
+Glengarry||-38.117|146.567
+Delaneys Creek||-27.000|152.796
+Chatsworth||-26.144|152.615
+Hope Vale||-15.296|145.111
+Ninderry||-26.541|152.975
+Nome||-19.362|146.947
+Somersby||-33.367|151.283
+Coutts Crossing||-29.826|152.892
+Yarraman||-26.842|151.981
+Nicholson||-37.817|147.733
+Strathmerton||-35.925|145.479
+Tallangatta||-36.218|147.177
+Trunding||-12.634|141.870
+Kersbrook||-34.783|138.851
+Brockman||-24.881|113.654
+Machans Beach||-16.858|145.745
+Forrestdale||-32.155|115.934
+Mount Melville||-35.022|117.871
+Nana Glen||-30.133|153.017
+Marble Bar||-21.171|119.744
+Lower Beechmont||-28.048|153.246
+Yallingup||-33.646|115.035
+Eagle Point||-37.900|147.683
+Dimbulah||-17.148|145.110
+Junction Village||-38.136|145.297
+Tomerong||-35.052|150.587
+The Junction||-32.938|151.759
+Murrurundi||-31.764|150.836
+Old Erowal Bay||-35.085|150.646
+Lockhart||-35.223|146.718
+Panton Hill||-37.641|145.240
+Capella||-23.086|148.022
+Booie||-26.537|151.942
+Exeter||-34.840|138.489
+Kamerunga||-16.873|145.701
+Depot Hill||-23.390|150.521
+Jerilderie||-35.358|145.730
+Viveash||-31.879|115.997
+Newcastle East||-32.928|151.788
+The Patch||-37.892|145.402
+Charlton||-36.264|143.349
+Blue Bay||-33.354|151.500
+Pemberton||-34.443|116.037
+Rangewood||-19.311|146.639
+Smythesdale||-37.643|143.686
+Lawrence||-29.492|153.097
+Semaphore South||-34.850|138.479
+Wesburn||-37.767|145.633
+Wallalong||-32.696|151.650
+Fern Hill||-34.383|150.886
+Mount Kembla||-34.429|150.822
+Sassafras||-37.867|145.350
+Burbank||-27.556|153.147
+Pie Creek||-26.230|152.608
+Cooee Bay||-23.144|150.761
+Kyle Bay||-33.988|151.099
+West Woombye||-26.666|152.926
+South Carnarvon||-24.893|113.658
+Bucca||-24.867|152.100
+Avenel||-36.901|145.234
+Jandowae||-26.784|151.112
+East Jindabyne||-36.396|148.651
+Currie||-39.930|143.854
+City of Cockburn||-32.103|115.844
+Carrolls Creek||-28.823|152.103
+Koomooloo||-33.555|139.468
+Sunshine Coast||-26.657|153.080

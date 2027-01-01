@@ -1,0 +1,100 @@
+San Salvador||13.689|-89.187
+Soyapango||13.710|-89.140
+Santa Ana||13.994|-89.560
+San Miguel||13.483|-88.183
+Mejicanos||13.724|-89.188
+Santa Tecla||13.677|-89.280
+Apopa||13.807|-89.179
+Delgado||13.722|-89.169
+Sonsonate||13.719|-89.724
+San Marcos||13.661|-89.183
+Usulután||13.350|-88.450
+Cojutepeque||13.717|-88.933
+Cuscatancingo||13.727|-89.182
+San Vicente||13.633|-88.800
+Zacatecoluca||13.500|-88.867
+San Martín||13.783|-88.917
+Ilopango||13.702|-89.109
+Ahuachapán||13.921|-89.845
+Antiguo Cuscatlán||13.665|-89.253
+Chalchuapa||13.987|-89.681
+Quezaltepeque||13.831|-89.272
+La Unión||13.337|-87.844
+Ayutuxtepeque||13.735|-89.202
+Acajutla||13.593|-89.828
+Aguilares||13.957|-89.190
+Sensuntepeque||13.867|-88.633
+Chalatenango||14.033|-88.933
+Izalco||13.745|-89.673
+Metapán||14.333|-89.450
+San Rafael Oriente||13.383|-88.350
+Puerto El Triunfo||13.283|-88.550
+La Libertad||13.488|-89.322
+San Francisco||13.700|-88.100
+Sonzacate||13.734|-89.715
+Santiago de María||13.483|-88.467
+Armenia||13.744|-89.499
+Santo Tomás||13.641|-89.133
+Santa Rosa de Lima||13.625|-87.894
+Zaragoza||13.589|-89.289
+Berlín||13.500|-88.533
+Guazapa||13.877|-89.173
+Jucuapa||13.517|-88.383
+Ciudad Arce||13.840|-89.447
+Nueva Concepción||14.133|-89.300
+Juayúa||13.841|-89.746
+Santiago Nonualco||13.517|-88.950
+El Tránsito||13.350|-88.350
+Atiquizaya||13.977|-89.752
+San Antonio del Monte||13.716|-89.738
+Jiquilisco||13.317|-88.583
+El Congo||13.909|-89.496
+Chinameca||13.500|-88.350
+Ciudad Barrios||13.767|-88.267
+Concepción de Ataco||13.870|-89.849
+Nahuizalco||13.777|-89.737
+San Sebastián||13.733|-88.833
+San Juan Opico||13.876|-89.360
+Panchimalco||13.613|-89.180
+Nuevo Cuscatlán||13.649|-89.265
+Chirilagua||13.220|-88.139
+Olocuilta||13.570|-89.117
+Candelaria de La Frontera||14.117|-89.650
+Tonacatepeque||13.781|-89.119
+Santa Elena||13.383|-88.417
+Nueva Guadalupe||13.533|-88.350
+Apastepeque||13.667|-88.783
+Coatepeque||13.929|-89.504
+Suchitoto||13.938|-89.028
+El Rosario||13.498|-89.030
+Guatajiagua||13.667|-88.200
+Rosario de Mora||13.575|-89.209
+San Alejo||13.431|-87.963
+Tacuba||13.901|-89.930
+Jocoro||13.617|-88.017
+Ozatlán||13.383|-88.500
+Intipucá||13.197|-88.054
+Concepción Batres||13.350|-88.367
+Corinto||13.811|-87.971
+Chapeltique||13.633|-88.267
+Conchagua||13.308|-87.865
+San Pablo Tacachico||13.976|-89.340
+Tecoluca||13.789|-89.005
+Anamorós||13.741|-87.874
+San Pedro Masahuat||13.544|-89.039
+Lolotique||13.550|-88.350
+Nueva Esparta||13.784|-87.839
+Cacaopera||13.767|-88.083
+Texistepeque||14.133|-89.500
+San Agustín||13.433|-88.600
+Pasaquina||13.584|-87.841
+Moncagua||13.533|-88.250
+Victoria||13.950|-88.633
+Jujutla||13.787|-89.857
+Sociedad||13.700|-88.017
+Jucuarán||13.254|-88.248
+El Paisnal||13.974|-89.219
+Guaymango||13.750|-89.842
+Sesori||13.717|-88.367
+San Francisco Menéndez||13.843|-90.016
+Tenancingo||13.833|-88.983

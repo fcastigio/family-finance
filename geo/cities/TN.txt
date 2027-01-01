@@ -1,0 +1,144 @@
+Tunis||36.819|10.166
+Sfax||34.741|10.760
+Sousse||35.825|10.637
+Kairouan||35.678|10.096
+Bizerte||37.274|9.874
+Gabès||33.881|10.098
+Ariana||36.860|10.193
+Kasserine||35.168|8.837
+Gafsa||34.425|8.784
+La Goulette||36.818|10.305
+Zarzis||33.504|11.112
+Ben Arous||36.755|10.222
+Monastir||35.778|10.826
+La Mohammedia||36.674|10.156
+Al Marsá||36.878|10.325
+Msaken||35.729|10.581
+Skanes||35.783|10.800
+Houmt El Souk||33.876|10.857
+Tataouine||32.930|10.452
+El Hamma||33.892|9.796
+Medenine||33.355|10.505
+Douane||36.448|10.756
+Béja||36.726|9.182
+Nabeul||36.456|10.738
+Hammamet||36.400|10.617
+Jendouba||36.501|8.780
+El Kef||36.174|8.705
+Hammam-Lif||36.729|10.342
+Oued Lill||36.834|10.041
+Menzel Bourguiba||37.154|9.786
+Mahdia||35.505|11.062
+Zouila||35.501|11.061
+Radès||36.769|10.275
+Kélibia||36.848|11.094
+Sidi Bouzid||35.038|9.485
+Metlaoui||34.321|8.402
+Djemmal||35.622|10.757
+Ksar Hellal||35.648|10.890
+Tozeur||33.920|8.134
+Dar Chabanne||36.468|10.752
+Hammam Sousse||35.861|10.603
+Gremda||34.750|10.783
+Korba||36.579|10.859
+La Sebala du Mornag||36.679|10.292
+Midoun||33.808|10.992
+Mateur||37.040|9.666
+Ar Rudayyif||34.383|8.155
+Douz||33.466|9.020
+Ksour Essaf||35.418|10.995
+Siliana||36.085|9.371
+Manouba||36.810|10.096
+Nefta||33.873|7.878
+Chebba||35.237|11.115
+Menzel Jemil||37.236|9.914
+Takelsa||36.783|10.633
+Medjez el Bab||36.650|9.612
+El Jem||35.300|10.717
+Akouda||35.869|10.565
+Kebili||33.704|8.969
+Tajerouine||35.892|8.553
+Douar Tindja||37.167|9.750
+Ouardenine||35.709|10.674
+El Fahs||36.374|9.907
+Beni Khiar||36.469|10.782
+Zaghouan||36.403|10.143
+Mennzel Bou Zelfa||36.683|10.584
+El Alia||37.169|10.035
+Thala||35.572|8.670
+Bekalta||35.617|10.995
+Carthage||36.861|10.332
+Menzel Abderhaman||37.237|9.863
+Galaat el Andeless||37.063|10.118
+Maktar||35.858|9.201
+Erriadh||33.821|10.854
+Sahline||35.752|10.711
+Seïada||35.669|10.892
+Tabarka||36.954|8.758
+Testour||36.551|9.443
+Ben Gardane||33.138|11.220
+Tabursuq||36.457|9.248
+Banbalah||35.700|10.800
+Bou Arada||36.353|9.622
+Ksibet el Mediouni||35.686|10.843
+Beni Khalled||36.650|10.590
+As Sars||36.076|9.021
+Gafour||36.320|9.324
+Bou Arkoub||36.539|10.551
+El Haouaria||37.050|11.014
+Rafrāf||37.190|10.184
+Skhira||34.299|10.070
+Sidi Bou Ali||35.957|10.473
+Menzel Kamel||35.625|10.667
+Beni Hassane||35.567|10.809
+Degache||33.976|8.208
+As Sanad||34.463|9.264
+Haffouz||35.632|9.676
+Le Krib||36.328|9.136
+Al Matlīn||37.245|10.050
+Djebeniana||35.035|10.908
+El Golaa||33.485|9.007
+Sbikha||35.933|10.021
+Sidi Alouane||35.375|10.939
+El Maamoura||36.465|10.806
+Harqalah||36.030|10.509
+Er Regueb||34.859|9.787
+Zaouiat Djedidi||36.644|10.574
+Sakiet Sidi Youssef||36.223|8.355
+Melloulèche||35.166|11.035
+Chorbane||35.286|10.386
+Sbiba||35.543|9.074
+Jemna||33.578|9.015
+Touza||35.635|10.827
+El Battan||36.804|9.844
+Port el Kantaoui||35.892|10.594
+Jilma||35.273|9.424
+Mezzouna||34.578|9.842
+Lemta||35.667|10.883
+El Ksour||35.896|8.885
+Rhar el Melah||37.169|10.191
+Bir el Hafey||34.932|9.193
+Sejenane||37.057|9.238
+Sidi Bou Saïd||36.869|10.342
+Bir Ali Ben Khalifa||34.736|10.092
+Menzel Heurr||36.728|10.958
+Remada||32.317|10.396
+Rohia||35.651|9.053
+Sidi Ben Nour||35.533|10.917
+Zahānah||37.040|10.039
+El Mida||36.726|10.855
+Beni Kheddache||33.253|10.199
+Korbous||36.817|10.569
+Salakta||35.394|11.044
+Nibbar||36.294|8.767
+Mesdour||35.682|10.727
+Goubellat||36.542|9.663
+Menzel Salem||35.857|8.477
+Sidi el Hani||35.671|10.316
+Tamaghzah||34.388|7.943
+Bou Attouche||33.899|9.785
+Kesra||35.814|9.364
+Matmata||33.544|9.972
+Wadi Maliz||36.468|8.550
+Fernana||36.655|8.696
+Chebika||34.319|7.935

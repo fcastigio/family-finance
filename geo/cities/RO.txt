@@ -1,0 +1,3953 @@
+Bucharest||44.432|26.106
+Sector 3||44.423|26.169
+Sector 6||44.436|26.016
+Sector 2||44.453|26.133
+Iaşi||47.167|27.600
+Cluj-Napoca||46.767|23.600
+Timişoara||45.754|21.226
+Craiova||44.317|23.800
+Constanţa||44.181|28.634
+Galaţi||45.437|28.050
+Sector 4||44.376|26.121
+Braşov||45.649|25.606
+Sector 5||44.388|26.071
+Ploieşti||44.950|26.017
+Sector 1||44.492|26.048
+Brăila||45.272|27.974
+Oradea||47.046|21.918
+Bacău||46.567|26.914
+Arad||46.183|21.317
+Piteşti||44.850|24.867
+Sibiu||45.800|24.150
+Târgu-Mureş||46.542|24.557
+Baia Mare||47.657|23.568
+Buzău||45.150|26.833
+Botoşani||47.750|26.667
+Satu Mare||47.799|22.863
+Râmnicu Vâlcea||45.100|24.367
+Suceava||47.633|26.250
+Piatra Neamţ||46.917|26.333
+Drobeta-Turnu Severin||44.627|22.653
+Târgu Jiu||45.050|23.283
+Tulcea||45.179|28.805
+Târgovişte||44.925|25.457
+Bistriţa||47.133|24.500
+Reşiţa||45.301|21.889
+Slatina||44.433|24.367
+Focșani||45.700|27.183
+Vaslui||46.633|27.733
+Hunedoara||45.750|22.900
+Giurgiu||43.887|25.963
+Roman||46.921|26.926
+Bârlad||46.232|27.669
+Deva||45.883|22.900
+Alba Iulia||46.067|23.583
+Zalău||47.200|23.050
+Sfântu Gheorghe||45.867|25.783
+Turda||46.567|23.783
+Mediaş||46.167|24.350
+Slobozia||44.565|27.363
+Alexandria||43.983|25.333
+Paşcani||47.247|26.723
+Petroşani||45.417|23.367
+Medgidia||44.250|28.283
+Lugoj||45.689|21.903
+Câmpina||45.126|25.735
+Miercurea-Ciuc||46.350|25.800
+Tecuci||45.850|27.434
+Sighetu Marmaţiei||47.932|23.886
+Mangalia||43.800|28.583
+Râmnicu Sărat||45.383|27.050
+Dej||47.150|23.867
+Odorheiu Secuiesc||46.300|25.300
+Reghin-Sat||46.783|24.717
+Sighișoara||46.221|24.793
+Caracal||44.117|24.350
+Năvodari||44.317|28.600
+Feteşti||44.383|27.833
+Curtea de Argeş||45.134|24.674
+Dorohoi||47.950|26.400
+Făgăraș||45.850|24.967
+Lupeni||45.360|23.238
+Voluntari||44.490|26.173
+Săcele||45.617|25.711
+Fălticeni||47.450|26.300
+Huşi||46.674|28.059
+Mioveni||44.959|24.942
+Vulcan||45.383|23.267
+Turnu Măgurele||43.747|24.868
+Târnăveni||46.332|24.297
+Aiud||46.310|23.721
+Caransebeş||45.417|22.217
+Roșiorii de Vede||44.117|24.983
+Sebeş||45.956|23.571
+Borşa||47.655|24.663
+Câmpia Turzii||46.550|23.883
+Olteniţa||44.083|26.633
+Petrila||45.450|23.417
+Zărnești||45.561|25.318
+Cugir||45.837|23.370
+Codlea||45.700|25.450
+Moineşti||46.475|26.489
+Rădăuți||47.850|25.917
+Fetești-Gară||44.420|27.825
+Gherla||47.033|23.917
+Comăneşti||46.421|26.436
+Motru||44.803|22.972
+Carei||47.683|22.467
+Orăştie||45.833|23.200
+Buftea||44.561|25.949
+Drăgăşani||44.650|24.267
+Balş||44.350|24.100
+Moreni||44.983|25.644
+Târgu Neamţ||47.200|26.367
+Blaj||46.175|23.916
+Târgu Secuiesc||46.000|26.133
+Corabia||43.775|24.501
+Băicoi||45.033|25.850
+Gheorgheni||46.723|25.601
+Câmpulung Moldovenesc||47.533|25.567
+Băileşti||44.017|23.350
+Filiaşi||44.550|23.517
+Calafat||43.991|22.933
+Cernavodă||44.340|28.033
+Buhuşi||46.717|26.700
+Breaza||45.183|25.667
+Salonta||46.800|21.650
+Adjud||46.100|27.167
+Luduş||46.483|24.100
+Vişeu de Sus||47.717|24.433
+Urziceni||44.717|26.633
+Baia Sprie||47.662|23.692
+Bocşa||45.373|21.709
+Pantelimon||44.450|26.200
+Vatra Dornei||47.350|25.367
+Brad||46.133|22.783
+Gura Humorului||47.550|25.900
+Şimleu Silvaniei||47.233|22.800
+Mizil||45.017|26.450
+Ocna Mureş||46.383|23.850
+Popeşti-Leordeni||44.383|26.167
+Râşnov||45.583|25.450
+Zimnicea||43.656|25.365
+Cisnădie||45.717|24.150
+Găeşti||44.717|25.317
+Pucioasa||45.078|25.432
+Dărmăneşti||46.367|26.483
+Vicovu de Sus||47.933|25.683
+Avrig||45.717|24.383
+Marghita||47.350|22.333
+Simeria||45.850|23.017
+Târgu Frumos||47.200|27.000
+Dăbuleni||43.800|24.083
+Negreşti-Oaş||47.867|23.433
+Vălenii de Munte||45.183|26.033
+Moldova Nouă||44.737|21.667
+Ovidiu||44.258|28.561
+Comarnic||45.250|25.633
+Târgu Ocna||46.279|26.613
+Sânnicolau Mare||46.083|20.633
+Ştefăneşti||44.865|24.950
+Pecica||46.167|21.067
+Chitila||44.508|25.982
+Călan||45.733|22.983
+Sântana||46.350|21.500
+Poiana Mare||43.917|23.067
+Scorniceşti||44.567|24.550
+Orşova||44.723|22.396
+Oraviţa||45.032|21.689
+Rovinari||44.917|23.183
+Ţăndărei||44.650|27.667
+Drăgăneşti-Olt||44.167|24.533
+Jilava||44.333|26.078
+Sinaia||45.350|25.550
+Darabani||48.183|26.583
+Tomeşti||47.117|27.683
+Videle||44.278|25.524
+Storeşti||47.550|26.867
+Urlaţi||44.983|26.233
+Holboca||47.150|27.700
+Bolintin Vale||44.449|25.758
+Matca||45.850|27.533
+Strehaia||44.617|23.200
+Oţelu Roşu||45.533|22.367
+Sovata||46.583|25.067
+Boldeşti-Scăeni||45.033|26.033
+Nehoiu||45.417|26.300
+Belceşti||47.300|27.083
+Hârlău||47.433|26.900
+Pechea||45.633|27.800
+Ianca||45.133|27.450
+Jibou||47.259|23.257
+Lipova||46.091|21.696
+Topoloveni||44.817|25.083
+Dolhasca||47.433|26.600
+Covasna||45.850|26.183
+Lieşti||45.617|27.517
+Beclean||47.183|24.183
+Murfatlar||44.183|28.417
+Breaza de Sus||45.199|25.656
+Haţeg||45.617|22.950
+Jimbolia||45.791|20.717
+Dofteana||46.317|26.517
+Beiuş||46.667|22.350
+Costeşti||44.667|24.883
+Agnita||45.967|24.617
+Deleni||47.467|26.883
+Vladimirescu||46.166|21.401
+Bumbeşti-Jiu||45.167|23.400
+Călineşti||44.817|25.050
+Seini||47.750|23.283
+Năsăud||47.283|24.400
+Valea Călugărească||44.967|26.150
+Otopeni||44.550|26.067
+Măcin||45.244|28.136
+Bucov||44.967|26.083
+Aleşd||47.067|22.417
+Cormaia||47.367|24.683
+Victoria||45.730|24.703
+Valea lui Mihai||47.517|22.150
+Săbăoani||47.011|26.865
+Filipeştii de Pădure||45.000|25.750
+Nicolae Bălcescu||46.467|26.917
+Ciurea||47.050|27.567
+Babadag||44.900|28.717
+Titu||44.650|25.533
+Hârşova||44.686|27.950
+Ineu||46.434|21.840
+Negreşti||46.833|27.433
+Sascut||46.200|27.100
+Mihail Kogălniceanu||44.368|28.460
+Uricani||45.337|23.152
+Buşteni||45.400|25.533
+Homocea||46.133|27.233
+Poienile de sub Munte||47.817|24.433
+Liteni||47.567|26.200
+Munteni||45.933|27.433
+Podu Iloaiei||47.217|27.267
+Cumpăna||44.117|28.567
+Modelu||44.196|27.387
+Iveşti||45.683|27.517
+Curtici||46.350|21.300
+Budeşti||44.235|26.466
+Oituz||46.200|26.617
+Cristuru Secuiesc||46.283|25.033
+Borcea||44.333|27.750
+Cernica||44.417|26.283
+Zorleni||46.267|27.717
+Eforie Sud||44.023|28.649
+Marginea||47.817|25.817
+Berca||45.283|26.683
+Tăşnad||47.483|22.583
+Şimian||44.614|22.707
+Baraolt||46.075|25.600
+Huedin||46.867|23.050
+Măgurele||44.350|26.033
+Băbeni||44.967|24.233
+Iernut||46.450|24.250
+Siret||47.950|26.067
+Bărcăneşti||44.883|26.050
+Brăneşti||45.033|25.417
+Preuteşti||47.450|26.417
+Vadu Paşii||45.167|26.900
+Întorsura Buzăului||45.683|26.033
+Cobadin||44.083|28.217
+Borleşti||46.767|26.483
+Moisei||47.656|24.540
+Puchenii Mari||44.817|26.083
+Lovrin||45.968|20.770
+Mărășești||45.883|27.233
+Panciu||45.900|27.083
+Hotarele||44.172|26.370
+Ariceştii-Rahtivani||44.950|25.833
+Başcov||44.900|24.817
+Valu lui Traian||44.167|28.467
+Vânători-Neamţ||47.200|26.317
+Anina||45.079|21.857
+Roznov||46.833|26.517
+Apahida||46.817|23.750
+Salcea||47.650|26.367
+Târgu Cărbuneşti||44.950|23.517
+Dragalina||44.433|27.317
+Joiţa||44.494|25.854
+Verneşti||45.217|26.733
+Pipirig||47.250|26.067
+Milcovul||45.650|27.250
+Recaş||45.799|21.501
+Călimăneşti||45.233|24.333
+Târgşoru Vechi||44.867|25.917
+Turceni||44.683|23.367
+Brazii de Sus||44.867|26.017
+Milişăuţi||47.783|26.000
+Zlatna||46.106|23.232
+Popeşti||47.233|22.417
+Roata de Jos||44.411|25.543
+Bicaz||46.917|26.067
+Vidra||44.261|26.170
+Răzvad||44.933|25.533
+Potlogi||44.550|25.583
+Tămăşeni||46.983|26.933
+Sadova||43.900|23.950
+Bragadiru||44.371|25.977
+Corbii Mari||44.550|25.500
+Sângeorz-Băi||47.368|24.672
+Băleni Sârbi||44.817|25.633
+Răuceşti||47.250|26.417
+Orbeasca de Sus||44.150|25.317
+Dragomireşti||44.917|25.333
+Chişineu-Criş||46.525|21.518
+Dumbrăveni||46.233|24.567
+Miroslava||47.150|27.517
+Săveni||47.950|26.867
+Prejmer||45.717|25.767
+Chiajna||44.460|25.973
+Burueneşti||45.317|26.350
+Nădlac||46.167|20.750
+Cudalbi||45.783|27.700
+Baciu||46.800|23.517
+Mărgineni-Munteni||46.600|26.900
+Odobeşti||45.767|27.050
+Chirnogi||44.117|26.567
+Şiria||46.267|21.633
+Gătaia||45.431|21.430
+Vorona Teodoru||47.550|26.600
+Cotnari||47.350|26.983
+Balcani||46.633|26.550
+Segarcea||44.100|23.750
+Poduri||46.467|26.533
+Câmpeni||46.367|23.050
+Moţăţei||44.083|23.200
+Corod||45.900|27.617
+Piatra Şoimului||46.833|26.433
+Vasilaţi||44.288|26.448
+Răcăciuni||46.333|26.983
+1 Decembrie||44.291|26.058
+Peretu||44.050|25.083
+Castelu||44.250|28.333
+Văcăreşti||44.850|25.483
+Filipeştii de Târg||44.983|25.783
+Adâncata||47.733|26.300
+Pogoanele||44.917|27.000
+Sângeorgiu de Mureş||46.570|24.595
+Suraia||45.683|27.400
+Tismana||45.050|22.967
+Gilău||46.732|23.362
+Plopeni||45.050|25.952
+Comana||44.171|26.145
+Răducăneni||46.950|27.933
+Brăhăşeştii de Sus||46.050|27.350
+Murgeni||46.204|28.020
+Ţibăneşti||46.917|27.333
+Blejoi||45.000|26.017
+Buziaş||45.649|21.604
+Scobinţi||47.383|26.933
+Corneşti||44.783|25.867
+Ulmi||44.487|25.780
+Band||46.583|24.383
+Brebu Mânăstirei||45.183|25.767
+Şomcuta Mare||47.517|23.467
+Fieni||45.133|25.417
+Amara||44.617|27.317
+Scheia||47.650|26.233
+Floreşti||45.050|25.783
+Mihăileşti||44.327|25.908
+Tuluceşti||45.567|28.033
+Sarichioi||44.950|28.850
+Sagna||46.983|27.017
+Asău||46.433|26.400
+Girov||46.950|26.517
+Sărmaşu||46.750|24.167
+Bixad||47.933|23.400
+Doljeşti||47.033|26.983
+Băleşti||45.017|23.217
+Vadu Moldovei||47.383|26.367
+Însurăţei||44.917|27.600
+Cornu Luncii||47.467|26.150
+Bălan||46.651|25.808
+Măieru||47.400|24.750
+Armăşeşti||44.750|26.583
+Cajvana||47.700|25.967
+Periş||44.685|26.014
+Glina||44.383|26.250
+Tărlungeni||45.633|25.750
+Cojasca||44.717|25.850
+Ciacova||45.508|21.129
+Helegiu||46.350|26.750
+Măneşti||44.867|25.850
+Halmeu||47.967|23.017
+Gruiu||44.733|26.233
+Udeşti||47.567|26.417
+Lumina||44.283|28.567
+Blăgeşti||46.683|26.650
+Mălini||47.467|26.083
+Merei||45.133|26.683
+Pâncota||46.333|21.700
+Făget||45.850|22.183
+Cordun||46.950|26.867
+Medieşu Aurit||47.783|23.150
+Umbrăreşti||45.717|27.467
+Teiuş||46.200|23.683
+Dăneţi||43.983|24.050
+Dumbrava Roşie||46.883|26.433
+Ţibana||46.983|27.333
+Mărăcineni||45.200|26.800
+Vereşti||47.600|26.433
+Copălău||47.617|26.833
+Vărbilău||45.183|25.950
+Techirghiol||44.050|28.600
+Săcueni||47.350|22.100
+Cărpiniş||45.787|20.904
+Luncaviţa||45.283|28.267
+Ulmeni||47.467|23.300
+Cogealac||44.550|28.567
+Cioranii de Jos||44.817|26.417
+Griviţa||44.733|27.283
+Smeeni||44.983|26.850
+Tileagd||47.067|22.200
+Volovăţ||47.817|25.900
+Mircea Vodă||44.283|28.167
+Todireşti||47.317|26.833
+Slănic||45.250|25.933
+Feldru||47.283|24.600
+Coşereni||44.683|26.567
+Ungureni-Jianu||47.883|26.783
+Vlăhiţa||46.350|25.517
+Dragodana||44.733|25.350
+Dancu||47.154|27.666
+Izvoarele||45.033|25.267
+Livada||47.867|23.133
+Răcari||44.633|25.733
+Cleja||46.417|26.900
+Siculeni||46.417|25.750
+Dor Mărunt||44.450|26.917
+Mirceşti||47.083|26.833
+Bucşani||44.867|25.650
+Baloteşti||44.617|26.117
+Păuneşti||46.033|27.100
+Doftana||45.150|25.800
+Bărbuleţu||45.133|25.300
+Baia||47.417|26.217
+Popricani||47.300|27.517
+Horezu||45.150|24.017
+Vânju-Mare||44.425|22.870
+Praid||46.550|25.133
+Oraşu Nou||47.833|23.283
+Arbore||47.733|25.933
+Văleni||46.593|28.062
+Poiana Lacului||44.817|24.733
+Afumaţi||44.517|26.267
+Laza||46.650|27.583
+Turţ||47.983|23.217
+Pârjol||46.583|26.600
+Călăraşi||44.205|27.314
+Crevedia||44.600|25.933
+Fundulea||44.467|26.517
+Brezoi||45.338|24.249
+Leţcani||47.183|27.417
+Bălţăteşti||47.117|26.300
+Agăş||46.483|26.217
+Vişina||44.583|25.333
+Dobroeşti||44.450|26.183
+Starchiojd||45.317|26.183
+Broşteni||47.233|25.700
+Albeşti||47.700|27.067
+Plopşoru||44.783|23.350
+Periam||46.050|20.867
+Borca||47.183|25.767
+Rediu||47.217|27.500
+Lehliu-Gară||44.433|26.850
+Ștei||46.533|22.450
+Diosig||47.300|22.000
+Cosmeşti||45.870|27.311
+Corni||47.650|26.583
+Frasin||47.533|25.800
+Măgureni||45.067|25.733
+Botoroaga||44.148|25.545
+Lunca||43.833|24.767
+Gugeşti||45.567|27.133
+Ungheni||46.483|24.467
+Gherăeşti||47.017|26.817
+Călugăreni||44.172|25.996
+Vărăşti||44.238|26.249
+Ciprian Porumbescu||47.567|26.067
+Plosca||44.033|25.133
+Şărmăşag||47.350|22.833
+Domneşti-Sârbi||44.383|25.917
+Hudeşti||48.150|26.500
+Telega||45.133|25.783
+Ardud||47.633|22.883
+Tamaşi||46.483|26.983
+Piatra Olt||44.367|24.267
+Feldioara||45.817|25.600
+Sândominic||46.584|25.780
+Viziru||45.017|27.700
+Podari||44.250|23.783
+Ighiu||46.150|23.517
+Ghidigeni||46.050|27.500
+Tuzla||44.000|28.633
+Lucieni||44.850|25.433
+Vinga||46.017|21.200
+Buzoeşti||44.583|24.917
+Gurghiu||46.767|24.850
+Băbăiţa||44.167|25.383
+Zvoriştea||47.833|26.283
+Bosanci||47.583|26.317
+Bârsana||47.817|24.067
+Valea Stanciului||43.983|23.867
+Mihăeşti||45.033|24.250
+Deta||45.389|21.224
+Stulpicani||47.467|25.767
+Crasna||47.167|22.900
+Biled||45.886|20.959
+Remetea||46.783|25.450
+Ruginoasa||47.250|26.850
+Rodna||47.417|24.817
+Gălăneşti||47.917|25.800
+Băiculeşti||45.067|24.700
+Cefa||46.917|21.733
+Fălciu||46.296|28.141
+Săcălaz||45.758|21.112
+Sebiş||46.367|22.117
+Voineşti||47.067|27.417
+Sâncraiu de Mureş||46.551|24.527
+Nicoreşti||45.932|27.309
+Târnova||46.317|21.800
+Rucăr||45.400|25.167
+Bolintin Deal||44.459|25.821
+Lespezi||47.367|26.700
+Snagov||44.700|26.183
+Suciu de Sus||47.433|24.033
+Mânăstirea||44.217|26.900
+Abrud||46.274|23.063
+Sâncrăieni||46.314|25.839
+Corund||46.467|25.183
+Zăneşti||46.817|26.550
+Rozavlea||47.733|24.217
+Gura Văii||46.333|26.733
+Frumuşica||47.533|26.900
+Macea||46.383|21.300
+Variaş||46.017|20.950
+Hălchiu||45.767|25.550
+Focuri||47.350|27.217
+Islaz||43.720|24.764
+Potcoava||44.483|24.650
+Băile Herculane||44.880|22.413
+Petreşti||44.650|25.333
+Leordeni||44.783|25.117
+Săvineşti||46.850|26.467
+Vama||47.567|25.683
+Scorţeni||45.100|25.850
+Tanacu||46.683|27.817
+Barcea||45.750|27.467
+Poşta Câlnău||45.233|26.850
+Berceni||44.933|26.117
+Pârscov||45.283|26.550
+Vicovu de Jos||47.900|25.733
+Teaca||46.917|24.517
+Ciupercenii Noi||43.910|22.948
+Gura Viţioarei||45.150|26.033
+Corcova||44.700|23.050
+Lechinţa||47.017|24.350
+Geoagiu||45.917|23.200
+Cetate||44.100|23.050
+Aninoasa||44.967|25.433
+Adămuş||46.300|24.233
+Făcăeni||44.567|27.900
+Pănet||46.555|24.470
+Stănileşti||46.618|28.171
+Drăgăneşti||45.783|27.467
+Pietroşani||45.183|24.850
+Amărăştii de Jos||43.950|24.167
+Ditrău||46.817|25.517
+Urecheşti||45.600|27.067
+Tălmaciu||45.667|24.265
+Roseţi||44.215|27.448
+Săsciori||45.867|23.583
+Hălăuceşti||47.100|26.800
+Albeştii Pământeni||45.217|24.667
+Valea Moldovei||47.467|26.033
+Tulnici||45.917|26.667
+Şipote||47.467|27.217
+Bârla||44.426|24.777
+Gorneşti||46.671|24.648
+Viişoara||46.550|23.917
+Vedea||43.783|25.783
+Tufeşti||45.050|27.817
+Mugeni||46.250|25.217
+Sânpetru Mare||46.045|20.818
+Jijila||45.300|28.150
+Calafindeşti||47.850|26.117
+Runcu||45.117|23.133
+Maglavit||44.033|23.100
+Truşeşti||47.767|27.017
+Secusigiu||46.083|20.983
+Copalnic Mănăştur||47.500|23.683
+Dudeştii Vechi||46.050|20.483
+Miercurea Nirajului||46.533|24.800
+Ostroveni||43.800|23.900
+Mătăsaru||44.717|25.417
+Lunguleţu||44.617|25.650
+Cochirleanca||45.217|27.033
+Albeşti-Paleologu||44.950|26.217
+Bălceşti||44.617|23.950
+Zetea||46.383|25.367
+Bereşti-Tazlău||46.467|26.667
+Sălişte||45.796|23.887
+Drajna de Jos||45.217|26.050
+Mihai Viteazu||46.533|23.750
+Erbiceni||47.267|27.233
+Tătăruşi||47.350|26.600
+Băneşti||45.100|25.767
+Păltinoasa||47.550|25.950
+Joseni||46.700|25.500
+Mavrodin||44.033|25.250
+Stolniceni-Prăjescu||47.199|26.748
+Tutova||46.117|27.550
+Predeal||45.500|25.567
+Corbeni||45.300|24.650
+Rupea||46.033|25.217
+Ştefăneşti-Sat||47.783|27.183
+Berbeşti||44.983|23.883
+Lenauheim||45.872|20.799
+Banca||46.300|27.800
+Fântânele||46.124|21.384
+Berezeni||46.376|28.148
+Negru Vodă||43.817|28.200
+Băneasa||44.046|26.064
+Petricani||47.167|26.467
+Dobreşti||46.850|22.300
+Brusturi||47.283|26.383
+Perişoru||44.450|27.550
+Frăteşti||43.967|25.967
+Vânători||45.733|27.250
+Podoleni||46.800|26.617
+Ostrov||44.117|27.367
+Frătăuţii Noi||47.943|25.845
+Cristeşti||46.500|24.483
+Tudor Vladimirescu||45.567|27.650
+Avrămeni||48.017|26.950
+Colceag||44.950|26.350
+Râfov||44.867|26.133
+Bratca||46.933|22.617
+Zărneşti||45.300|26.867
+Gorgota||44.783|26.083
+Nimigea de Sus||47.283|24.317
+Găiseni||44.515|25.645
+Piscu Vechi||43.900|23.167
+Fundeni||44.383|26.350
+Nuşfalău||47.200|22.733
+Săgeata||45.100|26.983
+Domnești||44.399|25.916
+Tătărani||45.000|25.267
+Zagon||45.767|26.117
+Coşeşti||45.067|24.867
+Mătăsari||44.850|23.083
+Cârţa||46.533|25.750
+Agigea||44.093|28.611
+Leu||44.183|24.000
+Răşinari||45.700|24.067
+Comişani||44.883|25.583
+Ţigăneşti||43.900|25.367
+Grumăzeşti||47.133|26.367
+Greci||45.183|28.233
+Isaccea||45.267|28.467
+Recea||47.633|23.517
+Giarmata||45.838|21.311
+Căiuţi-Sat||46.183|26.933
+Suharău||48.133|26.417
+Gura Şuţii||44.750|25.517
+Sihlea||45.500|27.117
+Ciocăneşti||44.600|25.850
+Osica de Sus||44.250|24.317
+Copşa Mică||46.117|24.250
+Căianu Mic||47.233|24.150
+Satulung||47.567|23.433
+Coţuşca||48.133|26.850
+Şirna||44.800|25.950
+Certeze||47.900|23.467
+Topraisar||44.017|28.450
+Corbasca||46.283|27.167
+Celaru||44.050|24.133
+Telciu||47.433|24.400
+Măicăneşti||45.500|27.500
+Gogoşu||44.374|22.593
+Târgu Trotuş||46.267|26.667
+Straja||47.917|25.550
+Mogoşoaia||44.529|26.000
+Sânandrei||45.853|21.168
+Jebel||45.556|21.214
+Drăguşeni||45.967|27.750
+Chiscani||45.183|27.933
+Borduşani||44.483|27.900
+Berzunţi||46.400|26.633
+Sângeru||45.133|26.350
+Pleniţa||44.217|23.183
+Perieni||46.300|27.617
+Gârla-Mare||44.209|22.775
+Livezi-Vale||46.417|26.733
+Poiana Câmpina||45.133|25.683
+Ţicleni||44.883|23.400
+Ghimeş-Făget||46.583|26.067
+Lazuri||47.850|22.867
+Trifeşti||47.450|27.517
+Grădiştea||44.233|27.217
+Bucu||44.605|27.493
+Vurpăr||46.000|23.467
+Frumuşiţa||45.667|28.067
+Ceptura de Sus||45.017|26.317
+Ţifeşti||45.850|27.100
+Vişeu de Jos||47.726|24.366
+Măstăcani||45.783|28.033
+Ruscova||47.793|24.285
+Corbu||44.383|28.650
+Bran||45.517|25.350
+Zemeş||46.583|26.417
+Curcani||44.200|26.583
+Lunca de Jos||46.567|25.983
+Poiana Teiului||47.100|25.967
+Bucecea||47.767|26.433
+Batăr||46.700|21.817
+Faraoaní||46.433|26.900
+Ernei||46.605|24.641
+Tudora||47.517|26.633
+Horodnic de Sus||47.840|25.824
+Jurilovca||44.767|28.867
+Drăguţeşti||44.967|23.233
+Deleşti||46.700|27.550
+Bodeşti||47.033|26.417
+Săliştea de Sus||47.650|24.350
+Frumuşani||44.296|26.326
+Dridu||44.700|26.450
+Dersca||47.983|26.200
+Ceraşu||45.317|26.033
+Moceşti||45.050|26.250
+Felnac||46.117|21.150
+Dobroteşti||44.283|24.883
+Moţca||47.250|26.617
+Bradu||44.783|24.900
+Izbiceni||43.833|24.650
+Stâlpeni||45.050|24.967
+Havârna||48.067|26.650
+Podu Turcului||46.200|27.383
+Suseni||46.667|25.550
+Sanislău||47.633|22.333
+Cavnic||47.667|23.867
+Padeş||45.017|22.850
+Păuleşti||45.000|25.983
+Bezdead||45.150|25.517
+Tărtăşeşti||44.577|25.813
+Radovanu||44.200|26.517
+Lungani||47.183|27.150
+Cornetu||44.342|25.941
+Bălţaţi||47.217|27.150
+Slobozia Bradului||45.500|27.050
+Mireşu Mare||47.500|23.333
+Puieşti||46.417|27.500
+Fărcaşele||44.150|24.433
+Moroeni||45.217|25.433
+Mihăileni||47.967|26.150
+Duda||46.752|28.037
+Coşoveni||44.250|23.933
+Băluşeni||47.667|26.800
+Ludeşti||44.867|25.233
+Răchitoasa||46.433|27.367
+Tritenii de Jos||46.583|24.000
+Josenii Bârgăului||47.217|24.683
+Piscu||45.500|27.733
+Ghindari||46.500|24.917
+Malu Mare||44.242|23.853
+Clinceni||44.373|25.955
+Beceni||45.383|26.783
+Moldoviţa||47.683|25.533
+Lipăneşti||45.050|26.017
+Topolog||44.883|28.367
+Desa||43.867|23.033
+Scoarţa||45.017|23.450
+Ciorogârla||44.443|25.883
+Bălăuşeri||46.400|24.683
+Ghimbav||45.667|25.500
+Jiana Veche||44.391|22.669
+Vânătorii Mici||44.490|25.559
+Vlădeni||47.717|26.517
+Cislău||45.250|26.367
+Azuga||45.450|25.550
+Strejnicu||44.917|25.951
+Lereşti||45.333|25.067
+Slănic-Moldova||46.223|26.474
+Mogoşeşti||47.033|27.533
+Schitu-Goleşti||45.200|25.000
+Bistra||46.378|23.101
+Peciu Nou||45.606|21.058
+Bogaţi||44.867|25.133
+Crevedia Mare||44.429|25.626
+Grăniceşti||47.817|26.067
+Hârtieşti||45.117|25.100
+Forăşti||47.350|26.467
+Costuleni||47.033|27.850
+Tătăranu||45.517|27.317
+Ogrezeni||44.420|25.768
+Letea Veche||46.550|26.950
+Hodac||46.767|24.917
+Botoşana||47.683|25.950
+Mahmudia||45.083|29.083
+Hoghiz||45.983|25.300
+Argetoaia||44.517|23.367
+Poienile||46.933|27.183
+Ghiroda||45.764|21.300
+Dulceşti||46.967|26.767
+Tia Mare||43.867|24.633
+Mitreni||44.167|26.600
+Şelimbăr||45.767|24.200
+Ciucsângeorgiu||46.317|25.950
+Rusăneşti||43.933|24.600
+Galicea Mare||44.100|23.300
+Malnaş||46.017|25.833
+Pârgăreşti||46.250|26.650
+Sângeorgiu de Pădure||46.431|24.843
+Căşeiu||47.183|23.867
+Sita Buzăului||45.650|26.067
+Codăeşti||46.867|27.750
+Coteşti||45.650|27.050
+Botiz||47.833|22.950
+Padina||44.833|27.117
+Galda de Jos||46.183|23.617
+Moviliţa||44.650|26.483
+Odoreu||47.800|23.000
+Becicherecu Mic||45.829|21.051
+Mălureni||45.100|24.800
+Daneş||46.217|24.700
+Măldăeni||44.117|24.933
+Cenei||45.716|20.904
+Jegălia||44.300|27.633
+Comloşu Mare||45.891|20.627
+Suhaia||43.733|25.250
+Şcheia||46.933|27.517
+Şuţeşti||45.217|27.433
+Drăgăneşti-Vlaşca||44.101|25.598
+Şeíca Mare||46.017|24.150
+Poarta Albă||44.217|28.400
+Boroaia||47.350|26.333
+Ziduri||45.300|27.083
+Buhoci||46.567|27.017
+Roşia||45.817|24.317
+Dumeşti||47.183|27.350
+Zăbala||45.900|26.183
+Independenţa||45.483|27.750
+Doiceşti||44.983|25.400
+Studina||43.967|24.417
+Băile Drânceni||46.814|28.101
+Acăţari||46.480|24.633
+Vinderei||46.150|27.800
+Plopii Slăviţeştí||43.967|24.683
+Bucești||45.653|27.530
+Prundu||44.095|26.227
+Ghelinţa||45.950|26.233
+Niculiţel||45.183|28.483
+Repedea||47.833|24.400
+Stănişeşti||46.433|27.300
+Glodeanu-Sărat||44.867|26.650
+Pui||45.517|23.100
+Moeciu de Jos||45.483|25.317
+Filipeşti||46.750|26.883
+Goicea||43.917|23.617
+Bunteşti||46.617|22.467
+Horgeşti||46.433|27.067
+Traian||46.633|27.033
+Limanu||43.800|28.533
+Iara||46.550|23.517
+Măgura||45.267|26.583
+Călineşti-Oaş||47.900|23.300
+Vatra Moldoviţei||47.650|25.567
+Turburea||44.717|23.517
+Dorna Cândrenilor||47.350|25.250
+Icuseşti||46.800|26.933
+Podenii Noi||45.117|26.167
+Rebrişoara||47.283|24.450
+Frătăuţii Vechi||47.900|25.883
+Sânzieni||46.050|26.133
+Rona de Sus||47.900|24.050
+Mica||46.367|24.417
+Brădeşti||44.483|23.633
+Garoafa||45.783|27.200
+Manasia||44.700|26.667
+Spanţov||44.117|26.783
+Brăduţ||46.133|25.617
+Finta Mare||44.800|25.800
+Buciumeni||45.150|25.450
+Supuru de Jos||47.467|22.800
+Eforie Nord||44.065|28.632
+Români||46.783|26.683
+Prundeni||44.733|24.267
+Luizi-Călugăra||46.533|26.833
+Orlea||43.750|24.383
+Satchinez||45.938|21.041
+Glodeanu-Siliştea||44.833|26.800
+Curtişoara||44.500|24.333
+Titeşti||45.017|25.000
+Bala||44.884|22.833
+Boloteşti||45.833|27.067
+Baia de Arieş||46.380|23.281
+Băile Olăneşti||45.200|24.233
+Fărtăţeşti||44.783|24.000
+Comarna||47.050|27.783
+Tomşani||44.950|26.283
+Mogoşani||44.683|25.400
+Poroschia||43.933|25.367
+Stoeneşti||45.250|25.167
+Cepleniţa||47.383|27.017
+Bivolari||47.533|27.433
+Zătreni||44.767|23.850
+Ciolpani||44.733|26.083
+Ipoteşti||47.617|26.283
+Foglaş||47.250|22.533
+Agapia||47.167|26.283
+Voila||45.818|24.842
+Strunga||47.167|26.983
+Şicula||46.433|21.750
+Andrieşeni||47.533|27.283
+Banloc||45.387|21.136
+Alunu||45.017|23.817
+Ulieşti||44.583|25.417
+Tinca||46.775|21.933
+Ozun||45.800|25.850
+Vorniceni||47.983|26.667
+Poiana Crăcăoani||47.067|26.317
+Nojorid||46.983|21.883
+Dumitra||47.217|24.483
+Măgireşti||46.517|26.550
+Ţinteşti||45.067|26.867
+Somova||45.183|28.667
+Şag||45.649|21.176
+Adjudeni||47.014|26.949
+Dăneşti||46.517|25.750
+Băţanii Mari||46.083|25.683
+Sulina||45.156|29.654
+Rugineşti||46.067|27.117
+Cacica||47.633|25.900
+Bâra||47.033|27.050
+Dumbrăviţa||45.767|25.433
+Pleașa||45.006|26.072
+Ibăneşti||46.767|24.933
+Săvădisla||46.683|23.450
+Braniştea||44.683|25.583
+Melineşti||44.567|23.717
+Ciumani||46.683|25.517
+Gurahonţ||46.267|22.350
+Şona||46.217|24.017
+Căpleni||47.717|22.500
+Ciumeghiu||46.733|21.583
+Zimandu Nou||46.283|21.400
+Gârbovi||44.783|26.767
+Rădăşeni||47.467|26.250
+Ţibucani||47.100|26.533
+Lipovăţ||46.567|27.700
+Bârca||43.967|23.617
+Cornu de Sus||45.167|25.700
+Bocicoiu Mare||47.967|24.000
+Ulmu||44.950|27.317
+Mărunţei||44.200|24.467
+Pătulele||44.345|22.773
+Dumbrava||44.883|26.183
+Ciucea||46.950|22.817
+Zăbrani||46.067|21.550
+Solca||47.700|25.850
+Siliştea||44.383|25.350
+Merişani||44.968|24.743
+Lopătari||45.483|26.583
+Corbi||45.283|24.800
+Şimnicu de Sus||44.383|23.800
+Ioneşti||44.850|24.233
+Uivar||45.658|20.906
+Ciorteşti||46.900|27.833
+Tăuteu||47.267|22.333
+Secuieni||46.650|27.100
+Iancu Jianu||44.500|24.033
+Topliceni||45.417|27.000
+Dorneşti||47.872|26.004
+Salva||47.300|24.350
+Glodeni||45.017|25.467
+Vetiş||47.800|22.767
+Bălileşti||45.067|24.933
+Teșila||45.304|25.723
+Bereşti-Sat||46.100|27.883
+Iclod||46.983|23.800
+Ocniţa||44.983|25.550
+Nucet||44.783|25.550
+Schitu-Duca||47.033|27.767
+Prundu Bârgăului||47.220|24.741
+Sânmihaiu Român||45.704|21.089
+Mehadia||44.901|22.367
+Cojocna||46.750|23.833
+Răchiţi||47.767|26.683
+Tiha Bârgăului||47.233|24.767
+Florești||44.513|25.697
+Curteşti||47.717|26.650
+Dragomireşti-Vale||44.475|25.935
+Baia de Fier||45.167|23.767
+Mârzăneşti||43.933|25.467
+Mironeasa||46.967|27.417
+Frata||46.700|24.050
+Hărman||45.717|25.683
+Stoileşti||44.900|24.383
+Calvini||45.250|26.300
+Vadu Crişului||46.983|22.517
+Moara Carp||47.567|26.233
+Şaru Dornei||47.283|25.350
+Crăciunelu de Jos||46.183|23.833
+Cuza Vodă||44.267|27.267
+Sănduleni||46.450|26.733
+Ciceu-Giurgeşti||47.250|24.017
+Ţigănaşi||47.333|27.467
+Pătrăuţi||47.717|26.200
+Fălcoiu||44.233|24.367
+Crăciuneşti||46.479|24.582
+Cerna||45.083|28.317
+Sânmartin||46.267|25.933
+Pănceşti||46.333|27.083
+Tichileşti||45.117|27.900
+Moşniţa Nouă||45.717|21.325
+Moşoaia||44.817|24.767
+Sineşti||47.117|27.183
+Deda||46.933|24.900
+Plătăreşti||44.350|26.367
+Ruşeţu||44.950|27.217
+Giroc||45.694|21.236
+Livezile||47.183|24.567
+Ceanu Mare||46.667|23.950
+Scânteia||46.917|27.567
+Scrioaştea||44.150|24.950
+Buzescu||44.017|25.233
+Moftinu Mare||47.667|22.667
+Găneasa||44.483|26.283
+Vaţa de Jos||46.183|22.600
+Baba Ana||44.967|26.450
+Crişcior||46.117|22.867
+Poporogi||44.367|25.183
+Cerăt||44.067|23.667
+Unirea||44.150|23.183
+Cenad||46.133|20.583
+Bicazu Ardelean||46.850|25.933
+Zăpodeni||46.750|27.650
+Teregova||45.150|22.283
+Zăvoi||45.517|22.417
+Nereju||45.717|26.717
+Vizantea-Mânăstirească||45.983|26.783
+Şendriceni||47.952|26.328
+Vaideeni||45.167|23.933
+Românești||44.567|25.617
+Peştişani||45.067|23.033
+Ştefăneştii de Jos||44.533|26.200
+Băiţa||46.033|22.900
+Pufeşti||46.000|27.200
+Mușătești||45.217|24.779
+Bucovăţ||44.300|23.750
+Vădeni||45.367|27.933
+Giubega||44.127|23.408
+Slobozia-Mândra||43.917|24.700
+Strâmtura||47.783|24.133
+Brastavățu||43.906|24.408
+Mereni||44.050|28.367
+Blejeşti||44.300|25.467
+Ocna Şugatag||47.783|23.933
+Durneşti||47.767|27.100
+Orbeni||46.283|27.017
+Ieud||47.678|24.234
+Fundu Moldovei||47.533|25.400
+Corlăteni||47.933|26.550
+Sălcioara||44.717|25.583
+Târgu Bujor||45.867|27.900
+Petrești||45.921|23.561
+Sălard||47.217|22.050
+Teremia Mare||45.935|20.525
+Batoş||46.883|24.667
+Jariştea||45.783|27.067
+Moara Vlăsiei||44.641|26.206
+Buturugeni||44.365|25.835
+Borod||46.983|22.633
+Sărmaş||46.883|25.467
+Şimand||46.433|21.450
+Miceşti||44.950|24.867
+Dudeşti||44.900|27.433
+Galicea||44.917|24.283
+Străoane||45.933|27.050
+Sireţel||47.400|26.733
+Hangu||47.050|26.033
+Mogoşeşti-Siret||47.133|26.783
+Făurei||45.083|27.267
+Orţişoara||45.964|21.198
+Păuliş||46.117|21.583
+Berzovia||45.426|21.628
+Ceica||46.850|22.183
+Ocna Sibiului||45.883|24.050
+Băceşti||46.850|27.233
+Jina||45.783|23.683
+Gălbinaşi||45.083|26.917
+Urecheni||47.167|26.517
+Motoşeni||46.333|27.383
+Câmpurile de Jos||46.017|26.783
+Timişeşti||47.233|26.550
+Brezniţa Ocol||44.667|22.618
+Ghioroc||46.150|21.583
+Radomireşti||44.117|24.683
+Mărgineni||46.900|26.633
+Cernăteşti||45.267|26.767
+Miercurea Sibiului||45.883|23.800
+Bogdăneşti||47.367|26.283
+Mitocu Dragomirnei||47.733|26.250
+Valea Nucarilor||45.033|28.933
+Teişani||45.233|25.983
+Gherghiţa||44.800|26.267
+Ilia||45.933|22.650
+Perieţi||44.400|24.550
+Cernat||45.950|26.033
+Valea Mare||44.467|24.433
+Smârdan||45.483|27.933
+Axente Sever||46.100|24.217
+Sânpaul||46.450|24.350
+Işalniţa||44.400|23.733
+Bobota||47.383|22.767
+Cernişoara||45.033|23.983
+Culciu Mic||47.767|23.033
+Mera||45.767|26.950
+Iana||46.383|27.550
+Maşloc||45.998|21.450
+Surduc||47.250|23.350
+Lunca Banului||46.595|28.168
+Poiana||44.567|25.683
+Iedera de Jos||45.033|25.633
+Bârnova||47.067|27.617
+Şelaru||44.477|25.300
+Satu Nou Calopăr||44.167|23.767
+Valea Ursului||46.817|27.083
+Rasova||44.246|27.935
+Sântandrei||47.066|21.854
+Butea||47.067|26.917
+Oinacu||43.950|26.017
+Gohor||46.067|27.400
+Bucovineni||47.850|26.333
+Amărăştii de Sus||43.983|24.150
+Şuşani||44.583|24.100
+Breasta||44.333|23.683
+Solonţ||46.550|26.517
+Cristineşti||48.100|26.383
+Breţcu||46.050|26.300
+Albota de Jos||44.767|24.833
+Soleşti||46.767|27.783
+Ciorăşti||45.433|27.300
+Tunari||44.550|26.150
+Fărcăşeşti||44.867|23.200
+Sînmartin||47.007|21.974
+Stăncuţa||44.900|27.833
+Dealu||46.400|25.300
+Cristian||45.617|25.467
+Turia||46.033|26.050
+Oţeleni||47.083|27.033
+Braloştiţa||44.500|23.517
+Movileni||44.367|24.650
+Bod||45.767|25.650
+Parincea||46.483|27.100
+Iacobeni||47.433|25.317
+Gura Teghii||45.483|26.417
+Ip||47.233|22.650
+Şieu-Măgheruş||47.083|24.383
+Bujoreni||45.133|24.350
+Dițești||44.980|25.727
+Muntenii de Jos||46.617|27.767
+Munteni Buzău||44.633|26.983
+Bechet||43.782|23.957
+Bazna||46.200|24.283
+Colibaşi||44.202|26.195
+Dobrosloveni||44.183|24.367
+Fulga de Sus||44.900|26.450
+Cetariu||47.133|22.017
+Eremitu||46.667|24.933
+Dăneasa||44.150|24.567
+Turulung||47.933|23.083
+Cartojani||44.432|25.490
+Şintereag||47.183|24.300
+Mintiu Gherlii||47.050|23.950
+Dobra||44.783|25.717
+Ileana||44.517|26.667
+Coşteiu||45.741|21.849
+Bărbăteşti||45.183|24.117
+Păstrăveni||47.167|26.567
+Şagu||46.050|21.283
+Lupşanu||44.383|26.900
+Frecăţei||45.100|28.667
+Barcani||45.700|26.083
+Chiojdu||45.350|26.200
+Budeasa Mică||44.950|24.850
+Corbeanca||44.600|26.050
+Stolnici||44.567|24.783
+Perişani||45.383|24.400
+Pildești||46.997|26.826
+Slivileşti||44.783|23.133
+Blideşti||46.300|23.133
+Păuşeşti-Măglaşi||45.133|24.250
+Găneşti||46.333|24.350
+Vultureşti||47.517|26.450
+Ghioca||44.317|24.733
+Roşieşti||46.433|27.883
+Lăpuş||47.500|24.017
+Segarcea Vale||43.817|24.800
+Măgura Ilvei||47.383|24.800
+Lupşa||46.367|23.200
+Feleacu||46.717|23.617
+Murighiol||45.033|29.167
+Glăvăneşti||46.250|27.383
+Cerneşti||47.517|23.750
+Măxineni||45.400|27.633
+Hlipiceni||47.600|27.150
+Conţeşti||43.800|25.483
+Bahnea||46.367|24.483
+Bărbulești||44.726|26.599
+Jilavele||44.767|26.533
+Grădinari||44.392|25.816
+Palanca||46.533|26.117
+Cujmir||44.207|22.927
+Piatra||43.817|25.167
+Ungureni||46.517|26.950
+Aştileu||47.033|22.383
+Semlac||46.117|20.933
+Putna||47.867|25.617
+Cupşeni||47.550|23.933
+Cocora||44.733|27.050
+Zagra||47.333|24.283
+Săcel||47.633|24.433
+Lipniţa||44.100|27.600
+Fărcaşa||47.583|23.333
+Vădăstriţa||43.850|24.333
+Palazu Mare||44.229|28.601
+Căteasca||44.767|25.083
+Caşin||46.200|26.750
+Bahna||46.783|26.783
+Micula||47.900|22.950
+Manoleasa||47.983|27.067
+Liebling||45.578|21.322
+Livezeni||46.550|24.633
+Horodniceni||47.533|26.167
+Râciu||46.683|24.400
+Plugari||47.483|27.100
+Răpănaşu||47.383|24.183
+Pietroasele||45.100|26.567
+Ion Roată||44.667|26.767
+Paltin||45.783|26.717
+Simoneşti||46.333|25.100
+Probota||47.383|27.500
+Hereclean||47.250|23.017
+Hilişeu-Horia||48.033|26.250
+Bătarci||48.033|23.167
+Aluniş||45.200|25.867
+Toflea||46.064|27.334
+George Enescu||48.033|26.483
+Dumbrăveşti||45.083|26.000
+Bustuchin||44.967|23.733
+Tâmna||44.567|23.017
+Brodina||47.883|25.417
+Pieleştí||44.333|23.950
+Vâlcele||45.850|25.683
+Turcoaia||45.117|28.183
+Storobăneasa||43.883|25.450
+Căpuşu Mare||46.783|23.300
+Dobreni||46.983|26.417
+Borăscu||44.700|23.283
+Tigveni||45.133|24.583
+Vădastra||43.867|24.367
+Lungeşti||44.567|24.183
+Steierdorf||45.064|21.852
+Finiş||46.633|22.317
+Făureşti||44.567|24.017
+Apateu||46.617|21.783
+Oboga||44.417|24.100
+Moldoveneşti||46.500|23.650
+Drăcşani||44.217|24.983
+Tunelu-Teliu||45.700|25.850
+Sintea Mare||46.517|21.600
+Gighera||43.850|23.800
+Rebricea||46.867|27.550
+Căzăneşti||44.617|27.017
+Mihalţ||46.150|23.733
+Vipereşti||45.233|26.467
+I. L. Caragiale||44.910|25.703
+Frumoasa||46.450|25.850
+Chilia Veche||45.417|29.283
+Slimnic||45.917|24.167
+Poienari||45.217|25.050
+Gorbăneşti||47.783|26.850
+Priboieni||44.883|25.083
+Optaşi||44.583|24.650
+Todireni||47.617|27.117
+Prisăcani||47.083|27.883
+Aţel||46.150|24.467
+Mănăstirea Humorului||47.600|25.867
+Ciochina||44.583|27.067
+Uriu||47.200|24.050
+Galbenu||45.217|27.167
+Frumosu||47.617|25.650
+Bărăganul||44.800|27.517
+Cilieni||43.900|24.617
+Lăzarea||46.750|25.533
+Schela||45.500|27.817
+Cavadineşti||46.067|28.017
+Produleşti||44.700|25.500
+Gura Râului||45.733|23.983
+Nanov||44.000|25.300
+Tulgheş||46.950|25.767
+Muntele Mic||45.383|22.333
+Costişa||46.750|26.650
+Berveni||47.750|22.467
+Chiselet||44.183|26.850
+Chirnogeni||43.900|28.233
+Şotrile||45.217|25.717
+Devesel||44.469|22.667
+Crângeni||44.033|24.783
+Comani||44.183|24.492
+Cireşu||44.950|27.350
+Chiochiş||46.983|24.183
+Dămoc||46.467|26.867
+Balc||47.283|22.533
+Sohatu||44.317|26.500
+Râu de Mori||45.483|22.850
+Hălmagiu||46.267|22.583
+Tarcău||46.867|26.133
+Troianul||44.000|25.000
+Şoimuş||45.917|22.900
+Mâsca||46.300|21.683
+Catalina||45.967|26.150
+Peştera||44.183|28.133
+Holod||46.783|22.133
+Bocsig||46.417|21.950
+Biharia||47.150|21.917
+Şoldanu||44.217|26.517
+Racova||46.700|26.750
+Teliu||45.699|25.856
+Bucium-Orlea||45.583|22.967
+Ghioșești||45.242|25.627
+Zăvoaia||44.950|27.483
+Prigoria||45.067|23.683
+Ostrovu Mare||44.379|22.516
+Brusturoasa||46.517|26.200
+Singureni||44.234|25.943
+Ciobanu||44.718|27.987
+Remetea Mare||45.779|21.376
+Lueta||46.267|25.483
+Bălăciţa||44.383|23.133
+Bobiceşti||44.383|24.150
+Ojdula||45.983|26.250
+Roşia de Amaradia||45.050|23.750
+Răcoasa||46.000|26.883
+Bilca||47.917|25.750
+Mociu||46.800|24.033
+Pungeşti||46.700|27.333
+Măraşu||44.850|27.967
+Vetrişoaia||46.430|28.208
+Humulești||47.198|26.353
+Goleşti||45.667|27.133
+Şinca Veche||45.767|25.167
+Şuncuiuş||46.933|22.533
+Verguleasa||44.650|24.317
+Gologanu||45.610|27.271
+Butoieşti||44.583|23.367
+Măerişte||47.317|22.800
+Predeşti||44.350|23.600
+Dorobanţu||44.217|26.950
+Ilva Mică||47.317|24.667
+Broscăuţi||47.950|26.450
+Hulubeşti||44.833|25.233
+Crângurile de Sus||44.767|25.233
+Dorolţ||47.850|22.817
+Buteni||46.317|22.117
+Adunații-Copăceni||44.254|26.049
+Certeju de Sus||45.967|22.967
+Carcaliu||45.183|28.150
+Dobrun||44.267|24.217
+Costeştii din Vale||44.650|25.483
+Lemnia||46.050|26.267
+Ruseni||46.798|26.539
+Gropniţa||47.350|27.250
+Clejani||44.320|25.699
+Crucea||44.533|28.233
+Tăcuta||46.917|27.683
+Cornu de Jos||45.157|25.705
+Valea Crişului||45.917|25.767
+Budila||45.667|25.800
+Strejeşti||44.533|24.267
+Sânsimion||46.250|25.883
+Jirlău||45.167|27.167
+Oglinzi||47.251|26.350
+Ştefan cel Mare||46.985|26.511
+Pietroasa||46.583|22.550
+Lunca Cetățuii||47.097|27.563
+Chişlaz||47.283|22.233
+Berevoeşti||45.233|24.917
+Bălcăuţi||47.891|26.073
+Vlăsineşti||47.933|26.883
+Baldovineşti||44.383|24.050
+Pogana||46.317|27.567
+Bogdan Vodă||47.692|24.266
+Bereşti-Bistriţa||46.717|26.833
+Lunca de Sus||46.533|25.967
+Scorţoasa||45.364|26.661
+Gostavăţu||44.083|24.533
+Orleşti||44.800|24.217
+Răteşti||44.733|25.133
+Vintilă Vodă||45.467|26.717
+Parava||46.300|27.000
+Dioşti||44.117|24.183
+Pleşoiu||44.467|24.267
+Casimcea||44.733|28.367
+Buruienești||46.996|26.977
+Cervenia||43.833|25.467
+Trivalea-Moşteni||44.267|25.233
+Mărginenii de Jos||44.959|25.760
+Olteni||44.183|25.283
+Lunca Corbului||44.684|24.759
+Borş||47.117|21.817
+Vulturu||45.617|27.417
+Rast||43.883|23.283
+Salcia||44.141|22.928
+Reviga||44.717|27.100
+Poeni||44.400|25.333
+Ciuani||44.233|25.650
+Săhăteni||45.033|26.517
+Godeni||45.233|24.983
+Giuleşti||47.817|23.933
+Bertea||45.233|25.867
+Ormeniş||46.017|25.550
+Punghina||44.282|22.935
+Brâncoveni||44.317|24.300
+Ghirdoveni||44.941|25.674
+Poiana Mărului (Brașov)||45.600|25.300
+Podgoria||45.417|27.017
+Pomezeu||46.783|22.283
+Sânpetru||45.711|25.637
+Beriu||45.783|23.183
+Pianu de Sus||45.900|23.483
+Păltiniş||48.217|26.650
+Deveselu||44.067|24.383
+Iaslovăț||47.759|25.977
+Pietroşiţa||45.183|25.433
+Căpățânești||45.183|26.800
+Gropeni||45.075|27.880
+Folteşti||45.750|28.050
+Plopana||46.683|27.217
+Cornereva||45.067|22.417
+Abram||47.317|22.383
+Jamu Mare||45.254|21.417
+Crivina||45.583|25.983
+Brăeşti||47.150|27.100
+Tufeni||44.367|24.783
+Bolboşi||44.750|23.217
+Oniceni||46.817|27.150
+Grojdibodu||43.750|24.267
+Stăuceni||47.717|26.750
+Coţofăneşti||46.150|26.983
+Horia||46.907|26.919
+Lunca Ilvei||47.367|24.983
+Beliu||46.483|21.983
+Prăjeni||47.517|27.017
+Grajduri||46.967|27.517
+Cerneți||44.635|22.709
+Hidişelu de Sus||46.950|22.050
+Racoviţa||45.698|21.636
+Pietrari||45.100|24.133
+Buda||45.500|26.900
+Berteştii de Jos||44.833|27.750
+Şura Mare||45.850|24.167
+Lugaşu de Jos||47.067|22.350
+Vârfurile||46.317|22.517
+Gherăseni||45.026|26.791
+Gioseni||46.429|26.992
+Săvârşin||46.017|22.233
+Pârcovaci||47.436|26.851
+Ștefan cel Mare||44.426|27.646
+Săpânţa||47.967|23.700
+Beltiug||47.550|22.850
+Valcău de Jos||47.117|22.733
+Mateeşti||45.067|23.850
+Loamneş||45.933|24.100
+Stăneşti||43.917|25.833
+Vișeu de Mijloc||47.716|24.407
+Scărişoara||44.000|24.567
+Nuşeni||47.100|24.200
+Mârșa||45.700|24.370
+Roma||47.833|26.600
+Redea||44.050|24.300
+Vităneşti||44.000|25.417
+Valea Dragului||44.212|26.304
+Dârlos||46.183|24.400
+Crâmpoia||44.302|24.745
+Vârtoapele de Jos||44.183|25.200
+Pişcolt||47.583|22.300
+Giurgiţa||44.017|23.633
+Rotunda||43.983|24.317
+Orlat||45.750|23.967
+Aghireșu-Fabrici||46.867|23.271
+Hoceni||46.539|28.007
+Cozmeşti||46.883|27.983
+Gherţa Mică||47.933|23.233
+Pojejena||44.774|21.579
+Moşna||46.083|24.400
+Bozovici||44.939|22.002
+Domneşti||45.200|24.833
+Gălbinași||44.317|26.419
+Oșorhei||47.033|22.050
+Bogdand||47.417|22.933
+Viile Satu Mare||47.667|22.950
+Zamostea||47.867|26.200
+Şugag||45.767|23.633
+Stâlpu||45.083|26.717
+Gălăţeni||44.217|25.350
+Nuci||44.717|26.300
+Cociuba Mare||46.733|22.000
+Cotu Vameș||46.906|26.955
+Porumbacu de Jos||45.750|24.450
+Liţa||43.800|24.817
+Urdari||44.800|23.300
+Voitinel||47.884|25.757
+Slobozia-Câmpineanca||45.700|27.133
+Săpoca||45.250|26.750
+Coarnele Caprei||47.383|27.100
+Caraşova||45.199|21.870
+Lipovu||44.100|23.633
+Denta||45.354|21.249
+Laslea||46.217|24.650
+Oşeşti||46.767|27.467
+Ostra||47.400|25.767
+Poieneşti||46.617|27.533
+Seleuş||46.383|21.717
+Alexandru Vlăhuţă||46.417|27.633
+Sălacea||47.467|22.317
+Obreja||45.483|22.250
+Săruleşti||44.417|26.650
+Hodod||47.400|23.033
+Şoimari||45.183|26.200
+Şendreni||45.400|27.917
+Gruia||44.267|22.705
+Brateiu||46.167|24.417
+Rieni||46.575|22.446
+Gavojdia||45.617|22.017
+Sacoşu Turcesc||45.652|21.429
+Şerbăneşti||44.333|24.700
+Văgiuleşti||44.717|23.083
+Meteş||46.100|23.417
+Vințu de Jos||45.995|23.486
+Urzicuţa||44.017|23.550
+Schitu||44.350|24.567
+Horleşti||47.117|27.367
+Gura Caliţei||45.583|27.017
+Siminicea||47.700|26.400
+Pojorâta||47.517|25.450
+Şieu||47.017|24.600
+Valea Mare-Podgoria||44.885|24.906
+Negri||46.700|26.967
+Ciocile||44.817|27.233
+Sălsig||47.533|23.300
+Grămeşti||47.917|26.150
+Nicolae Titulescu||44.300|24.800
+Sălăţig||47.367|23.133
+Dângeni||47.850|26.967
+Răsuceni||44.092|25.664
+Daia||44.000|25.983
+Valea Danului||45.183|24.650
+Morteni||44.667|25.233
+Apold||46.117|24.817
+Dămuc||46.800|25.900
+Roşiori||44.800|27.383
+Hida||47.067|23.283
+Bicaz-Chei||46.817|25.883
+Tansa||46.917|27.233
+Stroeşti||45.083|23.900
+Gornet||45.117|26.067
+Gura Ocniței||44.942|25.568
+Buneşti||46.833|27.967
+Găiceana||46.333|27.217
+Boroşneu Mare||45.817|26.000
+Alexandru Odobescu||44.267|27.083
+Izvoru Bârzii||44.707|22.674
+Daia Română||46.017|23.667
+Brânceni||43.883|25.400
+Bozieni||46.833|27.150
+Miloşeşti||44.733|27.233
+Malu||43.815|25.819
+Slobozia Conachi||45.583|27.783
+Stejari||44.767|23.683
+Copăceni||44.263|26.094
+Țintea||45.034|25.905
+Olteneşti||46.583|27.900
+Pecineaga||43.900|28.500
+Slatina-Timiş||45.250|22.283
+Cetăţeni||45.200|25.183
+Berislăveşti||45.250|24.417
+Unguraş||47.117|24.050
+Oprişor||44.283|23.083
+Oltina||44.167|27.667
+Rebra||47.317|24.500
+Darova Nouă||45.633|21.767
+Bucoşniţa||45.300|22.267
+Belinţ||45.755|21.760
+Valea Voievozilor||44.938|25.485
+Unţeni||47.800|26.783
+Vrâncioaia||45.850|26.733
+Salcia Tudor||45.367|27.517
+Meseşenii de Jos||47.150|22.983
+Bordei Verde||45.083|27.567
+Stoicăneşti||44.183|24.633
+Aliman||44.183|27.850
+Baru Mic||45.467|23.150
+Bethausen||45.833|21.953
+Grunji||45.500|26.650
+Tazlău||46.717|26.467
+Remeţi||47.983|23.633
+Oteşani||45.067|24.033
+Logreşti||44.900|23.700
+Părteştii de Jos||47.633|25.967
+Păncești||46.211|27.068
+Ciocârlia||44.100|28.283
+Gratia||44.433|25.450
+Tetoiu||44.750|23.917
+Eşelniţa||44.699|22.362
+Someş-Odorhei||47.317|23.267
+Giulvăz||45.549|20.984
+Gorban||46.876|28.079
+Dârvari||44.200|23.050
+Şercaia||45.833|25.133
+Măluşteni||46.183|27.917
+Bughea de Jos||45.267|25.000
+Răuseni||47.567|27.200
+Creaca||47.200|23.250
+Baia de Criş||46.167|22.717
+Roşiile||44.867|23.933
+Mileanca||48.083|26.700
+Feliceni||46.267|25.267
+Lăzăreni||46.867|22.067
+Rociu||44.667|25.033
+Picior de Munte||44.782|25.390
+Bonțida||46.916|23.815
+Carpen||44.333|23.250
+Auşeu||47.033|22.500
+Căldăraru||44.450|24.950
+Bârzava||46.117|21.983
+Pişchia||45.903|21.337
+Târşolţel||47.950|23.350
+Vulcana Băi||45.080|25.382
+Dărăşti-Ilfov||44.309|26.018
+Coşbuc||47.365|24.391
+Roșu||44.450|26.011
+Dealu Morii||46.317|27.233
+Bogdana||43.933|25.083
+Ţuglui||44.183|23.817
+Mărtiniş||46.233|25.383
+Gângiova||43.900|23.850
+Remetea Chioarului||47.533|23.550
+Pomârla||48.067|26.317
+Mădăraş||46.833|21.683
+Derna||47.200|22.300
+Abrămuţ||47.317|22.250
+Năpradea||47.367|23.317
+Micleşti||46.817|27.833
+Malu Spart||44.444|25.718
+Leşu||47.317|24.750
+Coteana||44.300|24.467
+Câlnic||45.883|23.667
+Morunglav||44.467|24.117
+Almaş||46.283|22.233
+Lehliu||44.467|26.817
+Şoimi||46.683|22.117
+Matei||46.983|24.267
+Cârligele||45.683|27.100
+Botiza||47.667|24.150
+Şeitin||46.100|20.850
+Malovăţ||44.704|22.731
+Topolovăţu Mare||45.774|21.619
+Izvoru||44.494|25.065
+Biertan||46.133|24.517
+Perșinari||44.802|25.499
+Târguşor||44.450|28.417
+Imper||46.217|26.100
+Apaţa||45.950|25.517
+Gheaba||45.309|26.006
+Tomnatic||45.989|20.662
+Lupac||45.280|21.813
+Luciu||44.967|27.083
+Hănțești||47.755|26.374
+Berești||46.100|27.883
+Aroneanu||47.200|27.600
+Bisoca||45.533|26.700
+Axintele||44.600|26.783
+Polovragi||45.183|23.800
+Șanț||47.450|24.900
+Olcea||46.683|21.983
+Ponoarele||44.974|22.764
+Brebeni||44.367|24.450
+Şuici||45.250|24.533
+Nădrag||45.650|22.183
+Dobârceni||47.817|27.067
+Găleşti||46.517|24.750
+Marca||47.217|22.567
+Poian||46.067|26.150
+Râmnicelu||45.364|27.111
+Prigor||44.938|22.113
+Victor Vlad Delamarina||45.641|21.893
+Nicşeni||47.867|26.633
+Brebu Megieșesc||45.168|25.775
+Petrăchioaia||44.581|26.313
+Budacu de Jos||47.083|24.517
+Brădeanu||44.933|26.850
+Apalina||46.752|24.694
+Băile Govora||45.083|24.183
+Movila Miresii||45.217|27.600
+Mândra||45.817|25.050
+Racoș||46.025|25.411
+Putineiu||43.900|25.733
+Constantin Daicoviciu||45.550|22.150
+Cârlogani||44.517|24.150
+Ştiubieni||47.967|26.783
+Fitioneşti||45.983|27.050
+Bivolărie||47.915|25.655
+Oarja Sat||44.764|24.971
+Tulca||46.783|21.783
+23 August||43.917|28.583
+Bughea de Sus||45.298|25.033
+Cheţani||46.467|24.033
+Apa||47.767|23.200
+Hârseşti||44.533|24.783
+Curtuișeni||47.546|22.203
+Valea Seacă||46.243|27.046
+Babeţi||45.317|26.383
+Orbeasca de Jos||44.122|25.330
+Gheorghe Doja||46.467|24.500
+Romos||45.833|23.283
+Măgeşti||47.017|22.450
+Teslui||44.517|24.367
+Dolheşti||46.867|27.900
+Bilbor||47.050|25.517
+Albeni||45.033|23.600
+Vişani||45.150|27.283
+Davideşti||45.017|25.033
+Borsec||46.950|25.567
+Topleţ||44.797|22.394
+Negraşi||44.600|25.117
+Cermei||46.550|21.850
+Năsturelu||43.667|25.467
+Băbana||44.900|24.700
+Hinova||44.541|22.777
+Almaşu||46.945|23.130
+Solovăstru||46.767|24.767
+Seaca||43.750|25.067
+Atid||46.450|25.050
+Greaca||44.109|26.339
+Vadu Izei||47.933|23.883
+Suplacu de Barcău||47.257|22.532
+Stoina||44.683|23.633
+Nalbant||45.050|28.617
+Miroşi||44.417|24.933
+Horoatu Crasnei||47.133|22.883
+Cernele||44.334|23.741
+Poiana Țapului||45.393|25.541
+Dăeşti||44.967|24.133
+Pericei||47.233|22.883
+Ghergheşti||46.500|27.517
+Teleşti||45.000|23.083
+Valea Iaşului||45.183|24.717
+Buciumi||47.033|23.067
+Poiana Cristei||45.650|26.983
+Tomești||46.556|25.779
+Cămăraşu||46.783|24.133
+Găujani||43.733|25.700
+Tăuții-Măgherăuș||47.650|23.483
+Stremţ||46.217|23.633
+Movila Banului||44.983|26.683
+Șepreuș||46.571|21.734
+Reteag||47.196|24.019
+Valea Argovei||44.350|26.783
+Dănciuleşti||44.733|23.750
+Şieuţ||46.983|24.650
+Amaru||44.933|26.583
+Sălaşu de Sus||45.517|22.950
+Poiana Sibiului||45.800|23.733
+Băcani||46.333|27.667
+Dragosloveni||46.000|26.667
+Crivăț||44.193|26.438
+Chinteni||46.867|23.533
+Mârşa||44.374|25.557
+Sâncel||46.200|23.950
+Petelea||46.729|24.707
+Leorda||47.817|26.450
+Boteni||45.183|25.117
+Arpaşu de Jos||45.783|24.617
+Plopiş||47.133|22.683
+Câinenii Mici||45.483|24.300
+Băuţar||45.517|22.567
+Doba||47.733|22.717
+Surdila-Găiseanca||45.067|27.333
+Ghergheasa||45.267|27.200
+Sic||46.933|23.883
+Veţel||45.900|22.817
+Vaşcău||46.467|22.467
+Goştinari-Văcăreşti||44.183|26.217
+Mija||44.914|25.676
+Balta Doamnei||44.750|26.167
+Mihai Bravu||44.141|26.063
+Gâlgău Almaşului||47.200|23.333
+Trăisteni||45.339|25.728
+Goranu||45.105|24.384
+Tormac||45.521|21.494
+Dealu Aluniș||44.983|23.867
+Malu cu Flori||45.150|25.200
+Ghimpați||44.196|25.783
+Novaci||45.183|23.667
+Băleni||45.817|27.833
+Cătina||45.300|26.250
+Luminiș||46.813|26.453
+Călăţele||46.767|23.017
+Ploieștiori||44.982|26.018
+Drăgoteşti||44.800|23.167
+Mozăceni||44.567|25.167
+Gârcov||43.759|24.616
+Crețești||44.282|26.135
+Taşca||46.900|26.017
+Măgherani||46.567|24.900
+Sântimbru||46.133|23.650
+Vitomireşti||44.867|24.400
+Reghiu||45.783|26.833
+Barza||44.333|24.783
+Giuvărăşti||43.800|24.700
+Curăţele||46.700|22.417
+Vulpeni||44.467|23.917
+Ghindăreşti||44.650|28.033
+Pătârlagele||45.321|26.361
+Petrova||47.830|24.215
+Vlădești||45.150|24.917
+Cazasu||45.272|27.890
+Cocu||44.867|24.650
+Alimănești||44.257|24.539
+Smârdioasa||43.850|25.433
+Burila Mare||44.453|22.574
+Tarcea||47.450|22.183
+Hărmăneasa||47.200|26.867
+Băiuţ||47.617|24.000
+Trestieni||44.504|25.758
+Gornet-Cricov||45.083|26.267
+Amzacea||43.950|28.400
+Ograda||44.615|27.570
+Dobrovăţ||46.950|27.700
+Sicheviţa||44.735|21.849
+Ciofrângeni||45.083|24.533
+Izvoru de Sus||44.817|24.650
+Urleta||45.087|25.794
+Capu Codrului||47.531|25.987
+Șivița||45.613|28.058
+Brăhășești||46.033|27.367
+Popeni||46.247|27.805
+Siliștea Gumești||44.383|25.000
+Zărand||46.400|21.650
+Strugari||46.533|26.717
+Caraula||44.183|23.250
+Andrid||47.517|22.350
+Budureasa||46.667|22.500
+Gălăuţaş||46.917|25.433
+Lunca Mureşului||46.433|23.900
+Scutelnici||44.850|26.917
+Fizeşu Gherlii||47.017|23.983
+Covăsinţ||46.200|21.600
+Ciugud||46.050|23.617
+Ceptura de Jos||45.021|26.327
+Armeniş||45.200|22.317
+Nocrich||45.900|24.450
+Belin||45.933|25.567
+Parva||47.400|24.550
+Rus||47.283|23.600
+Câmpani de Pomezeu||46.800|22.317
+Nana||44.267|26.583
+Laloşu||44.550|24.017
+Nedelea||44.972|25.816
+Creţeni||44.683|24.183
+Călmăţuiu||43.967|24.867
+Săbăreni||44.502|25.888
+Dobromir||44.017|27.783
+Ceamurlia de Jos||44.733|28.717
+Dascălu||44.600|26.233
+Coţofenii din Dos||44.433|23.617
+Muereasca||45.183|24.333
+Istria||44.567|28.717
+Cămărzana||48.000|23.317
+Livezi||44.840|23.825
+Vlad Ţepeş||44.350|27.083
+Suceviţa||47.783|25.717
+Tăuții de Sus||47.657|23.658
+Costache Negri||45.700|27.717
+Santău||47.517|22.517
+Deseşti||47.767|23.850
+Cuca||45.733|27.883
+Tămădău Mare||44.467|26.550
+Turnu Roşu||45.633|24.300
+Halmăşd||47.150|22.617
+Cioranii de Sus||44.839|26.395
+Șieu||47.725|24.224
+Ciupercenii Vechi||43.945|22.895
+Chieşd||47.383|22.883
+Lisa||43.800|25.133
+Popești||45.595|27.079
+Priponeşti||46.083|27.433
+Ilva Mare||47.367|24.900
+Spermezeu||47.300|24.150
+Grinţieş||47.050|25.867
+Şirineasa||44.933|24.200
+Prajila||45.083|24.169
+Lăceni||44.085|25.333
+Ghidfalău||45.900|25.850
+Uda||44.917|24.567
+Iablaniţa||44.950|22.314
+Gârceni||46.767|27.283
+Ploscuțeni||46.079|27.270
+Comana de Sus||45.900|25.267
+Măureni||45.404|21.503
+Tinosu||44.817|26.017
+Băgaciu||46.267|24.367
+Tânganu||44.406|26.313
+Grăniceri||46.517|21.300
+Ileanda||47.333|23.633
+Tureni||46.629|23.702
+Cungrea||44.667|24.383
+Boldur||45.694|21.777
+Ciceu||46.413|25.782
+Ţepu||45.967|27.367
+Leordina||47.783|24.250
+Toporu||44.011|25.653
+Şuletea||46.283|27.900
+Socond||47.567|22.950
+Mărişelu||47.017|24.517
+Bălăşeşti||46.100|27.667
+Batârăşti||44.817|24.150
+Ardeoani||46.533|26.600
+Prunişor||44.609|22.915
+Ciulniţa||44.533|27.350
+Valea Caselor||45.350|25.167
+Slătioara||44.400|24.317
+Teliucu Inferior||45.717|22.883
+Şofronea||46.267|21.300
+Şieu-Odorhei||47.152|24.292
+Scurtești||45.138|26.904
+Drăgeşti||46.883|22.133
+Boldu||45.333|27.233
+Pietroșani||44.840|26.104
+Proviţa de Jos||45.117|25.650
+Ardusat||47.650|23.367
+Ghindăoani||47.110|26.339
+Caţa||46.083|25.267
+Sălcuţa||44.250|23.433
+Moldoveni||46.833|26.767
+Gura Vadului||45.050|26.467
+Dăeni||44.833|28.117
+Cerţeşti||46.017|27.617
+Vorona||47.577|26.631
+Costineşti||43.950|28.633
+Răstoaca||45.661|27.287
+Câmpulung la Tisa||47.987|23.773
+Căuaş||47.567|22.550
+Groşi||47.617|23.617
+Şpring||45.967|23.783
+Chiraftei||45.772|28.027
+Bârza||46.550|24.133
+Cosoba||44.523|25.819
+Balaci||44.350|24.917
+Hanu Conachi||45.587|27.595
+Prăjești||46.655|26.976
+Avrămeşti||46.333|25.017
+Vulcana-Pandele||45.016|25.393
+Dragoslavele||45.348|25.169
+Alexeni||44.683|26.700
+Viscri||46.055|25.094
+Isverna||44.980|22.629
+Gheorghe Lazăr||44.633|27.450
+Măieruş||45.900|25.533
+Crucişor||47.683|23.250
+Tureac||47.230|24.806
+Slon||45.355|26.042
+Jibert||46.000|25.067
+Ştefan Vodă||44.317|27.317
+Bâlteni||44.869|23.273
+Bodoc||45.950|25.850
+Apele Vii||44.067|24.067
+Dealu Dănicei||44.900|24.433
+Galaţii Bistriţei||46.983|24.400
+Ceahlău||47.050|25.967
+Saravale||46.069|20.741
+Valea Roșie||44.178|26.635
+Brezoaia||44.557|25.785
+Săuleşti||44.800|23.483
+Bârsău de Sus||47.600|23.217
+Chiojdeni||45.550|26.867
+Bistreț||43.900|23.500
+Sarasău||47.955|23.829
+Dărăști-Vlașca||44.294|26.011
+Filipeni||46.533|27.183
+Vinerea||45.886|23.353
+Mihălăşeni||47.883|27.067
+Cherechiu||47.383|22.133
+Văleni-Dâmbovița||45.167|25.183
+Radna||46.094|21.687
+Căpreni||44.750|23.617
+Sadu||45.667|24.183
+Orăştioara de Sus||45.733|23.167
+Şibot||45.950|23.333
+Năneşti||45.550|27.500
+Copăcel||46.983|22.167
+Godineşti||45.000|22.967
+Cozieni||45.333|26.483
+Cățelu||44.403|26.220
+Cizer||47.067|22.883
+Blăjel||46.217|24.317
+Stroiești||47.617|26.133
+Grindu||44.767|26.917
+Corocăiești||47.633|26.483
+Vlădeşti||45.117|24.300
+Frăsinet||44.180|25.382
+Ogra||46.433|24.317
+Voiteg||45.469|21.239
+Gârcina||46.977|26.346
+Gârbou||47.150|23.433
+Măneciu-Ungureni||45.317|25.983
+Teiș||44.963|25.403
+Zau de Câmpie||46.614|24.131
+Luna||46.507|23.920
+Vutcani||46.467|27.967
+Crişeni||47.233|23.050
+Siliștea||46.778|26.693
+Tupilaţi||47.067|26.633
+Nufăru||45.150|28.917
+Gostinu||44.000|26.117
+Zlătunoaia||47.650|27.007
+Bănişor||47.104|22.837
+Micăsasa||46.083|24.117
+Stancea||44.137|26.812
+Niculești||44.683|25.942
+Fratoștița||44.587|23.570
+Turcineşti||45.100|23.333
+Nămoloasa-Sat||45.533|27.583
+Vişineşti||45.100|25.550
+Nadeş||46.317|24.733
+Moraviţa||45.256|21.270
+Umbrărești-Deal||45.700|27.467
+Poboru||44.667|24.500
+Ştefeşti||45.217|25.900
+Drăgoeşti||44.817|24.300
+Buceş||46.183|22.933
+Bulz||46.917|22.683
+Negoi||43.914|23.373
+Siliștea Snagovului||44.739|26.179
+Lanurile||45.041|27.749
+Homorod||46.050|25.267
+Decindeni||44.912|25.326
+Tănăsoaia||46.100|27.367
+Oarja||44.761|24.976
+Slobozia Moara||44.600|25.717
+Văcăreni||45.324|28.195
+Hăneşti||47.917|26.983
+Ion Creangă||46.870|26.980
+Băbiciu||44.033|24.567
+Gheboaia||44.802|25.749
+Valea Mărului||45.839|27.691
+Nistoreşti||45.833|26.733
+Butimanu||44.683|25.900
+Iepureşti||44.258|25.882
+Proviţa de Sus||45.133|25.633
+Margina||45.858|22.267
+Cut||46.883|26.419
+Suplac||46.383|24.517
+Unguriu||45.279|26.632
+Săliştea-Deal||45.900|23.400
+Ciucurova||44.933|28.483
+Iratoşu||46.317|21.200
+Husasău de Tinca||46.817|21.917
+Belciugatele||44.483|26.433
+Satu Nou||44.269|28.226
+Gura Foii||44.750|25.283
+Băişoara||46.583|23.467
+Coroieşti||46.250|27.483
+Tiream||47.617|22.467
+Poiana Stampei||47.317|25.133
+Vârciorog||46.967|22.300
+Pomi||47.700|23.317
+Şura Mică||45.833|24.067
+Apostolache||45.133|26.267
+Voineasa||44.283|24.133
+Talpa-Trivalea||44.283|25.283
+Panaci||47.267|25.383
+Bucinişu||43.950|24.250
+Stejaru||44.767|28.550
+Dobârlău||45.733|25.883
+Mirăslău||46.367|23.717
+Groșii Țibleșului||47.490|24.064
+Mădăraș||46.495|25.747
+Iecea Mare||45.851|20.893
+Breaza de Jos||45.171|25.676
+Cucuieți||46.327|26.555
+Conop||46.102|21.880
+Ceauru||45.012|23.202
+Scăeşti||44.467|23.583
+Boţeşti||46.800|27.883
+Sălciile||44.817|26.483
+Ulma||47.883|25.300
+Drăgugești||46.368|26.774
+Condeești||44.628|26.691
+Dragoș Vodă||44.433|27.150
+Plopu||45.017|26.150
+Sudiţi||44.583|27.600
+Icoana||44.417|24.717
+Roeşti||44.917|24.083
+Maxut||47.440|26.892
+Aiudul de Sus||46.317|23.691
+Moacşa||45.867|25.967
+Vitănești||44.527|24.696
+Câmpuri||46.015|26.788
+Andrăşeşti||44.567|27.133
+Muşeteşti||45.150|23.467
+Tăriceni||44.796|25.970
+Răbăgani||46.750|22.233
+Luica||44.233|26.583
+Biliești||45.721|27.349
+Capu Câmpului||47.508|25.980
+Fierbinții de Sus||44.690|26.396
+Dudeștii Noi||45.840|21.102
+Izvoarele Sucevei||47.750|25.183
+Bălușești||46.816|26.999
+Dumbrăvița||47.255|26.842
+Ripiceni||47.950|27.133
+Iclănzel||46.533|24.283
+Heci||47.343|26.662
+Urmeniş||46.767|24.367
+Valea Chioarului||47.433|23.483
+Păcureţi||45.150|26.133
+Găgeşti||46.333|27.967
+Sălătrucu||45.333|24.517
+Albeștii Ungureni||45.225|24.673
+Socodor||46.517|21.433
+Miorcani||48.202|26.853
+Văculeşti||47.883|26.417
+Adamclisi||44.083|27.950
+Ocna Dejului||47.116|23.859
+Mirşid||47.233|23.133
+Gogoşari||43.867|25.700
+Șipotu||45.041|26.017
+Oarda||46.033|23.567
+Seimeni||44.383|28.067
+Adunaţi||45.133|25.617
+Seaca de Câmp||43.933|23.217
+Drăgăneşti de Vede||44.133|25.050
+Răscăeți||44.592|25.270
+Muşeniţa||47.967|26.000
+Alimpeşti||45.083|23.800
+Cotmeana||44.967|24.617
+Gârbești||46.983|27.300
+Socol||44.861|21.370
+Boşorod||45.683|23.083
+Oreavu||45.368|27.023
+Lipia||44.710|26.264
+Moieciu de Jos||45.503|25.337
+Valea Vinului||47.717|23.183
+Muncelu de Sus||47.124|26.735
+Grozeşti||44.650|23.317
+Ruşii Munţi||46.917|24.850
+Traian Vuia||45.800|22.067
+Vela||44.283|23.417
+Chiuza||47.233|24.250
+Dragomirești-Deal||44.462|25.945
+Beica de Jos||46.733|24.800
+Sălătrucel||45.250|24.383
+Valea Rece||46.621|25.958
+Reci||45.850|25.933
+Liliești||45.035|25.886
+Stăniţa||47.017|27.100
+Scundu||44.833|24.200
+Cărpinet||46.450|22.483
+Pucheni||45.183|25.283
+Morăreşti||45.017|24.567
+Iazu||44.718|25.831
+Căscioarele||44.499|25.638
+Hârşeni||45.750|25.017
+Vlădila||44.000|24.400
+Movila||44.550|27.700
+Răstoliţa||46.973|24.993
+Oveselu||44.750|24.017
+Păuca||46.017|23.900
+Lădeşti||44.883|24.050
+Vadu Părului||44.931|26.209
+Cezieni||44.183|24.267
+Fârliug||45.488|21.849
+Coloneşti||44.650|24.667
+Vlădaia||44.350|23.033
+Vârlezi||45.900|27.850
+Letca||47.333|23.450
+Groșani||45.248|25.948
+Tătaru||44.845|27.434
+Sascut-Sat||46.187|27.069
+Grebănu||45.383|26.967
+Hăghig||45.833|25.583
+Cordăreni||47.983|26.583
+Vultureni||46.367|27.283
+Vișina Nouă||43.874|24.418
+Jiblea Veche||45.244|24.352
+Cuci||46.467|24.150
+Albac||46.452|22.952
+Sabasa||47.202|25.818
+Negrilești||45.937|26.706
+Ghermănești||46.830|28.081
+Topile||47.263|26.669
+Suceveni||46.012|28.018
+Peșteana Jiu||44.847|23.304
+Vintileasca||45.600|26.733
+Câmpineanca||45.712|27.128
+Răzvani||44.421|26.881
+Jiu-Paroșeni||45.362|23.260
+Mihoveni||47.680|26.182
+Ferești||46.782|27.701
+Craidorolţ||47.617|22.700
+Inotești||44.961|26.358
+Bărăbanț||46.099|23.585
+Baia de Aramă||44.999|22.808
+Ghioroiu||44.700|23.833
+Sintești||44.300|26.121
+Tauţ||46.283|21.917
+Sărata||43.774|24.034
+Ion Corvin||44.117|27.800
+Dochia||46.907|26.568
+Saelele||43.856|24.728
+Brăduleţ||45.283|24.767
+Herăști||44.212|26.359
+Bălăceanca||44.392|26.290
+Ţuţora||47.133|27.783
+Ilișești||47.609|26.051
+Berghin||46.078|23.737
+Ţaga||46.950|24.050
+Telec||46.880|25.878
+Lunca Bradului||46.956|25.111
+Magula||44.932|26.301
+Zam||46.000|22.450
+Izvoare||44.148|23.296
+Dobroteasa||44.783|24.383
+Vad||47.200|23.750
+Glodenii Gândului||46.952|27.299
+Vârfu Câmpului||47.846|26.331
+Găgeni||45.022|25.946
+Mislea||45.097|25.824
+Hoghilag||46.233|24.617
+Viforâta||44.960|25.458
+Amărăşti||44.767|24.150
+Valea Cireșului||44.167|25.564
+Roșiori||44.613|26.535
+Dodeni||46.926|26.093
+Tărcaia||46.633|22.367
+Nenciulești||44.035|25.201
+Răcăşdia||44.993|21.618
+Adânca||44.922|25.610
+Vătava||46.967|24.767
+Hărău||45.900|22.950
+Cornea||45.033|22.317
+Nisiporești||47.077|26.738
+Ipatele||46.917|27.417
+Bătrâni||45.314|26.151
+Mătăcina||45.883|26.800
+Crăcăoani||47.098|26.311
+Brătila||46.323|26.774
+Corbiţa||46.150|27.300
+Rona de Jos||47.917|24.017
+Vârfuri||45.100|25.517
+Tuşnad||46.200|25.900
+Şăulia||46.633|24.217
+Vărădia de Mureş||46.017|22.150
+Valea Lupului||47.179|27.500
+Slobozia-Ciorăşti||45.617|27.200
+Cuzdrioara||47.167|23.917
+Subcetate||46.850|25.450
+Buchin||45.367|22.250
+Pustiana||46.590|26.631
+Ucea de Sus||45.750|24.683
+Lăzărești||45.157|24.995
+Scurtu Mare||44.350|25.267
+Iugani||47.044|26.829
+Moldova Suliţa||47.683|25.250
+Schitu Frumoasa||46.635|26.488
+Stamate||47.606|26.517
+Cricău||46.183|23.567
+Berchișești||47.523|26.032
+Căldărăști||44.894|27.034
+Conceşti||48.167|26.550
+Osebiți||46.538|26.839
+Hârtop||47.490|26.372
+Vlad Țepeș||44.133|26.134
+Căbeşti||46.767|22.367
+Peceneaga||45.017|28.133
+Maxenu||45.052|26.855
+Rapoltu Mare||45.867|23.067
+Ciugheș||46.522|26.120
+Mihai Vodă||44.439|25.820
+Sohodol||46.356|23.029
+Tătărăștii de Jos||44.375|25.177
+Vale||46.949|25.379
+Măldăreşti||45.117|24.000
+Zădăreni||46.133|21.218
+Homorâciu||45.269|26.016
+Cetatea de Baltă||46.248|24.172
+Nazna||46.536|24.502
+Gostinari||44.186|26.228
+Dolheștii-Mari||47.450|26.513
+Mitoc||48.100|27.033
+Gârbova||45.867|23.733
+Târnava||44.144|25.563
+Homorodu de Jos||47.667|23.083
+Poieni-Solca||47.686|25.894
+Bujoru||43.717|25.567
+Pesceana||44.883|24.150
+Verendin||45.078|22.239
+Luna de Sus||46.743|23.435
+Greceşti||44.450|23.283
+Braniștea||43.963|26.038
+Tur||47.882|23.390
+Colonia Bod||45.756|25.600
+Crasna Vișeului||47.829|24.230
+Borănești||44.661|26.605
+Saschiz||46.183|24.967
+Birchiş||45.967|22.167
+Năeni||45.100|26.483
+Miroslăvești||44.804|26.087
+Horodnic de Jos||47.865|25.819
+Găinești||47.420|25.918
+Andreiaşu de Jos||45.750|26.833
+Cuzăplac||46.967|23.200
+Luncoiu de Jos||46.100|22.767
+Vlașca||44.397|27.849
+Valea Ciorii||44.717|27.567
+Remuș||43.943|25.980
+Bordeasca Veche||45.544|27.317
+Galșa||46.288|21.651
+Noşlac||46.400|23.933
+Voivozi||47.216|22.390
+Valea Viilor||46.083|24.283
+Maia||44.736|26.402
+Dragomir||46.414|26.632
+Toteşti||45.567|22.883
+Iscroni||45.378|23.342
+Panticeu||47.033|23.567
+Vulturești||45.066|25.083
+Valea Râmnicului||45.364|27.042
+Bâldana||44.603|25.778
+Arsura||46.813|28.022
+Ungra||45.983|25.267
+Șerbăuți||47.827|26.140
+Pesac||45.996|20.835
+Speriețeni||44.766|25.452
+Dognecea||45.274|21.757
+Chiriacu||44.050|25.777
+Glogova||44.928|22.907
+Doclin||45.297|21.654
+Ionești||44.694|25.278
+Vărgata||46.567|24.800
+Cehal||47.383|22.600
+Micfalău||46.053|25.837
+Căpâlna||46.733|22.100
+Beleţi||44.900|25.083
+Vermești||46.422|26.477
+Teasc||44.165|23.865
+Mărcești||44.805|25.710
+Cârlibaba||47.583|25.133
+Drăganu-Olteni||44.933|24.717
+Scurta||46.261|27.015
+Ideciu de Jos||46.800|24.750
+Beiu||43.874|25.455
+Căpâlniţa||46.367|25.517
+Terpeziţa||44.292|23.506
+Sânpetru German||46.113|21.049
+Pogăceaua||46.683|24.300
+Boldeşti||44.866|26.549
+Bijghir||46.602|27.019
+Leleşti||45.100|23.200
+Tarna Mare||48.092|23.194
+Zizin||45.637|25.779
+Tuta||46.256|26.691
+Samarineşti||44.750|23.050
+Bălteni||44.449|24.532
+Livadia||45.205|24.242
+Jorăşti||45.983|27.867
+Bulzeşti||44.533|23.883
+Pilu||46.567|21.350
+Castranova||44.117|24.017
+Miron Costin||46.920|26.806
+Merenii de Jos||44.232|25.643
+Bănia||44.896|22.045
+Chevereşu Mare||45.667|21.491
+Moșteni||44.198|25.509
+Întorsura||44.112|23.576
+Ologeni||44.734|25.951
+Turdaş||45.850|23.117
+Voivodeni||46.700|24.633
+Lăpuşnicu Mare||44.913|21.944
+Ghindeni||44.212|23.923
+Vrata||44.192|22.849
+Colibași||44.935|24.909
+Buduslău||47.400|22.267
+Padina Mică||44.427|22.992
+Suatu||46.767|23.967
+Naipu||44.152|25.762
+Ghiorac||46.713|21.683
+Priseaca||44.517|24.450
+Nepos||47.278|24.533
+Bogata||46.450|24.067
+Năruja||45.833|26.783
+Romanu||45.283|27.733
+Fundu Răcăciuni||46.359|26.890
+Miroslovești||47.150|26.650
+Derșida||47.388|22.802
+Băiţa de sub Codru||47.533|23.150
+Cilibia||45.067|27.067
+Rafaila||46.801|27.362
+Bucureşci||46.133|22.900
+Valea Mare Pravăț||45.292|25.093
+Olari||46.383|21.550
+Udupu||44.397|25.145
+Stoenești||44.486|25.712
+Strejeștii de Sus||44.544|24.228
+Ciohorăni||47.135|26.690
+Bârsa||46.383|22.067
+Beștepe||45.092|29.015
+Fârdea||45.733|22.167
+Mastacăn||46.789|26.487
+Hunia||44.055|23.099
+Gemenele||45.283|27.617
+Valea Largă||46.623|24.078
+Dămieneşti||46.733|26.983
+Voinești||45.300|25.072
+Vânjuleţ||44.441|22.793
+Ticvaniu Mare||45.135|21.638
+Stolniceni||45.039|24.306
+Topalu||44.544|28.046
+Grozăvești||44.569|25.454
+Păsăreni||46.483|24.700
+Cărbuneşti||45.233|26.200
+Vâlcelele||45.344|27.349
+Malaia||45.350|24.033
+Drăghiceni||44.133|24.250
+Burla||47.790|25.927
+Bajura||48.201|26.540
+Grabăț||45.879|20.742
+Tălpigi||46.008|27.472
+Săcădat||47.033|22.150
+Podenii Vechi||45.089|26.116
+Vârghiş||46.133|25.533
+Fărcașu de Jos||44.135|24.459
+Arieşeni||46.476|22.757
+Zâmbreasca||44.317|24.983
+Toaca||46.800|24.964
+Şoarş||45.929|24.929
+Pantelimon de Jos||44.567|28.383
+Guşoeni||44.733|24.117
+Băița||47.706|23.493
+Dârza||44.602|25.950
+Fărău||46.333|24.017
+Nadab||46.482|21.512
+Glimboca||45.483|22.317
+Ciuperceni||43.767|24.950
+Albota||44.783|24.850
+Șard||46.128|23.535
+Petreştii de Jos||46.583|23.650
+Dumbrava de Sus||44.517|23.117
+Retevoiești||45.140|24.838
+Brătești||47.191|26.686
+Valea Lungă Alba Romania||46.126|24.045
+Negoiești||44.874|25.982
+Sănduleşti||46.583|23.717
+Negreni||46.954|22.763
+Forotic||45.230|21.587
+Camăr||47.300|22.617
+Cârjoaia||47.340|26.909
+Chibed||46.533|24.962
+Zebil||44.946|28.769
+Teiu||44.667|25.100
+Malu Roșu||44.781|26.579
+Mărgău||46.750|22.967
+Brodoc||46.651|27.677
+Petriş||46.050|22.383
+Ghilad||45.465|21.138
+Mischii||44.383|23.850
+Dorobanți||46.350|21.244
+Budești||45.628|27.057
+Râncăciov||44.889|25.358
+Lazuri de Beiuş||46.583|22.400
+Surani||45.200|26.167
+Băcioiu||46.314|27.157
+Foieni||47.700|22.383
+Dichiseni||44.233|27.533
+Stelnica||44.417|27.883
+Săcelu||45.100|23.533
+Cleanov||44.353|23.210
+Bogheşti||46.167|27.400
+Aşchileu Dorna||46.983|23.483
+Bâscenii de Jos||45.247|26.321
+Agighiol||45.034|28.876
+Chișoda||45.704|21.214
+Râmniceni||45.513|27.448
+Sâncraiu||46.833|22.983
+Siliştea Crucii||44.033|23.483
+Ilieni||45.800|25.767
+Hurezani||44.800|23.650
+Dumeni||48.007|26.543
+Dăbâca||46.983|23.667
+Bilciureşti||44.733|25.800
+Andrei Șaguna||46.288|21.392
+Fulga de Jos||44.882|26.443
+Gârda de Sus||46.450|22.817
+Ştiuca||45.571|21.977
+Gârliciu||44.767|28.083
+Rusca Montană||45.567|22.458
+Tortoman||44.350|28.217
+Leleasca||44.783|24.433
+Vârtop||44.207|23.349
+Vârteju||44.356|25.992
+Bosia||47.217|27.767
+Draxini||47.650|26.817
+Checea||45.753|20.836
+Cireșoaia||46.248|26.549
+Brănişca||45.917|22.783
+Bordeşti||45.550|27.050
+Avram Iancu||46.383|22.783
+Cicârlău||47.692|23.404
+Sărulești-Gară||44.444|26.658
+Cocorăștii Mislii||45.085|25.922
+Barticești||47.063|26.793
+Tăbărăști||45.079|26.919
+Beidaud||44.717|28.567
+Bodeștii de Jos||47.028|26.445
+Oneaga||47.576|26.732
+Brabova||44.367|23.433
+Pușcași||46.622|27.645
+Prapor||43.945|24.175
+Cogeasca||47.166|27.385
+Chiojdeanca||45.167|26.267
+Cătămărești-Deal||47.770|26.599
+Golăiești||47.233|27.700
+Pristol||44.225|22.709
+Bălăceanu||45.267|27.150
+Băcia||45.800|23.017
+Mânăstireni||46.767|23.083
+Berbești||47.849|23.934
+Peregu Mare||46.233|20.900
+Fărcășeni||47.160|26.896
+Largu||44.967|27.150
+Gottlob||45.936|20.712
+Potlogeni||43.880|24.631
+Tiur||46.160|23.889
+Cincu||45.917|24.800
+Eftimie Murgu||44.900|22.093
+Brezniţa-Motru||44.567|23.217
+Florica||44.908|26.766
+Sânmihaiu Almaşului||47.017|23.300
+Ciclova-Română||45.014|21.719
+Mănăştiur||45.817|22.067
+Călina||44.702|24.254
+Densuş||45.583|22.800
+Rojiște||44.067|23.939
+Fierbinți||44.507|25.288
+Valea Vișeului||47.912|24.158
+Bulgăruș||45.919|20.822
+Voiceşti||44.600|24.283
+Cornăţelu||44.750|25.667
+Hulubești||44.167|25.941
+Gulia||47.412|26.609
+Aita Mare||45.967|25.550
+Pâraie||47.463|26.066
+Sălciua de Sus||46.400|23.417
+Gârleni||46.667|26.800
+Bucium||46.233|23.217
+Mofleni||44.302|23.758
+Perișor||44.143|23.475
+Poplaca||45.717|24.050
+Tutana||45.043|24.651
+Sârbeni||44.467|25.383
+Pir||47.467|22.367
+Romuli||47.533|24.433
+Cârna||43.886|23.602
+Benesat||47.410|23.289
+Mijlocenii Bârgăului||47.216|24.689
+Dobrin||47.283|23.133
+Balinţ||45.812|21.854
+Geaca||46.867|24.100
+Viile||45.807|27.947
+Râșești||46.772|28.143
+Talpoș||46.691|21.803
+Şamşud||47.350|22.950
+Lăpugiu de Jos||45.883|22.483
+Dieci||46.317|22.250
+Cergău Mic||46.083|23.933
+Sânmărtin||46.900|23.567
+Ramna||45.438|21.688
+Chiheru de Jos||46.683|24.883
+Bălăceana||47.643|26.048
+Mădulari||45.033|24.000
+Jitia||45.583|26.717
+Segarcea-Deal||43.825|24.840
+Veștem||45.718|24.240
+Chiuiești||47.297|23.876
+Boinești||47.916|23.351
+Păuleni-Ciuc||46.400|25.833
+Gvardinița||44.395|23.146
+Bistrița||46.949|26.296
+Sâmbăteni||46.141|21.527
+Şeica Mică||46.050|24.133
+Vermeş||45.521|21.660
+Epureni||46.708|28.038
+Mireșu Mare||45.135|26.377
+Cernetu||43.907|25.457
+Husnicioara||44.678|22.843
+Criciova||45.633|22.067
+Izvoru Berheciului||46.583|27.217
+Foeni||45.499|20.876
+Carani||45.911|21.157
+Crevenicu||44.241|25.589
+Răchiteni||47.053|26.917
+Măceşu de Sus||43.917|23.700
+Măriței||47.753|26.146
+Nucşoara||45.333|24.783
+Chișcăreni||47.470|27.196
+Onceşti||46.467|27.250
+Buhalnița||47.379|26.915
+Ocna de Jos||46.526|25.129
+Basarabi||47.454|26.440
+Bulbucata||44.283|25.803
+Recea Cristur||47.067|23.533
+Cucerdea||46.400|24.267
+Valea Teilor||45.111|28.488
+Soloneț||47.687|26.032
+Nisipari||44.260|28.398
+Copăcelu||45.068|24.312
+Chichiş||45.783|25.800
+Mărculești||44.567|27.516
+Băile Tuşnad||46.150|25.850
+Dorobanțu||44.410|28.327
+Utvin||45.713|21.130
+Gârdani||47.551|23.309
+Bătești||44.848|26.040
+Ghelari||45.717|22.783
+Archiş||46.483|22.050
+Somușca||46.401|26.912
+Runcu Salvei||47.344|24.325
+Gâldău||44.305|27.670
+Dracea||43.849|25.052
+Grădiștea||44.211|26.165
+Săsar||47.644|23.499
+Săceni||44.233|25.067
+Roşia de Secaş||46.050|23.883
+Vlădeni-Deal||47.523|26.873
+Braneț||44.326|24.178
+Uzunu||44.147|25.967
+Tilişca||45.800|23.850
+Ceuașu de Câmpie||46.633|24.517
+Boboc||45.196|26.981
+Boişoara||45.433|24.383
+Măceşu de Jos||43.883|23.717
+Mărişel||46.650|23.133
+Dunăreni||44.205|27.791
+Căciulați||44.627|26.173
+Almaşu Mare||46.110|23.117
+Valea Leurzii||45.162|25.485
+Osoi||47.095|27.801
+Pocola||46.683|22.283
+Oncești||47.848|23.982
+Boița||45.635|24.260
+Puțuri||44.138|24.010
+Bâscoveni||44.244|25.360
+Șaroș pe Târnave||46.200|24.550
+Gurbăneşti||44.383|26.700
+Neagra Șarului||47.239|25.329
+Izvoru Crişului||46.833|23.100
+Bordenii Mari||45.090|25.870
+Surdila-Greci||45.067|27.267
+Poiana Ilvei||47.357|24.741
+Căprioru||44.982|25.281
+Fibiș||45.973|21.424
+Sacu||45.567|22.117
+Hălmăgel||46.267|22.617
+Giurgeni||44.767|27.883
+Fărăgău||46.767|24.517
+Chendu||46.392|24.729
+Lilieci||46.629|26.872
+Gârlenii de Sus||46.654|26.795
+Sticlăria||47.401|26.838
+Negrești||47.029|26.380
+Hamcearca||45.117|28.367
+Conțești||47.310|26.656
+Boian||46.202|24.229
+Vima Mică||47.400|23.717
+Topolița||47.168|26.383
+Boboiești||47.254|26.037
+Slăveni||44.086|24.528
+Rogoz||47.467|23.932
+Gura Padinii||43.757|24.316
+Dobrușa||44.626|24.208
+Șerboeni||44.638|24.894
+Berzasca||44.647|21.954
+Şincai||46.650|24.383
+Frunzi||46.900|24.333
+Grebenişu de Câmpie||46.600|24.300
+Lișteava||43.834|23.920
+Smulţi||45.933|27.750
+Sărățeni||46.562|25.013
+Bacea||44.398|24.638
+Lunga||46.018|26.212
+Spiru Haret||44.867|27.745
+Nou||45.833|24.283
+Aţintiş||46.433|24.100
+Borosoaia||47.463|27.099
+Drăgoiești||47.550|26.083
+Dracșani||47.629|26.930
+Iapa||47.925|23.825
+Beznea||46.960|22.620
+Turnu Ruieni||45.391|22.336
+Pietrarii de Sus||45.117|24.093
+Alba||48.159|26.477
+Comanca||44.078|24.359
+Pădureni||44.346|25.805
+Gheboieni||44.987|25.307
+Racovița||44.971|24.976
+Nemțișor||47.240|26.272
+Potoceni||45.197|26.776
+Hodoșa||46.866|25.446
+Sarafinești||47.617|26.607
+Bălănești||44.250|24.482
+Anieș||47.413|24.769
+Rădeni||47.143|26.537
+Brezoaele||44.583|25.733
+Beba Veche||46.133|20.317
+Băseşti||47.483|23.150
+Asuaju de Sus||47.567|23.183
+Progresu||44.359|26.461
+Verbiţa||44.300|23.167
+Coltău||47.598|23.525
+Raciu||44.818|25.441
+Monor||46.967|24.700
+Ribiţa||46.183|22.767
+Cuvin||46.170|21.594
+Apa Asău||46.487|26.379
+Poienarii Apostoli||44.772|26.054
+Viișoara||44.078|28.194
+Loloiasca||44.968|26.291
+Șisești||47.635|23.708
+Gherța Mare||47.969|23.209
+Bogdăniţa||46.450|27.683
+Dodești||46.355|27.893
+Cerdac||46.238|26.516
+Beregsău Mare||45.759|21.027
+Dealu Mare||45.161|25.449
+Frumușeni||46.103|21.462
+Seleuș||46.243|24.694
+Veza||46.167|23.925
+Niţchidorf||45.583|21.533
+Merișani||44.252|24.875
+Poiana Codrului||47.627|23.251
+Budacu de Sus||47.061|24.658
+Stăncești||45.127|26.923
+Potelu||43.766|24.205
+Necşeşti||44.250|25.150
+Băișești||47.480|26.111
+Porumbești||47.983|22.981
+Oancea||45.917|28.100
+Roșia Montană||46.307|23.134
+Crușovu||43.925|24.415
+Corlăţel||44.399|22.933
+Terebeşti||47.683|22.717
+Frumușelu||46.278|27.352
+Cazaci||44.802|25.554
+Chisindia||46.283|22.100
+Cerchezu||43.817|28.100
+Vadu Sorești||45.315|26.877
+Milaş||46.817|24.433
+Câmpurelu||44.234|26.187
+Dragu||47.017|23.400
+Boiu||46.266|24.873
+Fildu de Jos||46.933|23.067
+Borlova||45.367|22.352
+Căiuți||46.181|26.926
+Boghiș||47.155|22.739
+Brehuiești||47.702|26.545
+Nereju Mic||45.706|26.696
+Bârna||45.717|22.050
+Bădești||45.172|24.861
+Beuca||44.252|24.966
+Odaia Manolache||45.549|27.991
+Crăciunești||47.956|23.983
+Brateş||45.833|26.067
+Slava Rusă||44.850|28.606
+Vadu Moţilor||46.400|22.967
+Răscruci||46.906|23.769
+Agârbiciu||46.068|24.194
+Neaua||46.483|24.833
+Ipotești||44.325|24.401
+Pogonele||45.086|26.865
+Petreu||47.337|22.296
+Cristolţ||47.200|23.433
+Blăjeni||46.233|22.900
+Puieștii de Jos||45.403|27.220
+Coșani||45.008|24.192
+Urzica||43.857|24.290
+Gura Suhașului||45.088|24.299
+Bucșoaia||47.540|25.811
+Valea Măcrișului||44.744|26.830
+Oar||47.806|22.731
+Nimigea de Jos||47.254|24.301
+Moțăieni||45.100|25.417
+Mineri||45.165|28.716
+Zănoaga||44.155|24.098
+Războieni-Cetate||46.413|23.872
+Adjudu Vechi||46.135|27.189
+Vârtoapele de Sus||44.192|25.200
+Secui||44.192|23.863
+Păușești||47.158|27.326
+Holbav||45.659|25.387
+Ciurila||46.650|23.550
+Apoldu de Jos||45.867|23.850
+Merenii de Sus||44.228|25.621
+Ciumbrud||46.308|23.762
+Barați||46.576|26.871
+Urleasca||45.137|27.647
+Dobreţu||44.500|23.950
+Ilba||47.713|23.358
+Buriaș||44.733|25.981
+Argeșelu||44.927|24.871
+Coțofenii din Față||44.460|23.657
+Valea Grecului||46.720|28.101
+Susenii Bârgăului||47.223|24.707
+Totoești||47.251|27.289
+Pociovaliștea||45.153|23.644
+Vărşag||46.517|25.350
+Găgești||45.856|27.055
+Suhurlui||45.729|27.827
+Coțatcu||45.466|27.015
+Bursuceni||47.651|26.475
+Lancrăm||45.987|23.557
+Corni-Albești||46.518|27.872
+Hăghiac||46.312|26.518
+Dezna||46.400|22.250
+Purcăreni||45.645|25.791
+Calopăr||44.165|23.761
+Vărădia||45.078|21.547
+Scorţaru Nou||45.317|27.600
+Gelu||46.006|21.060
+Vânătorii Mari||44.489|25.545
+Girișu de Criș||47.064|21.761
+Rusca||45.145|22.339
+Gârnic||44.786|21.794
+Bobohalma||46.352|24.232
+Dragodănești||45.056|25.236
+Suciu de Jos||47.446|23.983
+Posada||45.287|25.619
+Hăbeni||44.856|25.629
+Sălcuța||44.644|25.581
+Negostina||47.923|26.082
+Bădeuți||47.803|25.984
+Crivești||47.324|26.782
+Pleşcuţa||46.300|22.433
+Mamaia-Sat||44.312|28.625
+Minieri||44.984|25.761
+Brădeni||46.083|24.833
+Ceacu||44.265|27.252
+Peștiș||47.073|22.412
+Răchitova||45.600|22.750
+Șinca Nouă||45.695|25.243
+Serdanu||44.627|25.631
+Sâmbăta de Sus||45.762|24.821
+Furcenii Noi||45.811|27.340
+Saraiu||44.717|28.150
+Rogova||44.472|22.807
+Deparați||44.281|25.222
+Coroisânmartin||46.400|24.600
+Racoviţeni||45.367|26.900
+Potigrafu||44.785|26.100
+Pietrele||44.063|26.120
+Rădești||46.073|27.789
+Sudiți||45.269|26.872
+Valea Strâmbă||46.694|25.600
+Măderat||46.295|21.711
+Lăpoș||46.394|26.462
+Cucuteni||47.283|26.933
+Sântion||47.096|21.837
+Valea lui Ion||46.703|26.625
+Șurdești||47.602|23.769
+Cotumba||46.497|26.191
+Dâlga-Gară||44.433|27.050
+Oeștii Pământeni||45.252|24.657
+Chirpăr||45.900|24.600
+Domaşnea||45.083|22.317
+Mironu||47.488|26.010
+Mătești||45.213|26.756
+Cămin||47.728|22.480
+Lunca Priporului||45.439|26.309
+Cucuruzu||44.080|25.732
+Zerind||46.617|21.517
+Cordău||46.950|21.983
+Puchenii Moșneni||44.812|26.087
+Sfinţeşti||44.183|25.100
+Sadina||44.411|25.530
+Dolhești||47.212|26.067
+Săuca||47.467|22.483
+Costești||47.800|26.676
+Burca||45.912|26.949
+Vulcana de Sus||45.101|25.358
+Budeni||47.414|26.659
+Călinești||44.077|24.688
+Valea Lungă Ogrea||45.060|25.590
+Osica de Jos||44.244|24.279
+Beciu||44.004|24.666
+Băcălești||44.060|24.816
+Gheja||46.447|24.065
+Garvăn||45.347|28.162
+Dâmbu||45.045|25.889
+Văratec||47.640|26.403
+Colelia||44.761|27.007
+Săteni||44.971|25.417
+Făgeţelu||44.783|24.533
+Muntenii de Sus||46.690|27.778
+Boureni||47.265|26.977
+Bohotin||46.939|27.978
+Ocna de Sus||46.527|25.151
+Dedrad||46.826|24.658
+Bacova||45.664|21.552
+Arcani||45.083|23.133
+Olănești||45.182|24.260
+Drajna Nouă||44.423|27.380
+Cernu||46.470|26.585
+Parța||45.629|21.139
+Micești||46.101|23.556
+Balta Verde||44.344|22.599
+Letca Veche||44.199|25.687
+Şovarna||44.854|22.793
+Bengești||45.067|23.600
+Darova||45.642|21.773
+Biia||46.231|24.005
+Doboșeni||46.124|25.593
+Fierbinții de Jos||44.695|26.396
+Vărbila||45.047|26.197
+Cozmeni||46.227|25.942
+Lămășeni||47.493|26.228
+Broșteni||44.672|26.748
+Țipar||46.476|21.634
+Soci||47.186|26.644
+Milcovățu||44.266|25.699
+Bichigiu||47.425|24.339
+Sătmărel||47.735|22.795
+Gemeni||44.173|23.083
+Boianu Mare||47.383|22.533
+Poloboc||46.761|26.550
+Perii Broșteni||44.203|25.264
+Mlenăuți||48.127|26.490
+Şopotu Nou||44.842|21.863
+Iloviţa||44.756|22.473
+Brazii||46.233|22.333
+Izvin||45.800|21.461
+Cegani||44.463|27.902
+Pietriceaua||45.219|25.809
+Mereşti||46.233|25.450
+Suhuleț||46.904|27.258
+Pângărăcior||46.933|26.217
+Tohanu Nou||45.552|25.386
+Sprâncenata||44.083|24.633
+Furculești||43.872|25.143
+Dobrotești||43.961|24.124
+Crişan||44.967|29.467
+Studinița||43.977|24.427
+Balta||44.887|22.637
+Sâniob||47.265|22.128
+Tamași||44.584|26.007
+Hodoşa||46.633|24.817
+Brâncoveanca||43.941|24.693
+Brabeți||43.961|24.013
+Doanca||43.849|24.649
+Zlătărei||44.631|24.258
+Trip||47.925|23.376
+Oarţa de Jos||47.458|23.127
+Hodora||47.337|27.020
+Bâcu||44.483|25.889
+Poroina Mare||44.495|22.936
+Moscu||45.903|27.931
+Comanda||44.649|23.164
+Turcești||45.040|23.866
+Ocland||46.167|25.417
+Tălmăcel||45.647|24.243
+Nedeia||43.850|23.776
+Coaș||47.540|23.586
+Rădeşti||46.267|23.717
+Jirov||44.671|23.087
+Ciumești||47.664|22.341
+Beliş||46.650|23.033
+Cristur||45.829|22.943
+Aghireșu||46.872|23.238
+Săucești||46.619|26.941
+Buza||46.900|24.150
+Agrij||47.067|23.099
+Iernuțeni||46.764|24.719
+Crizbav||45.815|25.467
+Araci||45.812|25.655
+Gura Ialomiței||44.716|27.753
+Giarmata-Vii||45.800|21.300
+Corlătești||44.913|26.087
+Vălişoara||46.050|22.850
+Sarmizegetusa||45.517|22.783
+Icușeni||47.593|26.596
+Pălatca||46.850|23.983
+Dorgoş||46.050|21.833
+Radu Vodă||44.386|26.925
+Poşaga de Sus||46.467|23.383
+Tătărăștii de Sus||44.408|25.122
+Piteasca||44.493|26.330
+Luncani||46.473|23.951
+Ezeriş||45.411|21.886
+Ciomăgeşti||44.833|24.450
+Bălțești||45.110|26.129
+Plevna||45.378|27.013
+Dănceu||44.364|22.721
+Deaj||46.347|24.402
+Sulița||47.650|26.917
+Soporu de Câmpie||46.696|24.007
+Abrud-Sat||46.282|23.061
+Bâsca Rozilei||45.454|26.337
+Băniţa||45.450|23.267
+Obrejița||45.501|27.090
+Costâna||47.693|26.119
+Gurba||46.468|21.788
+Rași||44.535|26.925
+Bancu||46.303|25.944
+Spătărei||43.888|25.137
+Uioara de Jos||46.371|23.839
+Pietrosu||45.059|26.758
+Jugur||45.193|25.085
+Prăjani||45.204|25.952
+Piscu Sadovei||43.877|23.937
+Păulești||45.892|26.689
+Meziad||46.741|22.428
+Vălenii de Mureș||46.893|24.798
+Secăria||45.283|25.683
+Valea Cânepii||45.083|27.817
+Bratovoești||44.133|23.900
+Lunca Leșului||47.309|24.776
+Jugureanu||44.943|27.279
+Șindrilari||45.791|26.879
+Ocolna||43.879|24.134
+Moara Nica||47.601|26.223
+Bungetu||44.843|25.538
+Tântava||44.415|25.825
+Zărneștii de Slănic||45.277|26.755
+Ciuruleasa||46.250|23.033
+Baru||45.472|23.163
+Coronini||44.680|21.686
+Parepa-Rușani||44.906|26.355
+Aiton||46.683|23.733
+Ighișu Nou||46.111|24.349
+Moișeni||47.928|23.468
+Valea Arini||47.127|26.294
+Talpa-Ogrăzile||44.287|25.293
+Berlişte||44.987|21.463
+Tătuleşti||44.633|24.633
+Cornești||46.292|24.213
+Lăpușel||47.618|23.479
+Tisa||47.948|23.958
+Gura Vulcanei||45.024|25.396
+Secu||44.467|23.300
+Săcăşeni||47.483|22.683
+Hârtoape||47.322|26.725
+Herla||47.443|26.013
+Liubcova||44.659|21.896
+Hemeiuș||46.626|26.854
+Dulcești||43.905|28.548
+Jorăști||45.715|27.263
+Bobulești||47.751|27.227
+Colţi||45.383|26.383
+Bădeni||47.406|26.949
+Șimon||45.485|25.357
+Pusta||47.246|22.724
+Filia||46.144|25.621
+Poiana Blenchii||47.300|23.750
+Giera||45.407|20.992
+Dolheștii Mici||47.436|26.552
+Curtea||45.817|22.300
+Sânnicoară||46.790|23.726
+Galbeni||46.457|26.947
+Cuzap||47.203|22.415
+Copăcele||45.500|22.100
+Ivănești||46.635|27.460
+Breb||47.749|23.905
+Pribești||46.910|27.797
+Geamăna||44.820|24.891
+Voetin||45.444|27.146
+Jichişu de Jos||47.117|23.800
+Valea Borcutului||47.375|24.653
+Coșula||47.626|26.778
+Clit||47.754|25.857
+Ciocănari||44.698|25.977
+Jieni||43.951|24.593
+Arefu||45.333|24.600
+Sat-Șugatag||47.798|23.906
+Rucăreni||45.994|26.655
+Comănești||47.669|25.988
+Cărand||46.450|22.083
+Coşeiu||47.317|22.983
+Cocoreni||44.828|23.314
+Cosmeștii-Vale||45.869|27.288
+Păltineni||45.396|26.323
+Drănic||44.055|23.847
+Arini||46.350|27.183
+Telcișor||47.460|24.452
+Larga||46.351|26.533
+Dobrița||45.135|23.174
+Cuejdiu||46.990|26.295
+Crovu||44.589|25.537
+Zdrapți||46.156|22.870
+Schiulești||45.285|25.954
+Peștișu Mare||45.802|22.927
+Comoșteni||43.874|23.864
+Brebu||45.420|21.992
+Robeasca||45.167|27.133
+Ghizela||45.824|21.737
+Conduratu||44.972|26.434
+Vărăști||44.212|26.972
+Cataloi||45.096|28.729
+Ceardac||45.670|27.166
+Bogei||47.266|22.361
+Dâmbovicioara||44.676|25.554
+Ocnița||46.863|24.487
+Chircești||46.846|27.849
+Cristești||47.162|27.082
+Arpașu de Sus||45.734|24.619
+Stânca||47.231|26.131
+Vălcani||46.004|20.399
+Lăpuşnicel||44.983|22.227
+Ghimeș||46.568|26.089
+Chelința||47.453|23.318
+Brazi||45.487|22.840
+Valea Părului||45.364|26.777
+Valea Arinilor||46.498|26.509
+Vadu Roșca||45.639|27.457
+Poiana Vadului||46.400|22.883
+Milcoiu||45.050|24.467
+Glod||45.242|25.450
+Păpăuți||45.783|26.133
+Libotin||47.505|23.968
+Bâsca Chiojdului||45.371|26.184
+Tritenii de Sus||46.605|23.998
+Săliștea||45.907|23.398
+Peştişu Mic||45.800|22.883
+Iedera de Sus||45.042|25.631
+Odaia Turcului||44.698|25.451
+Miceştii de Câmpie||46.867|24.317
+Rasa||44.214|27.147
+Poienarii Burchii||44.750|26.017
+Igriș||46.113|20.785
+Făgetu||45.137|26.020
+Drăghinești||44.431|25.426
+Ocina de Sus||45.201|25.599
+Tășad||46.938|22.125
+Şinteu||47.150|22.483
+Izimșa||44.178|22.956
+Bozioru||45.383|26.483
+Moșneni||43.935|28.531
+Strâmbeni||44.469|24.973
+Oporelu||44.600|24.417
+Bâlta||45.118|23.102
+Ștefănești||47.792|27.201
+Aprozi||44.266|26.502
+Zorești||45.182|26.703
+Țibeni||47.816|26.024
+Sodomeni||47.222|26.688
+Râu Alb de Jos||45.137|25.347
+Marga||45.500|22.517
+Zimbor||47.000|23.267
+Castrele Traiane||44.229|23.139
+Purani||43.980|25.437
+Copaciu||44.182|25.769
+Băjești||45.026|24.940
+Zimnicele||43.661|25.413
+Valea Merilor||44.472|24.656
+Brăiești||47.497|26.072
+Enisala||44.880|28.819
+Călacea||46.677|21.933
+Livada de Bihor||47.010|21.808
+Valea Târsei||45.177|25.633
+Merghindeal||45.967|24.733
+Boiu Mare||47.400|23.583
+Uda-Paciurea||43.880|24.724
+Sârbi||47.943|26.918
+Deja||47.355|23.183
+Anghelești||46.079|27.065
+Guruieni||44.058|25.397
+Caporal Alexa||46.338|21.583
+Blăjani||45.317|26.817
+Arcuș||45.901|25.777
+Moara Domnească||46.714|27.759
+Cracăul Negru||47.094|26.241
+Spinuş||47.200|22.200
+Holt||46.579|26.975
+Gurbediu||46.794|21.865
+Gemenea Brătulești||45.108|25.232
+Alunișu||44.339|26.058
+Cârniceni||47.339|27.505
+Brăniștari||44.176|26.060
+Crângu||43.846|25.073
+Șerbănești||44.681|24.992
+Verșeni||47.113|26.643
+Halânga||44.681|22.690
+Dara||47.816|22.752
+Cintei||46.444|21.566
+Bucșești||46.484|26.582
+Poiana Mărului||47.412|26.041
+Gura Putnei||47.900|25.595
+Cărbunari||44.834|21.744
+Drăgușeni||47.905|23.078
+Nireș||47.115|23.981
+Mărginenii de Sus||44.932|25.752
+Găvănești||45.088|27.065
+Fetești||47.409|26.909
+Ciocârlia de Sus||44.117|28.334
+Valea Dacilor||44.195|28.318
+Poieni||46.833|26.350
+Peșteana de Jos||44.833|23.270
+Cuciulata||45.944|25.275
+Bircii||44.517|24.603
+Răchita||45.838|22.106
+Dâmbău||46.320|24.234
+Boghicea||47.054|27.069
+Smirna||44.724|27.355
+Fișer||46.079|25.151
+Ciochiuța||44.603|23.117
+Blânzi||45.936|27.651
+Nămoloasa||45.536|27.552
+Moftinu Mic||47.687|22.601
+Gheorghieni||46.714|23.689
+Teleormanu||43.963|25.459
+Caraclău||46.307|26.716
+Joldești||47.560|26.577
+Trestiana||46.200|27.650
+Coropceni||46.942|27.837
+Ciofliceni||44.681|26.119
+Țelna||46.159|23.501
+Scheiu de Jos||44.935|25.200
+Ciuchici||44.941|21.610
+Pantazi||44.935|26.140
+Topana||44.817|24.517
+Sacoșu Mare||45.585|21.730
+Roșcani||47.533|26.549
+Buești||44.545|27.187
+Rubla||45.353|27.075
+Oroftiana||48.178|26.349
+Vrănești||44.846|25.007
+Sânnicolau Român||46.961|21.715
+Lacu Sărat||45.219|27.888
+Calomfirești||43.917|25.358
+Vrani||45.038|21.492
+Rovine||44.695|27.094
+Buznea||47.195|27.016
+Băduleasa||43.923|24.983
+Arghira||47.454|26.473
+Ghimpețeni||44.281|24.775
+Căpeni||46.041|25.579
+Țolici||47.118|26.448
+Olteanca||43.830|24.796
+Voievodeasa||47.800|25.749
+Surdulești||44.392|24.958
+Peceiu||47.124|22.862
+Chesinț||46.050|21.579
+Augustin||46.046|25.553
+Baranca||48.197|26.479
+Umbrărești||45.848|27.918
+Bata||46.017|22.033
+Letca Nouă||44.235|25.743
+Cărășeu||47.741|23.098
+Răcăuți||46.225|26.787
+Rudeni||44.472|25.973
+Rânzești||46.221|28.095
+Porumbenii Mari||46.275|25.136
+Huta Certeze||47.926|23.487
+Pleașov||43.850|24.749
+Falcău||47.911|25.469
+Căstău||45.815|23.212
+Dâmbroca||45.123|26.956
+Războieni||47.218|27.050
+Balşa||46.033|23.117
+Rachieri||44.954|26.128
+Moșnița Veche||45.735|21.334
+Marin||47.128|22.811
+Pogonești||46.152|27.532
+Zagăr||46.350|24.617
+Sânger||46.558|24.138
+Piscu Nou||43.924|23.179
+Otetelișu||44.638|23.959
+Aghireș||47.162|23.018
+Dorna-Arini||47.338|25.407
+Orodel||44.233|23.233
+Bârlogu||44.627|25.081
+Ariniş||47.500|23.233
+Rimetea||46.450|23.567
+Plutonița||47.481|25.791
+Drajna de Sus||45.257|26.074
+Stroești||45.130|24.794
+Iazu Nou||47.483|27.209
+Drăguș||45.761|24.779
+Zmeu||47.192|27.179
+Trei Sate||46.476|24.899
+Făclia||44.280|28.106
+Coconi||44.248|26.884
+Bădeana||46.150|27.583
+Răcarii de Sus||44.535|23.557
+Lozna||47.317|23.467
+Balș||47.296|26.979
+I. C. Brătianu||45.406|28.054
+Ciorăști||46.114|27.453
+Talea||45.226|25.564
+Drăghici||45.129|25.045
+Covrigi||44.738|23.149
+Mânău||47.482|23.262
+Gugești||46.763|27.901
+Drăgăneasa||45.105|25.681
+Șiclău||46.491|21.368
+Dobrotinet||44.480|24.347
+Zorlenţu Mare||45.451|21.956
+Voșlăbeni||46.650|25.633
+Băile Borșa||47.684|24.714
+Goruna||45.087|25.942
+Merii Petchii||44.735|26.301
+Balda||46.734|24.144
+Suceagu||46.784|23.465
+Cadea||47.312|22.062
+Domnești-Târg||46.017|27.183
+Buliga||44.357|27.792
+Adășeni||48.069|26.938
+Racu||46.452|25.761
+Ploștina||44.824|22.988
+Burzuc||47.156|22.171
+Mișca||46.603|21.600
+Turnu||46.258|21.127
+Orevița Mare||44.457|22.913
+Zăuan||47.225|22.663
+Răsmireşti||43.983|25.550
+Pleșoi||44.351|23.533
+Părhăuți||47.711|26.090
+Lunca Jariștei||45.482|26.255
+Feneș||46.104|23.295
+Bodești||45.142|24.115
+Valea Șoșii||46.462|26.550
+Cepari||44.497|24.171
+Patru Frați||44.737|26.471
+Dimăcheni||47.911|26.546
+Brădicești||46.848|27.903
+Goești||47.157|27.137
+Dârjiu||46.200|25.200
+Cociu||47.199|24.232
+Cârja||46.149|28.110
+Tămașda||46.645|21.557
+Radomir||44.121|24.168
+Goșmani||46.836|26.715
+Ciocănești||47.481|25.279
+C.A. Rosetti||45.300|29.567
+Blândiana||45.979|23.385
+Urca||46.549|23.962
+Mărunțișu||45.286|26.354
+Dranovățu||44.436|24.279
+Hociungi||46.813|26.776
+Bănești||47.589|26.523
+Mănăștur||46.009|21.134
+Zalha||47.183|23.533
+Tariverde||44.563|28.602
+Cârligi||46.766|26.851
+Zăval||43.847|23.842
+Padea||44.021|23.868
+Moara Grecilor||46.671|27.746
+Greceanca||45.079|26.545
+Ciușlea||45.788|27.306
+Mal||47.070|22.814
+Stârciu||47.087|22.920
+Giurtelecu Șimleului||47.297|22.796
+Podeni||44.881|22.543
+Pietrișu||43.725|25.675
+Floroaia||45.695|26.016
+Prelipca||47.611|26.354
+Nistru||47.721|23.455
+Limpeziș||44.954|26.705
+Ionășeni||47.730|26.993
+Chițorani||44.975|26.119
+Turluianu||46.453|26.646
+Nuntași||44.538|28.649
+Pianu de Jos||45.935|23.489
+Nicolești||46.439|25.844
+Goruni||47.104|27.719
+Pricaz||45.859|23.173
+Drăgoeşti-Snagov||44.567|26.533
+Murgeşti||45.400|26.883
+Dezmir||46.765|23.725
+Fâstâci||46.731|27.449
+Capu Piscului||45.180|24.977
+Sultana||44.261|26.854
+Iezeru||44.286|27.624
+Ruja||46.012|24.650
+Luncșoara||47.037|22.542
+Mailat||46.042|21.107
+Forău||46.711|22.201
+Cozia||47.003|27.894
+Colonia Fabricii||45.766|22.315
+Cârţişoara||45.717|24.583
+Carastelec||47.300|22.700
+Lopadea Nouă||46.291|23.819
+Gherteniș||45.433|21.581
+Bâlvăneşti||44.797|22.680
+Valea Izvoarelor||46.439|24.376
+Sfârcea||44.486|23.547
+Seciu||45.033|26.065
+Cristeștii Ciceului||47.193|24.096
+Chier||46.342|21.825
+Pogănești||46.692|28.168
+Igești||45.820|27.183
+Dioșod||47.292|23.021
+Jabenița||46.784|24.797
+Vădurele||46.730|26.572
+Potcoava Fălcoeni||44.495|24.616
+Falaștoaca||44.191|26.185
+Drăgăești Ungureni||44.946|25.310
+Perișoru||45.113|27.498
+Viile Tecii||46.933|24.483
+Iazurile||45.022|28.943
+Lucăceni||47.742|22.478
+Hărmăneștii Vechi||47.277|26.814
+Valea Popii||45.093|25.022
+Puieni||44.077|26.191
+Jupânești||45.067|24.850
+Scorțaru Vechi||45.219|27.755
+Cloșani||45.069|22.802
+Ciucani||46.257|25.947
+Goiești||44.483|23.767
+Valea Dulce||45.114|26.208
+Igoiu||45.048|23.808
+Mara||47.756|23.831
+Urziceanca||44.631|25.842
+Bogza||45.508|27.198
+Greblești||45.475|24.312
+Baldovinești||45.322|27.911
+Ghizdăvești||44.058|24.108
+Albești-Muru||44.944|26.209
+Tocileni||47.711|26.787
+Tihău||47.227|23.330
+Mândrești||45.883|27.700
+Jidvei||46.217|24.100
+Iecea Mică||45.821|20.923
+Balintești||46.029|27.922
+Vârciorova||45.327|22.352
+Șaeș||46.156|24.769
+Cornățel||44.580|24.955
+Filiaș||46.271|25.021
+Călui||44.453|24.064
+Sânpetru de Câmpie||46.716|24.262
+Dobric||47.247|24.128
+Cheț||47.419|22.339
+Furtunești||45.459|26.398
+Chițoc||46.595|27.674
+Ștefan Vodă||46.317|26.512
+Lunca Prahovei||45.047|25.772
+Hodoni||45.906|21.089
+Gura Căluiu||44.459|24.035
+Pojogeni||44.991|23.484
+Pocruia||45.045|22.925
+Dalboșeț||44.864|21.959
+Cheșereu||47.428|22.114
+Mândruloc||46.149|21.466
+Ghinești||44.748|25.553
+Urseni||45.693|21.310
+Sviniţa||44.500|22.106
+Sâncrai||46.367|25.317
+Mățău||45.236|25.083
+Perșani||45.782|25.213
+Eliseni||46.292|24.937
+Cotenești||45.235|25.186
+Bălcaciu||46.191|24.061
+Ursa||43.788|24.638
+Uda-Clocociov||43.888|24.714
+Vulcăneasa||45.774|26.910
+Plugova||44.962|22.359
+Hărțăgani||46.050|22.922
+Irești||45.930|26.944
+Drauț||46.260|21.809
+Bucova||45.509|22.637
+Lunca Cernii de Jos||45.633|22.617
+Bărăști||45.254|24.597
+Potău||47.757|23.121
+Cheia||45.183|24.217
+Livadea||45.187|25.928
+Șimișna||47.232|23.624
+Cașoca||45.489|26.267
+Sebeșel||45.888|23.566
+Găzărie||46.489|26.519
+Emil Racoviță||46.871|27.679
+Colacu||44.669|25.759
+Alțâna||45.933|24.467
+Izvoru Dulce||45.342|26.777
+Zorile||44.379|25.807
+Varnița||44.807|25.945
+Decebal||47.766|22.756
+Plăvălari||47.568|26.359
+Mirceștii Noi||45.751|27.273
+Hotar||47.020|22.285
+Rădoiești-Deal||44.150|25.133
+Petriș||47.103|24.623
+Negrileasa||47.423|25.816
+Căneşti||45.400|26.600
+Budăi||47.218|27.223
+Toplița||45.090|24.732
+Sânmărghita||47.156|23.995
+Poienile-Mogoş||46.283|23.283
+Gorganu||44.842|25.038
+Socetu||44.195|24.854
+Sărăuad||47.479|22.626
+Rugășești||47.231|23.873
+Coada Izvorului||44.858|25.819
+Bobolia||45.094|25.743
+Urși||44.994|24.089
+Cărpiniș||45.184|23.581
+Priboiu||45.030|25.258
+Săpunari||44.501|26.837
+Breazu||47.213|27.518
+Ianoșda||46.838|21.808
+Odăile||45.383|26.550
+Gropșani||44.441|23.970
+Bistra Mureșului||46.961|24.906
+Vășad||47.519|22.257
+Mareș||44.778|24.790
+Malcoci||45.139|28.888
+Iojib||47.816|23.156
+Humele||44.526|24.977
+Ciorani||45.988|27.216
+Bucșenești-Lotași||45.013|24.968
+Zăvoiu||44.660|25.404
+Dedulești||45.470|26.967
+Mihăiești||47.516|26.217
+Golești||44.840|24.965
+Dubova||44.617|22.267
+Stâncești||47.750|26.600
+Fizeș||45.364|21.595
+Vorţa||46.017|22.683
+Văleni-Podgoria||44.858|24.989
+Dudu||43.979|24.678
+Balaciu||44.633|26.883
+Cornuțel||45.435|22.096
+Vlăsceni||44.585|25.599
+Hlăpești||47.038|26.598
+Domănești||47.711|22.590
+Cidreag||47.987|22.964
+Ostrovu||45.204|25.903
+Cișmele||45.516|27.930
+Chintinici||46.828|26.493
+Stâna||47.508|22.964
+Gradiștea||44.888|26.515
+Bolovăniș||46.616|26.053
+Vâlcelele de Sus||44.285|24.558
+Pătuleni||44.732|25.165
+Filioara||47.160|26.279
+Cubulcut||47.323|22.186
+Suseni Socetu||44.756|25.798
+Pietreni||44.096|28.068
+Gănești||46.090|27.993
+Făcăi||44.274|23.820
+Scheiu de Sus||44.956|25.193
+Negoești||44.231|26.502
+Pitaru||44.591|25.584
+Dăscălești||45.406|27.250
+Argel||47.761|25.470
+Albiș||47.390|22.245
+Culmea||44.258|28.466
+Mărgineni Slobozia||44.531|24.557
+Iadăra||47.479|23.399
+Corbu Nou||45.410|27.592
+Bucșenești||45.301|24.658
+Bucovăț||45.756|21.383
+Agriș||47.881|23.003
+Greoni||45.089|21.617
+Zagavia||47.419|26.898
+Bălnaca||46.944|22.572
+Acriș||45.637|25.992
+Ighiel||46.147|23.480
+Bușca||44.112|24.802
+Mălâncrav||46.110|24.648
+Bârzești||46.750|27.550
+Constantin Brâncoveanu||44.478|27.413
+Babța||47.458|22.943
+Șupitca||47.609|26.784
+Crăiești||45.943|27.811
+Sterpoaia||44.791|23.436
+Petroșnița||45.324|22.259
+Crăciunei||44.146|24.663
+Catanele||44.382|24.561
+Stornești||47.117|27.183
+Doştat||45.967|23.850
+Ciulnița||44.788|25.154
+Sculia||45.444|21.432
+Radovan||44.167|23.617
+Veseuș||46.275|24.143
+Peregu Mic||46.250|20.949
+Orlea Nouă||43.755|24.358
+Herculian||46.134|25.710
+Santa Mare||47.617|27.350
+Glăvile||44.817|24.150
+Dudașu||44.653|22.697
+Dalnic||45.922|25.987
+Vaida-Cămăraș||46.828|23.947
+Râmești||44.567|24.100
+Meri||44.834|26.309
+Jidoștița||44.716|22.593
+Plopșoru||44.012|25.993
+Dealu Frumos||45.186|25.413
+Pădurea Neagră||47.166|22.413
+Măru||45.476|22.450
+Goreni||46.855|24.656
+Vierșani||44.879|23.531
+Perșunari||45.057|26.448
+Cetatea||43.951|25.934
+Băbeni-Oltețu||44.614|23.978
+Mădăras||47.684|22.866
+Dumitrești||44.684|24.316
+Cehei||47.256|22.775
+Cergău Mare||46.099|23.923
+Alămor||45.930|23.994
+Popoveni||44.288|23.782
+Ferestrău-Oituz||46.202|26.576
+Bădoși||44.147|23.890
+Podolenii de Sus||46.857|28.015
+Moneasa||46.450|22.250
+Mărtineşti||45.817|23.133
+Hurjuieni||47.917|25.817
+Comandău||45.767|26.267
+Tăureni||46.267|25.250
+Orășa||46.422|26.744
+Mănăstirea||46.950|27.200
+Măguri||46.628|23.103
+Dejești||44.831|24.356
+Chereluș||46.469|21.707
+Birda||45.430|21.344
+Costeștii din Deal||44.681|25.489
+Valea Cucului||45.065|26.228
+Preajba||44.265|23.850
+Orășeni-Deal||47.676|26.677
+Lunca la Tisa||47.952|24.052
+Verșești||46.449|26.702
+Rachelu||45.287|28.323
+Misentea||46.327|25.895
+Ibrianu||44.775|25.844
+Leicești||45.096|24.861
+Gălășești||44.956|24.786
+Nadăș||46.225|21.950
+Ludași||46.620|26.579
+Stăvaru||43.864|24.259
+Humoreni||47.667|25.983
+Feisa||46.226|24.145
+Galoșpetreu||47.483|22.217
+Chilii||46.803|27.034
+Adea||46.555|21.584
+Vintileanca||44.985|26.580
+Ghighișeni||46.551|22.431
+Agrieș||47.400|24.135
+Bichiş||46.367|24.100
+Padina Matei||44.758|21.751
+Croitori||44.575|25.414
+Străteni||47.937|26.297
+Dobrotu||45.206|24.659
+Neudorf||46.070|21.619
+Dobridor||44.119|23.170
+Comana de Jos||45.914|25.231
+Cioroboreni||44.389|22.763
+Vieru||43.888|25.810
+Tușnadu Nou||46.194|25.888
+Șilindru||47.437|22.047
+Gura Beliei||45.211|25.649
+Valea Bolvașnița||44.946|22.390
+Prohozești||46.482|26.552
+Nerău||45.969|20.561
+Bolătău||46.633|26.401
+Sauca||46.653|27.605
+Gepiu||46.930|21.790
+Dămăcușeni||47.457|23.909
+Borcut||47.482|23.841
+Zidurile||44.582|25.555
+Vlăduleni||44.889|23.237
+Poienile Izei||47.700|24.117
+Mihălceni||45.445|27.305
+Poiana Copăceni||45.164|26.069
+Mănăilești||45.025|24.125
+Cipău||46.449|24.278
+Siminoc||44.169|28.353
+Bogdănești||46.450|27.727
+Bălcești||45.105|23.633
+Piscoiu||44.852|23.754
+Clocotici||45.245|21.835
+Belin-Vale||45.932|25.609
+Agrișu Mare||46.272|21.756
+Treznea||47.100|23.117
+Tețcoiu||44.682|25.438
+Hălărești||46.394|27.556
+Crăieşti||46.300|24.183
+Valea Ierii||46.650|23.350
+Tabăra||47.574|27.412
+Lăculețe||45.018|25.431
+Cucueți||44.184|24.948
+Alparea||47.031|22.048
+Vintere||46.769|22.147
+Sinești||44.468|24.666
+Oanțu||46.910|26.199
+Bârgăuani||46.983|26.633
+Grăjdana||45.209|26.631
+Ciutelec||47.262|22.387
+Bâscenii de Sus||45.267|26.271
+Vizurești||44.640|25.807
+Vălenii Șomcutei||47.473|23.451
+Câmpani||46.514|22.522
+Ceamurlia de Sus||44.764|28.609
+Rădulești||44.767|26.350
+Lăcusteni||44.607|27.676
+Gărăgău||44.232|25.189
+Demacușa||47.697|25.505
+Ogretin||45.265|26.092
+Groși||47.045|22.480
+Domnița||47.021|27.335
+Zencani||46.927|25.334
+Tăut||46.720|21.838
+Oleșești||45.848|27.101
+Chendrea||47.122|23.299
+Naidăș||44.881|21.591
+Papiu Ilarian||46.550|24.200
+Burjuc||45.950|22.483
+Platonești||44.607|27.697
+Cenade||46.050|24.017
+Botoşeşti-Paia||44.400|23.267
+Tămășeu||47.221|21.928
+Fundata||45.450|25.300
+Ariceștii Zeletin||45.222|26.180
+Cioroiași||44.083|23.450
+Sântămăria-Orlea||45.589|22.970
+Andreești||44.789|23.551
+Lapoș||45.152|26.419
+Fântâna Mare||47.414|26.300
+Văliug||45.233|22.033
+Bărăganu||44.089|28.420
+Şilindia||46.350|21.917
+Drăgoești||44.568|26.540
+Vadu Săpat||45.040|26.387
+Scânteiești||45.683|27.983
+Goruia||45.187|21.779
+Dăești||45.201|24.387
+Fruntișeni||46.206|27.769
+Ohaba||46.067|23.783
+Râșca||46.740|23.106
+Bălăbănești||46.095|27.722
+Mehadica||45.033|22.267
+Ucea de Jos||45.784|24.671
+Măguri-Răcătău||46.645|23.197
+Băla||46.717|24.500
+Mădârjac||47.050|27.262
+Alma||46.214|24.480
+Silivașu de Câmpie||46.783|24.300
+Ciceu-Mihăiești||47.186|23.975
+Topliţa||45.683|22.783
+Râca||44.434|25.043
+Mitrofani||44.733|24.209
+Mărgăriteşti||45.433|26.833
+Intregalde||46.250|23.417
+Grădina||44.555|28.432
+Slava Cercheză||44.901|28.548
+Sâg||47.075|22.781
+Veţca||46.350|24.783
+Ticuşu Vechi||45.933|25.100
+Alexandru I. Cuza||47.133|26.850
+Marpod||45.867|24.500
+Călmățuiu de Sus||44.026|24.812
+Jiana||44.402|22.713
+Gâlgău||47.282|23.702
+Sutești||44.669|24.215
+Ocoliş||46.483|23.467
+Otelec||45.615|20.850
+Estelnic||46.104|26.213
+Vama Buzăului||45.597|25.994
+Igneşti||46.400|22.167
+Huruiești||46.267|27.250
+Obârșia de Câmp||44.172|22.980
+Ilovăț||44.812|22.763
+Uileacu de Beiuș||46.685|22.221
+Sasca Montană||44.885|21.709
+Cârjiţi||45.850|22.833
+Ludoş||45.917|23.900
+Drăcșenei||44.227|24.985
+Bruiu||45.867|24.700
+Chiliile||45.450|26.583
+Pănătău||45.321|26.394
+Viștea de Jos||45.796|24.724
+Godeanu||44.801|22.609
+Gârbău||46.833|23.352
+Săcălășeni||47.582|23.564
+Ciudanoviţa||45.145|21.798
+Sânmihaiu de Câmpie||46.893|24.336
+Balta Albă||45.304|27.286
+Ciocani||46.260|27.560
+Ceatalchioi||45.283|28.783
+Heleșteni||47.203|26.878
+Tătărăni||46.694|27.964
+Saligny||44.281|28.091
+Jugureni||45.100|26.450
+Ibănești||46.395|27.625
+Titești||45.420|24.393
+Rădăuți-Prut||48.233|26.800
+Ponor||46.333|23.417
+Pardina||45.300|28.967
+Drăgănești||47.309|26.406
+Seaca de Pădure||44.366|23.306
+Hurdugi||46.508|28.055
+Stânceni||46.983|25.233
+Dumitrița||47.071|24.626
+Săcuieu||46.823|22.888
+Războienii de Jos||47.069|26.564
+Murgași||44.500|23.867
+Cerbăl||45.783|22.717
+Diculești||44.594|23.990
+Cozma||46.817|24.533
+Râu Sadului||45.617|24.067
+Cocorăștii Colț||44.834|25.899
+Bolvașnița||45.346|22.310
+Fărcaș||44.600|23.750
+Căianu||46.785|23.919
+Bobâlna||47.144|23.645
+Căpățânenii Pământeni||45.317|24.650
+Craiva||46.583|21.967
+Negomir||44.833|23.167
+Licurici||44.917|23.617
+Pardoşi||45.367|26.900
+Iordăcheanu||45.044|26.239
+Bunești||47.525|26.288
+Ceparii Pământeni||45.217|24.567
+Crușeț||44.633|23.667
+Coșna||47.371|25.181
+Valea Sării||45.877|26.799
+Sâmbotin||45.133|23.333
+Ususău||46.071|21.814
+Didești||44.217|24.883
+Almăj||44.450|23.717
+Olanu||44.867|24.300
+Cicănești||45.246|24.605
+Lelese||45.733|22.700
+Botești||47.052|26.749
+Spulber||45.752|26.761
+Ibănești-Pădure||46.759|24.987
+Măzănăești||47.528|26.084
+Stângăceaua||44.609|23.313
+Paleu||47.115|21.959
+Voloiac||44.617|23.100
+Sopot||44.417|23.500
+Crișan||45.175|29.386
+Sâmbăta||46.802|22.204
+Bogda||45.978|21.573
+Odobești||46.676|27.150
+Valea Salciei||45.496|26.824
+Bunila||45.700|22.667
+Hășmaș||46.500|22.083
+Bâcleș||44.483|23.133
+Drânceni||46.801|28.133
+Ohaba Lungă||45.907|21.985
+Tătărăști||46.217|27.200
+Hopârta||46.321|23.872
+Cosmina de Jos||45.150|25.883
+Gurasada||45.955|22.595
+Mogești||45.117|23.917
+Cozmești||46.734|27.502
+Coroieni||47.367|23.767
+Cătunele||44.864|22.907
+Şiştarovăţ||46.017|21.733
+Bara||45.895|21.872
+Bărăștii de Vede||44.716|24.659
+Ceru-Băcăinţi||45.983|23.250
+Voiteștii din Vale||45.087|23.421
+Criştioru de Jos||46.419|22.535
+Valea Lungă-Cricov||45.065|25.588
+Ploscoș||46.643|23.847
+Brestovăț||45.873|21.682
+Tălpaș||44.682|23.746
+Logrești Moșteni||44.907|23.705
+Secaş||45.885|21.819
+Bretea Română||45.661|23.017
+Horea||46.502|22.950
+Berleşti||44.917|23.667
+Leliceni||46.347|25.848
+General Berthelot||45.617|22.883
+Maliuc||45.177|29.113
+Pochidia||46.043|27.587
+Poseștii-Pământeni||45.267|26.150
+Bereni||46.557|24.868
+Ion Neculce||47.203|27.053
+Bătrâna||45.783|22.583
+Stănești||44.817|24.050
+Mogoș||46.276|23.280
+Brebu Nou||45.233|22.133
+Bulzeștii de Sus||46.301|22.761
+Vârvoru de Jos||44.244|23.608
+Vârteşcoiu||45.733|27.083
+Vârşolţ||47.200|22.933
+Vâlcăneşti||45.117|25.933
+Toboliu||47.042|21.719
+Târşolţ||47.950|23.350
+Târlişua||47.383|24.183
+Târgu Lăpuş||47.453|23.865
+Ţânţăreni||44.600|23.483
+Tâmboeşti||45.517|27.050
+Şotânga||44.983|25.367
+Şopârliţa||44.283|24.283
+Şişeşti||44.778|22.839
+Sârbii-Măgura||44.550|24.717
+Sântana de Mureş||46.567|24.550
+Sâmbureşti||44.800|24.417
+Şandra||45.925|20.890
+Româneşti||47.283|27.317
+Românaşi||47.100|23.183
+Râşca||47.367|26.233
+Reghin||46.774|24.702
+Racşa||47.821|23.332
+Pârşcoveni||44.300|24.233
+Pârâu||45.850|25.183
+Pângăraţi||46.933|26.150
+Pânceşti||46.903|27.153
+Păuşeşti||45.074|24.135
+Obârşia-Cloşani||45.017|22.683
+Obârşia||43.883|24.333
+Mârţeşti||44.717|24.750
+Mârşani||44.017|24.017
+Mânzăleşti||45.500|26.650
+Mânăstirea Caşin||46.150|26.683
+Miheşu de Câmpie||46.683|24.150
+Jupâneşti||44.900|23.533
+Iteşti||46.653|26.873
+Gâdinţi||46.933|27.017
+Ghidici||43.891|23.195
+Onesti||46.250|26.750
+Galiciuica||44.103|23.391
+Flămânzi||47.550|26.867
+Fârţăneşti||45.817|27.983
+Fierbinţi-Târg||44.700|26.350
+Eforie||44.040|28.647
+Dagâţa||46.933|27.183
+Cosâmbeşti||44.559|27.434
+Corunca||46.521|24.618
+Câţcău||47.200|23.783
+Cârcea||44.269|23.900
+Cândeşti Vale||45.083|25.217
+Cândeşti||47.933|26.200
+Câmpulung||45.267|25.050
+Cehu Silvaniei||47.412|23.175
+Catane||43.927|23.412
+Budeasa||45.017|24.850
+Bucerdea-Grânoasă||46.200|23.833
+Brâncoveneşti||46.856|24.759
+Blândeşti||47.700|26.867
+Bistriţa Bârgăului||47.217|24.767
+Bârseşti||45.917|26.733
+Bârsăneşti||46.333|26.700
+Bârghiş||45.983|24.533
+Acâş||47.533|22.783
+Bucuresti||44.428|26.097
+Albeştii de Argeş||45.217|24.667
+Haneș Mină||46.124|23.091

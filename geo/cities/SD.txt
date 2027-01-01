@@ -1,0 +1,74 @@
+Khartoum||15.552|32.532
+Omdurman||15.645|32.478
+Nyala||12.049|24.881
+Port Sudan||19.617|37.216
+Kassala||15.451|36.400
+El Obeid||13.184|30.217
+Al Qadarif||14.035|35.383
+Kosti||13.163|32.663
+Wad Medani||14.401|33.520
+El Daein||11.462|26.126
+El Fasher||13.628|25.349
+Singa||13.148|33.931
+Ad-Damazin||11.789|34.359
+Geneina||13.453|22.447
+Rabak||13.181|32.740
+Sinnar||13.569|33.567
+Al Manāqil||14.246|32.989
+Gereida||11.275|25.140
+An Nuhūd||12.700|28.433
+Atbara||17.702|33.986
+Ed Damer||17.599|33.972
+Kadugli||11.011|29.718
+Ad Douiem||14.001|32.312
+Umm Ruwaba||12.906|31.216
+Shendi||16.692|33.434
+Dilling||12.050|29.650
+As Sūkī||13.317|33.883
+Ar Ruseris||11.866|34.387
+Al Hasaheisa||14.753|33.298
+Maiurno||13.417|33.667
+Zalingei||12.909|23.471
+Sawākin||19.106|37.332
+Tandaltī||13.017|31.867
+Ar Rahad||12.717|30.650
+Kināna||14.036|33.171
+Al Ḩawātah||13.417|34.633
+Berber||18.022|33.983
+Tokār||18.425|37.729
+Abu Jibeha||11.456|31.229
+Al Mijlad||11.033|27.733
+Doka||13.517|35.767
+Kuraymah||18.550|31.850
+El Bauga||18.262|33.908
+Al Qiţena||14.865|32.367
+Al Hilāliyya||14.940|33.234
+Bārah||13.700|30.367
+Abū Zabad||12.350|29.250
+Ad Dindar||13.200|34.167
+Dongola||19.182|30.477
+Talodi||10.632|30.380
+Aroma||15.817|36.133
+Marabba||12.350|32.183
+Wagar||16.152|36.203
+Ad Dabbah||18.050|30.950
+El Matama||16.709|33.356
+Al Fūlah||11.733|28.358
+Gebeit||21.067|36.317
+Al Lagowa||11.400|29.133
+Umm Kaddadah||13.602|26.688
+Kurmuk||10.550|34.283
+Wad Rāwah||15.160|33.140
+Merowe||18.470|31.811
+Al Kawa||13.746|32.500
+Kutum||14.200|24.667
+Al Kiremit al ‘Arakiyyīn||14.348|32.944
+Jalqani||12.449|34.219
+Al Masallamiyya||14.575|33.337
+Wad az Zāki||14.462|32.206
+Um Jar Al Gharbiyya||13.801|32.408
+Argo||19.517|30.417
+Karmah an Nuzul||19.633|30.417
+Najaru قرية نجرو||14.472|33.248
+Nagaro||14.474|33.249
+El Fula||11.712|28.346

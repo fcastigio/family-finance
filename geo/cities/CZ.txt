@@ -1,0 +1,1249 @@
+Prague||50.088|14.421
+Brno||49.195|16.608
+Ostrava||49.835|18.282
+Pilsen||49.747|13.378
+Olomouc||49.596|17.252
+Liberec||50.767|15.056
+České Budějovice||48.974|14.474
+Hradec Králové||50.209|15.833
+Ústí nad Labem||50.661|14.032
+Pardubice||50.041|15.777
+Havířov||49.780|18.437
+Zlín||49.226|17.671
+Kladno||50.147|14.103
+Most||50.503|13.636
+Karviná||49.854|18.542
+Opava||49.939|17.903
+Frýdek-Místek||49.683|18.350
+Děčín||50.782|14.215
+Karlovy Vary||50.233|12.871
+Teplice||50.640|13.825
+Chomutov||50.460|13.418
+Jihlava||49.396|15.591
+Prostějov||49.472|17.112
+Přerov||49.455|17.451
+Jablonec nad Nisou||50.724|15.171
+Mladá Boleslav||50.411|14.903
+Česká Lípa||50.686|14.538
+Třebíč||49.215|15.882
+Třinec||49.678|18.671
+Tábor||49.414|14.658
+Znojmo||48.855|16.049
+Příbram||49.690|14.010
+Orlová||49.845|18.430
+Cheb||50.080|12.374
+Modřany||50.011|14.410
+Libeň||50.108|14.475
+Trutnov||50.561|15.913
+Písek||49.309|14.148
+Kolín||50.028|15.200
+Kroměříž||49.298|17.393
+Šumperk||49.965|16.971
+Vsetín||49.339|17.996
+Valašské Meziříčí||49.472|17.971
+Litvínov||50.604|13.618
+Nový Jičín||49.594|18.010
+Uherské Hradiště||49.070|17.460
+Hodonín||48.849|17.132
+Břeclav||48.759|16.882
+Český Těšín||49.746|18.626
+Krnov||50.090|17.704
+Sokolov||50.181|12.640
+Litoměřice||50.533|14.132
+Havlíčkův Brod||49.607|15.579
+Chrudim||49.951|15.796
+Strakonice||49.261|13.902
+Kopřivnice||49.599|18.145
+Klatovy||49.396|13.295
+Bohumín||49.904|18.358
+Starý Bohumín||49.917|18.336
+Jindřichův Hradec||49.144|15.003
+Vyškov||49.277|16.999
+Černý Most||50.105|14.580
+Kutná Hora||49.948|15.268
+Náchod||50.417|16.163
+Jirkov||50.500|13.448
+Žďár nad Sázavou||49.563|15.939
+Blansko||49.363|16.644
+Žatec||50.327|13.546
+Hranice||49.548|17.735
+Mělník||50.350|14.474
+Louny||50.357|13.797
+Otrokovice||49.209|17.539
+Kadaň||50.383|13.267
+Braník||50.035|14.415
+Bruntál||49.988|17.465
+Beroun||49.964|14.072
+Uherský Brod||49.025|17.647
+Svitavy||49.756|16.468
+Kralupy nad Vltavou||50.241|14.311
+Rožnov pod Radhoštěm||49.459|18.143
+Ostrov||50.306|12.939
+Česká Třebová||49.904|16.444
+Pelhřimov||49.431|15.223
+Rakovník||50.104|13.733
+Neratovice||50.259|14.518
+Jičín||50.437|15.352
+Benešov||49.782|14.687
+Dvůr Králové nad Labem||50.432|15.814
+Varnsdorf||50.912|14.618
+Letňany||50.133|14.517
+Bílina||50.549|13.775
+Prosek||50.115|14.507
+Brandýs nad Labem-Stará Boleslav||50.187|14.663
+Ústí nad Orlicí||49.974|16.394
+Slaný||50.230|14.087
+Klášterec nad Ohří||50.389|13.183
+Turnov||50.584|15.152
+Chodov||50.240|12.746
+Nymburk||50.186|15.042
+Zábřeh||49.883|16.872
+Horní Počernice||50.112|14.610
+Mariánské Lázně||49.965|12.701
+Hlučín||49.898|18.192
+Český Krumlov||48.811|14.315
+Střížkov||50.127|14.494
+Šternberk||49.730|17.299
+Rokycany||49.743|13.595
+Krupka||50.684|13.858
+Aš||50.224|12.195
+Poděbrady||50.142|15.119
+Roudnice nad Labem||50.425|14.262
+Vrchlabí||50.627|15.609
+Jaroměř||50.356|15.921
+Tachov||49.795|12.634
+Jeseník||50.229|17.205
+Uničov||49.771|17.121
+Holešov||49.333|17.578
+Vysoké Mýto||49.953|16.162
+Vlašim||49.706|14.899
+Kyjov||49.010|17.123
+Nový Bor||50.758|14.556
+Veselí nad Moravou||48.954|17.376
+Karlín||50.093|14.447
+Prachatice||49.013|13.998
+Velké Meziříčí||49.355|16.012
+Rychnov nad Kněžnou||50.163|16.275
+Vysočany||50.109|14.517
+Sušice||49.231|13.520
+Moravská Třebová||49.758|16.664
+Frenštát pod Radhoštěm||49.548|18.211
+Říčany||49.992|14.654
+Boskovice||49.488|16.660
+Rumburk||50.952|14.557
+Domažlice||49.440|12.930
+Humpolec||49.542|15.359
+Hlinsko||49.762|15.908
+Studénka||49.723|18.079
+Litomyšl||49.868|16.313
+Staré Město||50.087|14.420
+Nové Město nad Metují||50.345|16.151
+Čelákovice||50.160|14.750
+Nové Město na Moravě||49.561|16.074
+Litovel||49.701|17.076
+Čáslav||49.911|15.390
+Chotěboř||49.721|15.670
+Lanškroun||49.912|16.612
+Frýdlant nad Ostravicí||49.593|18.360
+Mohelnice||49.777|16.919
+Ivančice||49.101|16.378
+Milevsko||49.451|14.360
+Kuřim||49.299|16.531
+Nová Paka||50.494|15.515
+Lovosice||50.515|14.051
+Štětí||50.453|14.374
+Polička||49.715|16.265
+Rýmařov||49.932|17.272
+Semily||50.602|15.336
+Choceň||50.002|16.223
+Bystřice nad Pernštejnem||49.523|16.261
+Duchcov||50.604|13.746
+Hořice||50.366|15.632
+Třeboň||49.004|14.771
+Příbor||49.641|18.145
+Bystřice pod Hostýnem||49.399|17.674
+Přelouč||50.040|15.560
+Nejdek||50.322|12.729
+Červený Kostelec||50.476|16.093
+Lipník nad Bečvou||49.527|17.586
+Mnichovo Hradiště||50.527|14.971
+Týn nad Vltavou||49.223|14.421
+Broumov||50.586|16.332
+Tišnov||49.349|16.424
+Lysá nad Labem||50.201|14.833
+Vimperk||49.059|13.783
+Moravské Budějovice||49.052|15.809
+Dačice||49.082|15.437
+Dobříš||49.781|14.167
+Sedlčany||49.661|14.427
+Stříbro||49.756|12.997
+Napajedla||49.172|17.512
+Mikulov||48.806|16.638
+Dubí||50.686|13.786
+Hulín||49.317|17.464
+Bílovec||49.756|18.016
+Frýdlant||50.921|15.080
+Sezimovo Ústí||49.385|14.685
+Odry||49.663|17.831
+Hrádek nad Nisou||50.853|14.845
+Soběslav||49.260|14.719
+Kaplice||48.739|14.494
+Nový Bydžov||50.242|15.491
+Kraslice||50.324|12.517
+Šlapanice||49.169|16.727
+Dobruška||50.292|16.160
+Slavičín||49.088|17.873
+Světlá nad Sázavou||49.668|15.404
+Nýřany||49.711|13.212
+Tanvald||50.737|15.306
+Petřvald||49.831|18.389
+Benátky nad Jizerou||50.291|14.823
+Letovice||49.547|16.574
+Kravaře||49.932|18.005
+Rychvald||49.866|18.376
+Blatná||49.425|13.882
+Mimoň||50.659|14.725
+Vodňany||49.148|14.175
+Dubňany||48.917|17.090
+Český Brod||50.074|14.861
+Veselí nad Lužnicí||49.184|14.697
+Hronov||50.480|16.182
+Železný Brod||50.643|15.254
+Hořovice||49.836|13.903
+Kojetín||49.352|17.302
+Bučovice||49.149|17.002
+Vratimov||49.770|18.310
+Přeštice||49.573|13.334
+Malá Strana||50.088|14.404
+Týniště nad Orlicí||50.151|16.078
+Holice||50.066|15.986
+Podbořany||50.229|13.412
+Vítkov||49.774|17.749
+Letohrad||50.036|16.499
+Kostelec nad Orlicí||50.123|16.213
+Fulnek||49.712|17.903
+Žamberk||50.086|16.467
+Vrbno pod Pradědem||50.121|17.383
+Chrastava||50.817|14.969
+Moravský Krumlov||49.049|16.312
+Ledeč nad Sázavou||49.695|15.278
+Třešť||49.291|15.482
+Úpice||50.512|16.016
+Lomnice nad Popelkou||50.531|15.373
+Roztoky||50.158|14.398
+Slavkov u Brna||49.153|16.876
+Hustopeče||48.941|16.738
+Strážnice||48.901|17.317
+Telč||49.184|15.453
+Horní Slavkov||50.139|12.808
+Králův Dvůr||49.950|14.034
+Jablunkov||49.577|18.765
+Dobřany||49.655|13.293
+Jilemnice||50.609|15.507
+Bechyně||49.295|14.468
+Horažďovice||49.321|13.701
+Šluknov||51.004|14.453
+Třebechovice pod Orebem||50.201|15.992
+Luhačovice||49.100|17.757
+Stochov||50.146|13.963
+Česká Kamenice||50.798|14.418
+Šenov||49.793|18.376
+Milovice||50.226|14.889
+Kbely||50.133|14.550
+Planá||49.868|12.744
+Skuteč||49.843|15.997
+Zubří||49.466|18.092
+Česká Skalice||50.395|16.043
+Františkovy Lázně||50.120|12.352
+Habartov||50.183|12.551
+Jílové||50.761|14.104
+Chlumec nad Cidlinou||50.154|15.460
+Rosice||49.182|16.388
+Hradec nad Moravicí||49.870|17.878
+Valašské Klobouky||49.141|18.008
+Náměšť nad Oslavou||49.207|16.158
+Chropyně||49.356|17.365
+Týnec nad Sázavou||49.833|14.590
+Kunovice||49.045|17.470
+Pacov||49.471|15.002
+Kynšperk nad Ohří||50.119|12.530
+Nové Strašecí||50.153|13.900
+Bystřice||49.637|18.720
+Nýrsko||49.294|13.144
+Doksy||50.565|14.656
+Protivín||49.199|14.217
+Rousínov||49.201|16.882
+Polná||49.487|15.719
+Kdyně||49.391|13.040
+Osek||50.621|13.693
+Zruč nad Sázavou||49.740|15.106
+Postoloprty||50.360|13.703
+Černošice||49.960|14.320
+Hostivice||50.082|14.259
+Horšovský Týn||49.530|12.944
+Meziboři||50.621|13.599
+Petrovice u Karviné||49.896|18.548
+Adamov||49.302|16.653
+Bělá pod Bezdězem||50.501|14.804
+Velká Bíteš||49.288|16.227
+Heřmanův Městec||49.947|15.665
+Úvaly||50.074|14.731
+Hostinné||50.541|15.723
+Vamberk||50.118|16.291
+Bojkovice||49.039|17.815
+Králíky||50.084|16.761
+Dolní Lutyně||49.899|18.428
+Trhové Sviny||48.842|14.639
+Hluboká nad Vltavou||49.052|14.434
+Holýšov||49.594|13.101
+Třemošná||49.816|13.395
+Ludgeřovice||49.890|18.240
+Oslavany||49.123|16.337
+Uherský Ostroh||48.986|17.390
+Vizovice||49.223|17.855
+Vracov||48.975|17.211
+Horní Suchá||49.798|18.482
+Horní Bříza||49.840|13.356
+Votice||49.640|14.638
+Odolena Voda||50.233|14.411
+Hlubočky||49.618|17.394
+Zlaté Hory||50.264|17.396
+Cvikov||50.777|14.633
+Hluk||48.988|17.527
+Bakov nad Jizerou||50.482|14.941
+Pohořelice||48.981|16.524
+Starý Plzenec||49.698|13.473
+Pečky||50.090|15.030
+Police nad Metují||50.537|16.233
+Bzenec||48.973|17.267
+Dolní Benešov||49.921|18.108
+Jemnice||49.019|15.570
+Rožmitál pod Třemšínem||49.602|13.864
+Bolatice||49.952|18.084
+Mníšek pod Brdy||49.867|14.262
+Jaroměřice nad Rokytnou||49.094|15.893
+Chlumec||50.700|13.940
+Velké Opatovice||49.612|16.679
+Kamenice nad Lipou||49.303|15.075
+Horní Těrlicko||49.752|18.483
+Stráž pod Ralskem||50.703|14.801
+Volary||48.909|13.887
+Nová Role||50.271|12.784
+Benešov nad Ploučnicí||50.742|14.312
+Bor||49.712|12.775
+Velešín||48.829|14.463
+Albrechtice||49.786|18.524
+Slatiňany||49.921|15.814
+Ratíškovice||48.920|17.166
+Mosty u Jablunkova||49.527|18.754
+Lišov||49.016|14.608
+Kamenický Šenov||50.774|14.473
+Přibyslav||49.577|15.739
+Jiříkov||50.995|14.569
+Vendryně||49.667|18.713
+Nové Město pod Smrkem||50.925|15.229
+Blovice||49.582|13.540
+Zbýšov||49.155|16.350
+Větřní||48.774|14.286
+Modřice||49.119|16.604
+Kosmonosy||50.438|14.930
+Dětmarovice||49.894|18.461
+Zdice||49.912|13.977
+Návsí u Jablunkova||49.587|18.759
+Strání||48.902|17.707
+Sázava||49.872|14.897
+Klimkovice||49.788|18.126
+Paskov||49.732|18.290
+Lázně Bělohrad||50.429|15.583
+Brtnice||49.307|15.676
+Borovany||48.899|14.642
+Lom u Mostu||50.593|13.657
+Toužim||50.060|12.985
+Velké Bílovice||48.849|16.892
+Lanžhot||48.724|16.967
+Jablonné v Podještědí||50.765|14.761
+Břidličná||49.912|17.371
+Krásná Lípa||50.484|13.357
+Nepomuk||49.486|13.582
+Březnice||49.558|13.951
+Suchdol nad Lužnicí||48.890|14.877
+Zliv||49.066|14.366
+Valtice||48.741|16.755
+Mutěnice||48.904|17.029
+Město Albrechtice||50.163|17.575
+Libochovice||50.406|14.044
+Brušperk||49.700|18.222
+Rájec-Jestřebí||49.411|16.639
+Žacléř||50.663|15.911
+Hodkovičky||50.023|14.414
+Hanušovice||50.080|16.936
+Fryšták||49.285|17.683
+Stod||49.639|13.165
+Kralovice||49.982|13.487
+Desná||50.760|15.303
+Unhošť||50.085|14.130
+České Velenice||48.769|14.964
+Jílové u Prahy||49.895|14.493
+Smržovka||50.738|15.246
+Rotava||50.296|12.573
+Štramberk||49.592|18.117
+Nová Bystřice||49.019|15.103
+Moravský Beroun||49.794|17.442
+Rudná||50.035|14.234
+Ostrožská Nová Ves||49.004|17.436
+Rohatec||48.880|17.183
+Háj ve Slezsku||49.899|18.095
+Postřelmov||49.908|16.912
+Štěpánov||49.684|17.220
+Rokytnice nad Jizerou||50.726|15.434
+Nivnice||48.975|17.648
+Lázně Bohdaneč||50.076|15.680
+Vejprty||50.492|13.032
+Třemošnice||49.869|15.580
+Kostelec nad Černými Lesy||49.994|14.859
+Kobeřice||49.985|18.052
+Libčice nad Vltavou||50.198|14.364
+Chvaletice||50.034|15.418
+Baška||49.646|18.372
+Jesenice||49.968|14.514
+Loket||50.186|12.754
+Hrušovany nad Jevišovkou||48.830|16.403
+Lutín||49.558|17.136
+Volyně||49.166|13.886
+Chrast||49.902|15.934
+Červená Voda||50.040|16.743
+Opočno||50.267|16.115
+Budišov nad Budišovkou||49.795|17.630
+Bludov||49.941|16.928
+Velká nad Veličkou||48.883|17.521
+Jablonné nad Orlicí||50.030|16.601
+Jáchymov||50.358|12.935
+Planá nad Lužnicí||49.354|14.701
+Smiřice||50.300|15.865
+Loštice||49.745|16.929
+Sezemice||50.067|15.853
+Štěpánkovice||49.957|18.037
+Sadská||50.136|14.986
+Žirovnice||49.253|15.188
+Velké Pavlovice||48.905|16.816
+Židlochovice||49.040|16.619
+Vrdy||49.922|15.472
+Vnorovy||48.931|17.351
+Uhlířské Janovice||49.880|15.065
+Kaznějov||49.893|13.383
+Kostelec nad Labem||50.227|14.586
+Vlčnov||49.579|17.955
+Klášter||49.968|12.876
+Dobrá||49.674|18.414
+Staňkov||49.553|13.070
+Rtyně v Podkrkonoší||50.505|16.072
+Miroslav||48.948|16.313
+Teplá||49.980|12.864
+Kamenice||49.902|14.582
+Rapotín||50.011|17.031
+Terezín||50.511|14.151
+Javorník||50.391|17.003
+Dolní Němčí||48.968|17.586
+Dobrovice||50.369|14.962
+Hrušovany u Brna||49.039|16.594
+Velvary||50.282|14.236
+Konice||49.590|16.889
+Karolinka||49.351|18.240
+Velká Bystřice||49.595|17.365
+Městec Králové||50.207|15.298
+Řevnice||49.914|14.236
+Slušovice||49.248|17.802
+Koryčany||49.106|17.164
+Hrádek||49.713|13.653
+Jevíčko||49.632|16.711
+Ivanovice na Hané||49.305|17.093
+Dobřichovice||49.927|14.275
+Podivín||48.826|16.848
+Velké Losiny||50.032|17.041
+Trmice||50.643|13.994
+Dolní Bojanovice||48.859|17.029
+Kozlovice||49.590|18.257
+Kostelec na Hané||49.514|17.058
+Veverská Bítýška||49.276|16.437
+Raspenava||50.904|15.115
+Březová||50.146|12.650
+Žlutice||50.092|13.163
+Zákupy||50.685|14.645
+Zašová||49.474|18.044
+Meziměstí||50.625|16.242
+Mladá Vožice||49.533|14.809
+Velké Hamry||50.714|15.315
+Palkovice||49.635|18.315
+Hejnice||50.877|15.182
+Mikulovice||50.299|17.322
+Lužice||48.841|17.071
+Ždánice||49.067|17.028
+Netolice||49.049|14.197
+Počátky||49.260|15.240
+Nový Hrozenkov||49.337|18.198
+Nový Malín||49.943|17.032
+Slavonice||48.998|15.352
+Košťany||50.655|13.756
+Český Dub||50.661|14.996
+Rajhrad||49.090|16.604
+Chotěšov||49.654|13.203
+Nové Sedlo||50.206|12.738
+Úštěk||50.585|14.343
+Hodkovice nad Mohelkou||50.666|15.090
+Velké Karlovice||49.361|18.284
+Golčův Jeníkov||49.816|15.477
+Kunštát||49.506|16.517
+Obrnice||50.505|13.695
+Vyšší Brod||48.616|14.312
+Vejprnice||49.730|13.276
+Zbiroh||49.860|13.773
+Kelč||49.478|17.815
+Mokrá Hora||49.262|16.591
+Čerčany||49.853|14.703
+Tovačov||49.431|17.288
+Bílovice nad Svitavou||49.247|16.672
+Luže||49.893|16.029
+Nové Hrady||48.790|14.778
+Luka nad Jihlavou||49.374|15.702
+Střelice||49.152|16.504
+Jedovnice||49.345|16.756
+Libušín||50.168|14.055
+Česká Ves||50.257|17.228
+Bohušovice nad Ohří||50.493|14.150
+Dolní Dobrouč||49.993|16.498
+Hať||49.946|18.239
+Spálené Poříčí||49.614|13.606
+Plasy||49.934|13.390
+Čejkovice||48.906|16.942
+Luby||50.252|12.406
+Moravská Nová Ves||48.803|17.014
+Křemže||48.905|14.306
+Štítná nad Vláří||49.069|17.983
+Ruda nad Moravou||49.981|16.878
+Buchlovice||49.086|17.339
+Tlučná||49.724|13.235
+Tlumačov||49.254|17.496
+Sobotín||50.010|17.091
+Studená||49.185|15.287
+Rokytnice v Orlických Horách||50.165|16.466
+Horní Benešov||49.967|17.603
+Stará Ves nad Ondřejnicí||49.728|18.189
+Nová Včelnice||49.239|15.073
+Strašice||49.736|13.758
+Kryry||50.174|13.427
+Komárov||49.806|13.856
+Horní Bečva||49.432|18.289
+Mořkov||49.537|18.060
+Vřesina||49.824|18.126
+Zastávka||49.188|16.363
+Starý Jičín||49.577|17.962
+Dolní Kounice||49.070|16.465
+Bohuňovice||49.663|17.287
+Batelov||49.314|15.395
+Rudolfov||48.993|14.542
+Plumlov||49.466|17.015
+Chlumčany||49.633|13.313
+Mikulášovice||50.965|14.364
+Ořechov||49.111|16.523
+Halenkov||49.317|18.147
+Dobšice||48.848|16.082
+Neveklov||49.754|14.533
+Lednice||48.800|16.803
+Fryčovice||49.667|18.223
+Hovězí||49.304|18.061
+Proboštov||50.668|13.836
+Chabařovice||50.673|13.942
+Ostravice||49.535|18.392
+Líně||49.695|13.257
+Buštěhrad||50.156|14.189
+Kvasice||49.242|17.470
+Horní Planá||48.767|14.033
+Velké Poříčí||50.462|16.189
+Dolní Bousov||50.438|15.128
+Sobotka||50.467|15.176
+Mnichovice||49.936|14.709
+Dolní Černilov||50.261|15.961
+Psáry||49.936|14.513
+Valašská Bystřice||49.415|18.110
+Boršice||49.063|17.351
+Mirošov||49.688|13.658
+Černilov||50.263|15.923
+Zlonice||50.288|14.092
+Mladé Buky||50.606|15.833
+Hovorany||48.955|16.993
+Kopidlno||50.331|15.270
+Klobouky||48.996|16.863
+Drnovice||49.276|16.951
+Povrly||50.673|14.160
+Opatovice nad Labem||50.145|15.790
+Svoboda nad Úpou||50.626|15.816
+Horoměřice||50.132|14.339
+Šardice||48.964|17.028
+Novosedlice||50.656|13.823
+Moravský Písek||48.990|17.333
+Šťáhlavy||49.676|13.504
+Ledenice||48.933|14.619
+Nechanice||50.237|15.633
+Chlum u Třeboně||48.962|14.928
+Staré Nechanice||50.243|15.618
+Velká Hleďsebe||49.962|12.668
+Dolany||49.650|17.322
+Rudník||50.595|15.734
+Vacenovice||48.945|17.174
+Dolní Počernice||50.088|14.572
+Čeladná||49.549|18.338
+Borohrádek||50.098|16.093
+Velký Týnec||49.550|17.334
+Velký Osek||50.099|15.186
+Prušánky||48.828|16.981
+Tuchlovice||50.138|13.991
+Jince||49.786|13.979
+Rakvice||48.858|16.813
+Chýnov||49.407|14.811
+Trojanovice||49.520|18.238
+Peruc||50.343|13.960
+Horka nad Moravou||49.640|17.211
+Solnice||50.204|16.238
+Proseč||49.806|16.116
+Železná Ruda||49.137|13.235
+Píšť||49.979|18.193
+Němčice nad Hanou||49.342|17.206
+Bánov||48.988|17.718
+Plesná||50.221|12.347
+Bečov||50.450|13.718
+Kardašova Řečice||49.185|14.853
+Satalice||50.125|14.572
+Vikýřovice||49.978|17.012
+Kobylí||48.933|16.892
+Zdounky||49.228|17.319
+Břasy||49.837|13.578
+Milín||49.632|14.046
+Štíty||49.961|16.766
+Janovice nad Úhlavou||49.345|13.218
+Tvrdonice||48.760|16.994
+Blučina||49.055|16.645
+Hošťálková||49.355|17.869
+Stará Paka||50.510|15.494
+Velim||50.060|15.107
+Hrob||50.659|13.727
+Všetaty||50.282|14.593
+Pozořice||49.210|16.791
+Okříšky||49.245|15.770
+Průhonice||50.000|14.550
+Jistebnice||49.486|14.528
+Jablůnka||49.384|17.950
+Kamenný Újezd||48.898|14.446
+Kunčice pod Ondřejníkem||49.551|18.261
+Troubky||49.432|17.349
+Velký Šenov||50.991|14.374
+Bochov||50.149|13.052
+Brodek u Přerova||49.484|17.338
+Jablonec nad Jizerou||50.703|15.430
+Lešná||49.521|17.930
+Budyně nad Ohří||50.404|14.126
+Horní Jiřetín||50.573|13.547
+Dolní Újezd||49.826|16.255
+Šitbořice||49.014|16.780
+Velké Březno||50.663|14.142
+Loučovice||48.620|14.257
+Skalná||50.170|12.361
+Loučná nad Desnou||50.074|17.091
+Polešovice||49.034|17.341
+Milotice||48.955|17.142
+Dolní Poustevna||50.983|14.287
+Veřovice||49.539|18.114
+Vranovice||48.966|16.607
+Nýdek||49.656|18.757
+Velké Popovice||49.923|14.639
+Doudleby nad Orlicí||50.107|16.261
+Hukvaldy||49.624|18.222
+Vrané nad Vltavou||49.936|14.377
+Dobronín||49.478|15.650
+Vysehrad||50.065|14.417
+Měřín||49.393|15.884
+Žebrák||49.876|13.897
+Oloví||50.251|12.559
+Žandov||50.714|14.396
+Staříč||49.686|18.273
+Klecany||50.176|14.411
+Černá Hora||49.414|16.581
+Hrochův Týnec||49.959|15.911
+Dolní Roveň||50.029|15.968
+Vroutek||50.180|13.380
+Jeseník nad Odrou||49.612|17.905
+Zbůch||49.678|13.226
+Mikulčice||48.816|17.051
+Dalovice||50.248|12.896
+Stráž nad Nisou||50.791|15.027
+Lidečko||49.203|18.051
+Náměšť na Hané||49.602|17.065
+Týnec nad Labem||50.042|15.358
+Horní Cerekev||49.320|15.328
+Kostice||48.747|16.979
+Černovice||49.373|14.961
+Krmelín||49.729|18.235
+Bystřany||50.629|13.864
+Křižanov||49.389|16.110
+Lysice||49.452|16.537
+Senice na Hané||49.624|17.086
+Troubsko||49.170|16.511
+Bělá nad Radbuzou||49.591|12.718
+Kunín||49.634|17.990
+Horní Jelení||50.049|16.084
+Kozmice||49.913|18.156
+Bukovany||50.166|12.573
+Libiš||50.274|14.502
+Lužná||50.124|13.770
+Teplice nad Metují||50.593|16.170
+Dolní Bečva||49.455|18.194
+Troubelice||49.817|17.081
+Horní Branná||50.608|15.571
+Dašice||50.028|15.912
+Heřmanova Huť||49.707|13.101
+Chodová Planá||49.893|12.730
+Dolní Břežany||49.963|14.459
+Smečno||50.188|14.040
+Hrotovice||49.108|16.061
+Nový Knín||49.788|14.294
+Město Touškov||49.776|13.251
+Libouchec||50.759|14.041
+Kouřim||50.003|14.977
+Stonava||49.817|18.525
+Raškovice||49.620|18.473
+Lhenice||48.995|14.150
+Strážná||49.831|17.133
+Pěnčín||50.688|15.236
+Markvartovice||49.906|18.236
+Šumice||49.029|17.722
+Zásmuky||49.955|15.031
+Sokolnice||49.114|16.722
+Olešnice||49.558|16.422
+Babice||49.122|17.481
+Dubá||50.540|14.540
+Radnice||49.857|13.606
+Hustopeče Nad Bečvou||49.531|17.870
+Doubrava||49.859|18.480
+Pchery||50.194|14.118
+Horní Sloupnice||49.921|16.339
+Vinařice||50.176|14.091
+Křenovice||49.142|16.829
+Studenec||50.553|15.549
+Hostavice||50.093|14.558
+Dolní Sloupnice||49.927|16.294
+Lukov||49.290|17.730
+Třebenice||50.476|13.990
+Hroznětín||50.309|12.872
+Ratiboř||49.368|17.915
+Dolní Dunajovice||48.854|16.593
+Jalubí||49.116|17.428
+Poběžovice||49.510|12.803
+Moravany||50.001|15.941
+Malšice||49.364|14.579
+Halenkovice||49.171|17.472
+Svitávka||49.502|16.598
+Harrachov||50.772|15.431
+Chrást||49.793|13.494
+Hodslavice||49.539|18.024
+Drahanovice||49.579|17.077
+Janovice||49.621|18.406
+Spytihněv||49.141|17.498
+Slavkov||49.922|17.836
+Seč||49.847|15.656
+Bystré||49.628|16.347
+Brandýsek||50.189|14.162
+Drnholec||48.857|16.486
+Velké Hoštice||49.936|17.974
+Vlachovo Březí||49.081|13.958
+Košťálov||50.572|15.404
+Prostřední Bečva||49.436|18.252
+Lomnice nad Lužnicí||49.085|14.717
+Lány||50.125|13.950
+Mirovice||49.516|14.036
+Měnín||49.082|16.694
+Velké Němčice||48.992|16.672
+Horní Bludovice||49.750|18.437
+Plánice||49.390|13.471
+Rožďalovice||50.305|15.170
+Libáň||50.375|15.217
+Hodonice||48.837|16.163
+Lázně Kynžvart||50.011|12.625
+Ronov nad Doubravou||49.888|15.531
+Chvalčov||49.389|17.711
+Předměřice nad Labem||50.256|15.816
+Lučany nad Nisou||50.741|15.220
+Bílovice||49.100|17.550
+Ostrožská Lhota||48.976|17.468
+Veltrusy||50.270|14.329
+Čebín||49.313|16.478
+Křížová||49.688|15.852
+Bělotín||49.591|17.807
+Stěžery||50.216|15.748
+Zborovice||49.249|17.285
+Červené Pečky||49.978|15.209
+Zdíkov||49.085|13.697
+Zeleneč||50.134|14.661
+Francova Lhota||49.202|18.112
+Vidče||49.442|18.095
+Častolovice||50.129|16.181
+Velké Heraltice||49.975|17.729
+Kamenné Žehrovice||50.127|14.018
+České Meziříčí||50.287|16.044
+Velká Polom||49.864|18.093
+Bartošovice||49.669|18.055
+Malé Svatoňovice||50.534|16.050
+Tichá||49.570|18.221
+Hradec nad Svitavou||49.711|16.481
+Hazlov||50.156|12.272
+Švihov||49.481|13.284
+Řepiště||49.733|18.317
+Horní Moštěnice||49.412|17.459
+Pustiměř||49.323|17.028
+Chotoviny||49.478|14.677
+Svatava||50.192|12.625
+Smržice||49.506|17.107
+Želetava||49.142|15.673
+Dřevohostice||49.426|17.592
+Zlechov||49.074|17.379
+Loděnice||49.995|14.158
+Vrbátky||49.508|17.200
+Kašperské Hory||49.143|13.556
+Starý Kolín||50.010|15.294
+Medlov||49.788|17.063
+Lipov||48.905|17.462
+Hrdějovice||49.019|14.479
+Horní Stropnice||48.761|14.735
+Bohuslavice||49.942|18.129
+Tršice||49.542|17.425
+Březolupy||49.121|17.580
+Chyňava||50.027|14.074
+Nižbor||50.000|14.002
+Topolná||49.122|17.544
+Václavovice||49.755|18.372
+Bohutín||49.656|13.944
+Lubenec||50.132|13.313
+Štoky||49.502|15.589
+Svratka||49.711|16.032
+Stařeč||49.198|15.828
+Březí||48.819|16.567
+Všestary||50.257|15.760
+Šilheřovice||49.926|18.270
+Metylovice||49.607|18.339
+Vlachovice||49.124|17.940
+Nasavrky||49.844|15.805
+Smidary||50.291|15.477
+Prachovice||49.894|15.629
+Dvorce||49.833|17.548
+Březová nad Svitavou||49.644|16.518
+Strančice||49.948|14.677
+Nedakonice||49.032|17.381
+Včelná||48.924|14.454
+Jindřichov||50.252|17.519
+Městečko Trnávka||49.709|16.727
+Žabčice||49.012|16.603
+Hnojník||49.682|18.541
+Hostomice||49.825|14.046
+Cerhenice||50.071|15.072
+Bouzov||49.704|16.893
+Hostěradice||48.950|16.259
+Holoubkov||49.776|13.692
+Dub nad Moravou||49.482|17.277
+Kunžak||49.121|15.190
+Litvínovice||48.962|14.451
+Lelekovice||49.291|16.579
+Valdice||50.455|15.385
+Hošťka||50.489|14.335
+Dolní Bukovsko||49.171|14.581
+Oskava||49.895|17.132
+Kněžmost||50.489|15.038
+Plaňany||50.050|15.029
+Čkyně||49.115|13.829
+Šestajovice||50.108|14.680
+Vrbice||49.883|18.317
+Brumovice||50.015|17.750
+Jistebník||49.754|18.131
+Tišice||50.270|14.554
+Slatinice||49.562|17.100
+Kněžice||49.271|15.672
+Chřibská||50.861|14.484
+Luštěnice||50.323|14.937
+Předklášteří||49.353|16.402
+Všenory||49.929|14.304
+Božice||48.837|16.289
+Zaječí||48.873|16.766
+Kovářov||49.518|14.278
+Brandýs nad Orlicí||50.002|16.285
+Nedašov||49.108|18.070
+Velemín||50.539|13.977
+Kralice na Hané||49.463|17.180
+Dolní Bohdíkov||50.010|16.904
+Vidnava||50.372|17.186
+Náklo||49.655|17.130
+Mohelno||49.114|16.190
+Dýšina||49.777|13.492
+Černčice||50.361|13.845
+Rokytnice||49.466|17.391
+Žihle||50.045|13.375
+Letonice||49.177|16.959
+Kladruby||49.715|12.982
+Mšeno||50.438|14.633
+Otnice||49.086|16.814
+Čechtice||49.624|15.048
+Hrušky||48.793|16.974
+Žitenice||50.555|14.157
+Brněnec||49.627|16.522
+Řevničov||50.185|13.808
+Liptál||49.291|17.922
+Štěnovice||49.671|13.400
+Liběšice||50.569|14.289
+Bavorov||49.122|14.079
+Strmilov||49.158|15.199
+Moravský Žižkov||48.833|16.931
+Pustá Polom||49.849|17.998
+Dřiteň||49.143|14.346
+Ropice||49.705|18.613
+Kolinec||49.299|13.439
+Grygov||49.538|17.309
+Mýto||49.789|13.735
+Rybitví||50.060|15.705
+Horní Lideč||49.181|18.061
+Zbraslavice||49.812|15.183
+Štěchovice||49.851|14.405
+Kožlany||49.994|13.541
+Vacov||49.137|13.729
+Křešice||50.523|14.214
+Dolní Čermná||49.980|16.565
+Šakvice||48.897|16.714
+Ostroměř||50.372|15.549
+Ostopovice||49.161|16.545
+Divišov||49.788|14.876
+Jirny||50.116|14.699
+Holasovice||49.998|17.808
+Hevlín||48.752|16.381
+Opařany||49.397|14.481
+Řečany nad Labem||50.036|15.477
+Přimda||49.675|12.674
+Hřebeč||50.136|14.164
+Bukovec||49.551|18.827
+Vysoké nad Jizerou||50.686|15.402
+Petrovice||49.554|14.337
+Červenka||49.721|17.078
+Mostek||50.486|15.696
+Oldřišov||49.991|17.961
+Brniště||50.729|14.703
+Petrov||48.882|17.278
+Nezvěstice||49.640|13.520
+Sviadnov||49.689|18.328
+Krouna||49.772|16.027
+Křinec||50.264|15.138
+Zadní Mostek||50.497|15.698
+Kvasiny||50.212|16.263
+Lužec nad Vltavou||50.321|14.400
+Bílá Třemešná||50.445|15.741
+Sepekov||49.429|14.418
+Zaječov||49.774|13.841
+Újezd||49.764|17.180
+Husinec||49.055|13.987
+Dolní Rychnov||50.165|12.645
+Lichnov (o. Nový Jičín)||49.564|18.169
+Žulová||50.309|17.099
+Stěbořice||49.937|17.805
+Nedvědice||49.457|16.334
+Dobroměřice||50.370|13.795
+Valašská Polanka||49.262|17.997
+Sedlnice||49.658|18.087
+Strážov||49.303|13.246
+Frymburk||48.661|14.166
+Velehrad||49.105|17.394
+Čížkovice||50.484|14.028
+Žiželice||50.132|15.393
+Kovářská||50.438|13.054
+Kasejovice||49.463|13.741
+Hradištko||49.868|14.409
+Višňova||50.967|15.025
+Hlohovec||48.774|16.762
+Chuchelná||49.987|18.117
+Abertamy||50.369|12.818
+Zdiby||50.168|14.451
+Nelahozeves||50.261|14.299
+Mostkovice||49.472|17.052
+Libice nad Cidlinou||50.127|15.178
+Dolní Lhota||49.842|18.092
+Věrovany||49.461|17.288
+Určice||49.430|17.073
+Habry||49.756|15.485
+Špindlerův Mlýn||50.726|15.609
+Veltruby||50.071|15.185
+Lomnice||49.405|16.414
+Hostouň||49.560|12.771
+Lenešice||50.375|13.766
+Dolní Beřkovice||50.393|14.450
+Mukařov||49.991|14.742
+Bořetice||48.913|16.853
+Telnice||49.102|16.718
+Hýskov||49.991|14.051
+Ševětín||49.100|14.572
+Otice||49.917|17.870
+Milíkov||49.586|18.719
+Přáslavice||49.586|17.382
+Líbeznice||50.192|14.494
+Kájov||48.811|14.259
+Želešice||49.117|16.581
+Katovice||49.273|13.830
+Nezamyslice||49.325|17.173
+Dolní Studénky||49.935|16.971
+Příšovice||50.578|15.084
+Otaslavice||49.388|17.071
+Tečovice||49.221|17.587
+Vápenná||50.283|17.098
+Klenčí pod Čerchovem||49.435|12.815
+Velký Beranov||49.405|15.667
+Herálec||49.689|15.994
+Přemyslovice||49.556|16.956
+Žleby||49.890|15.489
+Rovensko pod Troskami||50.535|15.259
+Velká Dobrá||50.110|14.070
+Sedliště||49.718|18.369
+Trhový Štěpánov||49.711|15.014
+Bernartice||49.369|14.381
+Benešov nad Černou||48.729|14.627
+Dambořice||49.038|16.918
+Pecka||50.480|15.608
+Křepice||49.000|16.720
+Šanov||48.801|16.379
+Hroznová Lhota||48.908|17.417
+Černožice||50.319|15.874
+Pyšely||49.877|14.677
+Jaroslavice||48.757|16.234
+Dlouhá Třebová||49.940|16.423
+Poniklá||50.662|15.463
+Leština||49.869|16.927
+Staré Křečany||50.950|14.496
+Jaroměřice||49.626|16.752
+Manětín||49.992|13.233
+Nové Veselí||49.520|15.909
+Doloplazy||49.569|17.414
+Dolní Dvořiště||48.656|14.452
+Blížkovice||49.000|15.835
+Bořitov||49.425|16.591
+Čejč||48.947|16.965
+Strunkovice nad Blanicí||49.084|14.055
+Nosislav||49.014|16.654
+Vladislav||49.210|15.988
+Provodov-Šonov||50.387|16.108
+Příkazy||49.644|17.143
+Stachy||49.102|13.667
+Ráječko||49.394|16.645
+Doubravice nad Svitavou||49.437|16.629
+Tasovice||48.836|16.156
+Sedlice||48.774|14.391
+Čelechovice na Hané||49.516|17.094
+Březno||50.402|13.421
+Staré Hradiště||50.065|15.779
+Brantice||50.064|17.629
+Potštát||49.637|17.652
+Město Libavá||49.722|17.520
+Těšetice||49.593|17.126
+Zbraslav||49.222|16.294
+Okrouhlice||49.630|15.491
+Darkovice||49.936|18.222
+Chroustovice||49.956|15.991
+Prusinovice||49.379|17.587
+Jimramov||49.637|16.226
+Sudoměřice||48.867|17.257
+Hudlice||49.961|13.971
+Miřetice||49.841|15.885
+Rajhradice||49.092|16.629
+Dolní Žandov||50.018|12.551
+Hněvotín||49.572|17.180
+Šatov||48.793|16.010
+Dolní Podluží||50.880|14.595
+Hovorčovice||50.179|14.518
+Poříčany||50.108|14.918
+Kunčina||49.795|16.628
+Radonice||50.298|13.285
+Pozlovice||49.129|17.769
+Hartmanice||49.169|13.455
+Kosova Hora||49.654|14.472
+Úsov||49.798|17.011
+Janov nad Nisou||50.772|15.169
+Sudkov||49.919|16.945
+Moravičany||49.757|16.960
+Hrabyně||49.882|18.055
+Žďár||50.544|15.080
+Lučina||49.721|18.448
+Polepy||50.506|14.264
+Davle||49.892|14.400
+Obecnice||49.716|13.947
+Štítina||49.915|18.012
+Dolní Cerekev||49.344|15.457
+Braňany||50.543|13.700
+Byšice||50.310|14.611
+Zátor||50.034|17.593
+Mistřice||49.087|17.536
+Kačice||50.163|13.988
+Budišov||49.271|16.004
+Podolí||49.190|16.721
+Paseka||49.796|17.223
+Novosedly||48.837|16.493
+Jevišovice||48.987|15.990
+Tvarožná||49.192|16.771
+Chvalšiny||48.854|14.211
+Stará Huť||49.782|14.197
+Borek||49.023|14.501
+Těšany||49.040|16.770
+Želiv||49.530|15.222
+Nesovice||49.151|17.081
+Bechlín||50.416|14.341
+Radomyšl||49.316|13.930
+Mrákov||49.403|12.951
+Vestec||49.980|14.505
+Dolní Životice||49.897|17.780
+Benecko||50.666|15.548
+Horní Počaply||50.424|14.390
+Dubné||48.976|14.360
+Kout na Šumavě||49.403|13.002
+Traplice||49.131|17.436
+Moutnice||49.049|16.737
+Višňové||48.982|16.150
+Drásov||49.332|16.478
+Samotíšky||49.630|17.328
+Osoblaha||50.275|17.715
+Církvice||49.946|15.335
+Malonty||48.686|14.577
+Lipůvka||49.339|16.553
+Mníšek||50.832|15.056
+Vintířov||50.234|12.717
+Řehlovice||50.607|13.954
+Postřekov||49.458|12.807
+Karlovice||50.106|17.446
+Velké Svatoňovice||50.532|16.029
+Opatov||49.825|16.505
+Kamenný Přívoz||49.863|14.503
+Postupice||49.728|14.777
+Lukavec||49.565|14.990
+Komorní Lhotka||49.658|18.528
+Trnava||49.296|17.842
+Měčín||49.480|13.403
+Tupesy||49.084|17.370
+Radiměř||49.699|16.441
+Merklín||50.328|12.864
+Býšť||50.132|15.911
+Zvole||49.935|14.418
+Mirotice||49.429|14.037
+Krumvíř||48.989|16.910
+Dolní Loućky||49.361|16.359
+Radslavice||49.478|17.517
+Pilníkov||50.532|15.820
+Dobřív||49.716|13.687
+Machov||50.499|16.277
+Zabrušany||50.605|13.787
+Olšany||49.965|16.859
+Srubec||48.948|14.541
+Velké Přílepy||50.160|14.314
+Vrbovec||48.800|16.101
+Kokory||49.495|17.375
+Sedlec||49.964|15.288
+Osek nad Bečvou||49.511|17.528
+Nová Cerekev||49.417|15.117
+Černošín||49.816|12.884
+Železnice||50.473|15.385
+Únanov||48.901|16.064
+Rouchovany||49.070|16.108
+Ptení||49.512|16.961
+Popovice||49.053|17.527
+Bílá Lhota||49.710|16.975
+Radvanice||50.567|16.062
+Kněžpole||49.099|17.517
+Lichnov||50.008|17.626
+Majetín||49.498|17.333
+Ondřejov||49.905|14.784
+Mokré Lazce||49.905|18.030
+Lochovice||49.853|13.981
+Kněždub||48.887|17.395
+Bystřec||50.012|16.619
+Verneřice||50.661|14.301
+Měšice||50.198|14.520
+Loučeň||50.285|15.020
+Dubicko||49.828|16.963
+Skrbeň||49.641|17.177
+Chyšky||49.523|14.428
+Suchá Loz||48.970|17.714
+Ostrov u Macochy||49.382|16.763
+Protivanov||49.484|16.836
+Plavy||50.703|15.317
+Blažovice||49.166|16.786
+Hvozdná||49.248|17.752
+Bohdalov||49.479|15.876
+Bošovice||49.054|16.837
+Velký Újezd||49.579|17.483
+Chlebičov||49.959|17.967
+Přerov nad Labem||50.160|14.825
+Malá Skála||50.646|15.195
+Jarošov nad Nežárkou||49.190|15.067
+Lukavice||50.060|16.482
+Viničné Šumice||49.214|16.825
+Suchdol||49.952|15.167
+Písečná||50.273|17.254
+Albrechtice nad Orlicí||50.140|16.064
+Třebotov||49.972|14.291
+Meclov||49.506|12.881
+Všemina||49.281|17.877
+Skuhrov nad Bělou||50.229|16.292
+Netvořice||49.816|14.518
+Záhorovice||49.023|17.779
+Stráž||49.669|12.775
+Ohrazenice||50.598|15.126
+Jeneč||50.087|14.215
+Jakartovice||49.915|17.684
+Vlkoš||48.990|17.164
+Osík||49.844|16.285
+Chotěbuz||49.768|18.569
+Olbramovice||48.985|16.402
+Rybí||49.601|18.076
+Dobratice||49.660|18.492
+Poříčí nad Sázavou||49.839|14.674
+Nehvizdy||50.131|14.730
+Louka||48.915|17.489
+Lipovec||49.384|16.806
+Čimelice||49.466|14.069
+Načeradec||49.610|14.906
+Žeravice||49.023|17.237
+Údlice||50.441|13.457
+Brloh||48.930|14.219
+Vojkovice||49.051|16.608
+Tuchoměřice||50.135|14.282
+Rataje||49.271|17.336
+Pomezí||49.710|16.317
+Vilémov||49.816|15.536
+Blížejov||49.500|12.989
+Hněvošice||50.003|18.008
+Cítov||50.372|14.398
+Měcholupy||50.267|13.537
+Josefův Důl||50.782|15.231
+Řež||50.177|14.357
+Týnec||48.779|17.013
+Lípa||49.554|15.545
+Domanín||49.002|17.285
+Hromnice||49.849|13.441
+Všeruby||49.842|13.229
+Perštejn||50.382|13.110
+Morávka||49.596|18.525
+Sadov||50.267|12.897
+Horní Čermná||49.971|16.608
+Kořenov||50.759|15.365
+Pavlíkov||50.056|13.736
+Suchohrdly||48.868|16.095
+Jedlová||49.661|16.306
+Kunvald||50.129|16.500
+Horní Město||49.908|17.211
+Pražmo||49.609|18.486
+Nové Syrovice||49.018|15.773
+Osečná||50.695|14.921
+Český Rudolec||49.068|15.324
+Bezdružice||49.907|12.971
+Krásná Hora nad Vltavou||49.605|14.277
+Horní Štěpánov||49.549|16.791
+Bedihošť||49.448|17.166
+Žlutava||49.200|17.490
+Klobuky||50.294|13.987
+Borová Lada||48.990|13.660

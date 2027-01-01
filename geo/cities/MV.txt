@@ -1,0 +1,26 @@
+Male||4.175|73.509
+Fuvahmulah||-0.299|73.424
+Hithadhoo||-0.600|73.083
+Kulhudhuffushi||6.622|73.070
+Thinadhoo||0.531|73.000
+Naifaru||5.444|73.366
+Hulhumale||4.212|73.540
+Dhidhdhoo||6.887|73.114
+Maafushi||3.942|73.491
+Viligili||0.759|73.433
+Funadhoo||6.151|73.290
+Eydhafushi||5.103|73.071
+Mahibadhoo||3.757|72.969
+Vilufushi||2.503|73.309
+Guraidhoo||2.325|73.318
+Fonadhoo||1.832|73.503
+Meedhoo||-0.583|73.233
+Manadhoo||5.767|73.414
+Ugoofaaru||5.668|73.030
+Kudahuvadhoo||2.671|72.894
+Open Stage||5.105|73.071
+Madifushi||2.356|73.355
+Veymandoo||2.188|73.096
+Muli||2.917|73.567
+Felidhoo||3.472|73.547
+Gadhdhoo||0.290|73.457

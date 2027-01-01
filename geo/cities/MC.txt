@@ -1,0 +1,6 @@
+Monaco||43.733|7.417
+Monte-Carlo||43.740|7.427
+La Condamine||43.734|7.420
+Fontvieille||43.727|7.418
+Saint-Roman||43.749|7.434
+Moneghetti||43.737|7.416

@@ -1,0 +1,25 @@
+Thimphu||27.466|89.642
+Punākha||27.591|89.877
+Tsirang||27.022|90.123
+Phuntsholing||26.852|89.388
+Pemagatshel||27.038|91.403
+Sarpang||26.864|90.267
+Wangdue Phodrang||27.486|89.899
+Samdrup Jongkhar||26.801|91.505
+Samtse||26.899|89.100
+Jakar||27.549|90.752
+Pajo||27.533|89.883
+Trashi Yangtse||27.612|91.498
+Mongar||27.275|91.240
+Tsimasham||27.099|89.536
+Trongsa||27.503|90.507
+Daga||27.075|89.877
+Paro||27.430|89.413
+Daphu||26.967|89.383
+Ha||27.387|89.281
+Panbang||26.867|90.983
+Trashigang||27.333|91.554
+Shemgang||27.217|90.658
+Gasa||27.904|89.727
+Lhuentse||27.668|91.184
+Lungtenzampa||27.468|89.644

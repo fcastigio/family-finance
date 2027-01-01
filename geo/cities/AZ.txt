@@ -1,0 +1,175 @@
+Baku||40.378|49.892
+Ganja||40.683|46.361
+Sumqayıt||40.590|49.669
+Lankaran||38.754|48.851
+Yevlakh||40.618|47.150
+Mingelchaur||40.764|47.060
+Saatlı||39.932|48.369
+Qaraçuxur||40.397|49.974
+Şirvan||39.938|48.929
+Bakıxanov||40.419|49.967
+Nakhchivan||39.209|45.412
+Sheki||41.192|47.171
+Xankandi||39.818|46.753
+Bilajari||40.444|49.806
+Maştağa||40.530|50.006
+Ağdam||39.991|46.927
+Khirdalan||40.448|49.755
+Barda||40.376|47.126
+Xaçmaz||41.464|48.806
+Salyan||39.596|48.985
+Hövsan||40.374|50.085
+Jalilabad||39.210|48.492
+Shamkhor||40.830|46.018
+Geoktschai||40.651|47.742
+Agdzhabedy||40.050|47.459
+Imishli||39.871|48.060
+Lökbatan||40.326|49.734
+Shamakhi||40.631|48.641
+Sabirabad||40.009|48.477
+Amirdzhan||40.426|49.984
+Fizuli||39.601|47.145
+Buzovna||40.519|50.114
+Biny Selo||40.451|50.087
+Ağdaş||40.647|47.474
+Divichibazar||41.201|48.987
+Hacıqabul||40.039|48.943
+Quba||41.361|48.513
+Zabrat||40.477|49.942
+Sabunçu||40.443|49.948
+Kyurdarmir||40.343|48.156
+Hacı Zeynalabdin||40.623|49.559
+Qazax||41.092|45.366
+Shushi||39.760|46.750
+Neftçala||39.377|49.247
+Zaqatala||41.632|46.645
+Terter||40.342|46.932
+Pushkino||39.458|48.545
+Yelenendorf||40.586|46.319
+Əhmədbəyli||39.881|48.392
+Aghsu||40.570|48.401
+Yeni Suraxanı||40.430|50.036
+Qusar||41.428|48.430
+Ujar||40.519|47.654
+Beylagan||39.776|47.619
+Mardakan||40.492|50.143
+Astara||38.456|48.875
+Binagadi||40.466|49.828
+Xudat||41.631|48.682
+İsmayıllı||40.785|48.151
+Pirallahı||40.470|50.325
+Qobustan||40.082|49.412
+Prishibinskoye||39.120|48.594
+Tovuz||40.992|45.628
+Aghstafa||41.119|45.454
+Qax||41.418|46.920
+Qutqashen||40.982|47.849
+Badamdar||40.340|49.804
+Balakhani||40.463|49.919
+Culfa||38.954|45.630
+Zardob||40.218|47.712
+Saray||40.533|49.717
+Martakert||40.211|46.821
+Zyrya||40.366|50.292
+Yukhary-Dashkesan||40.524|46.082
+Ordubad||38.910|46.023
+Türkan||40.365|50.221
+Masally||39.035|48.665
+Belokany||41.726|46.405
+Aliabad||41.483|46.635
+Bilajer||40.564|50.040
+Ramana||40.442|49.981
+Kyadabek||40.571|45.812
+Corat||40.572|49.705
+Yaycı||38.941|45.732
+Kerbakhiar||40.110|46.044
+Jebrail||39.399|47.028
+Cahri||39.348|45.416
+Nardaran||40.556|50.006
+Zangilan||39.084|46.660
+Dzagam||40.903|45.886
+Qobu||40.405|49.713
+Goranboy||40.610|46.790
+Sharur City||39.553|44.980
+Lerik||38.774|48.415
+Severo-Vostotchnyi Bank||39.411|49.248
+Naftalan||40.508|46.820
+Qubadlı||39.344|46.582
+Aran||40.625|46.976
+Oğuz||41.071|47.465
+Çinarlı||41.470|46.916
+Mincivan||39.030|46.723
+Qızılhacılı||40.577|46.858
+Samux||40.765|46.409
+Dünyamalılar||39.773|47.759
+Boradigah||38.930|48.709
+Xocalı||39.913|46.790
+Ceyranbatan||40.542|49.661
+Avşar||39.974|47.424
+Qarayeri||40.787|46.314
+Khodzhi-Gasan||40.413|49.769
+Novyy Karanlug||39.795|47.112
+Kizhaba||38.535|48.805
+Mughan||40.099|48.819
+Dolyar||40.863|46.035
+Sovetabad||39.337|49.214
+Deste||38.884|45.910
+Qaraçala||39.816|48.938
+Sanqaçal||40.170|49.464
+Yardımlı||38.908|48.241
+Xıllı||39.430|49.102
+Dondar Quşçu||40.954|45.619
+Kilyazi||40.874|49.344
+Digah||40.493|49.875
+Çatax||40.726|45.559
+Qaraxanlı||41.044|45.655
+Şahbuz||39.407|45.574
+Qaxbaş||41.433|46.965
+Oğlanqala||39.587|45.046
+Qax İngiloy||41.424|46.939
+Horadiz||39.450|47.335
+Qala||40.443|50.168
+Böyük Qaramurad||40.576|45.637
+Arıqıran||40.540|45.614
+Vurğun||41.095|45.471
+Hadrut||39.520|47.032
+Gyuzdek||40.374|49.682
+Yanıqlı||40.843|45.680
+Novosaratovka||40.598|45.601
+Qırmızı Samux||40.940|46.379
+Laçın||39.599|46.550
+Qaramanlı||40.481|46.993
+Arıqdam||40.593|45.799
+Mamrux||41.542|46.767
+Çalxanqala||39.442|45.283
+Korgöz||40.304|49.624
+Haftoni||38.763|48.762
+Birinci Aşıqlı||39.819|47.679
+Şuraabad||40.820|49.468
+Qasım İsmayılov||40.812|46.259
+Sedarak||39.714|44.885
+Verkhniy Dashkesan||40.494|46.072
+Faldarlı||41.469|46.516
+Samur||41.637|48.430
+Hacıhüseynli||41.456|48.649
+Baş Göynük||41.326|47.114
+Qandax||41.475|46.541
+Askyaran||39.939|46.832
+Samuxlu||40.508|47.170
+Yuxarı Aran||39.734|47.655
+Çobansığnaq||40.752|45.706
+Saloğlu||41.275|45.353
+Orjonikidze||39.636|47.712
+Vank||40.053|46.544
+Qabaqçöl||41.753|46.271
+Basqal||40.755|48.391
+Qırmızı Bazar||39.677|46.951
+Gilgilçay||41.139|49.090
+Altıağac||40.858|48.935
+Sumbatan-diza||38.948|45.826
+Khyzy||40.908|49.075
+Puta||40.297|49.660
+Kyzyl-Burun||41.078|49.116
+Qıvraq||39.399|45.115
+Tazakend||39.155|45.443
+Heydarabad||39.723|44.848

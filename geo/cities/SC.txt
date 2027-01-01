@@ -1,0 +1,9 @@
+Victoria||-4.620|55.455
+Anse Boileau||-4.717|55.483
+Bel Ombre||-4.617|55.417
+Beau Vallon||-4.621|55.430
+Cascade||-4.667|55.500
+Anse Royale||-4.733|55.517
+Takamaka||-4.767|55.500
+Port Glaud||-4.667|55.417
+La Passe||-4.348|55.833

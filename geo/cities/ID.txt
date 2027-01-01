@@ -1,0 +1,1881 @@
+Jakarta||-6.215|106.845
+Surabaya||-7.249|112.751
+Medan||3.583|98.667
+Bandung||-6.922|107.607
+Bekasi||-6.235|106.990
+Palembang||-2.917|104.746
+Tangerang||-6.178|106.630
+Makassar||-5.149|119.432
+South Tangerang||-6.289|106.718
+Semarang||-6.993|110.421
+Depok||-6.400|106.819
+Batam||1.149|104.025
+Padang||-0.949|100.354
+Denpasar||-8.650|115.217
+Bandar Lampung||-5.429|105.261
+Bogor||-6.594|106.789
+Malang||-7.980|112.630
+Pekanbaru||0.517|101.442
+City of Balikpapan||-1.242|116.894
+Yogyakarta||-7.801|110.365
+Situbondo||-7.706|114.010
+Banjarmasin||-3.320|114.591
+Surakarta||-7.556|110.832
+Cimahi||-6.872|107.543
+Pontianak||-0.032|109.325
+Manado||1.482|124.849
+Balikpapan||-1.268|116.829
+Jambi City||-1.600|103.617
+Ambon||-3.696|128.183
+Samarinda||-0.492|117.146
+Mataram||-8.583|116.117
+Percut||3.625|98.864
+Bengkulu||-3.800|102.266
+Jember||-8.172|113.700
+Palu||-0.908|119.871
+Kupang||-10.171|123.607
+Sukabumi||-6.918|106.927
+Tasikmalaya||-7.327|108.221
+Pekalongan||-6.889|109.675
+Cirebon||-6.706|108.557
+Banda Aceh||5.542|95.333
+Tegal||-6.869|109.140
+Kediri||-7.817|112.017
+Binjai||3.600|98.485
+Purwokerto||-7.421|109.234
+Purwakarta||-6.557|107.443
+Loa Janan||-0.583|117.095
+Pematangsiantar||2.959|99.069
+Ciputat||-6.237|106.696
+Ciampea||-6.555|106.701
+Cileungsir||-6.395|106.959
+Rengasdengklok||-6.159|107.298
+Sumedang||-6.859|107.916
+Kendari||-3.978|122.515
+Parung||-6.421|106.733
+Tanjung Pinang||0.917|104.458
+Curug||-6.266|106.556
+Labuan Bajo||-8.496|119.888
+Cibinong||-6.482|106.854
+Madiun||-7.630|111.524
+Pemalang||-6.892|109.383
+Lembang||-6.812|107.618
+Probolinggo||-7.754|113.216
+Pamulang||-6.343|106.738
+Cikupa||-6.236|106.508
+Salatiga||-7.332|110.493
+Plumbon||-6.705|108.473
+Banjaran||-7.045|107.588
+Serang||-6.115|106.154
+Lawang||-7.835|112.695
+Pasuruan||-7.645|112.907
+Sunggal||3.576|98.615
+Perbaungan||3.568|98.956
+Pasarkemis||-6.170|106.530
+Soreang||-7.033|107.518
+Purwodadi||-7.087|110.916
+Metro||-5.113|105.307
+Lubuklinggau||-3.295|102.861
+Palangkaraya||-2.208|113.917
+Astanajapura||-6.802|108.631
+Cikampek||-6.420|107.456
+Gorontalo||0.537|123.062
+Dumai||1.667|101.443
+Tanjungbalai||2.967|99.800
+Parepare||-4.013|119.626
+Sidoarjo||-7.448|112.718
+Weru||-6.711|108.504
+Jayapura||-2.534|140.718
+Baturaja||-4.129|104.167
+Adiwerna||-6.938|109.132
+Singaraja||-8.112|115.088
+Blitar||-8.098|112.168
+Martapura||-3.411|114.864
+Kisaran||2.985|99.616
+Palopo||-2.993|120.197
+Teluknaga||-6.099|106.638
+Ungaran||-7.140|110.405
+Rangkasbitung||-6.359|106.249
+Klaten||-7.706|110.606
+Jombang||-7.546|112.233
+Paseh||-7.103|107.764
+Pangkalpinang||-2.129|106.114
+Sorong||-0.880|131.261
+Padalarang||-6.838|107.473
+Ciamis||-7.326|108.353
+Lumajang||-8.133|113.225
+Indramayu||-6.326|108.320
+Pati||-6.756|111.038
+Payakumbuh||-0.216|100.633
+Bangil||-7.599|112.819
+Sepatan||-6.119|106.575
+Tebingtinggi||3.329|99.162
+Kedungwuni||-6.970|109.648
+Batang||-6.485|110.708
+Pamanukan||-6.284|107.811
+Sawangan||-6.403|106.774
+Mojokerto||-7.466|112.434
+Cileunyi||-6.939|107.753
+Magelang||-7.471|110.218
+Kresek||-6.131|106.380
+Citeureup||-6.486|106.882
+Banyuwangi||-8.232|114.358
+Cikarang||-6.261|107.153
+Arjawinangun||-6.645|108.410
+Prabumulih||-3.434|104.231
+Rantauprapat||2.100|99.833
+Belawan||3.776|98.683
+Singkawang||0.909|108.985
+Ternate||0.791|127.384
+Bontang||0.132|117.485
+Grogol||-7.601|110.819
+Padangsidempuan||1.380|99.271
+Sumedang Utara||-6.850|107.917
+Bukittinggi||-0.309|100.371
+Dukuhturi||-6.900|109.083
+Tarakan||3.313|117.592
+Sungai Penuh||-2.056|101.391
+Sumber||-6.760|108.483
+Wonosobo||-7.359|109.903
+Palimanan||-6.707|108.424
+Pamekasan||-7.157|113.475
+Pandeglang||-6.308|106.107
+Pariaman||-0.619|100.120
+Kudus||-6.805|110.841
+Caringin||-6.706|106.821
+Banjar||-8.190|114.968
+Lhokseumawe||5.180|97.151
+Cicurug||-6.781|106.782
+Kartasura||-7.552|110.738
+Klangenan||-6.709|108.440
+Majalengka||-6.836|108.228
+Bojonegoro||-7.150|111.882
+Kasihan||-7.827|110.329
+Sumenep||-7.017|113.867
+Ambarawa||-7.263|110.397
+Margahayukencana||-6.971|107.567
+Galesong||-5.317|119.366
+Watampone||-4.539|120.328
+Kedungwaru||-8.067|111.917
+Serpong||-6.317|106.664
+Sibolga||1.740|98.781
+Genteng||-8.367|114.150
+Gedangan||-7.391|112.727
+Ponorogo||-7.869|111.462
+Ciranjang-hilir||-6.820|107.257
+Ende||-8.843|121.662
+Tuban||-6.898|112.065
+Kebomas||-7.167|112.633
+Karangsembung||-6.849|108.642
+Tarub||-6.933|109.167
+Batu||-7.870|112.528
+Sungailiat||-1.854|106.122
+Gresik||-7.154|112.656
+Sewon||-7.876|110.359
+Jatibarang||-6.475|108.315
+Kuningan||-6.976|108.483
+Sragen||-7.426|111.022
+Pagar Alam||-4.025|103.247
+Mertoyudan||-7.520|110.226
+Bondowoso||-7.913|113.821
+Nganjuk||-7.605|111.903
+Melati||-7.733|110.367
+Bima||-8.460|118.727
+Sokaraja||-7.458|109.288
+Gamping Lor||-7.796|110.326
+Sampit||-2.531|112.950
+Lahat||-3.785|103.543
+Tulungagung||-8.066|111.903
+Muncar||-8.433|114.333
+Tulangan Utara||-7.474|112.650
+Godean||-7.770|110.294
+Tanjung Pandan||-2.734|107.635
+Abepura||-2.596|140.632
+Bangkalan||-7.045|112.735
+Slawi||-6.982|109.141
+Pecangaan||-6.698|110.711
+Kertosono||-7.583|112.100
+Barabai||-2.583|115.383
+Boyolali||-7.533|110.596
+Sengkang||-4.128|120.030
+Lamongan||-7.117|112.417
+Baki||-7.613|110.784
+Bantul||-7.888|110.329
+Weleri||-6.971|110.067
+Polewali||-3.432|119.344
+Jatiwangi||-6.734|108.263
+Baekrajan||-6.767|110.854
+Singosari||-7.892|112.666
+Kabanjahe||3.100|98.491
+Purbalingga||-7.388|109.364
+Pare||-7.768|112.198
+Balaipungut||1.059|101.291
+Mendaha||-1.016|103.593
+Sleman||-7.716|110.356
+Pandak||-7.913|110.294
+Amuntai||-2.418|115.249
+Besuki||-7.734|113.698
+Wedi||-7.743|110.579
+Cepu||-7.147|111.591
+Langsa||4.468|97.968
+Sampang||-7.187|113.239
+Manokwari||-0.863|134.064
+Tanjungagung||-3.937|103.805
+Sumbawa Besar||-8.493|117.420
+Terbanggi Besar||-4.879|105.218
+Kepanjen||-8.130|112.573
+Blora||-6.970|111.419
+Comal||-6.905|109.535
+Karanganom||-7.649|110.625
+Kawalu||-7.382|108.208
+Jatiroto||-7.883|111.117
+Labuhan Deli||3.728|98.674
+Gampengrejo||-7.767|112.017
+Dompu||-8.537|118.463
+Gatak||-7.591|110.704
+Singaparna||-7.351|108.111
+Waingapu||-9.657|120.264
+Banyumas||-7.514|109.294
+Solok||-0.801|100.657
+Pameungpeuk||-7.018|107.604
+Buduran||-7.428|112.723
+Luwuk||-0.952|122.787
+Sungai Raya||0.700|108.900
+Amahai||-3.340|128.920
+Balung||-7.733|113.917
+Maumere||-8.620|122.211
+Poso||-1.396|120.752
+Singkil||2.287|97.788
+Curup||-3.470|102.521
+Candi Prambanan||-7.750|110.494
+Muntilan||-7.581|110.293
+Berastagi||3.195|98.509
+Bambanglipuro||-7.950|110.283
+Ketanggungan||-6.938|108.891
+Rembangan||-6.704|111.342
+Nabire||-3.360|135.501
+Gebog||-6.735|110.844
+Kencong||-8.283|113.367
+Pelabuhanratu||-6.987|106.551
+Panji||-7.725|114.100
+Katabu||-4.933|122.517
+Baturaden||-7.300|109.217
+Kotabumi||-4.825|104.882
+Diwek||-7.579|112.231
+Kijang||0.900|104.633
+Sinjai||-5.124|120.253
+Rantepao||-2.970|119.898
+Reuleuet||5.217|96.283
+Juwana||-6.715|111.151
+Pekan Bahapal||3.113|99.174
+Rajapolah||-7.221|108.190
+Tual||-5.629|132.752
+Wiradesa||-6.892|109.619
+Majenang||-7.298|108.764
+Buaran||-7.050|109.550
+Krian||-7.410|112.579
+Wonopringgo||-6.983|109.617
+Pangkalanbuun||-2.683|111.626
+Majene||-3.540|118.971
+Jekulo||-6.806|110.926
+Simpang||-1.264|104.097
+Srono||-8.400|114.267
+Sofifi||0.737|127.559
+Atambua||-9.106|124.892
+Kualakapuas||-3.009|114.388
+Wangon||-7.516|109.054
+Sumberpucung||-8.159|112.483
+Praya||-8.705|116.270
+Meulaboh||4.144|96.127
+Ruteng||-8.611|120.464
+Manggar||-2.883|108.267
+Pandaan||-7.653|112.688
+Pemangkat||1.167|108.967
+Kuala Tungkal||-0.816|103.461
+Tabanan||-8.541|115.125
+Lebaksiu||-7.050|109.144
+Labuan||-6.378|105.830
+Mlonggo||-6.533|110.700
+Tondano||1.305|124.913
+Negara||-8.357|114.617
+Tanggulangin||-7.500|112.700
+Jaten||-7.577|110.897
+Boyolangu||-8.118|111.894
+Gombong||-7.607|109.514
+Amlapura||-8.450|115.617
+Amlapura city||-8.449|115.606
+Bandar||2.050|99.750
+Kutoarjo||-7.717|109.913
+Karangampel||-6.462|108.452
+Panarukan||-7.702|113.918
+Sidareja||-7.485|108.792
+Pakisaji||-8.066|112.598
+Selogiri||-7.783|110.867
+Kuta||-8.723|115.172
+Maros||-5.006|119.573
+Srandakan||-7.939|110.251
+Kefamenanu||-9.447|124.478
+Singojuruh||-8.317|114.233
+Wongsorejo||-7.991|114.401
+Trenggalek||-8.076|111.706
+Lasem||-6.692|111.453
+Ceper||-7.674|110.679
+Randudongkal||-7.098|109.324
+Balapulang||-7.049|109.101
+Ubud||-8.510|115.265
+Kraksaan||-7.758|113.396
+Jogonalan||-7.704|110.536
+Mranggen||-7.027|110.516
+Deli Tua||3.508|98.684
+Klungkung||-8.533|115.400
+Margasari||-7.100|109.017
+Sijunjung||-0.701|100.977
+Soe||-9.861|124.284
+Tomohon||1.317|124.804
+Bulakamba||-6.875|108.956
+Demak||-6.891|110.640
+Paciran||-6.877|112.376
+Babat||-7.113|112.164
+Stabat||3.733|98.450
+Driyorejo||-7.366|112.622
+Muntok||-2.067|105.162
+Tayu||-6.540|111.052
+Ngunut||-8.106|112.016
+Colomadu||-7.533|110.750
+Wanaraja||-7.175|107.981
+Welahan||-6.800|110.717
+Bireun||5.203|96.701
+Pangkalan Brandan||4.024|98.278
+Soko||-7.483|112.427
+Teluk Nibung||3.001|99.816
+Tanjungtiram||4.061|98.370
+Seririt||-8.193|114.939
+Sabang||5.890|95.316
+Delanggu||-7.617|110.683
+Prigen||-7.683|112.617
+Pundong||-7.952|110.349
+Kalianget||-7.054|113.942
+Ngemplak||-7.550|110.716
+Trucuk||-7.718|110.659
+Mojoagung||-7.567|112.350
+Kroya||-7.633|109.246
+Dampit||-8.212|112.749
+Ngoro||-7.684|112.258
+Gambiran Satu||-8.394|114.146
+Kamal||-7.168|112.719
+Gongdanglegi Kulon||-8.175|112.636
+Ngawi||-7.404|111.446
+Kebonarun||-7.700|110.563
+Bedugul||-8.450|115.593
+Manismata||-2.467|111.033
+Sigli||5.385|95.961
+Tongging||2.898|98.523
+Sinabang||2.480|96.380
+Mamuju||-2.681|118.886
+Tomok Bolon||2.652|98.861
+Parapat||2.663|98.935
+Tobelo||1.728|128.009
+Labuan Lombok||-8.500|116.667
+Lembar||-8.726|116.074
+Legian||-8.704|115.170
+Lovina||-8.149|115.040
+Laikit, Laikit II (Dimembe)||1.488|124.974
+Bejubang Dua||-1.792|103.317
+Munduk||-8.269|115.079
+Sape||-8.567|118.983
+Pototano||-8.413|117.481
+Senggigi||-8.492|116.042
+Tuktuk Sonak||2.669|98.858
+Biak||-1.177|136.082
+Insrom||-1.145|136.031
+Nusa Dua||-8.800|115.233
+Banjar Wangsian||-8.495|115.423
+Naisano Dua||-9.598|123.770
+Kebon Gunung||-7.651|110.046
+Ambarita||2.681|98.831
+Komodo||-8.589|119.491
+Gili Air||-8.358|116.082
+Jimbaran||-8.791|115.160
+Gili Trawangan||-8.349|116.037
+Gunung Kendil||-7.332|110.404
+Pemenang||-8.404|116.103
+Tanggul||-8.165|113.453
+Ujung Gading||0.273|99.558
+Ujungbatu||1.042|99.935
+Tualangcut||4.402|98.072
+Tiku||-0.396|99.923
+Teluk Dalam||0.573|97.803
+Tarutung||2.015|98.965
+Tangse||5.014|95.915
+Talu||0.230|99.981
+Takengon||4.621|96.847
+Susoh||3.724|96.822
+Sei Rampah||3.485|99.137
+Sondi||2.974|98.862
+Sipirok||1.602|99.274
+Sipiongot||1.835|99.663
+Sipagimbar||1.831|99.372
+Simpang Empat||0.097|99.823
+Sidikalang||2.749|98.313
+Sibuhuan||1.054|99.730
+Siborong-Borong||2.213|98.973
+Sibigo||2.838|95.913
+Siabu||1.016|99.495
+Seulimeum||5.362|95.576
+Serawai||4.354|98.187
+Saribudolok||2.939|98.611
+Salak||2.557|98.323
+Rikitgaib||4.145|97.057
+Pintupadang||1.240|99.345
+Peureulak||4.810|97.890
+Penaron||4.641|97.684
+Pematang Raya||2.966|98.847
+Parmonangan||2.105|98.764
+Parlilitan||2.324|98.457
+Panyambungan||0.865|99.553
+Pangururan||2.608|98.696
+Pakkat||2.152|98.475
+Padangtiji||5.374|95.844
+Natal||0.563|99.110
+Nainggolan||2.436|98.885
+Muara Soma||0.688|99.362
+Muara Sipongi||0.569|100.013
+Sikabaluan||-1.120|98.992
+Muara Siberut||-1.598|99.211
+Muara||2.337|98.905
+Montasik||5.503|95.423
+Mogang||2.470|98.804
+Meureubo||4.140|96.162
+Lubuk Pakam||3.559|98.873
+Lintongnihuta||2.276|98.866
+Limapuluh||3.169|99.418
+Lhoong||5.267|95.250
+Lhoknga||5.477|95.245
+Lhokkruet||4.880|95.401
+Laweueng||5.515|95.847
+Langgapayung||1.727|99.963
+Lampuyang||5.670|95.135
+Lamno||5.090|95.373
+Kuala Bhee||4.386|96.047
+Kruengraya||5.590|95.514
+Krueng Luak||2.858|97.758
+Isak||4.460|96.882
+Kotanopan||0.668|99.709
+Gunung Tua||1.513|99.626
+Gunungsitoli||1.289|97.614
+Gosong Telaga||2.279|97.927
+Dolok Sanggul||2.259|98.750
+Celala||4.596|96.692
+Calang||4.631|95.575
+Blangpidie||3.740|96.836
+Blangkejeren||3.997|97.338
+Binanga||1.410|99.776
+Bayeuen||4.590|97.909
+Batangtoru||1.483|99.066
+Barus||2.011|98.398
+Balige||2.333|99.066
+Bakungan||2.924|97.483
+Asan Kumbang||5.304|96.027
+Air Bangis||0.202|99.380
+Terangun||4.077|97.067
+Kenyaran||4.154|97.195
+Pining||4.106|97.589
+Yosowilangun||-8.239|113.314
+Wuluhan||-8.338|113.550
+Wotu||-2.591|120.804
+Wori||1.597|124.852
+Wonosari||-7.966|110.604
+Wonorejo||-2.494|120.813
+Wonogiri||-7.814|110.921
+Wolowaru||-8.784|121.886
+Wlingi||-8.078|112.331
+Witihama||-8.300|123.263
+Werinama||-3.503|130.111
+Windesi||-2.426|134.215
+Wedarijaksa||-6.682|111.072
+Weda||0.330|127.874
+Wates||-7.857|110.157
+Watansoppeng||-4.352|119.884
+Waru||-6.942|113.550
+Waren||-2.264|136.334
+Wardo||-1.062|135.842
+Wanurian||-1.246|131.566
+Wanci||-5.327|123.539
+Wanareja||-7.333|108.688
+Wamena||-4.095|138.945
+Wajak||-8.102|112.731
+Waiwerang||-8.388|123.165
+Waisai||-0.238|130.507
+Waigete||-8.613|122.420
+Waipukang||-8.321|123.464
+Waimangura||-9.510|119.238
+Waikabubak||-9.648|119.389
+Waigama||-1.836|129.832
+Waibakul||-9.636|119.413
+Wahai||-2.795|129.538
+Utan||-8.413|117.133
+Uta||-4.554|136.034
+Ketapang||-4.713|104.800
+Kolaka||-4.060|121.606
+Ulu||2.704|125.394
+Ujungpangkah||-6.917|112.555
+Ujoh Bilang||0.550|115.250
+Turen||-8.173|112.686
+Tunjungan||-6.921|111.370
+Tumpang||-8.006|112.764
+Terawas||-3.053|102.815
+Tongutisungi||1.498|127.556
+Tangga||-8.656|118.694
+Tomu||-2.217|132.971
+Tombatu||1.042|124.684
+Tolitoli||1.039|120.817
+Toho||0.418|109.220
+Tiom||-3.924|138.455
+Tinabogan||0.782|120.526
+Tembuni||-1.908|133.277
+Tilamuta||0.527|122.346
+Tigi||-3.967|136.267
+Tideng Pale||3.608|116.907
+Tepas||-8.717|116.917
+Tentena||-1.756|120.648
+Tenga||1.161|124.439
+Teminabuan||-1.442|132.014
+Tembuku||-8.452|115.385
+Tembilahan||-0.323|103.160
+Temanggung||-7.319|110.193
+Telukpakedai||-0.265|109.121
+Telukdalam||0.533|103.266
+Tekung||-8.174|113.280
+Tehoru||-3.443|129.543
+Tegalalang||-8.437|115.279
+Tebing Tinggi||-3.584|103.077
+Tayan||-0.034|110.102
+Tanusan||-3.134|133.647
+Tatelu||1.531|124.948
+Tarogong||-7.190|107.887
+Tarempa||3.216|106.217
+Taraju||-7.458|107.981
+Tapalang||-2.864|118.867
+Tanjung Selor||2.837|117.365
+Tanjungsakti||-4.168|103.069
+Tanjungraja||-3.337|104.775
+Tanjungpati||-0.160|100.680
+Tanjung Lubuk||-3.527|104.759
+Tanjunggadang||-0.778|101.198
+Tanjungbumi||-6.891|113.080
+Tanjungbatu||-3.000|116.223
+Tanjungampalu||-0.622|100.825
+Tanjung||-8.356|116.156
+Taniwel||-2.852|128.477
+Tongkiling||-2.136|113.876
+Tanggeung||-7.268|107.124
+Tanahwangko||1.394|124.682
+Tana Paser||-1.905|116.191
+Tamiang Layang||-2.124|115.196
+Tamberu||-6.898|113.484
+Tambaksari||-7.249|108.535
+Tamako||3.446|125.527
+Talun||-8.091|112.285
+Teluk Kuantan||-0.528|101.581
+Taliwang||-8.745|116.853
+Talise||1.833|125.069
+Talawi||-0.597|100.740
+Talang Ubi||-3.266|103.825
+Talangbetutu||-2.882|104.694
+Takokak||-7.051|107.004
+Takalar||-5.426|119.438
+Tajinan||-8.050|112.682
+Tais||-4.075|102.577
+Tagolu||-1.439|120.773
+Taccipi||-4.507|120.184
+Tabing||-0.872|100.343
+Susupu||1.151|127.432
+Lasusua||-3.510|120.884
+Surulangun Rawas||-2.623|102.763
+Surian||-1.256|100.881
+Surade||-7.342|106.562
+Suban Jeriji||-3.746|103.964
+Sungsang||-2.363|104.904
+Sungguminasa||-5.197|119.451
+Sungaikakap||-0.052|109.207
+Sungaisalak||-0.438|103.007
+Sungairotan||-3.102|104.278
+Sungairaya||-2.857|115.247
+Sungai Pinyuh||0.283|109.079
+Sungailimau||-0.516|100.062
+Sungaikupang||-3.044|115.992
+Sungaigerong||-2.982|104.848
+Sungaiduri||0.566|108.929
+Sungaibali||-3.403|116.404
+Semurup||-1.992|101.369
+Sumpur Kudus||-0.442|100.909
+Sumbermanjing Wetan||-8.281|112.690
+Sumberjati||-8.187|113.880
+Sumberjambe||-8.070|113.900
+Sumberbaru||-8.118|113.389
+Sumberanyar||-7.782|114.300
+Sulitair||-0.613|100.648
+Sulang Tengah||-6.806|111.381
+Sukowono||-8.058|113.834
+Sukoharjo||-7.673|110.838
+Sukawening||-7.157|108.007
+Sukasari||-7.076|107.895
+Sukasada||-8.139|115.103
+Sukaraja||-7.452|108.194
+Sukanagara||-7.098|107.131
+Sukadana||-5.064|105.549
+Subang||-7.128|108.528
+Subaim||1.120|128.133
+Stagen||-3.305|116.178
+Sorendiweri||-0.734|135.736
+Sonder||1.255|124.779
+Somba||-3.377|118.847
+Sokobanah||-6.890|113.435
+Sodong Hilir||-7.489|108.051
+Sluke||-6.633|111.499
+Siwa||-3.700|120.416
+Sintang||0.067|111.500
+Singkarak||-0.691|100.603
+Sindangbarang||-7.452|107.135
+Simpur||-2.828|115.267
+Simpangempat||-3.279|115.029
+Sila||-8.502|118.620
+Sidemen||-8.484|115.445
+Siak Sri Indrapura||0.793|102.051
+Seteluk||-8.625|116.867
+Sesayap||3.585|117.008
+Serui||-1.880|136.243
+Serasan||2.511|109.031
+Senori||-7.016|111.724
+Sengeti||-1.477|103.508
+Sangatta||0.505|117.528
+Senduro||-8.094|113.089
+Semuda||-2.862|112.973
+Semongkat||-8.572|117.319
+Semilat||-2.308|112.212
+Semboro Lor||-8.190|113.445
+Semamung||-8.652|117.429
+Selorejo||-8.139|112.426
+Selong||-8.650|116.532
+Selat Panjang||0.994|102.708
+Selajambe||-7.118|108.463
+Sekupang||1.127|103.927
+Sekongkang Bawah||-8.966|116.749
+Sekayu||-2.882|103.834
+Sekernan||-1.523|103.568
+Sekampung||-5.133|105.436
+Sekadau||0.017|110.900
+Seget||-1.412|130.975
+Sedinginan||1.554|101.015
+Sidayu||-6.999|112.564
+Sedanau||3.794|108.029
+Sedan||-6.767|111.574
+Sebulu||-0.274|116.998
+Sebuku||4.002|117.035
+Sawang||0.737|103.356
+Saukorem||-0.565|133.153
+Satui||-3.782|115.457
+Saruaso||-0.483|100.638
+Sarolangun||-2.312|102.727
+Sarmi||-1.853|138.751
+Sarilamak||-0.150|100.664
+Sarebe||-2.548|133.828
+Sepulu||-6.898|112.959
+Sapeken||-7.005|115.706
+Sapat||-0.324|103.310
+Saparua||-3.573|128.652
+Saonek||-0.438|130.756
+Sausapor||-0.500|132.086
+Sangkulirang||0.977|117.980
+Sanggau||0.133|110.600
+Kore||-8.376|118.299
+Sangasangadalam||-0.662|117.237
+Sanana||-2.059|125.978
+Sampalan||-8.674|115.559
+Samboja||-1.033|117.033
+Sumberbaba||-1.819|136.758
+Sambas||1.333|109.250
+Tanjungsamalantakan||-2.582|116.410
+Salopa||-7.516|108.272
+Salinbatu||2.941|117.343
+Salem||-7.183|108.806
+Sale||-6.862|111.604
+Salawu||-7.375|108.032
+Salakan||-1.308|123.291
+Sakra||-8.683|116.462
+Saketi||-6.401|105.992
+Sagaranten||-7.218|106.885
+Sadananya||-7.274|108.315
+Sabang Barat||3.007|107.754
+Rumbia||-4.628|122.005
+Rubaru||-6.958|113.753
+Rokan||0.570|100.407
+Robatal||-7.001|113.280
+Riung||-8.421|121.026
+Rengat||-0.375|102.548
+Rawalo||-7.537|109.179
+Ratahan||1.055|124.801
+Rasiei||-2.817|134.529
+Rappang||-3.845|119.817
+Rantaupulut||-2.009|112.196
+Rantau Panjang||-2.496|102.251
+Rantau||-2.933|115.162
+Ransiki||-1.508|134.171
+Randuagung||-8.072|113.303
+Rancah||-7.197|108.504
+Ranai||3.938|108.384
+Rambipuji||-8.209|113.609
+Rajadesa||-7.184|108.434
+Rainis||4.233|126.861
+Raha||-4.838|122.721
+Raduria||-2.939|132.334
+Raba||-8.461|118.747
+Putussibau||0.833|112.933
+Purworejo||-7.711|110.010
+Purwoharjo||-8.501|114.222
+Puruk Cahu||-0.583|114.583
+Pule||-8.124|111.561
+Pulaupinang||-3.891|103.520
+Pulaukijang||-0.687|103.184
+Pulauberingin||-4.500|103.637
+Pulang Pisau||-2.767|114.241
+Puger||-8.370|113.475
+Pringsewu||-5.358|104.974
+Pota||-8.341|120.761
+Poigar||1.021|124.309
+Plampang||-8.797|117.779
+Piru||-3.062|128.195
+Pinrang||-3.786|119.652
+Pineleng||1.424|124.839
+Pimpi||0.882|123.550
+Patimuan||-7.598|108.755
+Petakbehandang||-2.078|113.436
+Peranap||-0.545|101.984
+Peninjawan||-3.869|104.382
+Pangaron||-3.310|115.196
+Pengandonan||-4.054|103.877
+Pendolo||-2.075|120.685
+Pembuanghulu||-2.509|112.151
+Pelau||-3.520|128.468
+Pelaihari||-3.799|114.779
+Pelabuhan Dagang||-1.146|103.085
+Pedamaran||-3.488|104.838
+Payunga||0.563|122.952
+Pauh||-2.139|102.819
+Pasongsongan||-6.889|113.657
+Passo||-3.630|128.252
+Pasir Pengaraian||0.865|100.295
+Pasirian||-8.214|113.115
+Pasean||-6.893|113.581
+Passi||0.765|124.298
+Pasar Wajo||-5.496|122.845
+Pasarkuok||-1.441|100.622
+Pasarbaru||-1.305|100.510
+Parit Malintang||-0.620|100.279
+Paringin||-2.336|115.475
+Parigi||-7.702|108.496
+Panti||0.362|100.055
+Pantaihambawang||-2.647|115.331
+Pantai||-3.131|116.135
+Panjang||-5.476|105.320
+Panjalu||-7.131|108.266
+Pangkalan Kasai||-0.589|102.390
+Pangkalanbunut||0.298|102.146
+Pangkalan Balai||-2.881|104.394
+Pangkajene||-4.837|119.547
+Panggungrejo||-8.251|112.279
+Panggul||-8.249|111.455
+Pancur||-6.721|111.468
+Panawangan||-7.118|108.382
+Panaragan||-4.478|105.081
+Penajam||-1.249|116.770
+Pompanua||-4.225|120.148
+Pamotan||-6.761|111.490
+Pamarican||-7.458|108.524
+Palembaian||-0.183|100.233
+Palattae||-4.971|120.113
+Palakka||-4.531|120.289
+Pakuan Agung||-4.665|104.963
+Kuaro||-1.820|116.080
+Pakong||-7.031|113.550
+Pakenjeng||-7.412|107.690
+Pakel||-8.154|111.826
+Painan||-1.352|100.574
+Pagerageung||-7.112|108.167
+Pagelaran||-6.433|105.857
+Pagatan||-3.607|115.938
+Pagat||-2.624|115.434
+Pagak||-8.226|112.528
+Paga||-8.777|122.046
+Pademawu||-7.186|113.526
+Padarincang||-6.214|105.951
+Padangulaktanding||-3.375|102.800
+Padangtikar||-0.691|109.263
+Padangguci||-4.589|103.144
+Padangcermin||-5.601|105.139
+Padangbatung||-2.838|115.291
+Padaherang||-7.550|108.696
+Pacitan||-8.194|111.103
+Pabuaran||-6.204|106.071
+Oransbari||-1.344|134.259
+Ondong Siau||2.747|125.361
+Obano||-3.926|136.226
+Nyalindung||-7.043|106.944
+Noemuti||-9.568|124.495
+Nipah Panjang||-1.075|104.194
+Nikiniki||-9.814|124.476
+Ngrayun||-8.072|111.449
+Ngawen||-7.003|111.313
+Ngantru||-8.010|111.925
+Ngabang||0.383|109.950
+Negararatu||-4.656|104.736
+Natar||-5.309|105.193
+Narmada||-8.591|116.202
+Naringgul||-7.334|107.328
+Nangaroro||-8.787|121.392
+Nangah Pinoh||-0.333|111.733
+Nanga Bulik||-2.162|111.489
+Namrole||-3.845|126.726
+Namlea||-3.262|127.093
+Muraloka||-8.772|116.879
+Munjungan||-8.303|111.579
+Muncang||-6.544|106.291
+Mulia||-3.715|137.985
+Mukomuko||-2.569|101.112
+Mujur||-8.762|116.355
+Muarauya||-1.887|115.595
+Muara Teweh||-0.947|114.896
+Muara Tembesi||-1.711|103.118
+Muara Tebo||-1.476|102.444
+Muara Siau||-2.273|102.100
+Muara Sabak||-1.136|103.850
+Muararupit||-2.724|102.911
+Muarapinang||-3.850|103.053
+Muara Limun||-2.397|102.639
+Muaralembu||-0.381|101.340
+Muaralakitan||-2.859|103.304
+Muaralabuh||-1.462|101.023
+Muarakuang||-3.666|104.567
+Muarakomam||-1.679|115.813
+Muara Enim||-3.649|103.771
+Muara Dua||-4.532|104.074
+Muara Bungo||-1.490|102.115
+Muara Bulian||-1.713|103.259
+Muara Beliti||-3.249|103.034
+Muarabadak||-0.351|117.435
+Muaro||-0.664|100.958
+Moro||0.754|103.708
+Munse||-4.097|123.252
+Molobulahe||0.633|122.575
+Molibagu||0.386|123.982
+Mojosari||-7.519|112.560
+Mersam||-1.698|102.998
+Merakurak||-6.878|111.986
+Mensalong||3.759|116.745
+Menjalin||0.469|109.338
+Mengkalip||-2.149|114.882
+Menggala||-4.471|105.252
+Menes||-6.376|105.919
+Mempawah||0.371|108.970
+Meliau||-0.125|110.290
+Mega||-0.664|131.905
+Borong||-8.812|120.610
+Mayang||-8.176|113.796
+Mauponggo||-8.889|121.211
+Matur||-0.279|100.288
+Masmambang||-4.164|102.700
+Masbagik||-8.622|116.477
+Masat||-4.381|102.954
+Masamba||-2.554|120.328
+Buakayu||-3.200|119.723
+Marisa||0.466|121.939
+Maria||-8.524|118.843
+Marabahan||-3.014|114.769
+Manonjaya||-7.351|108.309
+Manna||-4.465|102.904
+Maninjau||-0.301|100.227
+Mangkutana||-2.489|120.812
+Mangarang||3.813|126.751
+Mangaran||-7.667|114.041
+Manganitu||3.576|125.518
+Mandor||0.322|109.338
+Manding||-6.953|113.872
+Mandalawangi||-6.310|105.989
+Khairiahmandah||0.021|103.498
+Manalu||3.512|125.623
+Mambi||-2.950|119.175
+Mamasa||-2.942|119.378
+Malinau||3.589|116.624
+Malili||-2.635|121.095
+Malangbong||-7.060|108.088
+Makbon||-0.748|131.539
+Makale||-3.102|119.854
+Magetan||-7.657|111.331
+Mafa||0.047|127.890
+Maesan||-8.023|113.778
+Maba||0.701|128.292
+Luragung||-7.017|108.638
+Lubuk Sikaping||0.144|100.166
+Lubukjambi||-0.652|101.468
+Lubukgadang||-1.525|101.273
+Lubuk Basung||-0.325|100.065
+Lubukbergalung||-0.961|100.400
+Lubukalung||-0.683|100.319
+Long Pujungan||2.588|115.795
+Longnawang||1.789|114.901
+Longkali||-1.522|116.320
+Longikis||-1.583|116.206
+Lolak||0.875|124.010
+Lodoyo||-8.161|112.217
+Loakulu||-0.515|117.016
+Liwa||-5.036|104.076
+Lirung||3.945|126.673
+Limboto||0.627|122.978
+Likupang||1.672|125.061
+Lewoleba||-8.372|123.418
+Lewolaga||-8.420|122.809
+Leuwidamar||-6.513|106.193
+Letung||2.989|105.707
+Lengkong||-7.131|106.693
+Lenangguar||-8.736|117.365
+Lemito||0.542|121.571
+Lemahputih||-7.010|108.170
+Lelogama||-9.711|123.954
+Leles||-7.110|107.899
+Lela||-8.729|122.173
+Leksula||-3.773|126.538
+Lekebai||-8.712|122.076
+Ledokombo||-8.135|113.875
+Lebakwangi||-7.017|108.602
+Lasehao||-5.007|122.494
+Larompong||-3.515|120.370
+Larantuka||-8.347|122.977
+Lampihung||-2.381|115.528
+Langgur||-5.667|132.738
+Langnga||-3.846|119.522
+Langara||-4.025|122.991
+Laiwui||-1.352|127.669
+Lais||-3.529|102.050
+Labuhanmaringgai||-5.351|105.810
+Labuha||-0.625|127.478
+Kwantisore||-3.265|134.906
+Pangkalan Kerinci||0.396|101.857
+Kumurkek||-1.257|132.500
+Kumai||-2.740|111.726
+Kuma||3.575|125.577
+Kubu||-8.252|115.567
+Kwandang||0.835|122.915
+Krui||-5.191|103.932
+Kragan||-6.690|111.612
+Kotawaringin||-2.473|111.473
+Kotatengah||1.087|100.555
+Kota Pinang||1.891|100.092
+Daik Lingga||-0.215|104.618
+Kotabunan||0.812|124.655
+Kotabesi||-2.372|113.002
+Kotabaru Hilir||-3.243|116.225
+Kotabaru||-1.102|101.760
+Kotaagung||-5.494|104.622
+Korem||-0.900|136.041
+Korido||-0.875|135.634
+Kopang Satu||-8.633|116.352
+Kolonodale||-1.982|121.336
+Kokas Kota||-2.701|132.438
+Kokar||-8.163|124.447
+Koba||-2.493|106.408
+Kelua||-2.205|115.399
+Klampis||-6.894|112.904
+Kiruru||-3.939|134.970
+Kimaam||-7.985|138.847
+Ketahun||-3.390|101.835
+Kesugihan||-7.617|109.121
+Kesamben||-8.146|112.366
+Kerek||-6.895|111.887
+Kerang||-2.233|116.072
+Kepoh||-2.945|106.557
+Kepi||-6.525|139.322
+Kendal||-6.921|110.202
+Kenali||-4.992|104.193
+Kema||1.366|125.075
+Kelapa||-1.878|105.677
+Kedaton||-5.384|105.260
+Kebumen||-7.669|109.654
+Padangtepung||-3.754|102.794
+Kayu Agung||-3.392|104.831
+Kawangu||-9.673|120.341
+Kawangkoan||1.205|124.782
+Kawali||-7.185|108.370
+Kasui||-4.716|104.450
+Kasonawejo||-2.282|138.035
+Kasiguncu||-1.421|120.655
+Kasarangan||-2.626|115.297
+Karawang||-6.305|107.320
+Karangrejo||-8.003|111.909
+Karangpawitan||-7.206|107.946
+Karangnunggal||-7.628|108.134
+Karangintan||-3.412|115.013
+Karanggeneng||-6.990|112.374
+Karangarjo||-8.312|114.048
+Karanganyar||-7.598|110.944
+Karangan||-8.088|111.659
+Kapongan||-7.691|114.062
+Kapan||-9.735|124.274
+Kepahiang||-3.646|102.571
+Kandangan||-2.784|115.277
+Malaju||-8.310|118.394
+Kelarik||4.008|107.999
+Hampang||-2.918|115.837
+Kampak||-8.175|111.661
+Kameri||-0.982|134.805
+Kambang||-1.690|100.721
+Cibaregbeg||-7.679|107.803
+Kalipucang||-7.643|108.753
+Kalipang||-6.724|111.654
+Kaliori||-6.702|111.248
+Kalidawir||-8.181|111.972
+Kalibunder||-7.263|106.722
+Kalianda||-5.738|105.592
+Kalangbret||-8.053|111.865
+Kalabahi||-8.215|124.546
+Kajen||-7.032|109.577
+Kairatu||-3.352|128.369
+Kaimana||-3.663|133.765
+Kadupandak||-7.261|107.047
+Kadugedong||-6.364|106.100
+Kadugede||-7.004|108.454
+Kabir||-8.255|124.215
+Kabare||-0.015|130.832
+Dungkek||-6.978|114.095
+Jorong||-3.986|114.952
+Jojogan||-6.971|111.788
+Jepon||-6.973|111.480
+Jepara||-6.592|110.671
+Jenggawah||-8.266|113.648
+Jeneponto||-5.676|119.748
+Jelbuk||-8.084|113.759
+Jebus||-1.743|105.455
+Jatirogo||-6.886|111.659
+Jatinagara||-7.173|108.403
+Japah||-6.942|111.290
+Jangkat||-2.507|102.054
+Jampang Tengah||-7.057|106.801
+Jampang Kulon||-7.258|106.626
+Jambula||0.758|127.318
+Jalang||-4.038|120.322
+Jakenan||-6.762|111.164
+Jailolo||1.065|127.468
+Jabung||-5.463|105.668
+Isimu||0.645|122.861
+Ipuh||-3.007|101.484
+Indralaya||-3.252|104.676
+Serkos||-2.125|132.167
+Alung||-2.516|115.427
+Hila||-3.587|128.088
+Gajrug||-6.527|106.380
+Haruyan||-2.692|115.350
+Haruai||-2.015|115.507
+Hadakewa||-8.370|123.547
+Gunungwungkal||-6.566|110.989
+Gunung Sugih||-4.975|105.214
+Gunungmenang||-3.180|104.033
+Gunungmegang Dalam||-3.450|103.870
+Gunungkencana||-6.572|106.074
+Gunungbatubesar||-2.621|116.293
+Gunem||-6.807|111.466
+Gulukguluk||-7.055|113.675
+Gondang||-8.073|111.847
+Godo||-8.561|118.666
+Gianyar||-8.543|115.327
+Geser||-3.873|130.925
+Gerung||-8.683|116.125
+Glumbang||-3.239|104.437
+Gedong Tataan||-5.383|105.096
+Gayam||-7.164|114.331
+Garut||-7.202|107.888
+Garawangi||-6.999|108.539
+Gapura||-6.997|113.956
+Gandusari||-8.130|111.704
+Gandrungmangu||-7.520|108.854
+Ganding||-7.039|113.689
+Gampang||-6.956|112.299
+Galunggalung||-3.489|118.896
+Kalumpang||-2.478|119.486
+Galis||-7.156|113.554
+Fakfak||-2.925|132.298
+Essang||4.455|126.739
+Enrekang||-3.565|119.770
+Enok||-0.515|103.198
+Enemawira||3.656|125.561
+Enarotali||-3.930|136.377
+Elopada||-9.569|119.317
+Duri||1.276|101.195
+Durenan||-8.120|111.799
+Dumoga||0.610|124.083
+Dulanpokpok||-2.927|132.272
+Dukuhseti||-6.471|111.036
+Kempo||-8.543|118.248
+Donomulyo||-8.287|112.427
+Dongko||-8.188|111.575
+Donggala||-0.672|119.740
+Dofa||-1.795|125.365
+Dobo||-5.761|134.234
+Dayeuhluhur||-7.259|108.611
+Dasuk||-6.902|113.814
+Daruba||2.050|128.294
+Darma||-7.005|108.403
+Dalududalu||1.081|100.245
+Dabra||-3.245|138.588
+Ciwaru||-7.078|108.628
+Cisompet||-7.552|107.810
+Cisolok||-6.948|106.450
+Cisewu||-7.376|107.498
+Cisayong||-7.258|108.149
+Cisaga||-7.346|108.516
+Ciruas||-6.125|106.233
+Ciracap||-7.331|106.522
+Cipatujah||-7.733|108.020
+Cipari||-7.439|108.763
+Ciomas||-6.217|106.044
+Cimerak||-7.751|108.440
+Cimaragas||-7.372|108.463
+Cimanggu||-7.352|108.840
+Cilegong||-6.548|105.999
+Cilawu||-7.278|107.920
+Cilacap||-7.726|109.009
+Cikoneng||-7.312|108.271
+Cikijing||-7.016|108.367
+Cikeusik||-6.728|105.872
+Cikelet||-7.612|107.677
+Cikatomas||-7.621|108.258
+Cikalong||-7.762|108.173
+Cikajang||-7.358|107.809
+Cijulang||-7.727|108.473
+Cijeungjing||-7.332|108.415
+Cihaurbeuti||-7.223|108.201
+Ciemas||-7.233|106.520
+Cibingbin||-7.061|108.762
+Cibeureum||-7.355|108.269
+Cibalong||-7.515|108.181
+Cibaliung||-6.705|105.716
+Cianjur||-6.822|107.139
+Cermee||-7.777|114.049
+Cerenti||-0.509|101.869
+Cempaka||-3.732|104.668
+Caruban||-7.545|111.657
+Campurdarat||-8.165|111.853
+Campor||-6.973|112.885
+Camming||-4.812|120.077
+Cakke||-3.410|119.799
+Buol||1.158|121.436
+Buntok||-1.721|114.840
+Buniseuri||-7.242|108.378
+Bungku||-2.547|121.972
+Bungkal||-8.008|111.454
+Bungbulang||-7.457|107.599
+Bunga Mas||-3.701|103.369
+Bulukumba||-5.550|120.183
+Bulu||-6.859|111.406
+Bula||-3.111|130.495
+Bukitkemuning||-4.860|104.574
+Brondong||-6.877|112.291
+Brebes||-6.869|109.038
+Brakas||-7.152|114.614
+Bosnik||-1.157|136.228
+Boroko||0.908|123.268
+Bunobogu||1.041|121.613
+Bonjol||-0.018|100.227
+Bonebone||-2.600|120.519
+Bondokodi||-9.594|118.993
+Bolaang||0.941|124.156
+Bolangitang||0.907|123.307
+Bola||-8.742|122.296
+Bikondini||-3.658|138.575
+Bokat||1.087|121.505
+Bojongmanik Girang||-6.584|106.166
+Bojonegara||-5.970|106.096
+Bogorejo||-6.940|111.519
+Bobong||-1.946|124.384
+Boawae||-8.764|121.169
+Baluburlimbangan||-7.036|107.983
+Baranusa||-8.362|124.089
+Bitung||1.441|125.128
+Birayang||-2.533|115.455
+Binuang||-3.071|115.164
+Bintuni||-2.110|133.525
+Bintuhan||-4.794|103.348
+Bingintelok||-2.623|103.117
+Binangun||-8.234|112.336
+Bilungala||0.382|123.213
+Biha||-5.330|104.029
+Betaf||-2.114|139.253
+Besuki Satu||-8.209|111.775
+Beo||4.229|126.799
+Benteng||-6.118|120.460
+Bengkayang||0.832|109.436
+Bengkalis||1.467|102.133
+Belopa||-3.385|120.368
+Belimbing||-2.982|115.350
+Blambangan Umpu||-4.503|104.519
+Mentarang||3.606|116.168
+Belakangpadang||1.150|103.892
+Bebandem||-8.439|115.561
+Bayunglincir||-2.055|103.683
+Bayongbong||-7.272|107.820
+Batusangkar||-0.461|100.611
+Baturiti||-8.325|115.186
+Batuputih||-6.916|113.918
+Batu Panjang||1.712|101.514
+Batumandi||-2.422|115.441
+Batulicin||-3.420|116.006
+Batubantar||-6.350|106.044
+Batibati||-3.618|114.717
+Batangan||-6.709|111.230
+Batauga||-5.588|122.596
+Baso||-0.281|100.454
+Baserah||-0.446|101.744
+Barru||-4.412|119.618
+Barapas||-2.199|137.001
+Banyuresmi||-7.160|107.952
+Banyuates||-6.897|113.155
+Bantur||-8.314|112.581
+Bantaeng||-5.548|119.951
+Banjarwangi||-7.440|107.903
+Banjarsari||-7.482|108.600
+Banjarejo||-7.034|111.344
+Banjarnegara||-7.396|109.696
+Bangli||-8.454|115.355
+Bangko||-2.080|102.257
+Bangkinang||0.338|101.024
+Bangilan||-6.970|111.714
+Banggai||-1.589|123.499
+Banding Agung||-4.809|103.924
+Elat||-5.658|132.971
+Bancar||-6.783|111.781
+Balong||-6.838|111.171
+Balauring||-8.234|123.706
+Balaiberkuak||-0.526|110.366
+Bajo||-3.379|120.310
+Bajawa||-8.785|120.974
+Bagansiapiapi||2.157|100.808
+Bade||-7.167|139.583
+Irarututiga||-2.537|133.442
+Babirik||-2.541|115.159
+Babana||-2.078|119.199
+Ayamaru||-1.274|132.193
+Aitinyo||-1.312|132.345
+Atap||3.857|117.047
+Asera||-3.475|122.067
+Asembagus||-7.751|114.210
+Arosbaya||-6.944|112.839
+Armopa||-2.341|139.633
+Arjasa||-6.860|115.285
+Argamakmur||-3.423|102.189
+Ansus||-1.726|135.811
+Ankola||-7.307|107.127
+Anggana||-0.571|117.284
+Andoolo||-4.327|122.252
+Ampana||-0.869|121.584
+Ambuten||-6.888|113.739
+Aluhaluh||-3.499|114.544
+Alahanpanjang||-1.075|100.794
+Alabio||-2.454|115.245
+Airmolek||-0.370|102.292
+Airmadidi||1.428|124.978
+Aimere||-8.843|120.858
+Agats||-5.545|138.135
+Airbuaya||-3.103|126.421
+Aenganyar||-7.191|113.897
+Adipala||-7.660|109.150
+Lupak||-3.382|114.268
+Tabunganen||-3.410|114.483
+Belawang||-3.071|114.660
+Tulehu||-3.588|128.327
+Meral||0.995|103.394
+Gununganyar||-7.341|112.782
+Betun||-9.567|124.907
+Sasi||-9.499|124.493
+Bangunrejo||-5.140|105.037
+Punggur||-5.041|105.277
+Batanghari||-5.141|105.375
+Sokarame||-7.084|114.286
+Ngamprah||-6.804|107.275
+Kali||1.163|121.428
+Lamadong||1.117|121.414
+Kauditan||1.391|125.034
+Ogotua||0.960|120.264
+Sidomulyo||0.650|122.615
+Tompasobaru||0.920|124.469
+Tobadak||-2.089|119.347
+Rantepang||-2.925|119.941
+Rindingallo||-2.898|119.814
+Sukamaju||-2.610|120.466
+Lamasi||-2.817|120.176
+Walenrang||-2.842|120.122
+Malunda||-3.013|118.856
+Lampa||-3.663|119.533
+Majennang||-3.973|119.609
+Uluale||-3.907|119.744
+Amparita||-3.994|119.812
+Sidenreng||-3.928|119.799
+Baranti||-3.840|119.784
+Teppo||-3.707|119.670
+Baraka||-3.408|119.856
+Getengan||-3.181|119.884
+Beringinjaya||-3.007|120.206
+Beuma||-3.212|120.053
+Padangsappa||-3.235|120.300
+Lempokasi||-3.456|120.366
+Unaaha||-3.854|122.042
+Tancung||-4.053|120.029
+Maroanging||-4.196|120.098
+Matango||-4.662|120.014
+Apala||-4.612|120.314
+Kadai||-4.808|120.342
+Bulubulu||-4.913|120.282
+Bilalang||0.773|124.301
+Modayag||0.711|124.384
+Gubengairlangga||-7.273|112.757
+Olafulihaa||-10.631|123.235
+Seba||-10.493|121.839
+Oelamasi||-10.064|123.879
+Oekabiti||-10.215|123.825
+Kelapalima||-10.150|123.619
+Kananggar||-10.043|120.362
+Eahun||-10.615|123.385
+Camplong||-10.038|123.923
+Babau||-10.105|123.786
+Baa||-10.726|123.049
+Waris||-3.117|140.883
+Ubrub||-3.713|140.880
+Tanah Merah||-6.098|140.306
+Sentani||-2.569|140.513
+Sengge||-3.447|140.775
+Genyem||-2.579|140.149
+Depapre||-2.487|140.371
+Demta||-2.359|140.147
+Arso||-2.903|140.766
+Mungkid||-7.593|110.219
+Gambarsari||-7.531|109.201
+Klapagada||-7.623|109.149
+Rejanegara||-7.685|109.038
+Karangbadar Kidul||-7.706|109.031
+Lueng Putu||5.257|96.056
+Kuala Tuha||4.059|96.245
+Kebayakan||4.641|96.854
+Simpang Tiga Redelong||4.722|96.874
+Pandan||1.684|98.822
+Tangantangancut||3.688|96.890
+Jambi Baru||2.779|97.889
+Drien Rampak||4.311|95.958
+Angkup||4.622|96.723
+Aek Kanopan||2.570|99.653
+Onolimbu||0.995|97.497
+Kaburon||-6.287|106.127
+Bahoi||2.362|125.373
+Tutuyan||0.765|124.614
+Lolayan||0.646|124.307
+Tanggunggunung||-8.219|111.876
+Kromengan||-8.130|112.491
+Menden||-7.247|111.455
+Ngraho||-7.171|111.497
+Pengkok||-7.167|111.610
+Sambopinggir||-7.022|112.479
+Darungan Lor||-8.044|113.234
+Pohgending Kawan||-8.436|115.143
+Basa||-8.474|115.168
+Amahusu||-3.725|128.147
+Watulumbung||-7.005|111.512
+Duda||-8.442|115.487
+Wonotirto||-8.225|112.154
+Sukorambi||-8.157|113.665
+Patrang||-8.145|113.720
+Kloncing||-8.185|113.727
+Pacarkeling||-7.258|112.758
+Semarapura||-8.535|115.402
+Songgon||-8.235|114.204
+Tirtopuro||-8.181|114.357
+Olehsari||-8.216|114.319
+Krajan Satu||-8.207|114.356
+Sukamulia||-8.629|116.513
+Aikmel||-8.568|116.531
+Ulakan||-8.498|115.513
+Abang||-8.387|115.601
+Subagan||-8.450|115.606
+Pauhambar||-0.655|100.213
+Sungaisarik||-0.574|100.225
+Kampungladang||-0.542|100.170
+Kotatua||-0.345|100.362
+Guguk||-0.139|100.553
+Salimpaung||-0.352|100.549
+Sungayang||-0.408|100.597
+Simabur||-0.464|100.528
+Rambatan||-0.492|100.545
+Gunung Talang||-0.906|100.627
+Kumanis||-0.550|100.831
+Kototujuh||-0.636|100.889
+Sirukam||-0.887|100.760
+Tanjung Mas||-0.497|100.773
+Banjar Mandung||-8.518|115.092
+Tambolaka||-9.428|119.238
+Ndona||-8.834|121.686
+Wolowona||-8.832|121.677
+Maurole||-8.511|121.802
+Mantang||-8.616|116.314
+Sumberrejo||-8.187|113.072
+Rowokangkung||-8.194|113.330
+Sebaren||-8.237|113.349
+Kebonsari||-8.211|113.170
+Kebonan||-8.216|113.228
+Sulahan||-8.421|115.348
+Karang Daye||-8.745|116.241
+Naru||-8.572|118.993
+Donggo||-8.425|118.595
+Tawali||-8.341|118.915
+Tangratte||-3.050|119.764
+Totumbang||-3.078|119.921
+Nggongi||-10.194|120.234
+Malahar||-9.949|120.072
+Tempurejo||-8.299|113.679
+Kalianyar Selatan||-8.015|113.829
+Busungbiu||-8.257|114.967
+Sikur||-8.633|116.446
+Terara||-8.641|116.411
+Janapria||-8.695|116.401
+Kabukarudi||-9.725|119.360
+Allu||-3.425|118.991
+Petoosang||-3.428|118.991
+Iteng||-8.812|120.422
+Detung||-8.664|122.216
+Onan Ganjang Satu||2.159|98.630
+Anyar||-8.230|116.425
+Kotawaikabubak||-9.638|119.423
+Welamosa||-8.606|121.718
+Aelande||-8.596|121.725
+Ritapiret||-8.672|122.175
+Talibura||-8.525|122.525
+Boru||-8.525|122.711
+Dajan Tangluk||-8.646|115.239
+Karyadharma||-8.704|115.219
+Jabajero||-8.728|115.175
+Cempa Pasar||-3.749|119.584
+Pringgabaya||-8.557|116.632
+Pekutatan||-8.421|114.823
+Lokokrangan||-8.255|116.259
+Manola||-9.564|119.201
+Werang||-8.649|120.011
+Waelengga||-8.826|120.807
+Mataloko||-8.821|121.063
+Toroloji||-8.358|120.169
+Sambelia||-8.379|116.687
+Bentengjawa||-8.457|120.572
+Waipare||-8.637|122.279
+Tamanan||-8.072|111.903
+Harapankarya||-3.989|119.644
+Belajen||-3.324|119.824
+Kamalaputi||-9.648|120.263
+Soa||-8.698|121.036
+Mbay||-8.561|121.272
+Senggapi||-8.298|120.462
+Detusoko||-8.717|121.761
+Bandaragung||-5.292|105.693
+Gadingrejo||-5.372|105.062
+Palas||-5.652|105.680
+Sidorejo||-5.585|105.524
+Penengahan||-5.771|105.697
+Kedondong||-5.463|105.001
+Mulyosari||-7.507|108.786
+Harian||2.556|98.662
+Tigarunggu||2.897|98.723
+Sipintuangin||2.813|98.790
+Sarimatondang||2.864|98.915
+Pane Tongah||2.906|98.972
+Cigeulis||-6.588|105.692
+Warungbanten||-6.833|106.329
+Polos||-6.700|105.649
+Pasanggrahan||-6.605|105.904
+Panimbang||-6.494|105.796
+Sukacai||-6.349|105.867
+Gardutanjak||-6.313|106.101
+Kopibera||-6.155|105.873
+Sajir||-6.507|106.086
+Pasirgeleng||-6.803|106.013
+Sumandang||-6.507|106.329
+Buniasih||-7.423|106.723
+Cisiih||-6.907|106.191
+Sinarjaya||-7.305|106.835
+Sukarama||-7.374|106.982
+Kertajadi||-7.488|107.347
+Puncaktugu||-7.205|106.834
+Sindangratu||-7.465|107.672
+Cibungur||-7.291|107.532
+Sukoharjo Satu||-5.301|104.983
+Kuripan||-5.035|103.764
+Kalirejo||-5.226|104.961
+Pulaupanggung||-5.318|104.742
+Kota Ternate||0.783|127.367
+Gudang||-7.307|107.797
+Kebonkai||-7.503|107.967
+Parabon||-7.535|107.921
+Cibitung||-7.483|107.923
+Pakuwon||-7.215|107.904
+Bunisari||-7.072|107.961
+Pasirluhur||-7.104|107.955
+Gununglimbangan||-7.102|107.984
+Tanjungjaya||-7.388|108.121
+Arjasari||-7.337|108.101
+Sukamaju Kidul||-7.283|108.187
+Argasari||-7.325|108.206
+Nagarasari||-7.300|108.221
+Kahuripan||-7.347|108.228
+Sindangtamu||-7.143|108.148
+Jamanis||-7.189|108.184
+Cibongas||-7.659|108.272
+Ciriri||-7.409|108.359
+Cigugur||-7.635|108.420
+Limusnunggal||-7.504|108.402
+Hegarsari||-7.386|108.539
+Ngulakan||-6.776|111.225
+Bantengan||-6.660|111.063
+Cipadung Timur||-7.359|108.541
+Rembang||-6.707|111.350
+Sidowayah Kidul||-6.720|111.347
+Pananjung||-7.683|108.650
+Bangkle||-6.971|111.431
+Sinargalih||-7.357|108.638
+Jetis||-6.912|111.626
+Jamong||-6.802|111.855
+Latsari||-6.893|112.046
+Gedongombo||-6.909|112.065
+Bejagung Kidul||-6.920|112.064
+Bakung||-8.259|112.073
+Banjaranyar||-6.901|112.154
+Solokuro||-6.933|112.356
+Prupuh||-6.913|112.458
+Gupakan||-7.000|112.509
+Sukorejo||-8.247|111.380
+Tempursari||-8.286|112.979
+Dawang||-8.035|111.415
+Krajan A Wonorejo||-8.286|113.382
+Sumberan||-8.343|113.606
+Bangsalsari||-8.203|113.535
+Pasirpanjang||1.126|103.350
+Tebing||1.032|103.421
+Sekotong Tengah||-8.778|116.049
+Tlogowungu||-6.707|111.014
+Lakbok||-7.404|108.657
+Dibee||-7.000|112.390
+Glagahwero||-8.177|113.619
+Siliragung||-8.557|114.112
+Prigi||-8.272|111.715
+Sumbergedong||-8.053|111.708
+Bendo||-8.095|111.744
+Larangan||-7.129|113.547
+Woja||-8.637|118.354
+Pucanglaban||-8.263|112.015
+Muaradua||-4.118|103.612
+Bara Datu||-4.744|104.496
+Oganlima||-4.867|104.703
+Umbulan Kapiak||-4.834|104.529
+Ledeunu||-10.606|121.611
+Loboae||-10.505|121.828
+Bolou||-10.498|121.973
+Pragaan||-7.111|113.660
+Batutua||-10.859|122.984
+Busalangga||-10.804|123.004
+Likioen||-10.748|123.045
+Momanalu||-10.663|123.141
+Talango||-7.063|113.951
+Batakte||-10.256|123.557
+Uitao||-10.191|123.407
+Oebobo||-10.168|123.599
+Tarus||-10.133|123.688
+Takari||-9.973|124.047
+Neonmat||-9.876|124.332
+Siso||-9.872|124.221
+Oekamusa||-9.875|124.306
+Polen||-9.687|124.480
+Oeekam||-9.709|124.589
+Eban||-9.554|124.324
+Panite||-10.070|124.228
+Kuanfatu||-10.024|124.448
+Kie||-9.845|124.548
+Oinlasi||-9.850|124.574
+Ayotupas||-9.697|124.708
+Biudukfoho||-9.607|124.740
+Maritaing||-8.291|125.124
+Kemang||-8.166|124.755
+Mainang||-8.283|124.625
+Apui||-8.273|124.723
+Moru||-8.257|124.516
+Kampungraja||-8.216|124.517
+Wairiang||-8.192|123.819
+Watugolok||-8.438|123.473
+Waiwadan||-8.276|123.093
+Senadan||-8.386|123.258
+Loang||-8.471|123.285
+Klubagolit||-8.298|123.228
+Baniona||-8.400|123.085
+Menanga||-8.436|123.087
+Ritaebang||-8.531|122.884
+Data Dian||2.017|115.259
+Samalantan||0.793|109.197
+Rundeng||2.686|97.835
+Rantau Prapat||2.332|100.052
+Waiklibang||-8.175|122.895
+Uwa||-8.297|121.726
+Rambangaru||-9.450|120.052
+Ngalu||-10.145|120.708
+Mandarahan||-1.796|100.829
+Rantau Ambacang||-1.398|101.919
+Siulak Deras Mudik||-1.895|101.300
+Senayan||-8.613|116.850
+Negeriagung||-3.767|103.652
+Waghete||-4.039|136.275
+Eci||-6.124|139.154
+Getentiri||-6.589|140.346
+Muting||-7.308|140.558
+Mindiptana||-5.864|140.693
+Warmare||-1.114|133.936
+Kebar||-0.847|133.146
+Bomomani||-4.066|135.818
+Merdey||-1.590|133.295
+Bofuer||-3.011|133.763
+Topo||-3.540|135.537
+Homeyo||-3.663|136.469
+Kumopa||-3.822|136.509
+Moanemani||-3.968|136.112
+Bilogai||-3.718|136.668
+Beoga||-3.840|137.167
+Trimuris||-1.958|137.837
+Arbais||-1.739|138.404
+Samanente||-2.199|138.880
+Guay||-2.503|139.810
+Banda||-3.180|140.942
+Wurigelebur||-3.763|138.809
+Karubaga||-3.699|138.458
+Sawoi||-2.625|140.336
+Kota Agung||-5.503|104.645
+Pulosari||-7.009|108.017
+Kokop||-6.942|113.030
+Bontang Baru||0.119|117.487
+Wasior||-2.642|134.488
+Pulau Punjung||-0.959|101.500
+Teluk Pinang||-0.182|103.359
+Suak Bakung||3.006|97.365
+Paya Dapur||3.210|97.418
+Labuhan Bajau||2.401|96.455
+Luan Balu||2.526|96.332
+Lauke||2.584|96.041
+Kuala Baru||2.247|97.787
+Rimo||2.359|97.961
+Danauparis||2.411|98.085
+Pulo Batal||2.225|97.234
+Pulopaya||2.873|97.652
+Pulo Ie||3.282|97.355
+Terbangan||3.215|97.272
+Samadua||3.336|97.131
+Meukek||3.476|97.062
+Peuleumat||3.527|97.031
+Kota Trieng||3.598|96.962
+Mersak||3.514|97.382
+Seupakat||3.643|97.463
+Bambol||3.450|97.880
+Lawesigalagala Timur||3.332|97.942
+Ngkan||3.402|97.669
+Idi Rayeuk||4.930|97.791
+Idi Cut||4.978|97.732
+Bagok||4.947|97.665
+Beusa Seberang||4.874|97.857
+Buket Teukuh||4.809|97.659
+Seuneubok Bayu||4.878|97.575
+Simpang Ulim||5.122|97.562
+Kota Binjai||5.047|97.609
+Luthu||5.314|95.403
+Indrapuri||5.477|95.417
+Angan||5.606|95.391
+Lampuuk||5.571|95.390
+Sibreh||5.519|95.373
+Mata Ie||5.528|95.335
+Keumala||5.249|95.924
+Geuleumpangminyeuk||5.250|96.029
+Rusip||4.668|96.610
+Kute Panang||4.651|96.734
+Kemil||4.621|96.757
+Pegasing||4.577|96.776
+Kuala Bintang||4.575|96.963
+Jagongjeget||4.387|96.793
+Banda Layung||4.242|96.097
+Keudee Aron||4.215|96.179
+Pantai Ceuremen||4.369|96.196
+Uleeglee||5.191|96.349
+Jumpangdua||5.197|96.784
+Cot Baroh||5.216|96.841
+Adil Makmur||5.198|96.870
+Juli||5.108|96.711
+Alue Glumpang||5.079|96.765
+Blang Ara||4.282|96.371
+Beutong Ateuh||4.251|96.437
+Alue Bilie||4.005|96.560
+Suka Makmue||4.003|96.618
+Blang Mane||5.017|96.772
+Kalde Panga||4.556|95.715
+Lageun||4.694|95.530
+Blang Dalam||4.896|95.620
+Kajeung||4.514|96.132
+Peukanbada||5.536|95.228
+Geumpang||4.829|96.161
+Mane||4.938|96.006
+Tiro||5.192|95.937
+Lampoih||5.318|95.986
+Caloue||5.315|95.971
+Matangkuli||5.032|97.284
+Matangpayang||5.126|97.249
+Seunudon||5.209|97.449
+Bulahblangaro||5.086|96.853
+Babah Rot||3.929|96.689
+Suek||3.775|96.818
+Kutapanjang||4.038|97.237
+Sangir||3.886|97.528
+Sungai Iyu||4.405|98.132
+Karangbaru||4.306|98.027
+Sungi Liput||4.207|98.013
+Tenggulun||3.991|98.007
+Pulau Tiga||4.127|97.878
+Simpang Teritit||4.697|96.857
+Ulee Gle||5.203|96.327
+Trienggadeng||5.240|96.202
+Pante Raja||5.245|96.146
+Lambaro||5.556|95.344
+Pasir Panjang||2.675|98.001
+Lawepakam||3.304|97.968
+Kuala Baru Sungai||2.408|97.740
+Kotabahagia||3.819|96.766
+Blangpulo||5.207|97.077
+Sarulla||1.786|99.114
+Long Peso||2.690|116.785
+Long Beluah||2.760|117.089
+Long Bang||2.848|116.905
+Sungai Nyamuk||4.144|117.911
+Binalawan||4.092|117.773
+Long Layu||3.610|115.700
+Sungaiboh||1.639|115.233
+Long Loreh||3.168|116.470
+Sekatak Bengara||3.088|117.213
+Tanjung Palas||2.830|117.343
+Kerangagung||3.001|117.217
+Kayan Hulu||3.826|115.867
+Pasarujungbatu||1.036|99.948
+Panyabungan||1.932|99.691
+Sipoholon||2.065|98.947
+Sampuran||2.008|98.967
+Sumbul||2.741|98.397
+Pulau Temiang||-1.225|102.242
+Handilenam||-0.824|117.249
+Palaran||-0.571|117.196
+Batusopang||-1.824|115.913
+Awayan||-2.462|115.654
+Matangai||-2.583|114.373
+Jenamas||-2.446|114.908
+Danaupanggang||-2.408|115.040
+Telagaselaba||-2.383|115.314
+Sungaiturak||-2.353|115.387
+Pasararba||-2.259|115.317
+Tanta||-2.228|115.452
+Tambarangan||-3.004|115.132
+Tapintengah||-2.956|115.037
+Margasarihilir||-2.827|115.007
+Angkimang||-2.734|115.310
+Pasingkan||-2.686|115.210
+Pendawanbaru||-2.530|115.242
+Sungaitatas||-2.835|114.489
+Barimba||-2.942|114.443
+Anjirserapat||-3.039|114.385
+Basarang||-2.964|114.299
+Anjirmuara||-3.197|114.567
+Sungaigampa||-3.085|114.700
+Sungaipuntik||-3.169|114.683
+Sungaitabuk||-3.247|114.771
+Gambut||-3.396|114.675
+Astambul||-3.370|114.914
+Kurau||-3.566|114.579
+Bakau||-2.410|116.239
+Pudi||-2.888|116.344
+Putatbasiun||-2.421|115.529
+Mungkuruyam||-2.267|115.576
+Halong||-2.258|115.651
+Manunggulama||-2.514|116.166
+Binawara||-3.485|115.795
+Lontar||-3.975|116.070
+Allealle||-3.912|116.304
+Telagalangsat||-2.791|115.564
+Juai||-2.304|115.562
+Mapurujaya||-4.675|136.830
+Woha||-8.618|118.648
+Kuala Pembuang||-3.392|112.550
+Doom||-0.887|131.236
+Aifat||-1.166|132.501
+Masohi||-3.298|128.969
+Waipia||-3.188|128.903
+Petani||0.329|128.653
+Buli||0.685|128.291
+Basiong||0.773|127.375
+Malifud||0.364|127.423
+Guruafin||0.101|127.434
+Dufa-Dufa||-0.462|127.150
+Tungoo||0.747|124.261
+Teritip||-1.833|105.370
+Terentang||-0.382|109.621
+Batuampar||-0.739|109.525
+Kenyau||-0.895|110.504
+Pontianak Barat||-0.019|109.319
+Barikin||-2.680|115.325
+Loklaga||-2.712|115.373
+Senayang||0.037|104.654
+Matak||3.348|106.291
+Sabang Mawang Barat||3.633|108.113
+Cemaga||3.783|108.365
+Harapan Jaya||3.875|108.303
+Mangupura||-8.544|115.170
+Tigaraksa||-6.228|106.514
+Tubei||-3.119|102.200
+Karang Tinggi||-3.750|102.422
+Pulau Pramuka||-5.746|106.614
+Suwawa||0.532|123.147
+Siulak||-1.947|101.334
+Ngasem||-7.806|112.041
+Sendawar||-0.236|115.695
+Bandar Seri Bentan||1.054|104.480
+Wiralaga Mulya||-3.843|105.494
+Tiakur||-8.150|127.795
+Kigamani||-3.961|135.944
+Sugapa||-3.743|137.050
+Burmeso||-2.326|138.041
+Kobakma||-3.664|139.065
+Kenyam||-4.600|138.384
+Oksibil||-4.904|140.630
+Ilaga||-3.950|137.400
+Botawa||-2.210|136.447
+Sumohai||-4.689|139.355
+Elelim||-3.759|139.708
+Ullong||-1.371|133.913
+Aimas||-0.957|131.335
+Fef||-0.809|132.432
+Sigi Biromaru||-0.950|119.918
+Buranga||-4.801|122.983
+Laworo||-4.783|122.525
+Tuapejat||-2.028|99.589
+Arosuka||-0.952|100.621
+Padang Aro||-1.527|101.264
+Lotu||1.430|97.354
+Labungkari||-5.263|122.551
+Jembrana Subdistrict||-8.315|114.576
+Patipi Pasir||-2.712|132.128
+Kramongmongga||-2.760|132.381
+Onimsari||-2.867|132.992
+Weriagar||-2.271|132.891
+Moskona Barat||-1.630|132.956
+Meyado||-1.907|133.152
+Jagiro||-1.822|133.047
+Kucir||-1.979|133.407
+Masyeta||-1.550|133.239
+Biscoop||-1.591|133.299

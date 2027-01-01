@@ -1,0 +1,21 @@
+Dubai||25.077|55.309
+Sharjah||25.337|55.412
+Abu Dhabi||24.451|54.397
+Ajman City||25.402|55.479
+Ras Al Khaimah City||25.790|55.943
+Musaffah||24.359|54.483
+Al Fujairah City||25.116|56.341
+Khalifah A City||24.426|54.605
+Reef Al Fujairah City||25.145|56.248
+Bani Yas City||24.310|54.629
+Zayed City||23.654|53.705
+Umm Al Quwain City||25.565|55.555
+Al Shamkhah City||24.393|54.708
+Al Ain City||24.192|55.761
+Khawr Fakkān||25.331|56.342
+Dibba Al-Fujairah||25.592|56.262
+Dibba Al-Hisn||25.620|56.273
+Adh Dhayd||25.288|55.882
+Ar Ruways||24.110|52.731
+Muzayri‘||23.144|53.788
+Murbaḩ||25.276|56.363

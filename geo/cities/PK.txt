@@ -1,0 +1,438 @@
+Karachi||24.861|67.010
+Lahore||31.558|74.351
+Faisalabad||31.416|73.090
+Rawalpindi||33.597|73.048
+Multan||30.197|71.478
+Hyderabad||25.392|68.374
+Gujranwala||32.156|74.187
+Peshawar||34.008|71.578
+Rahim Yar Khan||28.420|70.303
+Quetta||30.184|67.001
+Muzaffarābād||34.370|73.471
+Battagram||34.677|73.023
+Kotli||33.518|73.902
+Islamabad||33.721|73.043
+Bahawalpur||29.398|71.675
+Sargodha||32.086|72.674
+Sialkot||32.493|74.531
+Sukkur||27.703|68.859
+Larkana||27.559|68.212
+Shekhupura||31.713|73.986
+Bhimbar||32.975|74.078
+Jhang Sadr||31.270|72.317
+Gujrat||32.574|74.075
+Mardan||34.198|72.050
+Malir Cantonment||24.943|67.206
+Kasur||31.119|74.450
+Mingora||34.779|72.363
+Dera Ghazi Khan||30.046|70.640
+Sahiwal||30.666|73.102
+Nawabshah||26.239|68.404
+Okara||30.810|73.452
+Mirpur Khas||25.528|69.013
+Chiniot||31.721|72.978
+Shahkot||31.571|73.485
+Kamoke||31.975|74.223
+Saddiqabad||28.309|70.127
+Būrewāla||30.167|72.650
+Jacobabad||28.282|68.438
+Muzaffargarh||30.073|71.194
+Muridke||31.803|74.258
+Shikarpur||27.956|68.638
+Hafizabad||32.071|73.688
+Kohat||33.582|71.449
+Tordher||33.990|72.286
+Jhelum||32.934|73.731
+Khanpur||28.647|70.657
+Khuzdar||27.812|66.611
+Dadu||26.730|67.777
+Gojra||31.149|72.683
+Mandi Bahauddin||32.587|73.491
+Tando Allahyar||25.460|68.717
+Daska Kalan||32.324|74.350
+Pakpattan||30.343|73.389
+Bahawalnagar||30.551|73.391
+Tando Adam||25.768|68.662
+Khairpur Mir’s||27.529|68.759
+New Mirpur||33.148|73.752
+Chishtian||29.797|72.858
+Abbottabad||34.146|73.212
+Jaranwala||31.333|73.419
+Ahmadpur East||29.143|71.258
+Vihari||30.044|72.356
+Kamalia||30.727|72.646
+Kot Addu||30.469|70.967
+Khushāb||32.297|72.353
+Wazirabad||32.443|74.120
+Dera Ismail Khan||31.831|70.902
+Chakwal||32.933|72.854
+Swabi||34.120|72.470
+Lodhran||29.534|71.632
+Nowshera Cantonment||33.998|71.998
+Charsadda||34.148|71.741
+Jalalpur Jattan||32.641|74.206
+Mianwali||32.578|71.528
+Chaman||30.918|66.453
+Kandhkot||28.246|69.180
+Hasilpur||29.692|72.546
+Arifwala||30.291|73.066
+Mianke Mor||31.202|73.949
+Attock City||33.767|72.360
+Chichawatni||30.530|72.692
+Bhakkar||31.627|71.065
+Kharian||32.816|73.887
+Layyah||30.961|70.939
+Kambar||27.588|68.001
+Moro||26.663|68.000
+Mian Channun||30.441|72.357
+Turbat||26.001|63.048
+Shahdad Kot||27.847|67.907
+Bhalwal||32.266|72.898
+Dipalpur||30.670|73.653
+Badin||24.656|68.837
+Pano Aqil||27.856|69.111
+Kotri||25.366|68.308
+Tando Muhammad Khan||25.124|68.537
+Harunabad||29.612|73.138
+Pattoki||31.020|73.853
+Chenab Nagar||31.755|72.914
+Kahror Pakka||29.624|71.914
+Gujar Khan||33.254|73.304
+Kot Malik Barkhurdar||30.204|66.987
+Chuchar-kana Mandi||31.750|73.800
+Toba Tek Singh||30.971|72.483
+Narowal||32.102|74.873
+Shorkot||31.910|70.878
+Shahdadpur||25.925|68.623
+Shabqadar||34.216|71.555
+Mansehra||34.330|73.197
+Shujaabad||29.881|71.293
+Haveli Lakha||30.451|73.694
+Lala Musa||32.701|73.957
+Mailsi||29.801|72.174
+Shakargarh||32.264|75.160
+Ghotki||28.004|69.316
+Sibi||29.543|67.877
+Jampur||29.642|70.595
+Sambrial||32.478|74.353
+Sanghar||26.047|68.949
+Hujra Shah Muqim||30.742|73.823
+Kabirwala||30.405|71.863
+Chunian||30.966|73.979
+Sangla Hill||31.717|73.383
+Haripur||33.998|72.935
+Nankana Sahib||31.450|73.707
+Pasrur||32.263|74.663
+Gwadar||25.122|62.325
+Rajanpur||29.104|70.330
+Rohri||27.692|68.895
+Zhob||31.341|69.449
+Matli||25.043|68.656
+Rawala Kot||33.858|73.760
+Hadali||32.640|74.569
+Mirpur Mathelo||28.021|69.549
+Bannu||32.985|70.604
+Dullewala||31.834|71.436
+Hala||25.815|68.422
+Ratodero||27.802|68.289
+Jatoi Shimali||29.518|70.845
+Jauharabad||32.290|72.282
+Bat Khela||34.618|71.972
+Kot Radha Kishan||31.171|74.101
+Kahna Nau||31.367|74.369
+Mustafābād||30.892|73.499
+Chak Thirty-one -Eleven Left||30.424|72.697
+Talagang||32.928|72.416
+Taunsa||30.704|70.651
+Thatta||24.747|67.924
+Sarai Alamgir||32.905|73.755
+Usta Muhammad||28.177|68.044
+Kamra||33.747|73.512
+Umarkot||25.363|69.742
+Basirpur||30.578|73.839
+Sehwan||26.425|67.861
+Naushahra Virkan||31.963|73.971
+Fort Abbas||29.193|72.855
+Havelian||34.053|73.160
+Khairpur||28.064|69.704
+Dinga||32.641|73.720
+Ladhewala Waraich||32.157|74.116
+New Bādāh||27.342|68.032
+Tank||32.217|70.383
+Kot Mumin||32.188|73.030
+Tandlianwala||31.034|73.133
+Chak Azam Sahu||30.752|73.028
+Loralai||30.371|68.598
+Jalalpur Pirwala||29.505|71.222
+Pabbi||34.010|71.794
+Chak Jhumra||31.568|73.183
+Renala Khurd||30.879|73.599
+Risalpur Cantonment||34.060|71.993
+Lakki||32.607|70.912
+Topi||34.070|72.621
+Hangu||33.532|71.059
+Pir Jo Goth||27.592|68.618
+Kundian||32.458|71.479
+Pir Mahal||30.767|72.435
+Khurrianwala||31.499|73.268
+Mehrabpur||28.108|68.026
+Pindi Bhattian||31.898|73.273
+Malakwal City||32.555|73.212
+Narang Mandi||31.904|74.516
+Malakwal||32.554|73.213
+Thul||28.240|68.775
+Pindi Gheb||33.241|72.265
+Zahir Pir||28.813|70.523
+Dunyapur||29.803|71.743
+Gambat||27.352|68.522
+Kashmor||28.433|69.584
+Alipur||29.382|70.911
+Naudero||27.667|68.361
+Pasni||25.263|63.469
+Sukheke Mandi||31.865|73.509
+Setharja Old||27.213|68.469
+Khewra||32.649|73.011
+Mamu Kanjan||30.830|72.799
+Sharqpur Sharif||31.461|74.101
+Digri||25.157|69.111
+Bhera||32.482|72.909
+Sakrand||26.138|68.274
+Tando Jam||25.428|68.529
+Raiwind||31.249|74.215
+Lalian||31.825|72.801
+Khairpur Tamewah||29.581|72.238
+Kharan||28.585|65.415
+Mehar||27.180|67.821
+Khangah Dogran||31.833|73.622
+Khairpur Nathan Shah||27.091|67.735
+Upper Dir||35.207|71.877
+Ghauspur||28.139|69.082
+Tangi||34.301|71.652
+Utmanzai||34.188|71.763
+Thal||35.478|72.244
+Minchianabad||30.164|73.569
+Garh Maharaja||30.834|71.905
+Jahanian Shah||31.805|72.277
+Mastung||29.800|66.846
+Mananwala||31.588|73.689
+Fazilpur||32.176|75.066
+Talamba||30.527|72.241
+Kunjah||32.530|73.975
+Jhawarian||32.362|72.623
+Nasirabad||27.381|67.916
+Nushki||29.552|66.023
+Sīta Road||27.033|67.850
+Dijkot||31.217|72.996
+Sillanwali||31.825|72.541
+Kandiaro||27.059|68.210
+Zaida||34.059|72.467
+Kunri||25.179|69.566
+Kalat||29.027|66.594
+Daud Khel||32.875|71.571
+Mitha Tiwana||32.245|72.106
+Hazro City||33.910|72.492
+Dunga Bunga||29.750|73.243
+Aman Garh||34.006|71.930
+Karor||31.225|70.952
+Kot Diji||27.342|68.708
+Kalur Kot||32.155|71.266
+Murree||33.908|73.390
+Faqirwali||29.468|73.035
+Ahmadpur Sial||30.678|71.743
+Phalia||32.431|73.579
+Yazman||29.121|71.745
+Raja Jang||31.221|74.255
+Chak Five Hundred Seventy-five||31.545|73.829
+Pishin||30.582|66.994
+Chak One Hundred Twenty Nine Left||30.429|73.045
+Chawinda||32.344|74.705
+Ubauro||28.164|69.731
+Mithi||24.737|69.797
+Akora||34.003|72.126
+Zafarwal||32.345|74.900
+Kot Samaba||28.552|70.468
+Eminabad||32.042|74.260
+Kahuta||33.592|73.387
+Ranipur||27.287|68.506
+Kulachi||31.931|70.460
+Khanpur Mahar||27.841|69.413
+Hingorja||27.211|68.416
+Naukot||24.858|69.402
+Pind Dadan Khan||32.587|73.045
+Kanganpur||30.765|74.123
+Faruka||31.886|72.414
+Kotli Loharan||32.589|74.495
+Shahpur Chakar||26.154|68.650
+Talhar||24.885|68.814
+Pad Idan||26.775|68.301
+Kot Ghulam Muhammad||32.333|74.547
+Qadirpur Ran||30.292|71.672
+Bela||26.227|66.312
+Surkhpur||32.718|74.448
+Dhoro Naro||25.505|69.571
+Khangarh||29.914|71.161
+Sarai Naurang||32.826|70.781
+Gharo||24.742|67.585
+Bhit Shah||25.806|68.491
+Matiari||25.597|68.447
+Dhanot||29.580|71.752
+Warah||27.448|67.797
+Lachi||33.383|71.337
+Baddomalhi||31.990|74.664
+Jand||33.433|72.019
+Chak Two Hundred Forty-nine Thal Development Authority||31.178|71.205
+Dera Bugti||29.036|69.158
+Tharu Shah||26.942|68.118
+Naushahro Firoz||26.840|68.123
+Dajal||29.558|70.376
+Daur||26.455|68.318
+Bhopalwala||32.430|74.364
+Paharpur||32.105|70.971
+Bhan||26.558|67.721
+Mach||29.864|67.330
+Goth Radhan||27.198|67.953
+Uthal||25.807|66.622
+Kaleke Mandi||31.976|73.600
+Jiwani||25.049|61.746
+Johi||26.692|67.614
+Chhor||25.513|69.784
+Mangla||31.893|72.382
+Bhawana||31.569|72.649
+Shahr Sultan||29.575|71.022
+Jhol||25.955|68.889
+Sodhri||32.462|74.182
+Kalabagh||32.962|71.546
+Sinjhoro||26.030|68.809
+Kamar Mushani||32.843|71.362
+Kallar Kahar||32.780|72.698
+Chuhar Jamali||24.394|67.993
+Harnoli||32.279|71.554
+Sarai Sidhu||30.595|71.970
+Choa Saidan Shah||32.720|72.986
+Dadhar||29.475|67.652
+Darya Khan||31.784|71.102
+Daira Din Panah||30.571|70.937
+Garhiyasin||27.906|68.512
+Madeji||27.753|68.452
+Dokri||27.374|68.097
+Sobhodero||27.305|68.397
+Dalbandin||28.888|64.406
+Daulatpur||26.502|67.971
+Bhag||29.042|67.824
+Rasulnagar||32.328|73.780
+Chak||27.858|68.834
+Shahpur||32.268|72.469
+Tando Bago||24.789|68.965
+Baffa||34.438|73.224
+Karak||33.116|71.094
+Garhi Khairo||28.060|67.980
+Lakhi||27.849|68.700
+Gadani||25.119|66.732
+Surab||28.493|66.260
+Rojhan||28.687|69.954
+Ormara||25.210|64.636
+Chamber||25.294|68.812
+Kalaswala||32.201|74.649
+Islamkot||24.699|70.180
+Liliani||32.204|72.951
+Bhiria||26.910|68.195
+Mirwah Gorchani||25.310|69.050
+Dhaunkal||32.406|74.137
+Daultala||33.193|73.141
+Diplo||24.467|69.581
+Kohlu||29.897|69.253
+Harnai||30.101|67.938
+Jandiala Sher Khan||31.821|73.918
+Daromehar||24.794|68.180
+Mankera||31.388|71.440
+Sanjwal||33.761|72.433
+Miro Khan||27.760|68.092
+Gilgit||35.919|74.312
+Kot Sultan||30.774|70.931
+Khadro||26.147|68.718
+Berani||25.785|68.808
+Begowala||32.438|74.268
+Tangwani||28.279|68.998
+Bozdar Wada||27.183|68.636
+Jati||24.355|68.267
+Rustam||27.967|68.804
+Darya Khan Marri||26.678|68.287
+Sohbatpur||28.520|68.543
+Doaba||33.425|70.737
+Mirpur Bhtoro||24.729|68.260
+Sann||26.040|68.138
+Samaro||25.281|69.396
+Barkhan||29.898|69.526
+Bandhi||26.588|68.302
+Karaundi||26.897|68.406
+Mirpur Sakro||24.547|67.628
+Adilpur||27.937|69.319
+Bagarji||27.754|68.759
+Goth Phulji||26.881|67.682
+Rajo Khanani||24.984|68.854
+Alik Ghund||30.490|67.522
+Dinan Bashnoian Wala||29.766|73.266
+Jām Sāhib||26.296|68.629
+Kandiari||26.916|68.522
+Kadhan||24.480|68.986
+Goth Garelo||27.435|68.076
+Nazir Town||33.306|73.483
+Khadan Khak||30.752|67.711
+Pithoro||25.511|69.378
+Duki||30.153|68.573
+Nabisar||25.067|69.643
+Kario Ghanwar||24.808|68.605
+Mehmand Chak||32.785|73.823
+Bulri||24.867|68.333
+Shingli Bala||34.679|72.985
+Miran Shah||33.001|70.071
+Alizai||33.536|70.346
+Amirabad||34.187|73.091
+Kakad Wari Dir Upper||34.998|72.073
+Cherat Cantonement||33.823|71.893
+Keti Bandar||24.144|67.451
+Tando Mitha Khan||25.996|69.203
+Wana||32.299|69.573
+Landi Kotal||34.099|71.141
+Skardu||35.298|75.634
+Barishal||36.322|74.695
+Bakhri Ahmad Khan||30.736|70.838
+Dandot RS||32.642|72.975
+Chowki Jamali||28.019|67.921
+Basti Dosa||30.788|70.869
+Kot Rajkour||32.412|74.629
+Keshupur||32.260|72.500
+Ashanagro Koto||34.108|72.245
+Khandowa||32.743|72.735
+Moza Shahwala||30.806|70.849
+Shinpokh||34.330|71.179
+Noorabad||34.252|71.967
+Ziarat||30.382|67.726
+Timargara||34.827|71.844
+Saidu Sharif||34.747|72.356
+Qila Saifullah||30.701|68.360
+Qila Abdullah||30.728|66.661
+Patan||35.110|73.008
+Parachinar||33.900|70.100
+Panjgur||26.972|64.095
+Nowshera||34.016|71.981
+Musa Khel Bazar||30.859|69.822
+Malakand||34.566|71.930
+Khanewal||30.302|71.932
+Dera Allahyar||28.374|68.351
+Jamshoro||25.436|68.280
+Gandava||28.613|67.486
+Gakuch||36.177|73.764
+Daggar||34.511|72.484
+Chitral||35.852|71.786
+Chilas||35.413|74.104
+Bagh||33.981|73.776
+Awaran||26.457|65.231
+Aliabad||36.307|74.615
+Jhang City||31.306|72.326
+Dera Murad Jamali||28.547|68.223
+Alpurai||34.920|72.633
+Eidgah||35.347|74.856
+Dasu||35.292|73.291
+Athmuqam||34.572|73.897
+Hattian Bala||34.169|73.743

@@ -1,0 +1,4104 @@
+London||51.509|-0.126
+Birmingham||52.481|-1.900
+Liverpool||53.411|-2.978
+Nottingham||52.954|-1.150
+Sheffield||53.383|-1.466
+Bristol||51.455|-2.597
+Glasgow||55.865|-4.258
+Leicester||52.639|-1.132
+Edinburgh||55.952|-3.196
+Leeds||53.796|-1.548
+Cardiff||51.480|-3.180
+Manchester||53.481|-2.237
+Stoke-on-Trent||53.004|-2.185
+Coventry||52.407|-1.512
+Sunderland||54.905|-1.382
+Brent||51.553|-0.302
+Birkenhead||53.393|-3.015
+Islington||51.536|-0.103
+Reading||51.456|-0.971
+Kingston upon Hull||53.745|-0.335
+Preston||53.763|-2.705
+Newport||51.588|-2.998
+Swansea||51.621|-3.943
+Bradford||53.794|-1.752
+Southend-on-Sea||51.538|0.714
+Belfast||54.597|-5.925
+Derby||52.923|-1.477
+Plymouth||50.372|-4.143
+Luton||51.880|-0.417
+Wolverhampton||52.585|-2.123
+City of Westminster||51.498|-0.136
+Southampton||50.904|-1.404
+Blackpool||53.817|-3.050
+Milton Keynes||52.042|-0.756
+Bexley||51.442|0.149
+Northampton||52.250|-0.883
+Archway||51.567|-0.134
+Norwich||52.628|1.298
+Dudley||52.500|-2.083
+Aberdeen||57.144|-2.098
+Portsmouth||50.799|-1.091
+Newcastle upon Tyne||54.973|-1.614
+Sutton||51.350|-0.200
+Swindon||51.558|-1.781
+Crawley||51.113|-0.183
+Ipswich||52.059|1.155
+Wigan||53.543|-2.637
+Croydon||51.383|-0.100
+Walsall||52.585|-1.984
+Mansfield||53.133|-1.200
+Oxford||51.752|-1.256
+Warrington||53.393|-2.580
+Slough||51.509|-0.595
+Bournemouth||50.720|-1.879
+Peterborough||52.574|-0.248
+Cambridge||52.200|0.117
+Doncaster||53.523|-1.131
+York||53.958|-1.083
+Poole||50.714|-1.985
+Gloucester||51.866|-2.243
+Burnley||53.800|-2.233
+Huddersfield||53.649|-1.784
+Telford||52.677|-2.449
+Dundee||56.469|-2.975
+Blackburn||53.750|-2.483
+Basildon||51.568|0.458
+Middlesbrough||54.576|-1.235
+Bolton||53.583|-2.433
+Stockport||53.410|-2.158
+Brighton||50.828|-0.139
+West Bromwich||52.519|-1.994
+Grimsby||53.565|-0.076
+Hastings||50.855|0.573
+High Wycombe||51.629|-0.749
+Watford||51.655|-0.396
+Saint Peters||51.367|1.417
+Burton upon Trent||52.807|-1.643
+Colchester||51.889|0.904
+Eastbourne||50.769|0.285
+Exeter||50.724|-3.528
+Rotherham||53.430|-1.357
+Cheltenham||51.900|-2.080
+Lincoln||53.227|-0.538
+Chesterfield||53.250|-1.417
+Chelmsford||51.736|0.470
+Mendip||51.237|-2.627
+Dagenham||51.550|0.167
+Basingstoke||51.262|-1.087
+Maidstone||51.267|0.517
+Sutton Coldfield||52.567|-1.817
+Bedford||52.135|-0.466
+Oldham||53.541|-2.118
+Enfield Town||51.651|-0.085
+Woking||51.319|-0.559
+St Helens||53.450|-2.733
+Worcester||52.189|-2.220
+Gillingham||51.389|0.549
+Becontree||51.553|0.129
+Worthing||50.818|-0.375
+Rochdale||53.618|-2.155
+Solihull||52.414|-1.781
+Royal Leamington Spa||52.285|-1.520
+Romford||51.575|0.186
+Bath||51.375|-2.362
+Harlow||51.777|0.112
+Nuneaton||52.523|-1.465
+High Peak||53.368|-1.845
+Darlington||54.524|-1.550
+Southport||53.646|-3.010
+Chester||53.191|-2.892
+Stevenage||51.902|-0.203
+Wembley||51.552|-0.297
+Grays||51.476|0.325
+Harrogate||53.991|-1.537
+Hartlepool||54.686|-1.210
+Londonderry County Borough||54.997|-7.309
+Cannock||52.690|-2.031
+Hemel Hempstead||51.754|-0.450
+St Albans||51.750|-0.333
+Redditch||52.306|-1.946
+South Shields||54.999|-1.432
+Derry||54.998|-7.309
+Weston-super-Mare||51.346|-2.977
+Halifax||53.717|-1.850
+Beckenham||51.409|-0.025
+Tamworth||52.634|-1.696
+Scunthorpe||53.579|-0.654
+Stockton-on-Tees||54.568|-1.319
+Wakefield||53.683|-1.498
+Carlisle||54.895|-2.938
+Gateshead||54.962|-1.602
+Lisburn||54.523|-6.035
+Fylde||53.833|-2.917
+Paisley||55.832|-4.433
+Bracknell||51.414|-0.751
+Newcastle under Lyme||53.000|-2.233
+Battersea||51.475|-0.155
+Crewe||53.098|-2.442
+Chatham||51.379|0.528
+Hove||50.831|-0.167
+Aylesbury||51.817|-0.815
+East Kilbride||55.764|-4.177
+Canary Wharf||51.505|-0.021
+Rugby||52.371|-1.264
+Salford||53.488|-2.290
+Purley||51.337|-0.112
+Guildford||51.235|-0.574
+Shrewsbury||52.710|-2.752
+Peckham||51.474|-0.070
+Barnsley||53.550|-1.483
+Lowestoft||52.475|1.752
+Gosport||50.795|-1.129
+Southall||51.509|-0.371
+Stafford||52.805|-2.116
+Royal Tunbridge Wells||51.133|0.263
+Ellesmere Port||53.279|-2.901
+Rossendale||53.685|-2.277
+Folkestone||51.082|1.167
+Brixton||51.466|-0.107
+Hounslow||51.468|-0.361
+Wrexham||53.047|-2.991
+Torquay||50.462|-3.525
+Maidenhead||51.523|-0.720
+Kingswood||51.453|-2.508
+Taunton||51.015|-3.103
+Waterlooville||50.881|-1.030
+Macclesfield||53.260|-2.126
+Bognor Regis||50.782|-0.680
+Newtownabbey||54.660|-5.909
+Kettering||52.398|-0.726
+Buckley||53.167|-3.083
+Great Yarmouth||52.608|1.731
+Runcorn||53.342|-2.731
+Ashford||51.146|0.874
+Tonypandy||51.622|-3.455
+Scarborough||54.280|-0.404
+Widnes||53.362|-2.734
+Aldershot||51.248|-0.764
+Bury||53.600|-2.300
+Barking||51.533|0.083
+Castleford||53.726|-1.363
+Hereford||52.057|-2.715
+Bangor||54.653|-5.669
+Stroud||51.750|-2.200
+Margate||51.381|1.386
+Chelsea||51.488|-0.169
+Loughborough||52.767|-1.200
+Welwyn Garden City||51.802|-0.207
+Farnborough||51.294|-0.756
+Rhondda||51.659|-3.449
+Craigavon||54.447|-6.387
+Wallasey||53.423|-3.065
+Littlehampton||50.811|-0.541
+Bridgend||51.506|-3.577
+Bootle||53.467|-3.017
+Weymouth||50.614|-2.460
+Fareham||50.852|-1.179
+Morley||53.740|-1.599
+Cheshunt||51.700|-0.030
+Kidderminster||52.388|-2.250
+Corby||52.496|-0.689
+Dartford||51.447|0.214
+Castlereagh||54.574|-5.885
+Dewsbury||53.691|-1.629
+Livingston||55.903|-3.523
+Stourbridge||52.456|-2.143
+Sale||53.425|-2.324
+Halesowen||52.449|-2.049
+Canterbury||51.279|1.080
+South Croydon||51.362|-0.094
+Huyton||53.411|-2.839
+Barry||51.400|-3.284
+Gravesend||51.442|0.371
+Eastleigh||50.967|-1.350
+Acton||51.509|-0.276
+Washington||54.900|-1.517
+Braintree||51.878|0.553
+Hamilton||55.767|-4.033
+Brentwood||51.621|0.306
+Esher||51.370|-0.367
+Crosby||53.478|-3.033
+Reigate||51.237|-0.206
+Dunstable||51.886|-0.523
+Morecambe||54.068|-2.861
+Cumbernauld||55.947|-3.991
+Redhill||51.240|-0.170
+Horsham||51.063|-0.328
+Staines||51.431|-0.506
+Batley||53.703|-1.634
+Wellingborough||52.303|-0.694
+Clacton-on-Sea||51.790|1.156
+Dunfermline||56.072|-3.459
+Bletchley||51.993|-0.735
+Keighley||53.868|-1.907
+Hayes||51.516|-0.423
+Paignton||50.436|-3.568
+Llanelli||51.682|-4.162
+Kirkcaldy||56.117|-3.160
+Bromsgrove||52.336|-2.060
+Sittingbourne||51.341|0.733
+South Benfleet||51.553|0.560
+Banbury||52.063|-1.342
+West Bridgford||52.930|-1.125
+Mitcham||51.403|-0.168
+Morden||51.398|-0.198
+Cwmbran||51.654|-3.023
+Long Eaton||52.899|-1.271
+Durham||54.777|-1.576
+Northwich||53.259|-2.520
+Ayr||55.463|-4.634
+Perth||56.395|-3.431
+Lancaster||54.046|-2.800
+Tipton||52.530|-2.068
+Inverness||57.479|-4.224
+Kilmarnock||55.612|-4.496
+Banstead||51.322|-0.207
+Neath||51.663|-3.804
+King's Lynn||52.752|0.395
+Winchester||51.065|-1.319
+Barrow in Furness||54.111|-3.228
+Yeovil||50.942|-2.632
+Middleton||53.550|-2.200
+Havant||50.857|-0.986
+Carshalton||51.368|-0.168
+Hinckley||52.539|-1.376
+Salisbury||51.069|-1.796
+Pontefract||53.691|-1.313
+Coatbridge||55.862|-4.025
+Sutton in Ashfield||53.125|-1.261
+Grantham||52.911|-0.642
+Merthyr Tydfil||51.748|-3.378
+Great Sankey||53.392|-2.640
+Greenock||55.948|-4.761
+Ashton-under-Lyne||53.489|-2.099
+Leigh||53.496|-2.520
+Leatherhead||51.297|-0.334
+Letchworth Garden City||51.979|-0.227
+Newark on Trent||53.067|-0.817
+Worksop||53.302|-1.124
+Bury St Edmunds||52.246|0.711
+Kirkby||53.481|-2.892
+Wallsend||54.991|-1.534
+Redruth||50.233|-5.224
+Welling||51.462|0.108
+Christchurch||50.736|-1.781
+Andover||51.211|-1.494
+Stretford||53.450|-2.317
+Dover||51.126|1.313
+Hatfield||51.763|-0.224
+Altrincham||53.388|-2.348
+Coity||51.522|-3.555
+Newburn||54.988|-1.744
+Boston||52.976|-0.027
+Holloway||51.552|-0.125
+Lytham St Annes||53.743|-2.997
+Bridgwater||51.128|-3.004
+Urmston||53.449|-2.354
+Wokingham||51.411|-0.836
+Swadlincote||52.774|-1.557
+Trowbridge||51.319|-2.209
+Prescot||53.429|-2.800
+Bexhill-on-Sea||50.850|0.471
+Bloxwich||52.618|-2.004
+Ewell||51.349|-0.249
+North Shields||55.016|-1.449
+Glenrothes||56.195|-3.173
+Skelmersdale||53.550|-2.773
+Fleet||51.283|-0.833
+Abingdon||51.671|-1.283
+Tonbridge||51.195|0.274
+Ramsgate||51.336|1.418
+Ilkeston||52.971|-1.310
+Coalville||52.722|-1.370
+Canvey Island||51.522|0.581
+Surbiton||51.391|-0.298
+Whitley Bay||55.040|-1.447
+Greenford||51.529|-0.355
+Arnold||53.000|-1.133
+Houghton-Le-Spring||54.840|-1.464
+Bishops Stortford||51.871|0.159
+Leyland||53.698|-2.688
+Rushden||52.289|-0.602
+Leighton Buzzard||51.917|-0.658
+Yeadon||53.864|-1.687
+Blyth||55.127|-1.509
+Eccles||53.483|-2.333
+Redcar||54.617|-1.060
+Airdrie||55.866|-3.980
+Peterlee||54.760|-1.336
+Farnham||51.214|-0.801
+Chester-le-Street||54.859|-1.574
+Great Malvern||52.112|-2.325
+Herne Bay||51.373|1.129
+Wilmslow||53.328|-2.231
+Newton Abbot||50.529|-3.612
+Stirling||56.119|-3.937
+Mangotsfield||51.488|-2.504
+Billericay||51.629|0.420
+Chipping Sodbury||51.538|-2.394
+Hitchin||51.949|-0.285
+Walkden||53.517|-2.400
+Tyldesley||53.514|-2.468
+Chippenham||51.460|-2.125
+Billingham||54.589|-1.290
+Pontypool||51.701|-3.044
+Accrington||53.754|-2.359
+Falkirk||56.002|-3.785
+Briton Ferry||51.631|-3.819
+Hoddesdon||51.761|-0.011
+Bridlington||54.083|-0.192
+Bentley||53.533|-1.150
+Exmouth||50.617|-3.402
+Yate||51.541|-2.418
+Felling||54.953|-1.572
+Colwyn Bay||53.295|-3.727
+Radcliffe||53.562|-2.325
+Totton||50.919|-1.490
+Chorley||53.650|-2.617
+Bicester||51.900|-1.154
+Haywards Heath||50.998|-0.103
+Irvine||55.619|-4.655
+Wigston Magna||52.581|-1.092
+Wednesfield||52.596|-2.085
+Strood||51.393|0.477
+Windsor||51.483|-0.600
+Dumfries||55.070|-3.611
+Glossop||53.443|-1.949
+Cramlington||55.087|-1.586
+Pudsey||53.795|-1.661
+Ebbw Vale||51.777|-3.208
+Newbury||51.401|-1.325
+Wickford||51.611|0.523
+Washwood Heath||52.501|-1.827
+Lichfield||52.682|-1.825
+Brighouse||53.703|-1.784
+Darwen||53.698|-2.465
+Wisbech||52.666|0.159
+Aston||52.500|-1.883
+Borehamwood||51.655|-0.278
+Prestwich||53.533|-2.283
+Motherwell||55.789|-3.992
+Cleethorpes||53.560|-0.032
+Lower Earley||51.427|-0.920
+Shirley||52.411|-1.820
+Deeside||53.201|-3.038
+Falmouth||50.154|-5.071
+Hyde||53.451|-2.079
+Chichester||50.837|-0.780
+Barnstaple||51.080|-4.058
+Spalding||52.787|-0.151
+Rutherglen||55.829|-4.214
+Thornton-Cleveleys||53.874|-3.022
+Aberdare||51.714|-3.449
+Caerphilly||51.575|-3.218
+Ruislip||51.573|-0.423
+Saint Neots||52.217|-0.267
+Burgess Hill||50.958|-0.133
+Beverley||53.846|-0.423
+Deal||51.223|1.404
+Wishaw||55.767|-3.917
+Pontypridd||51.602|-3.342
+Winsford||53.191|-2.524
+Harpenden||51.817|-0.357
+Rayleigh||51.586|0.605
+Whitstable||51.361|1.026
+Camberley||51.337|-0.743
+Barnet||51.650|-0.200
+Bedworth||52.479|-1.469
+Heswall||53.327|-3.096
+Hucknall||53.033|-1.200
+Egham||51.432|-0.552
+Sevenoaks||51.273|0.189
+Kidsgrove||53.087|-2.238
+Newtownards||54.592|-5.691
+Didcot||51.609|-1.242
+Nelson||53.833|-2.200
+Burntwood||52.681|-1.928
+Carrickfergus||54.716|-5.806
+Felixstowe||51.964|1.351
+Kendal||54.327|-2.748
+Consett||54.854|-1.832
+Witney||51.784|-1.485
+Ashton in Makerfield||53.483|-2.650
+Cheadle Hulme||53.376|-2.190
+Ballymena||54.864|-6.276
+Stanford-le-Hope||51.523|0.434
+Bideford||51.017|-4.208
+Rochester||51.388|0.505
+Shipley||53.833|-1.767
+Heywood||53.592|-2.219
+Brierley Hill||52.482|-2.121
+Stratford-upon-Avon||52.192|-1.707
+Sunbury-on-Thames||51.404|-0.418
+Newry||54.178|-6.337
+Ashington||55.177|-1.564
+Cambuslang||55.810|-4.161
+Kirkby in Ashfield||53.100|-1.244
+Willenhall||52.585|-2.059
+Burngreave||53.393|-1.458
+Denton||53.457|-2.118
+Cleckheaton||53.724|-1.713
+Bearsden||55.915|-4.333
+Jarrow||54.980|-1.484
+Melton Mowbray||52.766|-0.887
+Workington||54.642|-3.544
+Epsom||51.331|-0.270
+Haverhill||52.082|0.439
+Maghull||53.516|-2.941
+Clydebank||55.901|-4.406
+Acocks Green||52.450|-1.817
+East Grinstead||51.124|-0.006
+Flint||53.245|-3.132
+Westhoughton||53.549|-2.525
+Frome||51.228|-2.322
+Congleton||53.163|-2.213
+Camden Town||51.541|-0.143
+Ryde||50.730|-1.162
+Bishop Auckland||54.656|-1.677
+Northolt||51.549|-0.368
+Newton Aycliffe||54.618|-1.572
+Rhyl||53.319|-3.492
+Hertford||51.796|-0.079
+Staveley||53.267|-1.350
+Coleraine||55.133|-6.667
+Farnworth||53.550|-2.400
+Crowthorne||51.370|-0.792
+Hawarden||53.185|-3.026
+Bramhall||53.358|-2.165
+Coulsdon||51.320|-0.141
+Bartley Green||52.435|-1.997
+Hornchurch||51.557|0.217
+St Austell||50.343|-4.774
+Rhosllanerchrugog||53.010|-3.058
+Fleetwood||53.925|-3.011
+Witham||51.800|0.640
+Blackheath||51.465|0.008
+Pitsea||51.564|0.509
+Whitehaven||54.549|-3.584
+Skegness||53.144|0.336
+Selby||53.783|-1.067
+Thetford||52.417|0.750
+Newton Mearns||55.773|-4.333
+Vale of Leven||55.971|-4.579
+Wednesbury||52.551|-2.024
+Feltham||51.446|-0.414
+Thatcham||51.404|-1.260
+Hindley||53.533|-2.583
+Plymstock||50.360|-4.090
+Ormskirk||53.567|-2.882
+Warwick||52.283|-1.583
+Rugeley||52.759|-1.937
+Golborne||53.477|-2.597
+Gosforth||55.000|-1.617
+Huntingdon||52.330|-0.187
+Daventry||52.257|-1.161
+Droitwich||52.267|-2.150
+New Malden||51.401|-0.262
+New Milton||50.756|-1.666
+Ammanford||51.793|-3.988
+Portishead||51.482|-2.770
+Droylsden||53.480|-2.145
+Arbroath||56.563|-2.587
+Musselburgh||55.942|-3.050
+Evesham||52.092|-1.949
+Whitefield||53.550|-2.300
+Lofthouse||53.729|-1.497
+Penarth||51.439|-3.173
+Bishopbriggs||55.907|-4.219
+Belper||53.023|-1.481
+Formby||53.558|-3.070
+Burnham-on-Sea||51.239|-2.998
+Broadstairs||51.359|1.439
+Oadby||52.606|-1.084
+Heanor||53.014|-1.354
+Chapeltown||53.465|-1.472
+Truro||50.265|-5.054
+Elgin||57.649|-3.318
+Litherland||53.470|-2.998
+Market Harborough||52.478|-0.921
+Royton||53.565|-2.123
+Walton-on-Thames||51.387|-0.413
+Wellington||52.700|-2.517
+Woodford Green||51.609|0.023
+Stalybridge||53.484|-2.059
+Godalming||51.186|-0.615
+Potters Bar||51.694|-0.178
+Seaford||50.771|0.103
+Alfreton||53.098|-1.384
+Camborne||50.213|-5.297
+Kenilworth||52.350|-1.583
+Seaham||54.839|-1.346
+Thornaby-on-Tees||54.533|-1.300
+Sudbury||52.039|0.731
+Rawtenstall||53.701|-2.284
+Retford||53.322|-0.943
+Renfrew||55.872|-4.393
+Portadown||54.423|-6.444
+Heavitree||50.720|-3.496
+Berkhamsted||51.760|-0.565
+Stanley||54.868|-1.698
+Swanley||51.397|0.173
+Newton-le-Willows||53.450|-2.600
+Rottingdean||50.810|-0.059
+Amersham||51.667|-0.617
+Hadley Wood||51.667|-0.170
+Ossett||53.680|-1.580
+Maldon||51.731|0.675
+Buxton||53.257|-1.910
+Horley||51.174|-0.159
+Cowes||50.763|-1.298
+Dronfield||53.302|-1.475
+Ripley||53.033|-1.400
+Bathgate||55.902|-3.644
+Omagh||54.600|-7.300
+March||52.551|0.088
+Stowmarket||52.189|0.998
+Clevedon||51.442|-2.858
+Maesteg||51.609|-3.658
+Guiseley||53.876|-1.712
+Bordon||51.114|-0.862
+Caterham||51.282|-0.079
+Gainsborough||53.383|-0.767
+Goole||53.703|-0.877
+Harwich||51.942|1.284
+East Dereham||52.683|0.933
+Bellshill||55.817|-4.017
+Chesham||51.700|-0.600
+Gerrards Cross||51.586|-0.555
+Crowborough||51.061|0.163
+Stamford||52.650|-0.483
+Stourport-on-Severn||52.340|-2.280
+Gorseinon||51.669|-4.042
+Failsworth||53.505|-2.166
+Nailsea||51.432|-2.758
+Isleworth||51.475|-0.342
+Risca||51.608|-3.101
+Alloa||56.116|-3.790
+Newmarket||52.245|0.404
+Bingley||53.849|-1.839
+Brownhills||52.633|-1.933
+Yateley||51.343|-0.830
+Hythe||50.860|-1.402
+Newquay||50.416|-5.073
+Sandown||50.652|-1.161
+Atherton||53.524|-2.494
+Colne||53.857|-2.169
+Orkney||58.985|-2.960
+Chalfont Saint Peter||51.609|-0.556
+Ampthill||52.027|-0.496
+Swinton||53.500|-2.350
+Portslade||50.843|-0.216
+Kingswinford||52.498|-2.169
+Chislehurst||51.417|0.069
+Bowthorpe||52.639|1.219
+Kempston Hardwick||52.090|-0.499
+Hailsham||50.862|0.258
+Dumbarton||55.944|-4.571
+Poulton-le-Fylde||53.833|-2.983
+Brough||53.729|-0.572
+Leek||53.104|-2.022
+Kempston||52.116|-0.500
+Penzance||50.119|-5.537
+Dinnington||53.367|-1.200
+Faversham||51.315|0.889
+Tewkesbury||51.992|-2.160
+Antrim||54.700|-6.200
+Kirkintilloch||55.939|-4.153
+Earl Shilton||52.577|-1.315
+Tiverton||50.902|-3.492
+Adwick le Street||53.571|-1.185
+Weybridge||51.372|-0.460
+South Ockendon||51.508|0.283
+Irlam||53.443|-2.423
+Chessington||51.362|-0.304
+Melksham||51.373|-2.140
+Horsforth||53.843|-1.638
+Clydach||51.683|-3.900
+Dukinfield||53.475|-2.088
+Great Wyrley||52.663|-2.011
+Yarm||54.504|-1.358
+Shoreham-by-Sea||50.834|-0.274
+Pinner||51.594|-0.382
+Ely||52.400|0.262
+Hook||51.368|-0.306
+South Elmsall||53.597|-1.280
+Hebburn||54.973|-1.515
+Mirfield||53.673|-1.696
+Emsworth||50.848|-0.937
+Aberystwyth||52.415|-4.083
+Oswestry||52.862|-3.055
+Prestatyn||53.337|-3.408
+Horwich||53.601|-2.550
+Lancing||50.829|-0.322
+Rawmarsh||53.461|-1.344
+Eastwood||53.000|-1.300
+Peacehaven||50.793|-0.007
+West Molesey||51.400|-0.380
+East Molesey||51.399|-0.349
+Southsea||50.792|-1.086
+Wantage||51.588|-1.426
+Isle of Lewis||58.219|-6.388
+Uckfield||50.969|0.096
+Peterhead||57.505|-1.784
+Larne||54.850|-5.817
+Mansfield Woodhouse||53.165|-1.194
+Grove||51.610|-1.422
+Hadleigh||51.553|0.610
+Marlow||51.569|-0.774
+Marple||53.395|-2.063
+Chapel Allerton||53.829|-1.538
+Brymbo||53.067|-3.067
+Waltham Abbey||51.687|-0.004
+Devizes||51.351|-1.994
+Hampton||51.413|-0.367
+Dalserf||55.733|-3.917
+Hedge End||50.912|-1.301
+Sandbach||53.145|-2.363
+New Mills||53.366|-2.000
+Ascot||51.411|-0.675
+Abergele||53.284|-3.582
+Spennymoor||54.699|-1.602
+Dorking||51.232|-0.334
+Ramsbottom||53.648|-2.317
+Amersham on the Hill||51.675|-0.607
+Moreton||53.400|-3.117
+Biddulph||53.117|-2.176
+Bishopstoke||50.966|-1.328
+Ferndown||50.807|-1.900
+Barrhead||55.799|-4.393
+Bethnal Green||51.527|-0.061
+Ware||51.811|-0.029
+Maltby||53.417|-1.200
+Bayswater||51.511|-0.184
+Warminster||51.204|-2.179
+Teignmouth||50.546|-3.497
+Walton-on-the-Naze||51.848|1.267
+Tynemouth||55.018|-1.426
+Bushey||51.643|-0.361
+Gelligaer||51.664|-3.256
+Sleaford||52.998|-0.409
+Haydock||53.467|-2.682
+Mountsorrel||52.717|-1.150
+Lewes||50.874|0.009
+Thorne||53.611|-0.963
+Grangemouth||56.011|-3.722
+Calne||51.439|-2.006
+Nantwich||53.069|-2.521
+Wath upon Dearne||53.503|-1.346
+Romsey||50.989|-1.500
+Cirencester||51.719|-1.971
+Blantyre||55.796|-4.095
+Heysham||54.044|-2.893
+Westbury||51.260|-2.188
+Guisborough||54.535|-1.056
+Bedlington||55.131|-1.593
+Frinton-on-Sea||51.831|1.244
+Hayling Island||50.784|-0.969
+Dorchester||50.717|-2.433
+Northallerton||54.339|-1.432
+Longfield||51.397|0.302
+Saint Andrews||56.339|-2.799
+Rochford||51.582|0.707
+High Blantyre||55.784|-4.100
+Cobham||51.330|-0.411
+Brixham||50.394|-3.516
+Whickham||54.946|-1.676
+Alton||51.149|-0.975
+Biggleswade||52.087|-0.265
+Cowley||51.732|-1.206
+Harringay||51.582|-0.100
+Lymington||50.758|-1.544
+Kilwinning||55.653|-4.707
+Louth||53.367|-0.004
+Johnstone||55.829|-4.516
+Carterton||51.759|-1.594
+Ripon||54.136|-1.528
+Bonnyrigg||55.873|-3.105
+Hartley||51.387|0.304
+Banbridge||54.350|-6.283
+Chepstow||51.641|-2.677
+Penicuik||55.831|-3.226
+Ryton||52.617|-2.350
+Worcester Park||51.380|-0.244
+Viewpark||55.827|-4.057
+Aldridge||52.605|-1.917
+Longsight||53.458|-2.201
+Basford||52.967|-1.183
+Kippax||53.767|-1.371
+Conisbrough||53.482|-1.232
+Carmarthen||51.856|-4.305
+Hoyland Nether||53.500|-1.450
+Tadley||51.350|-1.129
+Kidlington||51.822|-1.289
+Royston||52.048|-0.024
+Bebington||53.350|-3.017
+Swanscombe||51.447|0.310
+Baildon||53.847|-1.788
+Porthcawl||51.479|-3.704
+Hale||51.229|-0.789
+Keynsham||51.414|-2.498
+Elland||53.685|-1.839
+Saltash||50.410|-4.225
+Earlsfield||51.444|-0.185
+Erskine||55.901|-4.450
+Wombwell||53.522|-1.397
+South Hayling||50.788|-0.977
+Blackwood||51.668|-3.208
+Llandudno||53.325|-3.831
+Broxburn||55.934|-3.471
+Neston||51.412|-2.201
+Hazel Grove||53.383|-2.117
+Darton||53.587|-1.527
+Orpington||51.375|0.098
+Saffron Walden||52.023|0.242
+Haslingden||53.703|-2.324
+Port Glasgow||55.935|-4.689
+Penrith||54.666|-2.758
+Sinfin||52.882|-1.487
+Bredbury||53.417|-2.117
+Mexborough||53.494|-1.292
+Newport Pagnell||52.087|-0.722
+Larkhall||55.733|-3.967
+Cleveleys||53.877|-3.040
+Darras Hall||55.036|-1.764
+Dursley||51.681|-2.353
+Addlestone||51.371|-0.494
+Petersfield||51.005|-0.934
+Blaydon-on-Tyne||54.965|-1.714
+Matlock||53.138|-1.556
+Brynmawr||51.800|-3.183
+Bo’ness||56.017|-3.617
+Corsham||51.434|-2.184
+Wimborne Minster||50.783|-1.983
+Tredegar||51.773|-3.247
+Bromborough||53.349|-2.979
+Garforth||53.792|-1.381
+Hadley||52.700|-2.483
+Ilkley||53.924|-1.823
+Armagh||54.350|-6.667
+Clitheroe||53.867|-2.400
+Prestwick||55.483|-4.617
+Knaresborough||54.009|-1.469
+Troon||55.544|-4.663
+Thornton Heath||51.399|-0.099
+Otley||53.906|-1.694
+Abergavenny||51.821|-3.017
+Skipton||53.961|-2.017
+Bodmin||50.472|-4.724
+Ingleby Greenhow||54.450|-1.107
+Haverfordwest||51.802|-4.969
+Clayton-le-Woods||53.697|-2.668
+Enniskillen||54.346|-7.641
+Prenton||53.368|-3.055
+Llantrisant||51.540|-3.374
+Canford Heath||50.751|-1.969
+Morpeth||55.169|-1.689
+Llantwit Major||51.411|-3.486
+Mildenhall||52.344|0.511
+Pinxton||53.091|-1.318
+Poynton||53.350|-2.117
+Didsbury||53.417|-2.231
+West Wickham||51.367|-0.017
+Stone||52.906|-2.154
+Bishops Cleeve||51.947|-2.063
+Strabane||54.824|-7.469
+Featherstone||52.645|-2.093
+Fallowfield||53.440|-2.216
+Ringwood||50.845|-1.789
+Hawick||55.423|-2.787
+Ryhope||54.871|-1.370
+Dundonald||54.592|-5.798
+Forfar||56.644|-2.890
+Bourne||52.767|-0.383
+Hockley||52.500|-1.917
+Beccles||52.459|1.565
+Littleborough||53.644|-2.096
+Knottingley||53.708|-1.256
+Beaconsfield||51.612|-0.647
+Bridport||50.734|-2.758
+Helensburgh||56.006|-4.726
+Burnage||53.433|-2.200
+Pyle||51.517|-3.700
+Rosyth||56.037|-3.438
+Haslemere||51.090|-0.708
+Middlewich||53.193|-2.444
+Milford Haven||51.713|-5.034
+Market Deeping||52.677|-0.316
+Wetherby||53.928|-1.387
+Kirk Sandall||53.562|-1.069
+The Boldons||54.943|-1.453
+Stoke Gifford||51.517|-2.541
+Biggin Hill||51.313|0.034
+Wombourn||52.533|-2.183
+Shepshed||52.766|-1.290
+Blacon||53.208|-2.925
+Ashtead||51.309|-0.300
+Chafford Hundred||51.489|0.294
+Oxted||51.257|-0.006
+Bargoed||51.683|-3.233
+Carluke||55.736|-3.830
+Verwood||50.876|-1.870
+Alsager||53.096|-2.306
+Linlithgow||55.976|-3.604
+Broxbourne||51.747|-0.019
+Churchdown||51.877|-2.171
+Berwick-Upon-Tweed||55.769|-2.005
+Streetly||52.583|-1.883
+Bolton upon Dearne||53.517|-1.317
+Newhaven||50.797|0.055
+Whitby||54.488|-0.615
+Rustington||50.810|-0.507
+Knutsford||53.303|-2.375
+Fraserburgh||57.687|-2.018
+Mayfield||55.872|-3.039
+Milngavie||55.941|-4.323
+Holywood||54.639|-5.825
+Hetton-Le-Hole||54.817|-1.450
+Uttoxeter||52.898|-1.865
+Driffield||54.006|-0.445
+Chard||50.873|-2.966
+Stocksbridge||53.482|-1.594
+Milnrow||53.611|-2.113
+Bacup||53.703|-2.201
+Brackley||52.033|-1.150
+Chelmsley Wood||52.478|-1.738
+Broadfield||51.097|-0.207
+Abbey Wood||51.487|0.107
+Flitwick||52.003|-0.495
+Limavady||55.050|-6.951
+Cinderford||51.824|-2.499
+Street||51.125|-2.740
+Armthorpe||53.535|-1.053
+Buckingham||52.000|-0.988
+Cheetham Hill||53.499|-2.238
+Smethwick||52.493|-1.967
+Saltcoats||55.636|-4.786
+Longton||52.983|-2.133
+Inverurie||57.284|-2.377
+Whittlesey||52.558|-0.130
+Frimley||51.317|-0.745
+Hurstpierpoint||50.934|-0.180
+Dalkeith||55.893|-3.068
+Eaton Socon||52.218|-0.289
+Portland||50.567|-2.445
+Galashiels||55.615|-2.807
+Bridgnorth||52.537|-2.420
+Sidmouth||50.691|-3.240
+Mablethorpe||53.341|0.261
+Hartshill||52.548|-1.522
+North Walsham||52.821|1.387
+Brixton Hill||51.452|-0.123
+Grange Hill||51.612|0.086
+Harold Wood||51.595|0.233
+Ashby-de-la-Zouch||52.746|-1.473
+Treharris||51.665|-3.307
+Henlow||52.030|-0.286
+Tavistock||50.549|-4.144
+Helston||50.103|-5.270
+West Drayton||51.500|-0.467
+Prudhoe||54.962|-1.852
+Giffnock||55.804|-4.295
+Elm Park||51.550|0.201
+Rickmansworth||51.639|-0.477
+Purfleet||51.484|0.242
+Minehead||51.205|-3.483
+Sheerness||51.440|0.763
+Dungannon||54.503|-6.767
+Tring||51.795|-0.658
+Chorleywood||51.655|-0.514
+Kirkham||53.782|-2.872
+Halstead||51.945|0.639
+Cudworth||53.571|-1.416
+Haxby||54.014|-1.071
+Barnham||50.831|-0.638
+Montrose||56.717|-2.467
+Ivybridge||50.390|-3.919
+Tranent||55.944|-2.954
+Catterick Garrison||54.377|-1.722
+Market Drayton||52.905|-2.490
+Armadale||55.883|-3.700
+Bolsover||53.228|-1.292
+Cross Hills||53.906|-1.985
+Tilbury||51.462|0.359
+Charlton Kings||51.884|-2.042
+Blandford Forum||50.861|-2.162
+Todmorden||53.714|-2.097
+Thornbury||51.609|-2.520
+Codsall||52.630|-2.201
+Sandy||52.129|-0.289
+Liversedge||53.705|-1.693
+Lymm||53.381|-2.478
+Westhill||57.153|-2.280
+Belsize Park||51.548|-0.172
+Bishopsworth||51.415|-2.621
+Heckmondwike||53.706|-1.677
+Syston||52.683|-1.067
+Henley-on-Thames||51.533|-0.900
+Honiton||50.800|-3.189
+Great Harwood||53.785|-2.409
+Cowdenbeath||56.112|-3.344
+Holyhead||53.306|-4.632
+Carnoustie||56.503|-2.705
+Cheadle||52.983|-1.983
+Hexham||54.970|-2.104
+Caldicot||51.587|-2.757
+Stonehaven||56.964|-2.212
+Crumpsall||53.518|-2.244
+Kingsteignton||50.550|-3.583
+Newtown||52.517|-3.300
+Ulverston||54.196|-3.096
+Rastrick||53.692|-1.788
+Wells||51.208|-2.649
+Largs||55.796|-4.863
+Padiham||53.802|-2.315
+Thame||51.748|-0.976
+Little Lever||53.563|-2.378
+Dawlish||50.581|-3.466
+Cheam||51.362|-0.220
+Kimberley||52.983|-1.267
+Royal Wootton Bassett||51.542|-1.905
+Atherstone||52.575|-1.547
+Mountain Ash||51.684|-3.380
+Woodbridge||52.093|1.320
+Ince-in-Makerfield||53.533|-2.617
+Ilfracombe||51.209|-4.113
+Methil||56.185|-3.022
+Cranleigh||51.142|-0.484
+Cookstown||54.643|-6.746
+Barton upon Humber||53.689|-0.444
+Timperley||53.400|-2.333
+Kesgrave||52.062|1.236
+Great Bookham||51.279|-0.374
+Belvedere||51.491|0.151
+Penistone||53.526|-1.630
+Abertillery||51.730|-3.134
+Leominster||52.226|-2.745
+Codicote||51.851|-0.237
+Ardrossan||55.650|-4.807
+Oakham||52.667|-0.733
+Beighton||53.333|-1.333
+Shirebrook||53.203|-1.213
+Downham Market||52.607|0.384
+Rainhill||53.416|-2.766
+Oldbury||52.500|-2.017
+Knowle||52.383|-1.733
+Shefford||52.039|-0.334
+Pelsall||52.629|-1.967
+Immingham||53.614|-0.216
+Brentford||51.486|-0.308
+Buckhurst Hill||51.624|0.033
+Diss||52.377|1.109
+Desborough||52.442|-0.821
+Harrow on the Hill||51.571|-0.334
+Ross on Wye||51.917|-2.567
+West End of London||51.514|-0.155
+Gourock||55.962|-4.818
+Chertsey||51.388|-0.508
+Selsey||50.735|-0.790
+Attleborough||52.518|1.016
+Ludlow||52.374|-2.713
+Stranraer||54.902|-5.027
+Downpatrick||54.328|-5.715
+Abbots Langley||51.706|-0.418
+Whitburn||55.867|-3.683
+Midsomer Norton||51.286|-2.486
+Swanage||50.608|-1.957
+Barnoldswick||53.917|-2.187
+Annfield Plain||54.857|-1.738
+Sidcup||51.426|0.104
+Coleford||51.795|-2.614
+Shepton Mallet||51.190|-2.547
+Hedon||53.740|-0.197
+Chigwell||51.620|0.076
+Wallingford||51.600|-1.125
+Chatteris||52.456|0.052
+Epping||51.698|0.111
+Brierfield||53.825|-2.234
+Broadstone||50.757|-1.994
+Yatton||51.388|-2.824
+Cosham||50.847|-1.063
+Horbury||53.661|-1.560
+Ystalyfera||51.767|-3.781
+Little Hulton||53.533|-2.417
+Snodland||51.330|0.443
+Blackley||53.518|-2.214
+Ponteland||55.050|-1.745
+Kearsley||53.533|-2.383
+Boughton||53.200|-0.983
+Abercarn||51.647|-3.135
+Amesbury||51.175|-1.781
+Monmouth||51.813|-2.714
+Shepperton||51.395|-0.449
+Ellon||57.364|-2.073
+Collier Row||51.599|0.166
+Baldock||51.988|-0.188
+Aberkenfig||51.540|-3.596
+Crouch End||51.580|-0.124
+Abram||53.509|-2.593
+Mold||53.167|-3.141
+Stenhousemuir||56.027|-3.815
+Saint Leonards-on-Sea||50.856|0.545
+Kingston upon Thames||51.413|-0.297
+Waltham Cross||51.686|-0.036
+Upminster||51.556|0.256
+Glenfield||52.647|-1.195
+Barnsbury||51.541|-0.117
+Cockington||50.463|-3.557
+Castle Vale||52.519|-1.797
+Bradwell||52.574|1.700
+Shildon||54.630|-1.643
+St Ives||50.209|-5.487
+Thirsk||54.233|-1.344
+Sowerby Bridge||53.709|-1.909
+Mossley||53.515|-2.035
+Watton||52.567|0.833
+Lutterworth||52.456|-1.202
+Forres||57.610|-3.621
+Nairn||57.581|-3.880
+Kilsyth||55.976|-4.059
+Soham||52.335|0.337
+Edgware||51.613|-0.275
+Greasby||53.373|-3.123
+Birchington-on-Sea||51.376|1.305
+Erith||51.483|0.175
+Dalgety Bay||56.035|-3.350
+Ferryhill||54.683|-1.550
+Westergate||50.840|-0.671
+Warsop||53.214|-1.151
+Pembroke Dock||51.692|-4.940
+Caernarfon||53.141|-4.270
+Kirby Muxloe||52.630|-1.228
+Whitchurch||52.967|-2.683
+New Romney||50.986|0.941
+Polesworth||52.620|-1.610
+Stakeford||55.161|-1.575
+Chadwell St Mary||51.481|0.363
+Steyning||50.887|-0.328
+Killamarsh||53.324|-1.317
+Ballymoney||55.071|-6.510
+Teddington||51.422|-0.331
+Chadwell Heath||51.571|0.133
+Parkstone||50.730|-1.945
+Wivenhoe||51.856|0.958
+Brandon||54.750|-1.617
+Maryport||54.714|-3.495
+Larbert||56.022|-3.829
+Garstang||53.901|-2.774
+Braunton||51.108|-4.161
+Sherborne||50.946|-2.518
+Bulford||51.189|-1.760
+Crook||54.713|-1.750
+Prestonpans||55.959|-2.980
+Ballyclare||54.751|-5.999
+Scalby||53.767|-0.717
+Par||50.351|-4.703
+Clarkston||55.786|-4.277
+Deganwy||53.304|-3.827
+Grappenhall||53.372|-2.547
+Seaton Delaval||55.072|-1.526
+Hunstanton||52.950|0.500
+Greenhill||51.583|-0.339
+Tonyrefail||51.584|-3.430
+Shortlands||51.399|0.004
+Stevenston||55.640|-4.753
+Bradford-on-Avon||51.348|-2.251
+Cupar||56.319|-3.012
+Hemsworth||53.613|-1.354
+Liskeard||50.455|-4.465
+Comber||54.549|-5.744
+Tiptree||51.812|0.745
+Bonhill||55.979|-4.564
+Yaxley||52.518|-0.259
+Tidworth||51.231|-1.663
+Pencoed||51.524|-3.500
+Magherafelt||54.754|-6.607
+Cockermouth||54.662|-3.361
+Bingham||52.950|-0.959
+Calcot||51.441|-1.051
+Bewbush||51.103|-0.223
+Pontarddulais||51.714|-4.039
+Towcester||52.134|-0.991
+Frodsham||53.295|-2.727
+Haddington||55.956|-2.783
+Market Warsop||53.205|-1.153
+Coppull||53.625|-2.659
+Chasetown||52.672|-1.925
+Meltham Mills||53.594|-1.840
+Haughton Green||53.441|-2.098
+Wideopen||55.045|-1.622
+Queensferry||55.991|-3.398
+Leven||56.200|-3.000
+Broughton Astley||52.528|-1.218
+Hulme||53.466|-2.249
+Cumnock||55.454|-4.266
+Annan||54.988|-3.256
+Queensbury||53.767|-1.849
+Launceston||50.637|-4.360
+Caister-on-Sea||52.648|1.726
+Plympton||50.391|-4.060
+Lanark||55.674|-3.782
+Blairgowrie||56.592|-3.340
+Longdendale||53.467|-2.000
+Ledbury||52.036|-2.426
+Dunblane||56.188|-3.964
+Cromer||52.931|1.299
+Burscough||53.596|-2.840
+Lydney||51.726|-2.526
+Cowplain||50.894|-1.018
+Caerleon||51.610|-2.954
+Tullibody||56.134|-3.838
+Kiveton Park||53.341|-1.255
+Southwater||51.024|-0.352
+Raunds||52.344|-0.537
+Knaphill||51.320|-0.616
+Storrington||50.918|-0.455
+Linwood||55.848|-4.493
+Carcroft||53.583|-1.176
+Tarleton||53.680|-2.830
+Lenzie||55.928|-4.154
+Bewdley||52.376|-2.318
+Oban||56.415|-5.472
+Rhymney||51.760|-3.286
+Oakengates||52.695|-2.450
+Denbigh||53.183|-3.417
+Clayton le Moors||53.767|-2.383
+Glastonbury||51.147|-2.721
+Dunbar||56.001|-2.514
+Broadwater||50.829|-0.376
+Hornsea||53.910|-0.168
+Buckie||57.676|-2.962
+Richmond||54.404|-1.734
+Water Eaton||51.987|-0.722
+Sawbridgeworth||51.817|0.150
+Marlborough||51.420|-1.729
+Portstewart||55.181|-6.714
+Peebles||55.652|-3.189
+Ashbourne||53.017|-1.733
+New Basford||52.973|-1.166
+Pocklington||53.933|-0.781
+Burry Port||51.684|-4.247
+Fakenham||52.830|0.848
+Marske-by-the-Sea||54.591|-1.020
+Brecon||51.946|-3.389
+Darfield||53.534|-1.376
+Bedwas||51.592|-3.199
+Shotts||55.820|-3.797
+Princes Risborough||51.725|-0.831
+Humberston||53.530|-0.025
+Monifieth||56.482|-2.817
+Hayle||50.184|-5.421
+Portlethen||57.069|-2.132
+Cambourne||52.221|-0.070
+Edenbridge||51.192|0.067
+Radlett||51.686|-0.319
+Dunoon||55.950|-4.927
+Beddau||51.554|-3.358
+Alnwick||55.413|-1.706
+Enderby||52.588|-1.206
+Clayton West||53.595|-1.611
+Thorpe Hamlet||52.628|1.312
+Treorchy||51.660|-3.506
+Sheringham||52.941|1.209
+Totnes||50.431|-3.684
+Brightlingsea||51.812|1.023
+City of London||51.513|-0.092
+Maidenbower||51.108|-0.153
+Iver Heath||51.536|-0.518
+Shanklin||50.626|-1.179
+Freckleton||53.754|-2.865
+Hawkinge||51.113|1.162
+Aveley||51.500|0.252
+Warlingham||51.310|-0.058
+Adlington||53.613|-2.607
+Chalfont St Giles||51.632|-0.570
+Bircotes||53.419|-1.049
+Littleport||52.458|0.306
+Carnforth||54.132|-2.769
+Holbeach||52.804|0.014
+Silsden||53.914|-1.938
+Eaglescliffe||54.525|-1.350
+Hardingstone||52.214|-0.886
+Partington||53.419|-2.428
+Highworth||51.631|-1.711
+Euxton||53.670|-2.676
+Denny||56.023|-3.908
+Paddock Wood||51.182|0.382
+Meltham||53.593|-1.849
+Crediton||50.783|-3.650
+Ramsey||52.451|-0.109
+Freshwater||50.684|-1.526
+Dalton in Furness||54.158|-3.180
+Crewkerne||50.883|-2.796
+Easton||50.533|-2.450
+Dorridge||52.373|-1.753
+Cullompton||50.855|-3.393
+Carryduff||54.518|-5.887
+West Thurrock||51.478|0.277
+Penkridge||52.726|-2.116
+Windermere||54.381|-2.907
+Thurso||58.593|-3.526
+Great Dunmow||51.872|0.363
+Dinas Powys||51.435|-3.214
+Torpoint||50.375|-4.196
+Tottington||53.613|-2.341
+Wendover||51.762|-0.740
+Rothwell||52.417|-0.800
+Rainworth||53.119|-1.119
+West Kirby||53.373|-3.184
+Warrenpoint||54.101|-6.257
+Northam||51.033|-4.217
+Okehampton||50.738|-4.002
+Colinton||55.907|-3.256
+Pershore||52.112|-2.076
+Lossiemouth||57.721|-3.283
+Wareham||50.688|-2.111
+Histon||52.252|0.106
+Clowne||53.274|-1.264
+Burnham-on-Crouch||51.633|0.815
+Pembroke||51.675|-4.913
+Twyford||51.475|-0.860
+Longridge||53.832|-2.600
+Fazeley||52.614|-1.698
+Kilbirnie||55.751|-4.688
+Brechin||56.730|-2.657
+Banchory||57.052|-2.488
+Radcliffe on Trent||52.948|-1.039
+Irthlingborough||52.327|-0.611
+Stornoway||58.209|-6.386
+Iver||51.500|-0.500
+Stonehouse||51.750|-2.283
+Strathaven||55.677|-4.067
+Norton Canes||52.671|-1.963
+Newcastle||54.218|-5.890
+Crieff||56.373|-3.839
+Glusburn||53.900|-2.000
+North Ferriby||53.721|-0.505
+Murton||54.818|-1.390
+Sturry||51.301|1.122
+Donaghadee||54.641|-5.536
+Ushaw Moor||54.778|-1.647
+Ferndale||51.661|-3.447
+Penryn||50.168|-5.104
+Basford, Stoke-on-Trent||53.016|-2.212
+Shaftesbury||51.005|-2.193
+Sawston||52.121|0.169
+Sileby||52.733|-1.108
+Swaffham||52.648|0.686
+Wardle||53.650|-2.133
+Hirwaun||51.739|-3.510
+Kings Langley||51.714|-0.450
+Isle of Bute||55.837|-5.056
+Great Missenden||51.704|-0.708
+Lee-on-the-Solent||50.802|-1.202
+Cotgrave||52.909|-1.038
+Easington||54.785|-1.359
+Old Windsor||51.458|-0.587
+Otford||51.313|0.190
+Kirkwall||58.985|-2.959
+Wick||58.439|-3.094
+Stewarton||55.680|-4.514
+Faringdon||51.656|-1.587
+Tenterden||51.068|0.688
+Hainault||51.608|0.107
+Thrapston||52.397|-0.539
+High Barnet||51.656|-0.208
+Cove||57.100|-2.083
+West Mersea||51.778|0.919
+Lerwick||60.153|-1.144
+Barnard Castle||54.541|-1.919
+Bannockburn||56.090|-3.911
+Balsall Common||52.392|-1.650
+Duntocher||55.924|-4.415
+Bollington||53.294|-2.110
+Sacriston||54.818|-1.624
+Bude||50.824|-4.541
+Norton||54.133|-0.785
+Langley Green||51.128|-0.198
+Larkfield||51.301|0.449
+Tadworth||51.292|-0.236
+Bolton le Sands||54.096|-2.800
+Holywell||53.275|-3.229
+Old Harlow||51.784|0.134
+Alexandria||55.994|-4.586
+Alcester||52.217|-1.867
+Pickering||54.250|-0.767
+Cleator Moor||54.521|-3.516
+Billingshurst||51.023|-0.454
+Moodiesburn||55.915|-4.083
+Bursledon||50.887|-1.316
+Burton Latimer||52.364|-0.679
+Kemsing||51.306|0.229
+Calverton||53.037|-1.083
+Stotfold||52.016|-0.232
+North Baddesley||50.977|-1.445
+Hassocks||50.928|-0.166
+Horncastle||53.208|-0.117
+Lightwater||51.348|-0.671
+Brigg||53.552|-0.492
+Chalford||51.726|-2.151
+Southwell||53.078|-0.955
+Furnace Green||51.107|-0.169
+Keyworth||52.871|-1.090
+Stepps||55.889|-4.152
+Culcheth||53.451|-2.521
+Victoria||51.750|-3.200
+Brynna||51.538|-3.464
+Portrush||55.196|-6.649
+Danbury||51.716|0.582
+Sherburn in Elmet||53.795|-1.247
+North Berwick||56.058|-2.723
+Girvan||55.243|-4.856
+Willington||54.717|-1.700
+Rishton||53.768|-2.414
+Wadebridge||50.517|-4.836
+Chapel en le Frith||53.324|-1.913
+Send||51.289|-0.527
+Westgate on Sea||51.382|1.337
+Kelty||56.134|-3.387
+Lochgelly||56.128|-3.310
+Harefield||51.603|-0.485
+Southam||52.253|-1.388
+Waltham||53.517|-0.100
+Chapelhall||55.843|-3.949
+Skelton||53.725|-0.842
+Filey||54.210|-0.289
+Anstey||52.674|-1.188
+Midhurst||50.986|-0.740
+Newbridge||51.667|-3.133
+Godmanchester||52.319|-0.175
+Abertridwr||51.596|-3.268
+Currie||55.896|-3.308
+Benwell||54.973|-1.669
+Denton Holme||54.885|-2.941
+Leiston||52.206|1.578
+Stainforth||53.600|-1.033
+Tadcaster||53.883|-1.263
+Newarthill||55.815|-3.937
+Liphook||51.077|-0.803
+Olney||52.153|-0.702
+Wroughton||51.524|-1.796
+Washingborough||53.224|-0.475
+Kilkeel||54.062|-6.003
+Witley||51.150|-0.648
+Wingerworth||53.202|-1.434
+Market Weighton||53.863|-0.665
+Houston||55.869|-4.552
+Castle Donington||52.843|-1.342
+Heighington||53.212|-0.459
+Bothwell||55.803|-4.068
+Ruddington||52.893|-1.150
+Stockton Heath||53.371|-2.574
+Rainham||51.363|0.609
+Countesthorpe||52.554|-1.145
+Burntisland||56.059|-3.237
+Loanhead||55.879|-3.159
+Netley||50.876|-1.354
+East Leake||52.830|-1.181
+Gorebridge||55.846|-3.046
+Narborough||52.567|-1.200
+Malmesbury||51.582|-2.097
+West Hallam||52.971|-1.358
+Burwell||52.276|0.327
+Newbiggin-by-the-Sea||55.185|-1.515
+Blaby||52.576|-1.164
+Bishops Waltham||50.956|-1.215
+Peasedown Saint John||51.317|-2.424
+Liss||51.043|-0.892
+Shifnal||52.670|-2.372
+Tunstall||53.058|-2.211
+Higham Ferrers||52.306|-0.593
+Egremont||54.479|-3.528
+Milford||51.173|-0.650
+Bowdon||53.376|-2.365
+Haworth||53.829|-1.948
+Studley||52.270|-1.892
+Hindhead||51.114|-0.734
+Farnham Royal||51.542|-0.616
+Beith||55.749|-4.637
+East Cowes||50.758|-1.288
+Rhoose||51.388|-3.354
+Kirriemuir||56.674|-3.003
+Withernsea||53.731|0.032
+Marchwood||50.890|-1.454
+Rainford||53.502|-2.788
+Pembury||51.143|0.322
+Kingsbridge||50.285|-3.776
+Denmead||50.904|-1.067
+Rowlands Gill||54.919|-1.745
+Chipping Ongar||51.704|0.245
+Weaverham||53.260|-2.573
+Fordingbridge||50.927|-1.790
+Battle||50.917|0.484
+Boston Spa||53.904|-1.345
+Strensall||54.040|-1.035
+Amble||55.333|-1.583
+Aylsham||52.797|1.251
+Wellesbourne Mountford||52.192|-1.610
+Balerno||55.884|-3.340
+Lambeth||51.496|-0.112
+Gossops Green||51.111|-0.217
+Burley in Wharfedale||53.910|-1.758
+St Leonards||50.831|-1.844
+Abercynon||51.645|-3.327
+Millom||54.211|-3.272
+Ventnor||50.594|-1.207
+Broughton||53.163|-2.993
+Locharbriggs||55.103|-3.584
+Saltburn-by-the-Sea||54.582|-0.974
+Wales||53.341|-1.282
+Welshpool||52.660|-3.147
+Crumlin||51.678|-3.135
+Magor||51.579|-2.831
+Brundall||52.624|1.435
+Undy||51.575|-2.815
+Cottenham||52.287|0.125
+Billinge||53.498|-2.708
+Gorleston-on-Sea||52.573|1.731
+Upton||53.615|-1.287
+Wem||52.858|-2.718
+Dodworth||53.543|-1.528
+East Horsley||51.274|-0.432
+Thames Ditton||51.390|-0.339
+Great Gonerby||52.935|-0.667
+Hagley||52.426|-2.128
+Wellesbourne||52.197|-1.591
+Wigton||54.825|-3.161
+Fort William||56.816|-5.112
+Ilminster||50.927|-2.910
+Benson||51.621|-1.110
+Whitworth||53.656|-2.177
+Waterbeach||52.266|0.191
+Pontyclun||51.522|-3.391
+Kibworth Harcourt||52.544|-0.995
+Callington||50.501|-4.313
+Axminster||50.783|-2.998
+Ravenshead||53.087|-1.160
+Ballingry||56.164|-3.328
+Llanharan||51.538|-3.439
+Borrowash||52.907|-1.384
+Oundle||52.481|-0.467
+Selkirk||55.547|-2.839
+Dyce||57.205|-2.177
+Coedpoeth||53.054|-3.062
+Chipping Norton||51.941|-1.545
+Great Torrington||50.953|-4.144
+Newmains||55.785|-3.875
+Hoylake||53.390|-3.181
+Ballynahinch||54.402|-5.897
+Alness||57.696|-4.255
+Manningtree||51.945|1.061
+Brynamman||51.800|-3.867
+Elderslie||55.833|-4.486
+Four Marks||51.107|-1.049
+Cockenzie||55.968|-2.966
+Bracebridge Heath||53.196|-0.534
+Ibstock||52.686|-1.400
+East Wittering||50.770|-0.874
+Blaenavon||51.774|-3.085
+Broseley||52.613|-2.483
+Dromore||54.513|-7.459
+Audley||53.050|-2.300
+Ruskington||53.045|-0.387
+Wotton-under-Edge||51.632|-2.345
+Dunholme||53.301|-0.465
+Ingatestone||51.670|0.384
+Uddingston||55.820|-4.084
+Dartmouth||50.352|-3.579
+Holmes Chapel||53.201|-2.357
+Kelso||55.598|-2.434
+Arlesey||52.007|-0.266
+Wheatley||51.747|-1.139
+Askern||53.616|-1.152
+Ballycastle||55.204|-6.243
+Dalry||55.710|-4.722
+Halesworth||52.346|1.503
+Kilburn||53.006|-1.439
+Colnbrook||51.484|-0.521
+Wilsden||53.821|-1.860
+Hemsby||52.697|1.692
+Hethersett||52.598|1.174
+Dingwall||57.595|-4.427
+Holbeck||53.784|-1.568
+Jordanstown||54.683|-5.900
+West Kingsdown||51.343|0.261
+Chinnor||51.702|-0.912
+Tetbury||51.639|-2.162
+East Tilbury||51.481|0.417
+Ruthin||53.114|-3.318
+Yapton||50.821|-0.613
+New Stevenston||55.817|-3.974
+Shepley||53.583|-1.717
+Lyneham||51.517|-1.967
+Wincanton||51.057|-2.406
+New Alresford||51.086|-1.170
+Bagshot||51.361|-0.688
+Stansted Mountfitchet||51.900|0.200
+Pentre||51.654|-3.491
+West Clandon||51.261|-0.503
+Cookham||51.559|-0.708
+Glyn-neath||51.748|-3.618
+Creswell||53.263|-1.220
+Coalisland||54.542|-6.702
+Great Wakering||51.552|0.804
+Nailsworth||51.694|-2.220
+Brotton||54.567|-0.939
+Polmont||55.990|-3.707
+Earls Barton||52.266|-0.752
+Randalstown||54.750|-6.300
+Barrowford||53.846|-2.218
+Hoo||51.420|0.563
+Cranfield||52.069|-0.609
+Preesall||53.918|-2.966
+Pelton||54.873|-1.609
+Barnt Green||52.359|-2.007
+Shelley||53.600|-1.683
+Cwmafan||51.617|-3.762
+Kelvedon||51.840|0.706
+Bourne End||51.576|-0.713
+Neilston||55.786|-4.426
+Llandrindod Wells||52.242|-3.379
+Cardigan||52.084|-4.662
+New Ferry||53.360|-2.994
+Bovingdon||51.723|-0.537
+Bonnybridge||56.002|-3.889
+Radstock||51.289|-2.460
+Appley Bridge||53.578|-2.721
+Manston||50.950|-2.267
+Crofton||53.656|-1.430
+Long Ashton||51.430|-2.661
+Sawtry||52.440|-0.284
+Brixworth||52.329|-0.903
+Inverkeithing||56.033|-3.396
+Measham||52.706|-1.506
+Cheddar||51.275|-2.777
+Barrow upon Soar||52.752|-1.146
+Shevington||53.572|-2.693
+Edwinstowe||53.195|-1.064
+Budleigh Salterton||50.630|-3.322
+Helsby||53.274|-2.769
+Tillicoultry||56.153|-3.740
+Ryhill||53.622|-1.411
+Whaley Bridge||53.330|-1.983
+Malton||54.137|-0.800
+Wingate||54.732|-1.379
+Poringland||52.568|1.350
+Bungay||52.454|1.438
+Redbourn||51.799|-0.396
+Looe||50.358|-4.454
+South Molton||51.017|-3.833
+Hungerford||51.415|-1.516
+Blackrod||53.592|-2.580
+Holytown||55.820|-3.973
+Bayston Hill||52.675|-2.762
+Woburn Sands||52.016|-0.650
+Greenisland||54.701|-5.875
+Quorndon||52.745|-1.173
+Abercanaid||51.724|-3.366
+Turriff||57.538|-2.459
+Isle of Arran||55.581|-5.212
+West Byfleet||51.338|-0.506
+Staplehurst||51.161|0.552
+Bidford-on-Avon||52.170|-1.860
+Hengoed||51.651|-3.232
+Wirksworth||53.082|-1.574
+Shipston on Stour||52.061|-1.628
+Faifley||55.929|-4.385
+Gresford||53.085|-2.971
+East Boldon||54.945|-1.428
+Cradley Heath||52.472|-2.082
+Bridge of Allan||56.154|-3.946
+Bilston||52.566|-2.074
+Copthorne||51.139|-0.117
+Markfield||52.687|-1.275
+Tickhill||53.432|-1.109
+Barton-le-Clay||51.966|-0.427
+Rusthall||51.136|0.229
+Overcombe||50.635|-2.432
+Menai Bridge||53.228|-4.169
+Buntingford||51.946|-0.018
+Oughtibridge||53.436|-1.539
+Clerkenwell||51.524|-0.110
+Datchet||51.484|-0.579
+Cardenden||56.143|-3.257
+Kinross||56.205|-3.421
+Tankerton||51.364|1.049
+Winterton||53.655|-0.599
+Ottery St Mary||50.750|-3.267
+Fleckney||52.535|-1.046
+Shiremoor||55.035|-1.510
+Castleside||54.834|-1.878
+Paulton||51.305|-2.500
+Potton||52.129|-0.216
+Llangefni||53.256|-4.311
+Brampton||52.320|-0.220
+Bridge of Weir||55.856|-4.579
+Old Kilpatrick||55.922|-4.456
+Writtle||51.729|0.429
+Scone||56.419|-3.405
+Fauldhouse||55.827|-3.707
+Albrighton||52.636|-2.280
+Essington||52.629|-2.058
+Loftus||54.555|-0.895
+Easton-in-Gordano||51.476|-2.700
+Sonning Common||51.519|-0.978
+Campbeltown||55.426|-5.608
+Henfield||50.930|-0.271
+Grange-over-Sands||54.185|-2.925
+Rye||50.951|0.734
+Market Rasen||53.388|-0.338
+Menston||53.890|-1.744
+West Kilbride||55.690|-4.858
+Stokesley||54.470|-1.193
+Whalley||53.822|-2.407
+Maybole||55.355|-4.680
+Kingswells||57.158|-2.224
+Uppingham||52.588|-0.723
+Chorlton cum Hardy||53.435|-2.263
+Keith||57.536|-2.948
+Bethesda||53.181|-4.058
+Bovey Tracey||50.593|-3.675
+Coggeshall||51.871|0.685
+Kinvere||52.450|-2.233
+Huntly||57.447|-2.786
+Alva||56.153|-3.805
+Heacham||52.908|0.494
+Lyme Regis||50.727|-2.935
+Radyr||51.519|-3.258
+East Calder||55.892|-3.464
+Hope||53.117|-3.033
+Kingskerswell||50.499|-3.582
+Greenhithe||51.450|0.285
+Brightons||55.980|-3.716
+Tenby||51.673|-4.704
+Galston||55.601|-4.382
+Melbourn||52.081|0.015
+Duffield||52.986|-1.489
+Kintore||57.237|-2.345
+Shrivenham||51.599|-1.655
+Caergwrle||53.110|-3.038
+Grimethorpe||53.577|-1.377
+Bromham||52.145|-0.529
+Ripponden||53.674|-1.942
+Armitage||52.742|-1.883
+Eynsham||51.781|-1.375
+Eccleston||53.642|-2.722
+Dersingham||52.845|0.503
+Bishopton||55.910|-4.506
+Long Sutton||51.220|-0.943
+Auchterarder||56.296|-3.707
+Highbridge||51.217|-2.983
+Bedale||54.288|-1.592
+Kennoway||56.211|-3.049
+Sandwich||51.272|1.338
+Little Clacton||51.826|1.142
+Toddington||51.949|-0.533
+Taibach||51.583|-3.767
+Peterculter||57.099|-2.266
+Clapham||52.161|-0.495
+Netherlee||55.802|-4.273
+Cross Hands||51.793|-4.088
+Aylesford||51.304|0.479
+Winscombe||51.318|-2.832
+Langley Park||54.800|-1.670
+Rothesay||55.836|-5.055
+Winchcombe||51.954|-1.964
+Earby||53.915|-2.143
+Salfords||51.204|-0.169
+Needham Market||52.156|1.052
+Linton||52.098|0.277
+Martock||50.974|-2.767
+Great Ayton||54.491|-1.136
+Little Chalfont||51.668|-0.570
+Hartley Wintney||51.304|-0.900
+Claydon||52.107|1.111
+Donnington||51.951|-1.721
+Ratby||52.650|-1.241
+Wootton||51.174|1.179
+Harleston||52.403|1.297
+Blidworth||53.098|-1.117
+Sedgefield||54.653|-1.450
+Cuxton||51.374|0.457
+Long Stratton||52.488|1.235
+Ludgershall||51.256|-1.622
+Irchester||52.281|-0.645
+Alderley Edge||53.304|-2.238
+Winslow||51.943|-0.881
+Melbourne||52.822|-1.425
+Haddenham||51.773|-0.926
+Kings Worthy||51.089|-1.298
+Coningsby||53.106|-0.176
+Lesmahagow||55.637|-3.887
+Lakenheath||52.418|0.522
+Cranbrook||51.097|0.536
+Meopham||51.368|0.360
+Easingwold||54.120|-1.194
+Milford on Sea||50.726|-1.590
+Borough Green||51.292|0.305
+Buckhaven||56.171|-3.034
+Woodhall Spa||53.152|-0.215
+Cwmbach||51.706|-3.409
+Kessingland||52.420|1.709
+Wheathampstead||51.811|-0.294
+Newent||51.934|-2.408
+Fremington||51.070|-4.137
+Finedon||52.339|-0.650
+Crawley Down||51.121|-0.077
+Lockerbie||55.123|-3.356
+Pontycymer||51.611|-3.584
+Cuffley||51.708|-0.112
+Keswick||54.599|-3.133
+Epworth||53.526|-0.824
+Upwell||52.602|0.222
+Dalbeattie||54.933|-3.823
+Fitzwilliam||53.633|-1.377
+Culloden||57.487|-4.141
+Wimblington||52.509|0.084
+Hebden Bridge||53.741|-2.013
+Bramley||51.327|-1.059
+West End||50.927|-1.333
+Somerton||51.954|-1.276
+Saxmundham||52.215|1.488
+Aston Clinton||51.800|-0.725
+Crowland||52.676|-0.168
+Wargrave||51.501|-0.866
+New Tredegar||51.721|-3.241
+Stoke Poges||51.544|-0.589
+Newport-on-Tay||56.439|-2.937
+Steeton||53.883|-1.950
+Windlesham||51.365|-0.655
+Thornliebank||55.805|-4.317
+Stanmore||51.617|-0.317
+Kennington||51.167|0.885
+Glanamman||51.800|-3.933
+Horsford||52.702|1.240
+Boroughbridge||54.090|-1.401
+Knebworth||51.867|-0.184
+Shenley||51.691|-0.281
+Howden||53.746|-0.870
+Mauchline||55.516|-4.379
+Invergordon||57.689|-4.167
+Daresbury||53.342|-2.635
+Bromyard||52.190|-2.509
+Bawtry||53.431|-1.019
+Burton||53.267|-0.567
+Moira||54.480|-6.228
+Maghera||54.844|-6.671
+Waddington||53.167|-0.533
+Goring||51.523|-1.133
+Church||53.752|-2.391
+Pwllheli||52.890|-4.415
+Saltford||51.401|-2.459
+Castle Douglas||54.941|-3.928
+Lennoxtown||55.973|-4.200
+Stokenchurch||51.658|-0.897
+Wadhurst||51.062|0.339
+Gunnislake||50.524|-4.213
+Tumble||51.784|-4.110
+Bar Hill||52.249|0.029
+Macduff||57.670|-2.497
+Cricklade||51.641|-1.857
+Sharlston||53.670|-1.413
+Southminster||51.662|0.830
+Banff||57.665|-2.530
+Willingham||52.314|0.058
+Chudleigh||50.605|-3.600
+Newton Stewart||54.958|-4.483
+Chirk||52.936|-3.057
+Blaenau-Ffestiniog||52.995|-3.937
+Culverstone Green||51.341|0.347
+Barbican||51.520|-0.094
+Pulborough||50.958|-0.513
+Saxilby||53.267|-0.663
+Llantwit Fardre||51.555|-3.332
+Dickens Heath||52.386|-1.839
+Kilmacolm||55.895|-4.626
+Jedburgh||55.480|-2.552
+Ingoldmells||53.194|0.334
+Stalham||52.771|1.518
+Hawkhurst||51.048|0.511
+Keele||53.004|-2.287
+Hatfield Peverel||51.776|0.595
+Elmswell||52.236|0.912
+Milton of Campsie||55.961|-4.165
+Mytholmroyd||53.731|-1.983
+Bakewell||53.213|-1.675
+Hamble-le-Rice||50.860|-1.324
+Crowle||53.608|-0.833
+Lamesley||54.916|-1.609
+Tayport||56.447|-2.880
+Lingfield||51.177|-0.016
+Pinchbeck||52.813|-0.163
+Eaton Bray||51.877|-0.592
+Parbold||53.591|-2.770
+Rothley||52.709|-1.137
+Madeley||53.000|-2.333
+Marsden||53.600|-1.917
+Lydd||50.951|0.907
+Bowburn||54.739|-1.525
+Sutton Bridge||52.770|0.185
+South Cave||53.770|-0.601
+Old Basing||51.267|-1.033
+Conwy||53.281|-3.830
+Hillsborough||54.463|-6.077
+Gnosall||52.786|-2.255
+Earls Colne||51.927|0.701
+Silver End||51.847|0.624
+Darvel||55.610|-4.281
+Barlby||53.800|-1.041
+Branston||53.195|-0.475
+Marston Moretaine||52.064|-0.549
+Tenbury Wells||52.311|-2.596
+Whitwell||53.283|-1.217
+Girton||52.233|0.083
+Linthwaite||53.624|-1.850
+Blackmoorfoot||53.614|-1.856
+Kemnay||57.236|-2.444
+Theydon Bois||51.674|0.098
+Warboys||52.404|-0.079
+Heckington||52.982|-0.299
+Eglinton||55.017|-7.183
+Deanshanger||52.050|-0.887
+Holt||52.906|1.089
+Cowbridge||51.460|-3.442
+Pangbourne||51.484|-1.085
+Barton under Needwood||52.763|-1.724
+Stoney Stanton||52.548|-1.279
+Aylesham||51.225|1.202
+Haltwhistle||54.971|-2.457
+Wickham Bishops||51.778|0.668
+Tibshelf||53.144|-1.341
+Kirkburton||53.610|-1.703
+Auchinleck||55.472|-4.293
+Long Buckby||52.303|-1.081
+Cairnryan||54.971|-5.020
+Burton Joyce||52.988|-1.034
+Llanbradach||51.606|-3.230
+Burnopfield||54.906|-1.725
+Kingsbury||52.561|-1.679
+Addingham||53.945|-1.884
+Horrabridge||50.508|-4.100
+Cosby||52.551|-1.194
+Newick||50.975|0.016
+Fulbourn||52.183|0.220
+Mayland||51.680|0.767
+Bransgore||50.782|-1.738
+Harthill||55.861|-3.752
+Rhuddlan||53.292|-3.470
+Neyland||51.710|-4.952
+Forest Row||51.096|0.033
+Sible Hedingham||51.978|0.593
+Stratfield Mortimer||51.373|-1.035
+Church Stretton||52.538|-2.801
+Whitehead||54.754|-5.709
+Holton le Clay||53.505|-0.063
+Tain||57.812|-4.055
+Bembridge||50.686|-1.083
+Ellesmere||52.908|-2.898
+Southwold||52.327|1.680
+Marks Tey||51.876|0.764
+Pitstone||51.828|-0.640
+Copmanthorpe||53.914|-1.142
+Hinchley Wood||51.375|-0.338
+Settle||54.069|-2.277
+Bishopston||51.578|-4.048
+Culmore||55.050|-7.267
+Dreghorn||55.608|-4.622
+Llanfairfechan||53.258|-3.974
+Pewsey||51.339|-1.765
+Ahoghill||54.867|-6.367
+Buckfastleigh||50.481|-3.779
+Yelverton||50.493|-4.084
+Topsham||50.686|-3.467
+Metheringham||53.140|-0.404
+Kegworth||52.835|-1.280
+Spixworth||52.685|1.320
+Kirkliston||55.954|-3.403
+Watchet||51.182|-3.331
+Kilbarchan||55.836|-4.554
+Wilton||51.079|-1.862
+Banks||53.683|-2.917
+Hadston||55.294|-1.604
+Puckeridge||51.890|0.013
+Purton||51.589|-1.874
+Penyffordd||53.148|-3.046
+Loddon||52.533|1.482
+Brockenhurst||50.819|-1.573
+Queenborough||51.418|0.744
+Aberfan||51.689|-3.342
+Kirton||52.928|-0.060
+Lanchester||54.821|-1.743
+Alvechurch||52.352|-1.965
+Hinton||51.490|-2.385
+Stamford Bridge||53.989|-0.915
+Finningley||53.487|-0.991
+Somersham||52.383|0.000
+Coxhoe||54.715|-1.504
+Bilsthorpe||53.140|-1.034
+Nether Poppleton||53.988|-1.151
+Ynysybwl||51.639|-3.360
+Sturminster Newton||50.927|-2.305
+Cults||57.117|-2.167
+Cuckfield||51.011|-0.141
+Messingham||53.528|-0.654
+Moreton in Marsh||51.990|-1.703
+Wollaston||52.258|-0.670
+Chapel Saint Leonards||53.217|0.317
+King's Clipstone||53.177|-1.101
+Llangollen||52.968|-3.171
+Mid Calder||55.893|-3.480
+Alford||53.259|0.176
+Isle of Islay||55.785|-6.239
+Upper Poppleton||53.979|-1.152
+Ottershaw||51.363|-0.528
+Clackmannan||56.107|-3.751
+Shirland||53.122|-1.405
+Water Orton||52.516|-1.740
+Spilsby||53.174|0.094
+Nettleham||53.266|-0.489
+Gilberdyke||53.753|-0.739
+Eyemouth||55.871|-2.090
+Standon||52.917|-2.283
+Anstruther||56.223|-2.703
+Fishguard||51.994|-4.976
+Colden Common||50.995|-1.311
+Martham||52.705|1.636
+Overton||51.244|-1.262
+Kirkcudbright||54.838|-4.049
+Takeley||51.871|0.266
+Glemsford||52.104|0.669
+Bramhope||53.885|-1.616
+Belmont||52.043|-2.742
+Fortuneswell||50.560|-2.442
+Bloxham||52.020|-1.373
+Exminster||50.681|-3.497
+Saundersfoot||51.709|-4.702
+Burtonwood||53.429|-2.659
+Willand||50.883|-3.367
+Skellingthorpe||53.235|-0.619
+Saint Asaph||53.258|-3.445
+Bottesford||52.941|-0.801
+Ashburton||50.516|-3.756
+Prestbury||53.283|-2.150
+Saintfield||54.460|-5.831
+Llanrwst||53.140|-3.795
+Outwell||52.609|0.233
+Whyteleafe||51.308|-0.084
+Mulbarton||52.559|1.233
+Lytchett Matravers||50.758|-2.078
+Snaith||53.691|-1.029
+Westerham||51.266|0.069
+Terrington St Clement||52.758|0.297
+Bourton on the Water||51.886|-1.755
+Heaton Chapel||53.430|-2.175
+Arundel||50.854|-0.554
+Pegswood||55.179|-1.645
+Askam in Furness||54.187|-3.205
+New Marske||54.578|-1.042
+Gobowen||52.896|-3.037
+Tangmere||50.851|-0.716
+Dymchurch||51.025|0.994
+Laceby||53.541|-0.168
+Boreham||51.199|-2.166
+Fernhill Heath||52.230|-2.197
+Coundon||54.663|-1.627
+Welwyn||51.833|-0.214
+Law||55.750|-3.883
+Gamlingay||52.156|-0.193
+Little Paxton||52.250|-0.258
+Bishopthorpe||53.919|-1.099
+Fairford||51.708|-1.781
+Doddington||52.497|0.060
+Castle Cary||51.090|-2.514
+Oldmeldrum||57.335|-2.320
+Busby||55.780|-4.277
+Caol||56.837|-5.101
+West Bergholt||51.912|0.850
+Amlwch||53.410|-4.347
+Perranporth||50.344|-5.156
+Hallglen||55.986|-3.785
+Maddiston||55.974|-3.699
+Treeton||53.386|-1.352
+Ashurst||50.932|-0.324
+Pilsley||53.150|-1.367
+Desford||52.626|-1.294
+Holywell Green||53.674|-1.867
+Keady||54.250|-6.700
+Saint Columb Major||50.432|-4.943
+Drongan||55.435|-4.456
+Ringmer||50.893|0.055
+Odiham||51.254|-0.939
+Kingsclere||51.325|-1.243
+Hemingford Grey||52.318|-0.100
+Disley||53.359|-2.038
+Catterick||54.375|-1.633
+Pevensey||50.820|0.340
+Eaglesham||55.741|-4.275
+Aviemore||57.196|-3.826
+North Petherton||51.092|-3.015
+Sherburn||54.776|-1.505
+Boxgrove||50.859|-0.714
+Highley||52.449|-2.383
+Hunmanby||54.180|-0.320
+Tandragee||54.355|-6.414
+Callander||56.244|-4.216
+Caddington||51.866|-0.457
+Llanfairpwllgwyngyll||53.221|-4.203
+West Calder||55.852|-3.570
+Tywyn||52.586|-4.093
+Chopwell||54.918|-1.820
+Ruabon||52.988|-3.039
+Langford||52.055|-0.272
+Hoveton||52.715|1.411
+Swillington||53.768|-1.417
+Penparcau||52.403|-4.074
+Iwade||51.378|0.729
+Framlingham||52.221|1.342
+Cholsey||51.573|-1.154
+Congresbury||51.371|-2.810
+Lambourn||51.508|-1.531
+Dungiven||54.933|-6.917
+South Petherton||50.948|-2.807
+Langport||51.038|-2.828
+Trafford Park||53.469|-2.312
+Inverkip||55.908|-4.871
+Porthleven||50.086|-5.315
+Briston||52.854|1.059
+Birdwell||53.514|-1.479
+Marshfield||51.534|-3.073
+Leslie||56.200|-3.217
+Appleby-in-Westmorland||54.577|-2.490
+Bream||51.748|-2.577
+Denby Dale||53.572|-1.659
+Charvil||51.476|-0.886
+Newtonhill||57.033|-2.150
+Innerleithen||55.619|-3.063
+Gretna||54.994|-3.066
+Carronshore||56.031|-3.783
+Blackwell||53.117|-1.333
+Llanharry||51.514|-3.432
+Collingham||53.912|-1.412
+St Mary's Bay||51.010|0.977
+Eton||51.488|-0.609
+Ditton Hill||51.379|-0.313
+Leysdown-on-Sea||51.397|0.922
+Rendlesham||52.127|1.415
+Long Lawford||52.382|-1.307
+Knighton||52.343|-3.047
+Choppington||55.150|-1.603
+Cleland||55.802|-3.914
+Steynton||51.729|-5.017
+Bradley Cross||51.275|-2.763
+Virginia Water||51.403|-0.567
+Seghill||55.062|-1.550
+Dunnington||53.950|-0.250
+Bruton||51.112|-2.453
+Porthmadog||52.929|-4.131
+Newmilns||55.608|-4.324
+Great Glen||52.575|-1.035
+Barlborough||53.288|-1.288
+Thorngumbald||53.721|-0.172
+Lampeter||52.113|-4.080
+Chickerell||50.624|-2.503
+Trimdon||54.699|-1.429
+Beaminster||50.809|-2.739
+Upper Langwith||53.229|-1.207
+Thurston||52.252|0.807
+Cheddleton||53.069|-2.042
+Corbridge||54.974|-2.018
+Healing||53.581|-0.162
+Capel Saint Mary||52.004|1.045
+Ivinghoe||51.836|-0.630
+Navenby||53.107|-0.525
+West Wellow||50.973|-1.583
+Llanidloes||52.450|-3.540
+Laurencekirk||56.833|-2.465
+Croston||53.662|-2.775
+Brayton||53.765|-1.089
+Markyate||51.838|-0.463
+Silloth||54.869|-3.384
+Lochwinnoch||55.795|-4.630
+Chryston||55.903|-4.108
+Long Melford||52.075|0.716
+Lisnaskea||54.250|-7.450
+Anna Valley||51.193|-1.507
+Shipton under Wychwood||51.860|-1.598
+Bicknacre||51.694|0.585
+Papworth Everard||52.249|-0.118
+Bardsey||53.885|-1.445
+Eye||52.608|-0.192
+Kirton in Lindsey||53.475|-0.596
+Bugle||50.396|-4.793
+Kinghorn||56.069|-3.176
+Bluntisham||52.355|0.009
+Scotter||53.497|-0.674
+Pevensey Bay||50.812|0.349
+Over||52.317|0.017
+Pitlochry||56.705|-3.734
+Henley in Arden||52.290|-1.778
+Waringstown||54.434|-6.299
+Alrewas||52.733|-1.750
+Newbold Verdon||52.630|-1.342
+Crosshouse||55.613|-4.551
+Fallin||56.105|-3.876
+Hadlow||51.224|0.339
+Alderholt||50.912|-1.831
+New Cumnock||55.396|-4.185
+Chartham||51.256|1.018
+Cranham||51.566|0.266
+Chobham||51.348|-0.606
+Usk||51.703|-2.903
+Theale||51.437|-1.077
+Ballygowan||54.502|-5.792
+Charlbury||51.873|-1.482
+Chalgrove||51.665|-1.076
+Builth Wells||52.149|-3.405
+Castlederg||54.707|-7.593
+Saint Agnes||50.313|-5.205
+Barrow upon Humber||53.675|-0.381
+Adderbury||52.017|-1.312
+Willaston||53.295|-2.997
+Llandybie||51.820|-4.007
+Ormesby St Margaret||52.675|1.688
+Kincardine||56.069|-3.720
+Donington||52.905|-0.205
+Milborne Port||50.966|-2.462
+Kilmaurs||55.638|-4.527
+Eynsford||51.368|0.211
+Bridge of Earn||56.348|-3.406
+Mitcheldean||51.864|-2.490
+Kidwelly||51.736|-4.303
+Glenboig||55.894|-4.046
+Woodcote||52.733|-2.333
+Carnmoney||54.683|-5.950
+Danderhall||55.914|-3.111
+Menstrie||56.151|-3.855
+Ash||51.279|1.280
+Mundesley||52.878|1.430
+Kirkbymoorside||54.270|-0.932
+Bagillt||53.265|-3.166
+Dollar||56.162|-3.671
+Plains||55.880|-3.923
+Cwm||51.740|-3.180
+Clutton||51.329|-2.543
+Downton||50.994|-1.751
+Peaslake||51.192|-0.447
+Wool||50.680|-2.219
+Kelsall||53.208|-2.712
+Mintlaw||57.524|-2.001
+Lingwood||52.621|1.486
+Astwood Bank||52.260|-1.938
+Denholme||53.802|-1.895
+Fordham||52.311|0.391
+Cleobury Mortimer||52.379|-2.482
+Great Leighs||51.828|0.506
+Weedon Beck||52.230|-1.084
+Heage||53.050|-1.447
+Coven||52.656|-2.135
+Bugbrooke||52.210|-1.013
+Dolgellau||52.742|-3.886
+Teynham||51.330|0.805
+Combe Martin||51.199|-4.023
+Mere||51.089|-2.267
+Swanmore||50.944|-1.180
+Duns||55.777|-2.346
+Buckden||52.294|-0.249
+Redlynch||51.099|-2.427
+Bargeddie||55.854|-4.078
+Laurieston||55.996|-3.748
+Colyton||50.740|-3.070
+Isle Of Mull||56.447|-5.774
+Milltimber||57.104|-2.241
+Lostwithiel||50.408|-4.670
+Alveston||51.588|-2.531
+Kington||52.200|-2.017
+Eccleshall||52.858|-2.250
+Aboyne||57.075|-2.780
+Tuxford||53.230|-0.893
+Williton||51.162|-3.322
+Holsworthy||50.812|-4.354
+Cowie||56.080|-3.868
+Fenstanton||52.299|-0.067
+Kings Hill||51.274|0.402
+South Collingham||53.133|-0.767
+Feltwell||52.486|0.519
+Awsworth||52.989|-1.284
+South Cerney||51.673|-1.931
+Repton||52.840|-1.551
+Hopton on Sea||52.533|1.733
+Bosham||50.831|-0.854
+Tollesbury||51.759|0.835
+Muir of Ord||57.520|-4.459
+Stocksfield||54.940|-1.904
+Tarporley||53.159|-2.669
+Brewood||52.677|-2.174
+Kempsey||52.139|-2.218
+Barlestone||52.647|-1.370
+Little Amwell||51.783|-0.033
+Badsey||52.088|-1.899
+Eversley||51.354|-0.889
+Cullingworth||53.824|-1.897
+Craven Arms||52.443|-2.836
+Dyserth||53.300|-3.413
+Killyleagh||54.401|-5.648
+Wing||51.895|-0.720
+Fishburn||54.683|-1.436
+Netherton||52.483|-2.083
+Bovington Camp||50.698|-2.235
+Broughshane||54.893|-6.209
+Wemyss Bay||55.876|-4.889
+Dunipace||56.027|-3.915
+North Collingham||53.150|-0.750
+Etwall||52.884|-1.600
+Snettisham||52.879|0.501
+Gullane||56.037|-2.828
+Stratton||51.734|-1.980
+Saughall||53.226|-2.956
+Farnsfield||53.102|-1.033
+Wolston||52.377|-1.395
+Godstone||51.248|-0.069
+Colerne||51.438|-2.263
+Nanpean||50.369|-4.869
+Botley||50.914|-1.270
+South Hetton||54.799|-1.407
+Bampton||51.726|-1.545
+South Brent||50.427|-3.834
+East Ayton||54.255|-0.475
+Elstead||51.185|-0.705
+Moffat||55.335|-3.441
+Dormansland||51.160|0.006
+Yarnton||51.804|-1.311
+Petworth||50.987|-0.610
+Broadway||52.038|-1.861
+Redding||55.989|-3.732
+Thaxted||51.953|0.345
+Penmaenmawr||53.267|-3.933
+Gilfach Goch||51.592|-3.473
+Crossgates||56.084|-3.377
+Carron||56.026|-3.793
+Ambleside||54.433|-2.962
+Westcott||51.224|-0.372
+Portaferry||54.381|-5.546
+Balmedie||57.251|-2.062
+Roche||50.408|-4.834
+Rostrevor||54.100|-6.200
+Newmacher||57.267|-2.183
+Carfin||55.805|-3.961
+Farndon||53.050|-0.850
+Headcorn||51.170|0.624
+Timsbury||51.324|-2.479
+Wolsingham||54.731|-1.883
+Belton||53.550|-0.817
+Cullybackey||54.889|-6.347
+West Cornforth||54.703|-1.519
+Minchinhampton||51.707|-2.185
+Barnwood||51.864|-2.201
+Walton||53.223|-1.461
+Winchburgh||55.958|-3.465
+Castlewellan||54.257|-5.944
+Oakley||52.169|-0.526
+Eastry||51.246|1.308
+Renton||55.972|-4.584
+Caistor||53.497|-0.315
+East Peckham||51.212|0.386
+Colwich||52.788|-1.982
+Hemingbrough||53.769|-0.977
+Market Lavington||51.288|-1.977
+Darenth||51.421|0.258
+Bassingbourn||52.078|-0.054
+Cairneyhill||56.059|-3.535
+Great Horkesley||51.938|0.876
+Great Houghton||53.554|-1.350
+Shieldhill||55.973|-3.768
+Lechlade||51.694|-1.691
+Sutton Courtenay||51.641|-1.277
+Marden||51.175|0.489
+Swavesey||52.302|-0.005
+Highclere||51.339|-1.376
+Galgate||53.994|-2.792
+Thornley||54.750|-1.433
+Stilton||52.488|-0.289
+Aspatria||54.766|-3.328
+Hollingworth||53.463|-1.991
+Greenfield||53.283|-3.217
+Asfordby||52.763|-0.959
+Woodstock||51.849|-1.351
+Sapcote||52.537|-1.279
+Grantown on Spey||57.331|-3.609
+Caldercruix||55.889|-3.887
+Ogmore Vale||51.602|-3.542
+Whitley||51.395|-2.164
+Winwick||53.433|-2.600
+Nafferton||54.020|-0.392
+Keresley||52.452|-1.533
+Markinch||56.202|-3.135
+Longniddry||55.975|-2.896
+Maple Cross||51.625|-0.508
+Sway||50.787|-1.603
+Portree||57.413|-6.194
+Burton upon Stather||53.649|-0.685
+Alyth||56.622|-3.230
+Dunchurch||52.338|-1.291
+Cliffe||51.462|0.498
+Middlestown||53.651|-1.598
+Kelvedon Hatch||51.667|0.268
+Wateringbury||51.255|0.423
+Stalbridge||50.958|-2.375
+Lochgilphead||56.038|-5.432
+Caton||54.076|-2.719
+Witchford||52.387|0.206
+Costessey||52.659|1.210
+Charfield||51.627|-2.407
+Banknock||55.990|-3.956
+Torrance||55.940|-4.210
+Clophill||52.027|-0.424
+Ixworth||52.299|0.834
+Pucklechurch||51.486|-2.434
+Machen||51.596|-3.142
+Valley||53.285|-4.566
+Lark Hill||51.200|-1.817
+Maulden||52.031|-0.470
+Crossford||56.063|-3.497
+Coupar Angus||56.546|-3.268
+Polbeth||55.861|-3.549
+Kingston Bagpuize||51.681|-1.420
+Wittering||52.607|-0.440
+Price Town||51.618|-3.537
+Lyndhurst||50.873|-1.577
+Comberton||52.187|0.019
+Partridge Green||50.959|-0.308
+Aldeburgh||52.155|1.602
+Melrose||55.600|-2.728
+Witton Gilbert||54.806|-1.637
+Watton at Stone||51.858|-0.114
+Seaview||50.720|-1.112
+Long Crendon||51.773|-0.997
+Camelford||50.622|-4.680
+Arnside||54.202|-2.834
+Biggar||55.623|-3.525
+Rothbury||55.311|-1.908
+Edgworth||53.646|-2.394
+Insch||57.343|-2.613
+Reepham||52.763|1.111
+Shawbury||52.791|-2.662
+Exhall||52.465|-1.481
+Acle||52.637|1.548
+West Rainton||54.817|-1.500
+Mattishall||52.659|1.032
+Barmouth||52.724|-4.057
+Keyingham||53.710|-0.113
+Roade||52.158|-0.897
+Compton||51.024|-1.337
+Inverbervie||56.845|-2.280
+Coltishall||52.728|1.367
+Ballypatrick||55.181|-6.150
+Tarvin||53.197|-2.765
+Queniborough||52.706|-1.047
+Warton||54.147|-2.764
+Harlington||51.963|-0.492
+Padstow||50.539|-4.937
+Longstanton||52.281|0.046
+Goxhill||53.676|-0.338
+Glenmavis||55.889|-3.987
+Chipping Campden||52.050|-1.777
+Pentyrch||51.529|-3.295
+Brinscall||53.689|-2.572
+Y Felinheli||53.187|-4.205
+Leeswood||53.133|-3.095
+High Valleyfield||56.064|-3.599
+Rossett||53.109|-2.945
+Romney Marsh||51.023|0.915
+Elsenham||51.914|0.229
+Credenhill||52.084|-2.808
+Wanborough||51.543|-1.698
+West Malling||51.293|0.409
+Scholes||53.823|-1.428
+Narberth||51.798|-4.743
+Gilwern||51.825|-3.094
+Castledawson||54.777|-6.562
+Emneth||52.642|0.209
+Llwynypia||51.633|-3.450
+Gunness||53.591|-0.728
+Betws||51.569|-3.588
+Saint Stephen||50.345|-4.900
+East Bergholt||51.978|1.018
+Langholm||55.151|-2.999
+Forth||55.765|-3.689
+Bay Horse||53.969|-2.776
+Keadby||53.593|-0.740
+Benllech||53.320|-4.226
+Machynlleth||52.591|-3.851
+Lowdham||53.012|-1.005
+Isleham||52.343|0.412
+Cold Ash||51.424|-1.265
+Alderbury||51.044|-1.734
+Bletchingley||51.241|-0.100
+Shenstone||52.638|-1.841
+Pannal||53.960|-1.536
+Halton||53.317|-2.700
+Riccall||53.833|-1.057
+Sion Mills||54.788|-7.473
+Much Wenlock||52.596|-2.557
+Chiddingfold||51.119|-0.623
+Flexbury||50.835|-4.545
+Debenham||52.224|1.182
+Catrine||55.504|-4.330
+Bishopsteignton||50.552|-3.539
+Saint Dennis||50.383|-4.883
+Glapwell||53.189|-1.283
+Leuchars||56.382|-2.883
+Seer Green||51.618|-0.606
+Milnthorpe||54.228|-2.769
+Bottisham||52.223|0.259
+Swineshead||52.945|-0.159
+Lenham||51.237|0.719
+Needingworth||52.331|-0.031
+Patna||55.364|-4.506
+Luddenden Foot||53.719|-1.946
+Little Dunmow||51.861|0.415
+Horam||50.935|0.244
+Watlington||51.643|-1.004
+Northorpe||53.463|-0.653
+Leyburn||54.310|-1.830
+Severn Beach||51.560|-2.663
+Coylton||55.445|-4.519
+Wiveliscombe||51.041|-3.313
+Tisbury||51.063|-2.081
+Wilstead||52.081|-0.449
+Sedbergh||54.321|-2.525
+Winterbourne||51.446|-1.347
+Wells-next-the-Sea||52.952|0.851
+Newington||51.352|0.668
+Bere Alston||50.482|-4.190
+Appledore||51.050|-4.200
+Aston-on-Trent||52.862|-1.386
+Hermitage||51.455|-1.268
+Wickham Market||52.153|1.363
+Tycroes||51.778|-4.020
+Thurlby||52.739|-0.379
+Ilchester||51.006|-2.680
+Haxey||53.489|-0.840
+Hingham||52.580|0.984
+Harbury||52.235|-1.457
+Coates||51.708|-2.034
+Westoning||51.981|-0.497
+Ipplepen||50.489|-3.639
+East Harling||52.438|0.934
+Tow Law||54.745|-1.814
+Sandford||51.332|-2.831
+Fowey||50.336|-4.639
+Cardross||55.962|-4.653
+Gartcosh||55.888|-4.082
+Leconfield||53.877|-0.457
+Edenfield||53.667|-2.305
+Lundin Links||56.214|-2.952
+Seven Sisters||51.767|-3.717
+Auchtermuchty||56.292|-3.234
+High Etherley||54.654|-1.744
+Mevagissey||50.273|-4.792
+Kings Sutton||52.023|-1.276
+Weston Turville||51.792|-0.758
+Woolavington||51.165|-2.938
+Steeple Claydon||51.936|-0.983
+Abbotts Ann||51.190|-1.532
+Thornton||56.167|-3.150
+Overtown||55.757|-3.916
+Garelochhead||56.082|-4.829
+Fernhurst||51.049|-0.718
+Cringleford||52.605|1.243
+Ballintoy Harbour||55.244|-6.369
+Lochmaben||55.130|-3.443
+Isles of Scilly||49.925|-6.299
+Tweedbank||55.604|-2.767
+Duxford||52.094|0.159
+Market Bosworth||52.624|-1.402
+Kintbury||51.400|-1.449
+Stanford in the Vale||51.640|-1.507
+Saint Osyth||51.800|1.083
+Keelby||53.576|-0.247
+Smithton||57.480|-4.151
+Chiseldon||51.516|-1.732
+Mossblown||55.489|-4.528
+Manea||52.485|0.179
+Grimston||52.773|0.548
+Whittington||52.674|-1.761
+Rickinghall||52.336|0.993
+Cromford||53.108|-1.560
+Kirkconnel||55.386|-3.998
+Resolven||51.712|-3.697
+Llandovery||51.994|-3.796
+Longtown||51.950|-2.983
+Rathfriland||54.250|-6.167
+Hightown||53.525|-3.062
+Crickhowell||51.860|-3.138
+Chilcompton||51.264|-2.505
+Wickham||50.899|-1.188
+Newburgh||56.351|-3.236
+Little Eaton||52.970|-1.460
+Axbridge||51.285|-2.821
+Presteigne||52.272|-3.006
+Camblesforth||53.727|-1.020
+Bozeat||52.223|-0.673
+Robertsbridge||50.986|0.473
+Billinghay||53.080|-0.277
+Stow on the Wold||51.930|-1.724
+Ormiston||55.913|-2.940
+Bishops Lydeard||51.059|-3.188
+Mobberley||53.317|-2.317
+Berkeley||51.691|-2.459
+Catterall||53.880|-2.765
+Eton Wick||51.497|-0.634
+Clare||52.079|0.582
+Burgh le Marsh||53.162|0.245
+Uffculme||50.906|-3.327
+Hatton||52.300|-1.633
+Rode Heath||53.114|-2.292
+Rayne||51.867|0.583
+Long Bennington||52.993|-0.758
+Hathersage||53.330|-1.654
+Langho||53.802|-2.451
+Kineton||52.156|-1.511
+Alresford||51.854|1.002
+Goostrey||53.227|-2.339
+Southgate||51.569|-4.090
+Stoke-sub-Hamdon||50.954|-2.750
+Southowram||53.710|-1.832
+Great Barford||52.158|-0.352
+Walsden||53.694|-2.100
+Southchurch Village||51.540|0.729
+Pant||52.790|-3.080
+Harwell||51.599|-1.292
+South Milford||53.777|-1.246
+Much Hadham||51.854|0.072
+Skelmorlie||55.870|-4.885
+Black Notley||51.853|0.568
+Wheldrake||53.896|-0.963
+Wooler||55.548|-2.012
+Sanquhar||55.365|-3.922
+Holmfirth||53.570|-1.788
+Radley||51.687|-1.240
+Hapton||53.783|-2.317
+Barlaston||52.942|-2.171
+Merriott||50.913|-2.795
+Hibaldstow||53.511|-0.521
+Bala||52.911|-3.597
+Sleights||54.455|-0.665
+Lhanbryde||57.635|-3.218
+East Wemyss||56.160|-3.064
+Stoneyburn||55.844|-3.639
+Puriton||51.169|-2.972
+Kilgetty||51.732|-4.720
+Langtoft||52.698|-0.340
+Wheaton Aston||52.711|-2.221
+Strathblane||55.986|-4.307
+Aberfeldy||56.622|-3.867
+Seahouses||55.581|-1.655
+St Just||50.124|-5.681
+Banwell||51.329|-2.869
+Rudgwick||51.087|-0.452
+Mullion||50.027|-5.242
+Barrowby||52.916|-0.691
+Tattenhall||53.122|-2.767
+Kirknewton||55.888|-3.419
+Blackridge||55.885|-3.775
+Lyminge||51.130|1.089
+Stanwick||52.332|-0.563
+Johnston||51.756|-4.997
+Fontwell||50.855|-0.648
+Hayfield||53.379|-1.945
+Campsall||53.619|-1.180
+Bredon||52.030|-2.117
+Pool||53.900|-1.617
+Pen-clawdd||51.640|-4.099
+Burghead||57.701|-3.490
+Low Etherley||54.653|-1.743
+Wroxall||52.338|-1.669
+Ketton||52.628|-0.555
+Burstwick||53.732|-0.140
+Barnburgh||53.524|-1.273
+Wrotham||51.309|0.309
+South Nutfield||51.017|-0.133
+Plean||56.065|-3.876
+Atworth||51.392|-2.193
+Hook Norton||51.996|-1.483
+Wrington||51.362|-2.763
+Cadnam||50.920|-1.580
+Llanrug||53.148|-4.196
+Hanslope||52.114|-0.827
+Wye||51.182|0.937
+Millisle||54.606|-5.530
+Flamborough||54.117|-0.124
+Lugwardine||52.066|-2.658
+Milnathort||56.227|-3.419
+Inchinnan||55.890|-4.438
+Salcombe||50.237|-3.769
+Silverstone||52.092|-1.026
+Probus||50.293|-4.954
+Cheadle Heath||53.402|-2.191
+Tarbolton||55.513|-4.486
+Comrie||56.369|-3.979
+Ditchingham||52.467|1.444
+Delph||53.567|-2.017
+Bramford||52.076|1.097
+Lydbrook||51.838|-2.578
+Bishop's Castle||52.492|-3.002
+Windygates||56.195|-3.053
+Findon||50.868|-0.407
+Donisthorpe||52.724|-1.538
+Crick||52.348|-1.137
+Newcastle Emlyn||52.041|-4.467
+Bradninch||50.825|-3.425
+Hardwick Village||53.274|-1.043
+Hartwell||52.146|-0.854
+Pontesbury||52.648|-2.890
+Lynemouth||55.213|-1.542
+Oxenhope||53.812|-1.952
+Rhu||56.017|-4.767
+Coldstream||55.651|-2.253
+Ashwell||52.039|-0.154
+Wilberfoss||53.949|-0.889
+Hathern||52.795|-1.256
+Misterton||53.445|-0.850
+Llansantffraid Glan Conwy||53.267|-3.800
+Upton upon Severn||52.063|-2.218
+Shipdham||52.629|0.886
+Balfron||56.068|-4.336
+Northleach||51.830|-1.837
+Cropwell Bishop||52.915|-0.985
+Chilworth||51.216|-0.531
+Eastriggs||54.986|-3.181
+Kedington||52.093|0.487
+Haverigg||54.200|-3.293
+Ruardean||51.855|-2.551
+Halling||51.351|0.445
+Brompton||54.360|-1.424
+Newton Longville||51.976|-0.766
+Ingrave||51.604|0.341
+Evercreech||51.148|-2.506
+Llanberis||53.118|-4.129
+Great Yeldham||52.013|0.565
+Curry Rivel||51.023|-2.868
+Great Haywood||52.808|-2.000
+North Sunderland||55.577|-1.664
+Kirkby Lonsdale||54.203|-2.598
+Town Row||51.053|0.232
+Charing||51.211|0.795
+Bilsdale||54.374|-1.119
+Stewkley||51.927|-0.764
+Weeting||52.464|0.615
+Marldon||50.455|-3.597
+Billingborough||52.894|-0.342
+Mundford||52.509|0.650
+Elstree||51.640|-0.297
+Shilbottle||55.371|-1.688
+Stretham||52.347|0.219
+Buxted||50.990|0.134
+Rhayader||52.302|-3.511
+Mickle Trafford||53.221|-2.832
+Kinglassie||56.174|-3.242
+Wembury||50.323|-4.075
+Isle of South Uist||57.246|-7.333
+East Bridgford||52.980|-0.966
+Ryton on Dunsmore||52.367|-1.433
+Rogiet||51.589|-2.779
+Almondsbury||51.554|-2.571
+Broad Blunsdon||51.613|-1.779
+Saint Davids||51.881|-5.266
+Brading||50.680|-1.146
+Dearham||54.712|-3.444
+Shurdington||51.863|-2.121
+Necton||52.650|0.775
+Waddesdon||51.847|-0.921
+Sharnbrook||52.226|-0.544
+Llandeilo||51.885|-3.992
+Creech Saint Michael||51.023|-3.038
+Bodelwyddan||53.268|-3.501
+Penygroes||53.055|-4.285
+Grassington||54.071|-1.998
+Silsoe||52.009|-0.425
+Sudbrooke||53.267|-0.450
+Northiam||50.994|0.600
+Meldreth||52.094|0.008
+Earlston||55.639|-2.675
+Walberton||50.845|-0.620
+Connor||54.800|-6.200
+Burbage||51.352|-1.671
+Ingleton||54.154|-2.468
+Invergowrie||56.461|-3.062
+Croft||52.557|-1.246
+Wormley||51.136|-0.647
+Walkington||53.819|-0.490
+Wragby||53.283|-0.300
+Catcliffe||53.393|-1.362
+Irvinestown||54.467|-7.633
+Silkstone||53.548|-1.564
+Gosberton||52.869|-0.161
+Lympstone||50.648|-3.432
+Stoke Prior||52.300|-2.080
+Painswick||51.786|-2.196
+Harlech||52.859|-4.108
+Lower Kingswood||51.270|-0.212
+Doune||56.190|-4.053
+Annalong||54.108|-5.900
+Airth||56.070|-3.772
+Thornton Dale||54.235|-0.720
+Gargrave||53.984|-2.105
+Southwick||51.297|-2.232
+Seascale||54.398|-3.480
+Woolpit||52.225|0.888
+Meriden||52.438|-1.644
+Criccieth||52.921|-4.235
+East Chevington||55.283|-1.583
+Pattingham||52.589|-2.265
+Hambleton||53.767|-1.167
+Woodsetts||53.348|-1.172
+Thorney||52.621|-0.108
+Meppershall||52.017|-0.340
+Wainfleet All Saints||53.106|0.236
+Balloch||56.000|-4.583
+Locking||51.333|-2.914
+Botesdale||52.342|1.004
+Barnetby le Wold||53.575|-0.406
+Terrington Saint John||52.705|0.274
+Marcham||51.668|-1.343
+Glinton||52.639|-0.296
+Milton of Leys||57.451|-4.176
+Starcross||50.627|-3.448
+Frizington||54.542|-3.495
+Ballykelly||55.044|-7.019
+Draperstown||54.800|-6.767
+Clenchwarton||52.756|0.358
+North Somercotes||53.446|0.141
+West Walton||52.698|0.174
+Tickton||53.862|-0.383
+Stromness||58.965|-3.296
+Ratho||55.922|-3.380
+Portsoy||57.681|-2.690
+Harston||52.137|0.080
+Monk Fryston||53.762|-1.238
+Shrewton||51.192|-1.903
+Goodwick||52.005|-4.995
+West Haddon||52.342|-1.078
+Wickwar||51.594|-2.400
+Hatfield Heath||51.812|0.212
+Diggle||53.567|-1.997
+Newton Poppleford||50.700|-3.296
+Hopeman||57.707|-3.429
+Conon Bridge||57.566|-4.437
+Head of Muir||56.006|-3.914
+Flimby||54.690|-3.521
+Ticehurst||51.047|0.409
+Lympne||51.078|1.028
+East Linton||55.987|-2.657
+Mistley||51.943|1.083
+Pontyberem||51.778|-4.169
+Hampton in Arden||52.425|-1.703
+Harrold||52.201|-0.610
+Fochabers||57.614|-3.099
+Cornholme||53.732|-2.139
+Exning||52.266|0.374
+Westonzoyland||51.109|-2.928
+Allhallows||51.469|0.637
+Stoke Golding||52.571|-1.411
+Long Itchington||52.284|-1.392
+Dunswell||53.801|-0.371
+Luncarty||56.453|-3.470
+High Bentham||54.118|-2.512
+Harvington||52.141|-1.923
+Embsay||53.977|-1.993
+Yealmpton||50.349|-3.999
+Ardglass||54.263|-5.610
+Todwick||53.354|-1.257
+Killearn||56.042|-4.368
+Crail||56.260|-2.627
+Cruden Bay||57.418|-1.853
+Findern||52.870|-1.544
+Crossgar||54.397|-5.761
+Whaplode||52.799|-0.036
+Stainburn||53.933|-1.617
+St Mary's||49.917|-6.295
+Pensilva||50.503|-4.415
+High Halstow||51.448|0.556
+Ambrosden||51.871|-1.121
+Dufftown||57.446|-3.127
+Tanfield||54.893|-1.713
+Audlem||52.990|-2.507
+Great Eccleston||53.853|-2.870
+Layer de la Haye||51.846|0.857
+Bardney||53.210|-0.324
+Dyffryn Ardudwy||52.777|-4.065
+Ewhurst||51.154|-0.443
+Aldbourne||51.481|-1.618
+Letham||56.627|-2.771
+Bramham||53.881|-1.355
+Aberdour||56.054|-3.301
+Grain||51.456|0.711
+Aberporth||52.132|-4.542
+Tideswell||53.278|-1.773
+Drybrook||51.855|-2.517
+Delabole||50.623|-4.732
+Elmstead Market||51.882|0.995
+Pontlliw||51.691|-4.011
+Saint Bees||54.492|-3.590
+Portavogie||54.459|-5.443
+Yoxall||52.767|-1.791
+Cookley||52.317|1.450
+Nether Heyford||52.221|-1.035
+Cheddington||51.848|-0.664
+Scawby||53.538|-0.541
+Shepherdswell||51.187|1.230
+North Tawton||50.800|-3.898
+Roslin||55.857|-3.169
+Rackheath||52.663|1.380
+Templepatrick||54.683|-6.083
+Rowhedge||51.857|0.945
+Ravenstone||52.721|-1.406
+Potterne||51.329|-2.005
+Doveridge||52.905|-1.825
+Port Erroll||57.414|-1.846
+Horsmonden||51.139|0.429
+Friston||50.764|0.199
+Wood Street Village||51.251|-0.637
+Kilrea||54.951|-6.557
+Chinley||53.340|-1.939
+East Dean||51.040|-1.609
+Abridge||51.650|0.120
+Thornhill||55.233|-3.767
+Lauder||55.719|-2.748
+Calderbank||55.843|-3.971
+Evenwood||54.622|-1.761
+Ducklington||51.768|-1.484
+Skinningrove||54.569|-0.899
+Mostyn||53.313|-3.268
+Earith||52.354|0.031
+Wetheral||54.884|-2.833
+Saint Clears||51.820|-4.498
+Woodbury||50.677|-3.402
+Hockley Heath||52.353|-1.778
+Great Marton||53.812|-3.023
+Stanhope||54.750|-2.017
+Crynant||51.729|-3.748
+Great Barton||52.273|0.767
+Horndon on the Hill||51.524|0.405
+Ironbridge||52.628|-2.485
+Baschurch||52.788|-2.853
+Croeserw||51.645|-3.640
+Deddington||51.981|-1.321
+Blisworth||52.175|-0.941
+Balsham||52.132|0.316
+Glandwr||51.928|-4.633
+Ulceby||53.617|-0.333
+Leasingham||53.026|-0.426
+Trimsaran||51.720|-4.242
+Gilford||54.373|-6.361
+Three Crosses||51.629|-4.063
+Roydon||51.772|0.040
+Blewbury||51.569|-1.233
+Howwood||55.811|-4.557
+Reddingmuirhead||55.980|-3.749
+Stock||51.664|0.443
+Middle Winterslow||51.093|-1.655
+Alveley||52.457|-2.354
+Bridge||51.245|1.126
+Scotby||54.890|-2.875
+Ramsbury||51.444|-1.603
+Bow Street||52.442|-4.028
+Ballywalter||54.543|-5.485
+Aslockton||52.953|-0.897
+Alconbury||52.369|-0.260
+South Littleton||52.114|-1.890
+Normandy||51.258|-0.675
+Gotham||52.868|-1.206
+Templecombe||50.999|-2.416
+Douglas||55.550|-3.850
+Kingsley||53.267|-2.667
+Haydon Bridge||54.975|-2.247
+Mickleton||52.092|-1.766
+Brimscombe||51.720|-2.186
+North Leigh||51.814|-1.441
+Inkberrow||52.213|-1.981
+Gaerwen||53.221|-4.274
+Ballater||57.050|-3.038
+Penrhyndeudraeth||52.933|-4.067
+Great Bentley||51.853|1.064
+Westfield||51.883|-1.867
+Rawcliffe||53.698|-0.963
+Muirhead||56.500|-3.067
+Walkern||51.919|-0.128
+Muirkirk||55.523|-4.066
+Griston||52.557|0.864
+Rosewell||55.851|-3.136
+Five Oak Green||51.183|0.355
+Tal-y-bont||52.775|-4.092
+Salsburgh||55.843|-3.873
+Wattisham||52.125|0.939
+Whittlesford||52.113|0.150
+Blean||51.307|1.043
+South Witham||52.765|-0.628
+Minsterley||52.640|-2.928
+Cockfield||54.614|-1.809
+West Linton||55.750|-3.356
+Ladybank||56.274|-3.124
+Henstridge||50.977|-2.395
+Dennyloanhead||55.999|-3.913
+Littlebourne||51.274|1.167
+Stonesfield||51.851|-1.430
+Oakington||52.260|0.068
+Tetney||53.492|-0.021
+Hartlebury||52.333|-2.233
+Houghton on the Hill||52.627|-0.995
+Burniston||54.324|-0.448
+Kirkby Stephen||54.472|-2.349
+Eythorne||51.197|1.266
+Hemyock||50.912|-3.228
+Hatherleigh||50.821|-4.072
+Fairlight||50.878|0.657
+Helmsley||54.246|-1.057
+Danby||54.466|-0.911
+Whitland||51.819|-4.615
+Braunston||52.290|-1.203
+Shotley Gate||51.958|1.269
+Mount Hawke||50.282|-5.209
+Ullapool||57.899|-5.160
+Dalrymple||55.398|-4.592
+Haslingfield||52.150|0.056
+Thorp Arch||53.916|-1.320
+Pont Rhyd-y-cyff||51.587|-3.636
+Geddington||52.438|-0.690
+Aberford||53.826|-1.342
+Woldingham||51.285|-0.034
+Kelloe||54.719|-1.475
+Patrington||53.684|-0.013
+Rotherfield Peppard||51.531|-0.978
+Portscatho||50.173|-4.974
+Low Ackworth||53.650|-1.323
+Hameldon Hill||53.756|-2.292
+Emley||53.614|-1.631
+Silverton||50.817|-3.483
+Great Chesterford||52.064|0.197
+Three Legged Cross||50.850|-1.883
+Ferrybridge||53.711|-1.279
+Sturminster Marshall||50.800|-2.076
+Pittenweem||56.214|-2.728
+Steventon||51.625|-1.321
+Llandysul||52.042|-4.309
+Marnhull||50.970|-2.313
+Pencaitland||55.907|-2.895
+Bourton||51.074|-2.328
+Manby||53.363|0.097
+Castlerock||55.150|-6.783
+Ditchling||50.921|-0.115
+Bagworth||52.673|-1.343
+Abernethy||56.332|-3.312
+Addiebrownhill||55.843|-3.617
+Wrawby||53.567|-0.462
+Guilden Sutton||53.208|-2.830
+Pilning||51.563|-2.643
+Newtownstewart||54.718|-7.379
+Sibsey||53.039|0.016
+Stithians||50.189|-5.178
+Woodford||52.382|-0.581
+Ringstead||52.365|-0.555
+Ashgill||55.731|-3.930
+Ryhall||52.686|-0.468
+Godshill||50.633|-1.255
+Billington||53.816|-2.424
+Kensworth||51.852|-0.504
+Potterspury||52.083|-0.897
+Kingussie||57.080|-4.052
+Cullen||57.690|-2.818
+Sherston||51.572|-2.213
+Pontyates||51.752|-4.217
+Polzeath||50.570|-4.918
+Shillington||51.993|-0.360
+Govilon||51.819|-3.063
+Distington||54.597|-3.539
+Baston||52.713|-0.352
+Mylor Bridge||50.185|-5.080
+Harrietsham||51.243|0.671
+Fairlie||55.756|-4.856
+Four Crosses||52.759|-3.081
+Speldhurst||51.151|0.219
+Kimpton||51.851|-0.300
+Cogenhoe||52.238|-0.784
+Auckley||53.504|-1.022
+Isle of Cumbrae||55.769|-4.919
+Bures Saint Mary||51.972|0.775
+Steeple Bumpstead||52.043|0.448
+Pateley Bridge||54.086|-1.760
+Frampton on Severn||51.771|-2.364
+Denham||51.567|-0.500
+Carnwath||55.700|-3.626
+Balmullo||56.377|-2.929
+Carnlough||54.992|-5.990
+Moneymore||54.692|-6.670
+Hellifield||54.005|-2.223
+Bassingham||53.129|-0.638
+Balcombe||51.057|-0.135
+Lingdale||54.538|-0.959
+Sabden||53.834|-2.337
+Aberaeron||52.242|-4.259
+Rufford||53.634|-2.817
+Pitmedden||57.337|-2.180
+Almondbank||56.417|-3.517
+Dobwalls||50.458|-4.517
+Four Lanes||50.202|-5.240
+Crossmaglen||54.083|-6.600
+Lavenham||52.109|0.796
+Wylam||54.977|-1.822
+Fairlands||51.262|-0.621
+Torphins||57.106|-2.624
+Golspie||57.973|-3.978
+Errol||56.392|-3.213
+Wedmore||51.227|-2.812
+Cawood||53.833|-1.130
+Thorner||53.861|-1.427
+Hackleton||52.188|-0.823
+Byram||53.724|-1.261
+Lower Broadheath||52.214|-2.277
+Upper Basildon||51.482|-1.141
+Saint Boswells||55.573|-2.644
+Limekilns||56.033|-3.477
+Fortrose||57.581|-4.133
+Chirnside||55.802|-2.209
+Ashton Keynes||51.645|-1.932
+Backworth||55.042|-1.528
+Goosnargh||53.822|-2.670
+Chicksands||52.046|-0.364
+Thorpe le Soken||51.856|1.166
+Castor||52.573|-0.346
+Cherry Burton||53.867|-0.500
+Houghton||52.333|-0.121
+Dalmellington||55.324|-4.402
+Croy||55.961|-4.039
+Wingrave||51.865|-0.742
+Stoke Ferry||52.571|0.513
+Honeybourne||52.095|-1.831
+Capel le Ferne||51.103|1.212
+Burley||50.828|-1.700
+Sundridge||51.278|0.122
+Longhoughton||55.431|-1.617
+Claypole||53.031|-0.734
+Sandbank||55.982|-4.950
+Evanton||57.664|-4.340
+Deiniolen||53.148|-4.132
+Churchill||51.343|-2.783
+Grundisburgh||52.112|1.246
+Caythorpe||53.017|-0.600
+Wrea Green||53.777|-2.916
+Nefyn||52.935|-4.522
+Nether Stowey||51.151|-3.157
+Fintona||54.500|-7.317
+Modbury||50.350|-3.887
+Garvagh||54.983|-6.667
+Cranwell||53.037|-0.462
+Langham||52.692|-0.754
+Beaumaris||53.263|-4.092
+Sutterton||52.903|-0.092
+Flockton||53.630|-1.639
+Princetown||50.544|-3.989
+Charminster||50.733|-2.450
+Wychbold||52.290|-2.116
+Yalding||51.224|0.429
+Ballinamallard||54.400|-7.583
+Ranskill||53.383|-1.014
+Blaengwynfi||51.656|-3.604
+Winchelsea Beach||50.917|0.722
+Dunkeswell||50.863|-3.223
+Treuddyn||53.115|-3.120
+Slamannan||55.937|-3.833
+Romsley||52.420|-2.057
+Beauly||57.483|-4.461
+Bodle Street||50.913|0.343
+Church Fenton||53.826|-1.219
+Brigstock||52.458|-0.608
+Corfe Castle||50.639|-2.057
+Charmouth||50.739|-2.901
+Shadwell||53.855|-1.473
+Little Hallingbury||51.833|0.182
+Hurst||51.458|-0.852
+Abbots Bromley||52.817|-1.877
+Sproatley||53.794|-0.191
+Macmerry||55.940|-2.905
+Bellsbank||55.313|-4.399
+North Cave||53.780|-0.650
+Stockton||52.272|-1.361
+Warkworth||55.350|-1.617
+Heath and Reach||51.945|-0.657
+Harpole||52.242|-0.989
+Upchurch||51.376|0.648
+Moretonhampstead||50.661|-3.765
+Garsington||51.716|-1.161
+Newtown St Boswells||55.579|-2.669
+Seafield||55.878|-3.588
+Babworth||53.318|-0.976
+Silverdale||54.167|-2.817
+Bacton||52.267|1.017
+Cefn Cribwr||51.532|-3.653
+Appleton Thorn||53.350|-2.545
+Netheravon||51.236|-1.791
+Malpas||53.017|-2.767
+Rosehearty||57.697|-2.113
+Cottingham||52.502|-0.755
+Ardrishaig||56.016|-5.448
+Great Gransden||52.185|-0.146
+Northborough||52.659|-0.298
+Heddon on the Wall||54.997|-1.794
+Burwash||50.998|0.385
+North Duffield||53.826|-0.964
+Houghton Conquest||52.062|-0.478
+Staindrop||54.581|-1.807
+Bushmills||55.205|-6.519
+Tregarth||53.190|-4.088
+Ninfield||50.886|0.425
+Winkleigh||50.856|-3.943
+Flookburgh||54.174|-2.972
+Trimdon Grange||54.714|-1.426
+Bere Regis||50.754|-2.216
+Wingham||51.272|1.215
+Lavendon||52.173|-0.661
+Biddenden||51.115|0.638
+Sampford Peverell||50.919|-3.381
+Butterwick||52.983|0.067
+Cowfold||50.989|-0.272
+Wymeswold||52.805|-1.113
+Marazion||50.126|-5.475
+Ancaster||52.983|-0.536
+Brandesburton||53.911|-0.301
+Kilcreggan||55.985|-4.821
+Brora||58.010|-3.852
+Boddam||57.471|-1.780
+Shadoxhurst||51.108|0.819
+Riseley||52.252|-0.479
+Glenariff||55.050|-6.067
+Cameley||51.316|-2.561
+Haughley||52.219|0.968
+Dalston||54.842|-2.985
+Clarborough||53.345|-0.904
+Millport||55.753|-4.926
+Byfield||52.175|-1.246
+West Horsley||51.260|-0.456
+Pirton||51.971|-0.334
+Belbroughton||52.392|-2.119
+Brent Knoll||51.252|-2.957
+Isle of North Uist||57.606|-7.340
+Portknockie||57.702|-2.860
+Dornoch||57.880|-4.029
+Bankfoot||56.501|-3.517
+Borth||52.489|-4.050
+Aldbrough||53.829|-0.115
+Talgarth||51.996|-3.232
+Newton Ferrers||50.315|-4.039
+Maiden Newton||50.779|-2.572
+Orsett||51.512|0.368
+Abbotskerswell||50.508|-3.613
+Allanton||55.783|-2.217
+Camber||50.935|0.798
+Shap||54.531|-2.676
+Springside||55.615|-4.591
+Rosneath||56.010|-4.802
+Waterfoot||55.769|-4.284
+Belford||55.600|-1.833
+Gronant||53.337|-3.360
+Great Waldingfield||52.055|0.774
+Wouldham||51.350|0.458
+Copplestone||50.811|-3.746
+Kinloss||57.635|-3.570
+Fochriw||51.740|-3.299
+Carmunnock||55.791|-4.236
+Ardingly||51.049|-0.077
+Aberchirder||57.560|-2.629
+Hunwick||54.688|-1.705
+Haswell||54.783|-1.417
+Bratton||51.271|-2.124
+Letterston||51.928|-4.991
+Colsterworth||52.807|-0.621
+Low Bradley||53.932|-1.996
+Old Leake||53.031|0.099
+Horton Kirby||51.395|0.245
+Freuchie||56.247|-3.159
+East Whitburn||55.869|-3.663
+Crondall||51.233|-0.863
+Capel||51.149|-0.324
+East Hanney||51.634|-1.395
+Kislingbury||52.230|-0.979
+Kircubbin||54.487|-5.534
+Minster Lovell||51.793|-1.548
+Moy||54.450|-6.667
+Saint Monans||56.207|-2.768
+Rothes||57.526|-3.207
+Portglenone||54.871|-6.471
+Great Bardfield||51.948|0.436
+Cushendall||55.080|-6.063
+Chacewater||50.257|-5.158
+East Keswick||53.894|-1.452
+Rowde||51.363|-2.031
+Townhill||56.089|-3.439
+Inchture||56.446|-3.170
+Guilsfield||52.696|-3.157
+Cowbit||52.745|-0.130
+Logan||55.455|-4.235
+Hallow||52.223|-2.255
+Benbecula||57.447|-7.343
+Sutton Bonington||52.821|-1.250
+Burton on the Wolds||52.786|-1.130
+Sandwick||60.000|-1.250
+Eckington||52.067|-2.117
+Brooke||52.542|1.371
+Tregaron||52.219|-3.933
+St. Helens||50.697|-1.112
+Porlock||51.209|-3.596
+East Rainton||54.825|-1.480
+Stillington||54.605|-1.422
+Longforgan||56.457|-3.114
+Datchworth||51.851|-0.160
+Reedham||52.561|1.571
+Perranwell||50.213|-5.121
+Polperro||50.331|-4.522
+Fowlmere||52.093|0.074
+Masham||54.223|-1.657
+Rock||50.550|-4.905
+Sherburn Hill||54.773|-1.480
+Caerwent||51.611|-2.769
+Port Bannatyne||55.857|-5.065
+Methven||56.417|-3.578
+Coalburn||55.593|-3.886
+Betws-y-Coed||53.094|-3.807
+Whitecraig||55.919|-3.042
+Tansley||53.132|-1.519
+Kilsby||52.334|-1.175
+Hockwold cum Wilton||52.464|0.546
+Burham||51.332|0.478
+Bunbury||53.116|-2.652
+Scarcroft||53.867|-1.450
+Flore||52.236|-1.057
+Warnham||51.091|-0.348
+Bishop Sutton||51.334|-2.595
+Stewartby||52.070|-0.515
+Ratho Station||55.937|-3.389
+Cemaes Bay||53.412|-4.452
+Sherborne St John||51.297|-1.114
+Lidlington||52.042|-0.559
+Methley||53.729|-1.403
+Burford||51.809|-1.636
+Raglan||51.765|-2.853
+Latchingdon and Snoreham||51.672|0.726
+Darrington||53.676|-1.269
+Lower Halstow||51.374|0.668
+Lifton||50.644|-4.282
+Horsted Keynes||51.037|-0.028
+Findochty||57.697|-2.901
+Aberlady||56.009|-2.859
+Hoole||53.200|-2.877
+Maryburgh||57.574|-4.442
+Burringham||53.574|-0.740
+Corse||51.959|-2.306
+Baslow||53.248|-1.622
+Great Bedwyn||51.380|-1.602
+Middle Rasen||53.387|-0.362
+Whimple||50.766|-3.357
+Owston Ferry||53.494|-0.780
+Magheralin||54.467|-6.260
+Cawston||52.767|1.167
+Ashill||52.604|0.786
+Sutton on Trent||53.184|-0.811
+High Ongar||51.710|0.262
+Brenchley||51.151|0.398
+Shillingstone||50.896|-2.245
+Hillside||56.745|-2.474
+Annahilt||54.433|-6.000
+Spofforth||53.954|-1.448
+Boosbeck||54.543|-0.981
+Birdham||50.796|-0.831
+Winford||51.383|-2.661
+Westwood||51.335|-2.280
+Niton||50.587|-1.285
+Blyton||53.444|-0.718
+West Coker||50.919|-2.687
+Southery||52.527|0.388
+Bradfield||51.449|-1.131
+East Markham||53.252|-0.894
+Dunlop||55.712|-4.536
+Twechar||55.954|-4.082
+Maxwellheugh||55.593|-2.429
+High Halden||51.103|0.714
+Foulridge||53.876|-2.169
+Banham||52.452|1.037
+Witheridge||50.917|-3.704
+Puddletown||50.750|-2.350
+Lynton||51.230|-3.841
+Brighstone||50.643|-1.395
+Wenvoe||51.448|-3.264
+Wolvercote||51.784|-1.293
+Doagh||54.750|-6.083
+Bishop Middleham||54.678|-1.488
+Spratton||52.324|-0.954
+New Pitsligo||57.590|-2.195
+Westquarter||55.991|-3.740
+Standlake||51.727|-1.424
+Chew Magna||51.366|-2.610
+Slinfold||51.072|-0.407
+Lamberhurst||51.100|0.390
+Eastrington||53.760|-0.793
+High Legh||53.351|-2.454
+Longwick||51.736|-0.857
+Goudhurst||51.113|0.456
+Brill||51.817|-1.050
+Whitehills||57.677|-2.579
+Gosfield||51.937|0.592
+Wadworth||53.467|-1.143
+Eastchurch||51.407|0.858
+Llanerchymedd||53.331|-4.377
+Huntspill||51.206|-2.987
+Gainford||54.547|-1.736
+Skidby||53.789|-0.461
+Grovesend||51.685|-4.038
+Whiteparish||51.010|-1.649
+Tarbert||55.863|-5.416
+Herstmonceux||50.890|0.323
+Drumnadrochit||57.334|-4.480
+Stickney||53.089|0.005
+Felton||55.298|-1.711
+Chudleigh Knighton||50.585|-3.632
+North Elmham||52.746|0.946
+Long Whatton||52.806|-1.285
+Plumpton Green||50.934|-0.061
+Blindley Heath||51.193|-0.051
+Groombridge||51.115|0.183
+Charlestown of Aberlour||57.471|-3.225
+Sywell||52.299|-0.797
+North Newbald||53.817|-0.617
+Landrake||50.423|-4.290
+Curdworth||52.534|-1.737
+Rillington||54.158|-0.695
+Child Okeford||50.914|-2.237
+Barham||51.206|1.157
+Dove Holes||53.298|-1.888
+Milverton||51.023|-3.252
+Bedlinog||51.704|-3.313
+Kippen||56.127|-4.171
+Falkland||56.253|-3.204
+Ardersier||57.567|-4.038
+Pimperne||50.884|-2.136
+Fivemiletown||54.383|-7.300
+Eastington||51.747|-2.326
+Stoke Gabriel||50.403|-3.621
+Pencader||52.001|-4.266
+Acomb||54.992|-2.112
+Eight Ash Green||51.896|0.823
+Yetminster||50.896|-2.580
+Llanfyllin||52.766|-3.272
+Huntley||51.872|-2.401
+Alston||54.809|-2.439
+Blockley||52.012|-1.763
+Kimbolton||52.297|-0.389
+Chatburn||53.892|-2.355
+Weobley||52.160|-2.875
+Brinklow||52.411|-1.364
+Scalloway||60.138|-1.277
+Saline||56.114|-3.570
+Newtonmore||57.066|-4.121
+Hellaby||53.423|-1.241
+Flimwell||51.055|0.445
+Cold Norton||51.672|0.670
+Horning||52.705|1.463
+Great Amwell||51.790|-0.017
+Beckingham||53.400|-0.833
+Churt||51.136|-0.775
+Glyncorrwg||51.679|-3.628
+Dickleburgh||52.397|1.185
+Bow||50.800|-3.817
+Holmwood||51.180|-0.322
+Tingewick||51.990|-1.048
+Wilmcote||52.221|-1.765
+Marchwiel||53.024|-2.961
+Longhope||51.867|-2.450
+Limpley Stoke||51.345|-2.314
+Wivelsfield Green||50.963|-0.071
+Dunloy||55.011|-6.411
+Holbrook||51.983|1.159
+Great Hanwood||52.683|-2.817
+Dundrum||54.258|-5.845
+Balintore||57.755|-3.912
+Stradbroke||52.318|1.273
+Glenavy||54.592|-6.214
+South Wingfield||53.096|-1.440
+South Harting||50.969|-0.884
+Shipham||51.314|-2.800
+Talysarn||53.054|-4.258
+Llanilar||52.357|-4.026
+Fishtoft||52.961|0.027
+Ochiltree||55.460|-4.368
+Edgmond||52.774|-2.410
+Elswick||53.838|-2.881
+Morchard Bishop||50.854|-3.749
+Beeford||53.970|-0.289
+Barra||56.980|-7.457
+Thurlton||52.529|1.556
+Swarthmoor||54.185|-3.117
+Woodchurch||51.076|0.773
+Stallingborough||53.587|-0.185
+Gedney Hill||52.684|-0.020
+Full Sutton||53.989|-0.868
+Canewdon||51.618|0.745
+Bellaghy||54.809|-6.519
+Strathpeffer||57.585|-4.542
+North Queensferry||56.009|-3.391
+Fenwick||55.658|-4.443
+Bellingham||55.145|-2.254
+Sissinghurst||51.109|0.560
+North Thoresby||53.467|-0.056
+Hugh Town||49.914|-6.311
+Glazebury||53.471|-2.498
+Cottesmore||52.714|-0.663
+Long Clawson||52.837|-0.929
+Castle Hedingham||51.990|0.599
+Milborne St Andrew||50.778|-2.281
+Saint Cyrus||56.775|-2.416
+Rothienorman||57.411|-2.465
+Chelford||53.271|-2.283
+Draycott||51.256|-2.751
+Uny Lelant||50.183|-5.440
+Llanfair Caereinion||52.648|-3.327
+Bildeston||52.107|0.909
+Hazlerigg||55.041|-1.639
+Hilton||52.279|-0.112
+Dulverton||51.040|-3.550
+Bodedern||53.292|-4.503
+Symington||55.552|-4.558
+Moulton Chapel||52.747|-0.083
+Great Horwood||51.974|-0.881
+Hyde Heath||51.693|-0.654
+Sutton Benger||51.507|-2.080
+Stanbridge||51.909|-0.598
+Welford||52.417|-1.059
+Ruyton-XI-Towns||52.796|-2.903
+Bempton||54.130|-0.179
+Coaltown of Balgonie||56.185|-3.126
+Eattington||52.133|-1.600
+Llangynidr||51.867|-3.228
+Orwell||52.136|-0.011
+Finchampstead||51.361|-0.857
+Horton||51.473|-0.542
+Betley||53.034|-2.369
+Bulphan||51.546|0.361
+Avening||51.680|-2.169
+Althorne||51.657|0.761
+Tolleshunt Knights||51.799|0.777
+Overstrand||52.916|1.339
+Lamlash||55.534|-5.130
+Greyabbey||54.535|-5.560
+Sharpness||51.720|-2.478
+Lydiard Millicent||51.571|-1.863
+Scole||52.367|1.157
+Tintagel||50.663|-4.750
+Lower Brailes||52.050|-1.542
+Husbands Bosworth||52.452|-1.056
+Handcross||51.054|-0.201
+Charlton Marshall||50.836|-2.142
+Rode||51.284|-2.281
+Foulsham||52.782|1.010
+South Chailey||50.938|-0.021
+Halkirk||58.512|-3.492
+Chagford||50.675|-3.839
+Sheriff Hutton||54.089|-1.006
+Youlgreave||53.174|-1.690
+Leek Wootton||52.318|-1.579
+Chulmleigh||50.913|-3.869
+Burneside||54.353|-2.762
+Corby Glen||52.813|-0.518
+Olveston||51.580|-2.578
+Little Weighton||53.790|-0.507
+Easton on the Hill||52.627|-0.506
+Motcombe||51.029|-2.216
+Dedham||51.959|0.993
+Wilburton||52.352|0.177
+Scorton||54.398|-1.613
+Crofty||51.634|-4.129
+Tobermory||56.622|-6.072
+Kingskettle||56.262|-3.117
+Friockheim||56.637|-2.668
+Rhosneigr||53.232|-4.515
+Linton upon Ouse||54.046|-1.249
+Lesbury||55.398|-1.628
+Great Paxton||52.261|-0.228
+Ewyas Harold||51.954|-2.893
+Deri||51.708|-3.263
+Kenton||50.640|-3.472
+Boxted||51.949|0.910
+Barkisland||53.676|-1.918
+Shaw||53.567|-2.083
+Rowley Regis||52.483|-2.044
+Northop||53.207|-3.133
+Heathfield||50.967|0.256
+Goring-by-Sea||50.812|-0.422
+Dovercourt||51.936|1.278
+Darlaston||52.567|-2.033
+Blagdon||51.327|-2.717
+Westcliff-on-Sea||51.544|0.692
+Waterloo||53.475|-3.030
+Hope Valley||53.348|-1.745
+Trefnant||53.225|-3.420
+Totternhoe||51.886|-0.573
+Helpston||52.632|-0.347
+Kilham||54.064|-0.381
+Sherington||52.112|-0.700
+Bubwith||53.819|-0.920
+Blunham||52.147|-0.322
+Burton Pidsea||53.763|-0.107
+Haynes||52.066|-0.399
+Prees||52.897|-2.664
+Greatham||54.642|-1.238
+Woburn||51.989|-0.619
+Elvington||53.921|-0.935
+Bryn||51.616|-3.712
+Yarmouth||50.705|-1.499
+Bleadon||51.309|-2.947
+Cawthorne||53.567|-1.573
+Longhorsley||55.246|-1.769
+Empingham||52.667|-0.596
+Llangwm||51.748|-4.914
+Henllan||53.200|-3.467
+Minety||51.617|-1.950
+Llangoed||53.294|-4.088
+Penally||51.660|-4.724
+Weston||53.067|-2.400
+Roos||53.753|-0.045
+Cuddington||53.245|-2.619
+Pollington||53.671|-1.072
+Hockliffe||51.931|-0.587
+Edith Weston||52.638|-0.632
+Airmyn||53.721|-0.900
+Wetwang||54.017|-0.577
+Wigmore||52.315|-2.858
+Barnack||52.632|-0.408
+Tintern||51.697|-2.681
+Edington||51.276|-2.106
+Carlton||54.590|-1.391
+Cople||52.123|-0.389
+Bucknell||52.360|-2.951
+Slaley||54.914|-2.037
+Moelfre||53.352|-4.237
+Crymych||51.974|-4.647
+St. Day||50.240|-5.186
+Ford||52.717|-2.869
+Dinton||51.083|-1.983
+New Quay||52.215|-4.359
+Skipsea||53.977|-0.221
+Badsworth||53.629|-1.301
+North Luffenham||52.621|-0.620
+Tytherington||51.593|-2.480
+Otterburn||55.233|-2.181
+East Harptree||51.301|-2.622
+Chapmanslade||51.229|-2.249
+Greetham||52.721|-0.631
+Luckington||51.554|-2.242
+Trawsfynydd||52.902|-3.923
+Templeton||51.772|-4.738
+Mollington||53.229|-2.922
+Worton||51.316|-2.041
+Exton||52.691|-0.635
+Shalfleet||50.701|-1.420
+Ottringham||53.701|-0.079
+Sutton upon Derwent||53.913|-0.925
+Tempsford||52.171|-0.296
+Market Overton||52.738|-0.686
+Stoke Goldington||52.131|-0.778
+Orleton||52.300|-2.750
+Pulloxhill||51.995|-0.453
+Bow Brickhill||52.003|-0.681
+Hindon||51.092|-2.126
+Streatley||51.946|-0.444
+Shalbourne||51.364|-1.551
+Stevington||52.168|-0.555
+Worlaby||53.611|-0.467
+Chalton||51.928|-0.501
+Clive||52.813|-2.723
+Wellow||51.324|-2.374
+Everton||52.146|-0.246
+Ince Blundell||53.524|-3.027
+Collingbourne Kingston||51.301|-1.659
+Compton Martin||51.311|-2.655
+Llanarth||52.194|-4.308
+Hawthorn||54.800|-1.350
+Biddestone||51.461|-2.198
+Spittal||51.869|-4.942
+Corston||51.385|-2.440
+Bitton||51.425|-2.460
+Notton||53.613|-1.472
+Elwick||54.685|-1.296
+Kingsland||52.249|-2.815
+Wansford||52.579|-0.420
+Brockley||51.400|-2.767
+South Luffenham||52.609|-0.612
+Essendine||52.702|-0.453
+Llangybi||51.666|-2.908
+Podington||52.254|-0.625
+Hundleton||51.667|-4.949
+Eastoft||53.636|-0.785
+Stannington||55.109|-1.669
+Llansteffan||51.772|-4.391
+Bishopstone||51.551|-1.647
+Eversholt||51.987|-0.560
+Embleton||55.496|-1.636
+Ridgmont||52.015|-0.579
+Beadnell||55.557|-1.633
+Llanrhaeadr-ym-Mochnant||52.825|-3.302
+Dorstone||52.067|-3.000
+Redbourne||53.487|-0.536
+Moss||53.617|-1.100
+Kingston Seymour||51.398|-2.861
+Ellerton||53.850|-0.933
+Llanbedr||52.817|-4.100
+Newchurch||50.667|-1.208
+Lockington||53.914|-0.486
+Lowick||55.650|-1.978
+Barmby on the Marsh||53.749|-0.956
+Woolley||53.613|-1.515
+Stagsden||52.130|-0.567
+Chilton Foliat||51.432|-1.539
+Manton||52.632|-0.700
+Wentworth||53.478|-1.415
+White Waltham||51.492|-0.772
+Roxton||52.178|-0.316
+Chorlton||53.050|-2.405
+Hollym||53.704|0.040
+Wold Newton||54.143|-0.400
+West Ilsley||51.540|-1.324
+Bicton||52.728|-2.816
+Mouldsworth||53.233|-2.733
+Morcott||52.597|-0.637
+Lacock||51.415|-2.122
+Emberton||52.137|-0.707
+Lund||53.919|-0.522
+Ellerker||53.753|-0.604
+Appleby||53.622|-0.566
+Upton Scudamore||51.230|-2.193
+Woodborough||51.339|-1.840
+Cardington||52.117|-0.413
+Bulkington||51.324|-2.084
+Whittingham||55.401|-1.893
+Bamburgh||55.607|-1.717
+Etton||53.878|-0.513
+Aldford||53.128|-2.868
+Dundry||51.399|-2.640
+Seend||51.348|-2.085
+Seaton||52.575|-0.668
+Ulrome||53.992|-0.230
+Burrington||51.329|-2.749
+Hotham||53.796|-0.643
+Priston||51.343|-2.439
+Hayton||53.900|-0.750
+Husborne Crawley||52.016|-0.611
+Germoe||50.115|-5.379
+Holtby||53.979|-0.973
+Ledsham||53.763|-1.309
+Marr||53.543|-1.221
+Millbrook||52.039|-0.524
+Saint Andrews Quay||53.727|-0.376
+Ystrad Mynach||51.643|-3.236
+Ystradgynlais||51.767|-3.767
+Yazor||52.117|-2.867
+Wortley||53.483|-1.533
+Woolwich||51.491|0.065
+Woodley||51.450|-0.883
+Wood Green||51.600|-0.117
+Withington||52.717|-2.600
+Wiston||51.826|-4.870
+Winterbourne Stoke||51.167|-1.898
+Winston||54.545|-1.789
+Winnersh||51.427|-0.880
+Wingfield||51.313|-2.260
+Wilsford||51.300|-1.850
+Willerby||53.761|-0.442
+Wilden||52.183|-0.396
+Wigginton||54.017|-1.083
+Whitton||53.700|-0.633
+Whitford||53.283|-3.283
+Whiston||53.409|-1.315
+Weston Underwood||52.146|-0.739
+Werrington||50.667|-4.367
+Wendron||50.133|-5.250
+Welton||53.732|-0.552
+Waverton||53.167|-2.800
+Wavendon||52.025|-0.674
+Warfield||51.442|-0.728
+Warden||54.983|-2.133
+Wandsworth||51.458|-0.208
+Walworth||54.567|-1.650
+Walthamstow||51.591|-0.021
+Wall||55.000|-2.133
+Walford||51.883|-2.600
+Wacton||52.217|-2.567
+Uxbridge||51.549|-0.482
+Ulley||53.382|-1.302
+Ufford||52.624|-0.384
+Tyberton||52.045|-2.904
+Twickenham||51.445|-0.338
+Turnastone||52.024|-2.948
+Trewen||50.617|-4.467
+Trelech||51.944|-4.500
+Treherbert||51.671|-3.530
+Tregoney||50.267|-4.916
+Totland||50.685|-1.537
+Tong||52.667|-2.300
+Tinwell||52.646|-0.515
+Tilehurst||51.456|-1.044
+Tickencote||52.675|-0.537
+Thwing||54.115|-0.390
+Thruxton||52.000|-2.817
+Thornhaugh||52.593|-0.424
+Swallowfield||51.379|-0.958
+Sunningdale||51.399|-0.629
+Sunk Island||53.652|-0.084
+Stretton||53.333|-2.567
+Stony Stratford||52.057|-0.853
+Stondon||52.002|-0.319
+Stoke upon Tern||52.850|-2.533
+Stoke||53.250|-2.867
+Upper Stoke||51.447|0.618
+Steppingley||52.008|-0.529
+Startforth||54.539|-1.930
+Stapleford||51.117|-1.900
+Stainton||53.433|-1.167
+Stainborough||53.526|-1.518
+Southorpe||52.611|-0.405
+Southill||52.064|-0.324
+South Hill||50.533|-4.350
+South Bank||54.567|-1.150
+Sonning||51.474|-0.912
+Siston||51.474|-2.450
+Simpson||52.017|-0.700
+Siddington||53.233|-2.233
+Shotwick||53.239|-2.991
+Shotton||54.783|-1.367
+Shinfield||51.405|-0.945
+Shenley Church End||52.025|-0.790
+Shafton||53.593|-1.409
+Sennen||50.078|-5.701
+Sellack||51.950|-2.633
+Sandhurst||51.347|-0.787
+Rushall||51.283|-1.817
+Rowlstone||51.933|-2.917
+Rossington||53.479|-1.062
+Romaldkirk||54.594|-2.011
+Rokeby||54.517|-1.867
+Ringway||53.350|-2.283
+Rimswell||53.741|-0.017
+Ridlington||52.613|-0.756
+Remenham||51.552|-0.891
+Redwick||51.553|-2.850
+Publow||51.379|-2.544
+Poundstock||50.767|-4.550
+Pott Shrigley||53.310|-2.084
+Potsgrove||51.959|-0.618
+Port Talbot||51.592|-3.780
+Porth||51.613|-3.404
+Poplar||51.511|-0.016
+Ponthir||51.632|-2.976
+Pittington||54.800|-1.483
+Pillaton||50.450|-4.300
+Pickworth||52.713|-0.533
+Petton||52.833|-2.833
+Pertenhall||52.279|-0.414
+Peover Superior||53.250|-2.350
+Penybont||52.267|-3.300
+Penllyn||51.474|-3.479
+Pengam||51.665|-3.227
+Pencoyd||51.933|-2.700
+Peakirk||52.646|-0.273
+Paull||53.720|-0.233
+Orgreave||53.383|-1.367
+Odell||52.209|-0.589
+Ocle Pychard||52.117|-2.600
+Nunthorpe||54.529|-1.184
+North Wraxall||51.473|-2.263
+Northwood||50.741|-1.312
+North Hill||50.550|-4.433
+North Elmsall||53.609|-1.282
+North Bradley||51.295|-2.205
+Normanton||53.700|-1.417
+Norbury||52.533|-2.950
+Newborough||52.639|-0.223
+Newbiggin||54.642|-2.136
+Nevern||52.024|-4.801
+Nettleton||51.502|-2.263
+Nash||51.549|-2.946
+Muggleswick||54.833|-1.933
+Much Birch||51.971|-2.723
+Moulsoe||52.069|-0.673
+Morriston||51.670|-3.929
+Mochdre||53.283|-3.750
+Mitchel Troy||51.787|-2.737
+Milton Bryan||51.950|-0.583
+Milston||51.206|-1.769
+Millington||53.950|-0.733
+Melling||53.483|-2.917
+Meldon||55.133|-1.800
+Mathry||51.946|-5.087
+Marstow||51.867|-2.650
+Marston||53.267|-2.500
+Marholm||52.605|-0.308
+Mappleton||53.877|-0.137
+Manorbier||51.646|-4.799
+Mainstone||52.483|-3.083
+Maesycwmmer||51.635|-3.232
+Maerdy||51.675|-3.487
+Maentwrog||52.946|-3.988
+Lydiard Tregoze||51.550|-1.850
+Lydham||52.515|-2.980
+Lower Bullingham||52.033|-2.700
+Loughton||52.030|-0.786
+Longnor||52.600|-2.750
+Londesborough||53.883|-0.683
+Llysfaen||53.283|-3.667
+Lledrod||52.300|-3.983
+Llanwnda||53.101|-4.278
+Llanwinio||51.909|-4.531
+Llanwern||51.589|-2.914
+Llanveynoe||51.967|-3.000
+Llanvaches||51.621|-2.818
+Llansawel||52.000|-4.017
+Llansadwrn||51.950|-3.900
+Llanrothal||51.867|-2.767
+Llanrhian||51.938|-5.174
+Llanllwchaiarn||52.183|-4.367
+Llangynog||52.833|-3.400
+Llangathen||51.880|-4.056
+Llangan||51.487|-3.501
+Llangain||51.818|-4.348
+Llanfynydd||51.928|-4.099
+Llanfechain||52.775|-3.203
+Llanfair||52.844|-4.115
+Llanfaethlu||53.352|-4.534
+Llanfachraeth||53.312|-4.533
+Llandrillo||52.923|-3.438
+Llanddowror||51.802|-4.531
+Llandegla||53.059|-3.199
+Llanddeusant||51.900|-3.783
+Llanddarog||51.827|-4.174
+Llancillo||51.917|-2.933
+Llanboidy||51.879|-4.593
+Llanbadoc||51.695|-2.904
+Little Houghton||53.546|-1.360
+Little Barford||52.199|-0.273
+Lingen||52.300|-2.933
+Leigh-on-Sea||51.543|0.649
+Ledston||53.753|-1.344
+Lea||51.900|-2.500
+Laxton||53.720|-0.803
+Lathbury||52.099|-0.721
+Lartington||54.554|-1.972
+Landore||51.644|-3.941
+Landewednack||49.970|-5.197
+Knowsley||53.454|-2.854
+Kirk Ella||53.754|-0.455
+Kirby Underdale||54.017|-0.771
+Kinsham||52.283|-2.933
+Kinnersley||52.133|-2.950
+Kingstone||52.017|-2.833
+Kilpin||53.733|-0.834
+Kilmington||51.127|-2.327
+Kensington||51.501|-0.192
+Kenn||51.417|-2.850
+Kenley||52.600|-2.633
+Jeffreyston||51.725|-4.768
+Jacobstow||50.733|-4.550
+Ince||53.283|-2.833
+Ilford||51.558|0.073
+Hutton Magna||54.510|-1.806
+Hutton||51.324|-2.930
+Hurworth||54.490|-1.533
+Hurley||51.546|-0.809
+Huntington||54.000|-1.050
+Humbleton||53.783|-0.150
+Humber||52.200|-2.667
+Huish||51.371|-1.793
+Houghton Regis||51.904|-0.521
+Horsley||54.983|-1.850
+Hope under Dinmore||52.183|-2.717
+Holwick||54.636|-2.144
+Holmpton||53.688|0.066
+Hinton Charterhouse||51.324|-2.328
+Hill||51.651|-2.516
+High Coniscliffe||54.533|-1.650
+Hessle||53.725|-0.438
+Heslington||53.946|-1.049
+Herbrandston||51.726|-5.087
+Hendon||51.600|-0.217
+Helland||50.500|-4.717
+Hebron||55.183|-1.683
+Healey||54.917|-1.967
+Hay||52.070|-3.127
+Hartford||53.245|-2.551
+Hartburn||55.167|-1.850
+Harrow||51.578|-0.332
+Harley||52.600|-2.600
+Hannington||51.633|-1.750
+Hankerton||51.614|-2.045
+Hamsterley||54.683|-1.817
+Hammersmith||51.494|-0.229
+Halsham||53.730|-0.074
+Halkyn||53.226|-3.190
+Haigh||53.600|-2.583
+Hackney||51.550|-0.050
+Gurnard||50.761|-1.324
+Grosmont||51.917|-2.867
+Grindon||54.617|-1.383
+Grindale||54.125|-0.274
+Greenhead||54.967|-2.517
+Great Ness||52.764|-2.892
+Great Coates||53.571|-0.139
+Gravenhurst||52.009|-0.370
+Goldcliff||51.542|-2.918
+Gildersome||53.761|-1.631
+Gayhurst||52.114|-0.763
+Fyfield||51.417|-1.783
+Fulford||53.933|-1.067
+Freystrop||51.763|-4.960
+Freshford||51.339|-2.303
+Fimber||54.035|-0.631
+Ffestiniog||52.960|-3.932
+Felbridge||51.139|-0.041
+Falfield||51.637|-2.461
+Eyton upon the Weald Moors||52.733|-2.517
+Eyton||52.250|-2.750
+Evesbatch||52.133|-2.450
+Erlestoke||51.285|-2.054
+Elton||54.550|-1.367
+Elstow||52.107|-0.465
+Ellingham||55.526|-1.736
+Eggleston||54.609|-2.003
+Edworth||52.056|-0.217
+Eaton||53.183|-2.200
+East Ham||51.533|0.050
+Earley||51.441|-0.924
+Ealing||51.512|-0.302
+Durrington||51.199|-1.772
+Durnford||51.133|-1.817
+Duloe||50.383|-4.483
+Drighlington||53.756|-1.664
+Dinmore||52.150|-2.750
+Derwen||53.033|-3.400
+Deighton||53.900|-1.050
+Dale||51.709|-5.173
+Croxton||53.596|-0.348
+Crosskeys||51.619|-3.124
+Crigglestone||53.642|-1.529
+Cresswell||55.217|-1.550
+Cray||51.900|-3.617
+Corsley||51.219|-2.246
+Corsenside||55.183|-2.167
+Corris||52.651|-3.843
+Cooling||51.455|0.524
+Compton Dando||51.379|-2.514
+Colmworth||52.217|-0.378
+Collington||52.250|-2.517
+Cold Ashton||51.451|-2.361
+Codford||51.150|-2.050
+Coddington||53.083|-2.817
+Clipsham||52.736|-0.565
+Clifton||52.040|-0.301
+Clifford||52.100|-3.100
+Clayton||53.767|-1.817
+Chicklade||51.109|-2.127
+Chicheley||52.103|-0.686
+Chetwynd||52.783|-2.400
+Charlton||51.599|-2.056
+Chale||50.596|-1.318
+Catford||51.445|-0.020
+Castlethorpe||52.092|-0.835
+Castlemartin||51.645|-5.017
+Carrington||53.433|-2.383
+Carnaby||54.061|-0.260
+Cantley||53.500|-1.050
+Camrose||51.841|-5.010
+Camerton||51.316|-2.456
+Callow||52.017|-2.733
+Butcombe||51.352|-2.698
+Burton Constable||53.817|-0.200
+Bugthorpe||54.011|-0.823
+Bryneglwys||53.017|-3.283
+Broomfleet||53.733|-0.667
+Bromley||51.406|0.015
+Bromfield||52.383|-2.767
+Brockhampton||51.983|-2.583
+Brignall||54.505|-1.889
+Bremhill||51.457|-2.030
+Bray||51.503|-0.688
+Brantingham||53.752|-0.577
+Bradley||53.550|-0.133
+Boyton||50.700|-4.383
+Boynton||54.097|-0.265
+Box||51.415|-2.246
+Bowes||54.516|-2.016
+Bower Chalke||51.000|-1.967
+Bodenham||52.150|-2.683
+Bishton||51.582|-2.878
+Bishopstrow||51.193|-2.155
+Bisham||51.561|-0.778
+Birtley||55.083|-2.183
+Binfield||51.432|-0.788
+Biddenham||52.138|-0.507
+Bickley||53.033|-2.700
+Bickenhill||52.440|-1.725
+Bexleyheath||51.463|0.139
+Berrington||52.650|-2.700
+Berkswell||52.409|-1.642
+Beeston||53.117|-2.683
+Battlesden||51.948|-0.596
+Bathford||51.400|-2.302
+Barston||52.400|-1.696
+Barningham||54.488|-1.870
+Barmston||54.014|-0.229
+Barkham||51.398|-0.876
+Bardon Mill||54.975|-2.343
+Bainton||53.950|-0.533
+Avebury||51.417|-1.867
+Atwick||53.940|-0.189
+Astwood||52.100|-0.600
+Astwick||52.032|-0.231
+Astley||52.767|-2.700
+Aspley Guise||52.012|-0.633
+Askham Richard||53.925|-1.185
+Ashley||53.350|-2.333
+Appleton||53.352|-2.572
+Ansty||51.036|-2.064
+Ancroft||55.700|-2.000
+Alnmouth||55.400|-1.600
+Allington||51.150|-1.700
+Acklington||55.300|-1.633
+Abernant||51.881|-4.416
+Aber||53.233|-4.017
+Abbey Dore||51.967|-2.900
+Pennard||51.576|-4.087
+Ambleston||51.896|-4.907
+Scleddau||51.968|-4.993
+Clydach Vale||51.627|-3.480
+Merthyr Mawr||51.486|-3.609
+New Inn||51.691|-3.009
+Kewstoke||51.365|-2.959
+Camberwell||51.474|-0.094
+Oakmere||53.220|-2.641
+Langstone||51.606|-2.912
+St. Buryan||50.074|-5.623
+Coatham Mundeville||54.580|-1.556
+St. Georges||51.362|-2.898
+Carden||53.072|-2.797
+Mottram St. Andrew||53.306|-2.181
+Easington Colliery||54.788|-1.328
+Ovington||54.528|-1.798
+Summerhouse||54.567|-1.689
+Moreton Jeffries||52.136|-2.580
+Perranarworthal||50.206|-5.120
+Stanton Drew||51.367|-2.586
+Greenham||51.387|-1.311
+Bridge Sollers||52.077|-2.861
+Tidbury Green||52.381|-1.856
+Cheswick Green||52.380|-1.814
+Ailsworth||52.576|-0.350
+Monkton Farleigh||51.388|-2.281
+Highland||57.486|-4.228
+Chaddleworth||51.493|-1.404
+Clubmoor||53.433|-2.934
+Sauchen||57.187|-2.499

@@ -1,0 +1,23 @@
+Saint-Denis||-20.882|55.450
+Saint-Paul||-21.010|55.271
+Saint-Pierre||-21.339|55.478
+Le Tampon||-21.277|55.518
+Saint-André||-20.963|55.650
+Saint-Louis||-21.286|55.411
+Le Port||-20.938|55.294
+Saint-Benoît||-21.038|55.715
+Saint-Joseph||-21.378|55.617
+Sainte-Marie||-20.897|55.551
+Piton Saint-Leu||-21.220|55.315
+Saint-Leu||-21.171|55.288
+La Possession||-20.929|55.335
+Sainte-Suzanne||-20.906|55.608
+Petite-Île||-21.353|55.564
+Bras-Panon||-20.997|55.678
+Les Avirons||-21.241|55.337
+Salazie||-21.027|55.539
+Les Trois-Bassins||-21.100|55.300
+Sainte-Rose||-21.129|55.796
+Cilaos||-21.136|55.472
+Entre-Deux||-21.233|55.467
+Saint-Philippe||-21.361|55.768

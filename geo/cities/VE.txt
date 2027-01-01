@@ -1,0 +1,378 @@
+Caracas||10.488|-66.879
+Maracaibo||10.667|-71.612
+Maracay||10.235|-67.591
+Valencia||10.162|-68.008
+Barquisimeto||10.065|-69.357
+Ciudad Guayana||8.351|-62.641
+Barcelona||10.136|-64.686
+Maturín||9.746|-63.183
+Puerto La Cruz||10.214|-64.633
+Petare||10.477|-66.808
+Barinas||8.623|-70.207
+Turmero||10.229|-67.474
+Ciudad Bolívar||8.129|-63.541
+Mérida||8.590|-71.156
+Alto Barinas||8.593|-70.226
+Santa Teresa del Tuy||10.233|-66.665
+Cumaná||10.454|-64.183
+San Cristóbal||7.767|-72.225
+Baruta||10.434|-66.876
+Mucumpiz||8.417|-71.133
+Cabimas||10.399|-71.452
+Coro||11.405|-69.673
+Guatire||10.474|-66.542
+Cúa||10.162|-66.882
+Guarenas||10.470|-66.619
+Puerto Cabello||10.473|-68.013
+Ocumare del Tuy||10.118|-66.775
+Guacara||10.226|-67.877
+El Tigre||8.889|-64.253
+El Limón||10.306|-67.632
+Acarigua||9.555|-69.196
+Los Teques||10.344|-67.043
+Punto Fijo||11.692|-70.199
+Charallave||10.242|-66.857
+Palo Negro||10.174|-67.542
+Cagua||10.186|-67.459
+Anaco||9.430|-64.464
+Calabozo||8.924|-67.429
+Guanare||9.042|-69.742
+Carúpano||10.665|-63.254
+Ejido||8.547|-71.241
+Catia La Mar||10.605|-67.032
+Mariara||10.295|-67.718
+Carora||10.173|-70.081
+Valera||9.318|-70.604
+Yaritagua||10.081|-69.124
+Valle de La Pascua||9.216|-66.007
+San Juan de los Morros||9.912|-67.354
+Porlamar||10.958|-63.870
+La Victoria||10.227|-67.331
+Tinaquillo||9.919|-68.305
+El Cafetal||10.465|-66.830
+San Fernando de Apure||7.888|-67.472
+San Carlos||9.661|-68.583
+San Felipe||10.340|-68.742
+Villa de Cura||10.039|-67.489
+Araure||9.581|-69.239
+Güigüe||10.083|-67.778
+La Villa del Rosario||10.326|-72.313
+Chacao||10.496|-66.854
+San Antonio de Los Altos||10.389|-66.952
+Machiques||10.061|-72.552
+San José de Guanipa||8.887|-64.165
+El Vigía||8.614|-71.657
+Caucaguita||10.358|-66.803
+Punta Cardón||11.658|-70.215
+Los Dos Caminos||10.494|-66.829
+El Hatillo||10.424|-66.826
+La Dolorita||10.488|-66.786
+San Carlos del Zulia||9.001|-71.927
+Upata||8.016|-62.406
+El Tocuyo||9.787|-69.793
+Maiquetía||10.595|-66.956
+Caucagüito||10.487|-66.738
+Puerto Ayacucho||5.660|-67.583
+Rubio||7.701|-72.356
+Tucupita||9.058|-62.050
+San Mateo||10.213|-67.424
+Chivacoa||10.160|-68.895
+Morón||10.487|-68.201
+Lagunillas||10.130|-71.259
+San Joaquín||10.261|-67.793
+Quíbor||9.929|-69.620
+Zaraza||9.350|-65.325
+Carrizal||10.350|-66.986
+Altagracia de Orituco||9.860|-66.381
+Güiria||10.577|-62.298
+Tacarigua||10.086|-67.920
+Colón||8.031|-72.261
+Trujillo||9.366|-70.437
+Caraballeda||10.612|-66.852
+La Asunción||11.033|-63.863
+Los Rastrojos||10.026|-69.242
+Barinitas||8.762|-70.412
+Las Tejerías||10.254|-67.173
+Cantaura||9.306|-64.358
+San Antonio del Táchira||7.815|-72.443
+Santa Rita||10.536|-71.511
+Guasdualito||7.242|-70.732
+Nirgua||10.150|-68.565
+Santa Elena de Uairén||4.602|-61.110
+Juan Griego||11.082|-63.965
+Villa Bruzual||9.332|-69.120
+Táriba||7.819|-72.224
+La Fría||8.215|-72.249
+La Guaira||10.602|-66.933
+Tucacas||10.790|-68.326
+Chichiriviche||10.929|-68.273
+Caricuao||10.433|-66.983
+Tocuyito||10.113|-68.068
+El Chaparro||9.152|-65.017
+Santa Cruz de Guacas||7.443|-71.301
+El Real||8.435|-69.996
+Puerto Vivas||7.500|-71.844
+La Mula||8.571|-70.375
+Los Guasimitos||8.664|-70.232
+Zea||8.377|-71.784
+Yumare||10.597|-68.673
+Yaracal||10.970|-68.546
+Yaguaraparo||10.568|-62.826
+Las Casitas del Vegon de Nutrias||8.237|-69.418
+Valle de Guanape||9.910|-65.674
+Urumaco||11.201|-70.256
+Ureña||7.919|-72.447
+Uracoa||8.994|-62.352
+Urachiche||10.158|-69.008
+Umuquena||8.266|-72.064
+Tunapuy||10.575|-63.108
+Tumeremo||7.299|-61.505
+Tucupido||9.273|-65.772
+Tucaní||8.970|-71.273
+Tovar||8.330|-71.753
+Torunos||8.500|-70.081
+Torondoy||9.035|-71.014
+Tocópero||11.499|-69.259
+Tinaco||9.699|-68.433
+Timotes||8.982|-70.739
+Tía Juana||10.259|-71.363
+Temblador||9.005|-62.645
+Tabay||8.632|-71.078
+Soledad||8.162|-63.565
+Socopó||8.231|-70.822
+Siquisique||10.571|-69.702
+Sinamaica||11.087|-71.856
+Seboruco||8.145|-72.073
+Sarare||9.781|-69.163
+Santo Domingo||8.861|-70.695
+San Timoteo||9.790|-71.071
+Santa Rosa||8.440|-69.701
+Santa María de Ipire||8.816|-65.323
+Santa María de Caparo||7.714|-71.465
+Santa Lucía||10.305|-66.660
+Santa Isabel||9.632|-70.808
+Santa Inés||8.262|-69.898
+Santa Elena de Arenales||8.821|-71.466
+Santa Cruz de Mora||8.399|-71.641
+Santa Cruz de Bucaral||10.819|-69.277
+Santa Cruz||10.180|-67.512
+Santa Catalina||7.924|-68.917
+Santa Bárbara||9.607|-63.609
+Santa Apolonia||9.471|-71.012
+Santa Ana||11.068|-63.922
+San Simón||8.350|-71.851
+San Silvestre||8.276|-70.110
+San Rafael de Onoto||9.678|-68.973
+Carvajal||9.307|-70.590
+San Rafael de Canaguá||8.027|-70.009
+San Pedro de Coche||10.781|-63.997
+San Pablo||10.249|-68.844
+San Luis||11.120|-69.684
+San Juan de Manapiare||5.327|-66.054
+San Juan de los Cayos||11.172|-68.413
+San Juan Bautista||11.014|-63.944
+San José de Barlovento||10.301|-65.991
+San José de Aerocuar||10.600|-63.329
+San Francisco de Yare||10.178|-66.746
+San Francisco||10.554|-71.704
+San Fernando de Atabapo||4.046|-67.699
+San Diego||10.261|-67.954
+San Casimiro||10.002|-67.015
+San Carlos de Río Negro||1.920|-67.061
+Sanare||9.752|-69.652
+San Antonio del Golfo||10.442|-63.789
+San Antonio||10.119|-63.725
+Sabaneta||8.752|-69.934
+Sabana Grande||9.402|-70.798
+Sabana de Parra||10.121|-69.036
+Sabana de Mendoza||9.435|-70.775
+Río Chico||10.319|-65.978
+Río Caribe||10.698|-63.109
+Quiriquire||9.979|-63.220
+Queniquea||7.917|-72.014
+Quebrada Seca||8.700|-70.319
+Punta de Piedras||10.901|-64.097
+Punta de Piedra||7.618|-71.492
+Punta de Mata||9.691|-63.609
+Puerto Píritu||10.059|-65.037
+Puerto de Nutrias||8.073|-69.302
+Puerto Cumarebo||11.486|-69.353
+Pueblo Nuevo||11.948|-69.923
+Pueblo Nuevo El Chivo||8.962|-71.608
+Pueblo Llano||8.915|-70.659
+Pregonero||8.019|-71.766
+Píritu||11.366|-69.138
+Pedregal||11.020|-70.120
+Pedraza La Vieja||7.917|-71.059
+Pedernales||9.971|-62.252
+Pariaguán||8.844|-64.711
+Paraíso de Chabasquén||9.433|-69.947
+La Plaza Paraguachi||11.108|-63.855
+Papelón||8.941|-69.460
+Pampatar||11.001|-63.793
+Pampanito||9.410|-70.501
+Pampán||9.445|-70.476
+Palmira||7.837|-72.228
+Palmasola||9.233|-66.717
+Ospino||9.296|-69.454
+Ortiz||9.622|-67.290
+Onoto||9.597|-65.194
+Ocumare de la Costa||10.461|-67.769
+Obispos||8.607|-70.105
+Nueva Bolivia||9.140|-71.091
+Naiguatá||10.620|-66.738
+Naguanagua||10.256|-68.016
+Mucuchíes||8.749|-70.920
+Motatán||9.392|-70.591
+Monte Carmelo||9.188|-70.812
+Montalbán||10.213|-68.327
+Mirimire||11.160|-68.726
+Miranda||10.151|-68.393
+Michelena||7.957|-72.243
+Mene de Mauroa||10.681|-71.036
+Masparrito||9.002|-70.301
+Maroa||2.719|-67.560
+Maripa||7.416|-65.190
+Marigüitar||10.448|-63.902
+Maporal||7.645|-70.420
+Mapire||7.741|-64.710
+Mamporal||10.366|-66.134
+Macuto||10.605|-66.897
+Los Guayos||10.189|-67.938
+Lobatera||7.930|-72.247
+Libertad||9.357|-68.692
+Canaguá||8.125|-71.460
+Capacho Viejo||7.829|-72.319
+La Yuca||8.731|-70.181
+La Vela de Coro||11.461|-69.566
+Veguitas||8.824|-69.996
+La Unión||8.216|-67.767
+Las Vegas||9.537|-68.630
+Las Mercedes||9.110|-66.396
+La Sabana||10.619|-66.382
+La Quebrada||9.155|-70.577
+La Plata||10.320|-71.272
+La Luz||8.394|-69.824
+La Esmeralda||3.175|-65.545
+La Cruz de Taratara||11.063|-69.713
+La Concepción||10.619|-71.838
+Concepción||10.412|-71.689
+Chameta||8.100|-70.907
+Caramuca||8.597|-70.321
+La Azulita||8.714|-71.444
+Jacura||11.074|-68.856
+Irapa||10.570|-62.582
+Higuerote||10.483|-66.101
+Guayabal||8.001|-67.397
+Guasipati||7.477|-61.897
+Guaraque||8.154|-71.736
+Guanta||10.235|-64.597
+Guanarito||8.696|-69.208
+Guama||10.266|-68.820
+Guadarrama||8.535|-68.049
+Farriar||10.470|-68.559
+Escuque||9.297|-70.672
+Encontrados||9.060|-72.235
+El Valle del Espíritu Santo||10.983|-63.883
+El Toro||10.954|-71.648
+El Sombrero||9.386|-67.058
+El Socorro||8.994|-65.742
+El Regalo||8.435|-69.177
+San Rafael del Piñal||7.530|-71.959
+El Pilar||10.548|-63.154
+El Paradero||9.773|-70.615
+El Pao||9.639|-68.129
+El Palmer||8.033|-61.883
+El Palmar||8.011|-61.907
+Elorza||7.061|-69.498
+Lecherías||10.192|-64.692
+El Dividive||9.475|-70.735
+El Corozo||10.121|-71.044
+El Consejo||10.238|-67.270
+El Cobre||8.035|-72.057
+El Cantón||7.478|-71.297
+El Callao||7.347|-61.827
+El Baúl||8.962|-68.295
+Duaca||10.286|-69.162
+Dolores||8.286|-69.566
+Dabajuro||11.023|-70.678
+Curiapo||8.581|-60.998
+Curbatí||8.454|-70.554
+Cúpira||10.161|-65.700
+Cumanacoa||10.251|-63.919
+Coloncito||8.326|-72.087
+Cojedes||9.622|-68.918
+Cocorote||10.320|-68.783
+Clarines||9.940|-65.165
+Ciudad Piar||7.452|-63.320
+Ciudad Ojeda||10.202|-71.315
+Ciudad De Nutrias||8.095|-69.308
+Ciudad Bolivia||8.353|-70.571
+Churuguara||10.812|-69.537
+Chejendé||9.619|-70.357
+Chaguaramas||9.338|-66.253
+Caucagua||10.283|-66.376
+Casigua El Cubo||8.746|-72.519
+Casanay||10.504|-63.417
+Caripito||10.111|-63.100
+Caripe||10.173|-63.500
+Cariaco||10.497|-63.553
+Carache||9.629|-70.229
+Capitanejo||8.012|-71.005
+Canape Capatárida||11.175|-70.621
+Campo Elías||9.395|-70.059
+Camatagua||9.788|-66.906
+Camaguán||8.107|-67.607
+Calderas||8.914|-70.447
+Caicara||9.818|-63.613
+Caicara del Orinoco||7.635|-66.168
+Cabure||11.145|-69.612
+Cabudare||10.027|-69.262
+Bum Bum||8.277|-70.767
+Bruzual||8.051|-69.333
+Boraure||10.248|-68.770
+Boconoito||8.847|-69.980
+Boconó||9.254|-70.251
+Boca de Uchire||10.132|-65.422
+Boca de Río||10.968|-64.180
+Bobures||9.242|-71.175
+Biscucuy||9.360|-69.983
+Biruaca||7.845|-67.517
+Betijoque||9.381|-70.733
+Bejuma||10.174|-68.259
+Barrancas||8.770|-70.111
+Barbacoas||9.479|-66.975
+Bailadores||8.253|-71.828
+Bachaquero||9.962|-71.124
+Aroa||10.439|-68.895
+Arismendi||8.480|-68.370
+Aricagua||8.224|-71.137
+Araya||10.580|-64.255
+Arauquita||8.708|-69.657
+Aragua||9.970|-63.487
+Aragua de Barcelona||9.456|-64.829
+Altamira||8.824|-70.502
+Los Puertos de Altagracia||10.715|-71.522
+Aguasay||9.425|-63.731
+Achaguas||7.779|-68.224
+Abejales||7.623|-71.510
+Las Mesas||8.171|-72.159
+San José de Bolívar||7.912|-71.973
+Isla Ratón||5.069|-67.813
+San Josecito||7.661|-72.220
+Cordero||7.857|-72.181
+Sierra Imataca||8.394|-62.454
+San José de Guaribe||9.860|-65.813
+Delicias||7.565|-72.448
+La Grita||8.133|-71.984
+Capacho Nuevo||7.825|-72.308
+La Tendida||8.507|-71.832
+Agua Blanca||9.662|-69.107
+El Playón||9.100|-69.046
+Arapuey||9.259|-70.952
+Macapo||9.825|-68.439
+San Juan de Payara||7.646|-67.607
+San Sebastián||9.941|-67.172
+Santa Cruz de los Taques||11.823|-70.256
+Independencia||10.334|-68.755
+El Junko||10.472|-67.084

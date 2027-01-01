@@ -1,0 +1,12 @@
+Belize City||17.500|-88.198
+San Ignacio||17.159|-89.070
+Orange Walk||18.081|-88.563
+Belmopan||17.250|-88.767
+Dangriga||16.970|-88.233
+Corozal||18.394|-88.388
+San Pedro||17.916|-87.966
+Benque Viejo el Carmen||17.075|-89.139
+Punta Gorda||16.098|-88.810
+Placencia||16.514|-88.366
+Shipyard||17.894|-88.655
+Valley of Peace||17.335|-88.835

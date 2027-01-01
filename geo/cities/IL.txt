@@ -1,0 +1,163 @@
+Jerusalem||31.769|35.216
+Tel Aviv||32.081|34.781
+West Jerusalem||31.782|35.220
+Haifa||32.818|34.989
+Ashdod||31.792|34.650
+Rishon LeẔiyyon||31.971|34.789
+Petaẖ Tiqwa||32.087|34.887
+Beersheba||31.252|34.791
+Netanya||32.333|34.860
+H̱olon||32.010|34.779
+Bnei Brak||32.081|34.834
+Reẖovot||31.894|34.812
+Bat Yam||32.024|34.752
+Ramat Gan||32.082|34.811
+Ashkelon||31.669|34.571
+Jaffa||32.050|34.752
+Modi‘in Makkabbim Re‘ut||31.894|35.015
+Herzliya||32.166|34.825
+Kfar Saba||32.175|34.907
+Ra'anana||32.184|34.874
+Hadera||32.442|34.904
+Bet Shemesh||31.731|34.993
+Lod||31.947|34.890
+Nazareth||32.701|35.297
+Modiin Ilit||31.932|35.044
+Ramla||31.929|34.866
+Nahariyya||33.009|35.098
+Qiryat Ata||32.811|35.113
+Givatayim||32.072|34.813
+Kiryat Gat||31.610|34.764
+Acre||32.928|35.076
+Eilat||29.558|34.948
+Afula||32.609|35.289
+Karmi’el||32.917|35.305
+Hod HaSharon||32.159|34.893
+Umm el Faḥm||32.517|35.153
+Nof HaGalil||32.708|35.325
+Tiberias||32.792|35.531
+Qiryat Moẕqin||32.837|35.078
+Qiryat Yam||32.850|35.070
+Rosh Ha‘Ayin||32.096|34.957
+Ness Ziona||31.929|34.799
+Qiryat Bialik||32.828|35.086
+Ramat HaSharon||32.146|34.839
+Dimona||31.071|35.033
+Eṭ Ṭaiyiba||32.266|35.009
+Yavné||31.878|34.740
+Or Yehuda||32.029|34.858
+Yehud-Monosson||32.028|34.880
+Safed||32.965|35.496
+Gedera||31.815|34.780
+Tamra||32.853|35.199
+Yehud||32.033|34.891
+Daliyat al Karmel||32.694|35.047
+Migdal Ha‘Emeq||32.676|35.240
+Sakhnīn||32.864|35.297
+Netivot||31.423|34.589
+Mevasseret Ẕiyyon||31.802|35.151
+Ofaqim||31.314|34.620
+Arad||31.259|35.213
+Gan Yavne||31.787|34.707
+Qiryat Shemona||33.207|35.572
+Kefar Yona||32.317|34.935
+maalot Tarshīhā||33.017|35.267
+Nesher||32.766|35.044
+Tirah||32.234|34.950
+Shoham||31.999|34.946
+Sederot||31.525|34.597
+Rahat||31.395|34.757
+Tirat Karmel||32.760|34.972
+Maghār||32.890|35.407
+Giv'at Shmuel||32.078|34.849
+Ariel||32.106|35.184
+Kafr Kannā||32.747|35.342
+Judeida Makr||32.928|35.157
+Kafr Qāsim||32.114|34.976
+Qalansuwa||32.285|34.981
+Bet She’an||32.497|35.496
+Azor||32.024|34.806
+Ganei Tikva||32.060|34.873
+Er Reina||32.723|35.316
+Even Yehuda||32.270|34.888
+Kafr Mandā||32.810|35.260
+Iksāl||32.682|35.324
+Rekhasim||32.749|35.099
+Naḥf||32.934|35.317
+Beit Jann||32.965|35.382
+Herzliya Pituah||32.174|34.803
+El Fureidīs||32.598|34.952
+Kfar Yasif||32.955|35.162
+Kābūl||32.869|35.212
+Tel Mond||32.250|34.917
+Yeroẖam||30.988|34.932
+Deir Ḥannā||32.862|35.364
+Dabbūrīya||32.693|35.371
+Mazkeret Batya||31.854|34.846
+Bnei Ayish||31.783|34.750
+Bu‘eina||32.806|35.365
+Jaljūlya||32.155|34.954
+Bīr el Maksūr||32.777|35.221
+Bet Dagan||32.002|34.830
+Basmat Ṭab‘ūn||32.739|35.157
+Pardesiyya||32.306|34.909
+Lehavim||31.373|34.816
+Abū Ghaush||31.806|35.109
+Shelomi||33.072|35.145
+Kefar Weradim||32.994|35.278
+Ramat Yishay||32.704|35.171
+Ḥurfeish||33.017|35.348
+Buqei‘a||32.977|35.333
+Nof Ayalon||31.871|34.991
+Shibli||32.695|35.393
+Kefar H̱abad||31.988|34.852
+Mitzpe Ramon||30.609|34.801
+Ẕur Hadassa||31.719|35.097
+Atlit||32.689|34.942
+Caesarea||32.519|34.905
+‘Eilabun||32.837|35.400
+El Mazra‘a||32.983|35.098
+Sājūr||32.943|35.341
+Savyon||32.050|34.878
+Har Adar||31.828|35.131
+Kafr Kammā||32.721|35.441
+Pasuta||33.049|35.309
+Yavne’el||32.706|35.504
+Kaukab Abū el Hījā||32.832|35.248
+Talmon||31.939|35.135
+Elyakhin||32.408|34.924
+Mi‘ilyā||33.028|35.257
+Jīsh||33.022|35.447
+Hashmonaim||31.930|35.022
+‘Uzeir||32.792|35.330
+Kfar NaOranim||31.920|35.037
+Lapid||31.918|35.032
+Rosh Pinna||32.969|35.543
+Sūlam||32.606|35.334
+Ẕur Moshe||32.298|34.913
+Kafr Miṣr||32.645|35.421
+Kefar Tavor||32.687|35.421
+Esh Sheikh Dannūn||32.994|35.148
+Nordiyya||32.315|34.896
+Neẖalim||32.060|34.911
+Ibṭīn||32.761|35.114
+Sallama||32.894|35.369
+Timrat||32.703|35.224
+Kefar Shemaryahu||32.185|34.821
+Mevo horon||31.849|35.036
+Bet Yiẕẖaq||32.328|34.889
+Nein||32.631|35.349
+Rumat Heib||32.778|35.306
+Metulla||33.279|35.580
+‘En Boqeq||31.199|35.363
+Revava||32.119|35.129
+Dolev||31.926|35.134
+Kefar Rosh HaNiqra||33.086|35.113
+Nirit||32.147|34.986
+Beit Horon||31.876|35.130
+Midreshet Ben-Gurion||30.852|34.783
+Giv'on HaHadasha||31.849|35.161
+Na'ale||31.962|35.066
+Fīq||32.779|35.700
+Al Buţayḩah||32.909|35.632
+Al Khushnīyah||32.999|35.811
