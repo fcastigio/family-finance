@@ -279,6 +279,7 @@ export async function drawSpendMap(host, opts) {
       const b = boxOf(ps.map((p) => [p.x, p.y]));
       const f = fitBox(b, W, H, Math.min(70, W / 5), ps.length > 1 ? maxK : Math.min(maxK, Math.max(T.k, home.k * 10)));
       if (ps.length > 1 && f.k < T.k * 1.5) f.k = Math.min(maxK, T.k * 1.5);
+      selected = ''; opts.onSelect?.(null);
       f.x = W / 2 - ((b[0] + b[2]) / 2) * f.k; f.y = H / 2 - ((b[1] + b[3]) / 2) * f.k;
       animateTo(f);
     },

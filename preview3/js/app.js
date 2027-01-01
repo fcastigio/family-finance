@@ -813,7 +813,7 @@ function spendMapSection(mk) {
       ? `<button type="button" class="btn ghost sm" data-act="geoWorld">‹ ${t('Mundo')}</button><span><b>${countryFlag(c.cc)} ${esc(ccName(c.cc))}</b> ${fm0(c.v)}</span>`
       : `<span>${t('{v} de {tot} têm lugar', { v: `<b>${fm0(onMap)}</b>`, tot: fm0(sum.total) })} · ${pct(sum.total ? onMap / sum.total : 0)}</span>`}</div>
     <div class="geo-wrap"><div class="geo-map" id="geo-map" data-cc="${g.cc}"><span class="spinner"></span></div>
-      <div class="geo-zoom"><button type="button" data-act="geoZoom" data-k="in" aria-label="${t('Aproximar')}">+</button><button type="button" data-act="geoZoom" data-k="out" aria-label="${t('Afastar')}">−</button></div></div>
+      <div class="geo-zoom"><button type="button" class="gz-all" data-act="geoZoom" data-k="all" aria-label="${t('Ver o mapa inteiro')}">⤢</button><button type="button" data-act="geoZoom" data-k="in" aria-label="${t('Aproximar')}">+</button><button type="button" data-act="geoZoom" data-k="out" aria-label="${t('Afastar')}">−</button></div></div>
     <div class="geo-cap" id="geo-cap" aria-live="polite">${geoCaption(sum)}</div>
     ${list.length ? `<ul class="geo-list">${list.join('')}</ul>` : `<p class="empty">${c ? t('Nenhum gasto neste país no período.') : t('Sem despesas neste período.')}</p>`}
     ${more > 0 ? `<button type="button" class="link" data-act="geoAll">${t('Ver as outras {n} cidades', { n: more })}</button>` : ''}
@@ -4009,7 +4009,7 @@ const ACTIONS = {
   geoOpen: (el) => { S.geo = { ...S.geo, cc: el.dataset.k, sel: null, view: null, all: false }; render(); $('#mapa')?.scrollIntoView({ block: 'start' }); },
   geoWorld: () => { S.geo = { ...S.geo, cc: '', sel: null, view: null, all: false }; render(); },
   geoAll: () => { S.geo.all = true; render(); },
-  geoZoom: (el) => (el.dataset.k === 'in' ? geoApi?.zoomIn() : geoApi?.zoomOut()),
+  geoZoom: (el) => ({ in: geoApi?.zoomIn, out: geoApi?.zoomOut, all: geoApi?.reset })[el.dataset.k]?.(),
   geoFocus: () => geoApi?.focus(S.geo.sel?.keys || []),
   geoDrill: (el) => openPlaceDrill(el.dataset.k),
   pickPlace: (el) => { const p = JSON.parse(el.dataset.p); setPlace(el.closest('form'), { ...p, src: 'user' }); },

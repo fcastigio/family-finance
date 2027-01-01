@@ -973,6 +973,8 @@ button.kpi.drill:focus-visible { outline: 2px solid var(--accent); outline-offse
 .gm-t .n { font-weight: 600; }
 .gm-t .v { font-variant-numeric: tabular-nums; }
 .geo-zoom { position: absolute; right: 8px; bottom: 8px; display: flex; flex-direction: column; gap: 6px; }
+.geo-zoom .gz-all { display: none; }
+.geo-map.zoomed + .geo-zoom .gz-all { display: block; }
 .geo-zoom button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 90%, transparent); font-size: 20px; line-height: 1; cursor: pointer; }
 .geo-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 52px; padding: 6px 0; font-size: 13.5px; }
 .geo-cap .btn { flex: none; }

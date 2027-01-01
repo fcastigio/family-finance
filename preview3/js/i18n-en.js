@@ -1078,6 +1078,7 @@ export const EN = {
  "toque para ver e preencher": "tap to see and fill in",
  "Aproximar": "Zoom in",
  "Afastar": "Zoom out",
+ "Ver o mapa inteiro": "See the whole map",
  "Nenhum gasto neste país no período.": "No spending in this country in the period.",
  "Sem despesas neste período.": "No expenses in this period.",
  "Ver as outras {n} cidades": "See the other {n} cities",
