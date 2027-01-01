@@ -792,7 +792,7 @@ function spendMapSection(mk) {
       <span class="gr-n">${icon ? `<i>${icon}</i>` : ''}<span>${esc(name)}<small class="muted">${sub}</small></span></span>
       <span class="gr-v"><b>${fm0(v)}</b><small class="muted">${pct(tot ? v / tot : 0)}</small></span>
       <span class="hb-track"><i style="width:${tot ? Math.max(1, (v / tot) * 100) : 0}%"></i></span></button></li>`;
-  const guess = (x) => (x.guess > 0.5 ? ` · ${t('{v} com cidade deduzida', { v: fm0(x.guess) })}` : '');
+  const guess = (x) => (x.guess <= 0.5 ? '' : x.guess > x.v - 0.5 ? ` · ${t('deduzida')}` : ` · ${t('{v} deduzidos', { v: fm0(x.guess) })}`);
   const list = [];
   let more = 0;
   if (c) {
@@ -823,7 +823,7 @@ function spendMapSection(mk) {
 /** Texto embaixo do mapa: o que está selecionado (com botão) ou como usar. */
 function geoCaption(sum) {
   const sel = S.geo.sel;
-  if (!sel) return `<span class="muted">${S.geo.cc ? t('Toque duas vezes num grupo para separar as cidades, ou numa cidade para ver os lançamentos.') : t('Toque duas vezes num país para ver as cidades.')}</span>`;
+  if (!sel) return `<span class="muted">${S.geo.cc ? t('Toque duas vezes num grupo para separar, ou numa cidade para ver os gastos.') : t('Toque duas vezes num país para ver as cidades.')}</span>`;
   const box = (name, v, btn) => `<span><b>${esc(name)}</b> ${v}</span>${btn}`;
   if (sel.kind === 'country') {
     const c = sum.countries.find((x) => x.cc === sel.key);

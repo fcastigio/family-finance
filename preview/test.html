@@ -32,7 +32,7 @@ document.getElementById('go').onclick = async () => {
     if (op === 'd') { const [dx, dy] = b.split(',').map(Number); fire('pointerdown', 1, x, y); for (let i = 1; i <= 10; i++) { fire('pointermove', 1, x + dx * i / 10, y + dy * i / 10); await wait(16); } fire('pointerup', 1, x + dx, y + dy); }
     await wait(700);
     const m = D.querySelector('#geo-map');
-    out(JSON.stringify({ cc: m.dataset.cc, touch: m.style.touchAction, cap: D.querySelector('#geo-cap').innerText, textos: [...D.querySelectorAll('.gm-t')].map((n) => n.textContent), bolhas: D.querySelectorAll('.gm-b').length }, null, 1));
+    out(JSON.stringify({ cc: m.dataset.cc, touch: m.style.touchAction, cap: D.querySelector('#geo-cap').innerText, textos: [...D.querySelectorAll('.gm-t')].map((n) => n.textContent), bolhas: D.querySelectorAll('.gm-b').length, modal: D.querySelector('#modal-root').innerText.slice(0, 200) }, null, 1).replace(/(.{48})/g, '$1\n'));
   }
 };
 </script></body></html>

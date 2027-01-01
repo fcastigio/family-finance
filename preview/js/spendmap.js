@@ -85,7 +85,7 @@ async function worldScene() {
   const w = await loadJson('geo/world.json');
   const areas = w.land.map(([cc, rs]) => { const rings = rs.map((e) => decodeRing(e, w.q, projWorld)); return { key: cc, rings, d: pathOf(rings, 2), box: boxOf(rings.flat()) }; });
   const labels = Object.fromEntries(Object.entries(w.labels).map(([cc, [lon, lat]]) => [cc, projWorld(lon, lat)]));
-  const s = { world: true, areas, labels, box: areas.reduce((b, a) => boxOf([[a.box[0], a.box[1]], [a.box[2], a.box[3]]], b), undefined) };
+  const s = { world: true, areas, labels, box: areas.filter((a) => a.key !== 'FJ').reduce((b, a) => boxOf([[a.box[0], a.box[1]], [a.box[2], a.box[3]]], b), undefined) }; // Fiji passa de um lado ao outro do mapa: fora da conta, sobra menos mar
   sceneCache.set('', s);
   return s;
 }
@@ -150,7 +150,7 @@ export async function drawSpendMap(host, opts) {
     return { a, p };
   });
   const top = el('g', { class: 'gm-top' }, svg);
-  let bubbles = [];
+  let bubbles = [], labels = []; // alvos do toque: bolhas e nomes
 
   function clamp() {
     T.k = Math.max(home.k * 0.999, Math.min(maxK, T.k));
@@ -172,19 +172,20 @@ export async function drawSpendMap(host, opts) {
     host.style.touchAction = zoomed() ? 'none' : 'pan-y';
     host.classList.toggle('zoomed', zoomed());
     let html = '';
-    const placed = [];
+    const placed = [[W - 56, H - 102, W, H]]; // canto dos botões + e −
+    labels = [];
     const free = (b) => b[0] >= 2 && b[2] <= W - 2 && b[1] >= 2 && b[3] <= H - 2 && !placed.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
-    const label = (spots, name, value, always) => {
+    const label = (spots, name, value, target) => {
       const w = Math.max(name.length * 6.3, value.length * 6.6) + 4;
       for (const [x, y, anchor] of spots) {
         const x0 = anchor === 'middle' ? x - w / 2 : anchor === 'end' ? x - w : x;
         const b = [x0, y - 12, x0 + w, y + 14];
         if (!free(b)) continue;
         placed.push(b);
+        labels.push({ b, target });
         html += `<text class="gm-t" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${anchor}"><tspan class="n">${escTxt(name)}</tspan><tspan class="v" x="${x.toFixed(1)}" dy="12.5">${escTxt(value)}</tspan></text>`;
-        return true;
+        return;
       }
-      return always;
     };
     if (scene.world) {
       bubbles = [];
@@ -198,7 +199,7 @@ export async function drawSpendMap(host, opts) {
       }
       for (const [k, x] of list) {
         const sx = scene.labels[k][0] * T.k + T.x, sy = scene.labels[k][1] * T.k + T.y;
-        label(small.some((s) => s[0] === k) ? [[sx + 10, sy, 'start'], [sx - 10, sy, 'end'], [sx, sy + 20, 'middle'], [sx, sy - 20, 'middle']] : [[sx, sy, 'middle'], [sx, sy + 22, 'middle'], [sx, sy - 22, 'middle']], x.name, money(x.v));
+        label(small.some((s) => s[0] === k) ? [[sx + 10, sy, 'start'], [sx - 10, sy, 'end'], [sx, sy + 20, 'middle'], [sx, sy - 20, 'middle']] : [[sx, sy, 'middle'], [sx, sy + 22, 'middle'], [sx, sy - 22, 'middle']], x.name, money(x.v), { cc: k });
       }
     } else {
       bubbles = cluster(pts.map((p) => ({ ...p, sx: p.x * T.k + T.x, sy: p.y * T.k + T.y })), radius);
@@ -212,7 +213,7 @@ export async function drawSpendMap(host, opts) {
       for (const b of vis) {
         const g = b.r + 5;
         const name = b.items[0].name + (b.items.length > 1 ? ` +${b.items.length - 1}` : '');
-        label([[b.sx + g, b.sy, 'start'], [b.sx - g, b.sy, 'end'], [b.sx, b.sy + g + 9, 'middle'], [b.sx, b.sy - g - 11, 'middle']], name, money(b.v));
+        label([[b.sx + g, b.sy, 'start'], [b.sx - g, b.sy, 'end'], [b.sx, b.sy + g + 9, 'middle'], [b.sx, b.sy - g - 11, 'middle']], name, money(b.v), { bubble: b });
       }
     }
     top.innerHTML = html;
@@ -250,6 +251,9 @@ export async function drawSpendMap(host, opts) {
   function hit(sx, sy) {
     let best = null, bd = Infinity;
     for (const b of bubbles) { const d = Math.hypot(b.sx - sx, b.sy - sy) - b.r; if (d < bd) { bd = d; best = b; } }
+    if (best && bd <= 6) return { bubble: best };
+    const lb = labels.find(({ b }) => sx >= b[0] && sx <= b[2] && sy >= b[1] && sy <= b[3]);
+    if (lb) return lb.target;
     if (best && bd <= 14) return { bubble: best };
     if (!scene.world) return null;
     const x = (sx - T.x) / T.k, y = (sy - T.y) / T.k;
