@@ -1,6 +1,6 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>Teste com dados inventados</title><style>body{margin:0;background:#999}iframe{border:0;background:#fff;display:block}</style></head><body><div style="display:flex"><div id="h"></div><div style="padding:10px"><input id="c" size="34"> <button id="go">Rodar</button><pre id="o"></pre></div></div>
 <script type="module">
-import { newHousehold } from '/family-finance/preview/js/store.js';
+import { newHousehold } from '/family-finance/preview2/js/store.js';
 
 const q = new URLSearchParams(location.search);
 const d = newHousehold({ household: 'Família Teste', people: [{ name: 'Ana' }, { name: 'Beto' }], fxBRL: 5 });
@@ -12,7 +12,7 @@ const rows = [[den, 2100, 'Mercado Alfa'], [bou, 1450, 'Loja Beta'], [aur, 320, 
 rows.forEach(([place, amount, desc], i) => { const id = 't' + i; d.transactions[id] = { id, type: 'expense', date: `2026-1${i % 3}-1${i % 9}`, amount, currency: 'USD', fx: 1, desc, categoryId: i % 2 ? 'c-mercado' : 'c-viagens', accountId: 'cc', notes: '', createdBy: 'p1', createdAt: 1, updatedAt: 1, ...(place ? { place } : {}) }; });
 localStorage.setItem('ff.data.v1', JSON.stringify(d));
 localStorage.setItem('ff.device.v1', JSON.stringify({ me: 'p1', lang: q.get('lang') || 'pt', theme: q.get('theme') || 'light', numberLocale: 'en-US' }));
-document.getElementById('h').innerHTML = `<iframe id="f" title="app" width="${q.get('w') || 375}" height="${q.get('h') || 800}" src="/family-finance/preview/index.html#/${q.get('v') || 'relatorios'}"></iframe>`;
+document.getElementById('h').innerHTML = `<iframe id="f" title="app" width="${q.get('w') || 375}" height="${q.get('h') || 800}" src="/family-finance/preview2/index.html#/${q.get('v') || 'relatorios'}"></iframe>`;
 
 // Comandos: t|tt nome-ou-x,y (um ou dois toques) · p x,y escala (pinça) · d x,y dx,dy (arrasto) · ac (ação do app) · y px (rolar)
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -35,4 +35,5 @@ document.getElementById('go').onclick = async () => {
     out(JSON.stringify({ cc: m.dataset.cc, touch: m.style.touchAction, cap: D.querySelector('#geo-cap').innerText, textos: [...D.querySelectorAll('.gm-t')].map((n) => n.textContent), bolhas: D.querySelectorAll('.gm-b').length, modal: D.querySelector('#modal-root').innerText.slice(0, 200) }, null, 1).replace(/(.{48})/g, '$1\n'));
   }
 };
+if (q.get('run')) { document.getElementById('c').value = q.get('run'); setTimeout(() => document.getElementById('go').click(), 1800); }
 </script></body></html>
