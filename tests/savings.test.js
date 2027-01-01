@@ -19,7 +19,7 @@ test('aporte na reserva: sai da conta, entra no investimento, patrimônio não m
   const inv = store.get('investments', 'mm');
   assert.equal(savingsDest(store.get('transactions', 'a1')), 'mm'); // padrão da categoria
   assert.equal(invTimeline(inv).at(-1).value, 51000);
-  assert.equal(invStats(inv).ytdFlows, 1000);
+  assert.equal(invStats(inv, 2026).ytdFlows, 1000); // ano fixo: o padrão é o ano de hoje
   assert.equal(accountBalance(store.get('accounts', 'chk'), '2026-12-31').balance, 9000);
   assert.equal(netWorthAt('2026-12', true), nw0);
   const s = monthSummary('2026-12');

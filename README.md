@@ -11,8 +11,9 @@ Controle de orçamento familiar compartilhado para celular, computador e tablet,
 | Tela | Para que serve |
 |---|---|
 | **Painel** | Receitas, despesas, saldo e taxa de poupança do mês. Mostra o consumo do orçamento com marcador de ritmo (contas fixas contam inteiras, o resto é proporcional aos dias), alertas, contas fixas a lançar, gráfico de 12 meses, gastos por grupo e por pessoa, e metas. |
-| **Lançamentos** | Lista por dia, com busca em todos os meses e filtros. Importa extratos CSV (Chase, Amex, BofA, Citi, Nubank, Itaú…) e exporta. Aponta **possíveis duplicados** para você conferir. |
+| **Lançamentos** | Lista por dia, com busca em todos os meses e filtros. Importa extratos CSV (Chase, Amex, BofA, Citi, Nubank, Itaú…) e exporta. Aponta **possíveis duplicados** para você conferir. Cada lançamento tem **cidade**, lida do extrato ou do recibo quando eles trazem. |
 | **Orçamento** | Orçamento padrão mensal ou ajustado para um mês específico, previsto × realizado e **saldo a alocar** (orçamento base zero). O botão "Sugerir pela média de 3 meses" preenche os valores. A **visão anual** cruza 12 meses × categorias, com variação. |
+| **Relatórios** | 12 meses de receitas e despesas, despesas por grupo e o **Gastos no mapa**: começa no mapa-múndi por país; dois toques num país abrem as cidades e **‹ Mundo** volta. Compras online e gastos sem cidade aparecem à parte, para o total bater com os outros relatórios. |
 | **Investimentos** | Posições nos EUA e no Brasil (401(k), corretora, Tesouro, previdência…). Mostra patrimônio, variação no mês, **rendimento no ano já descontados aportes e resgates**, evolução em 12 meses e alocação por classe e moeda. **Atualizar todos** faz o fechamento mensal de uma vez. |
 | **Contas fixas** | Aluguel, escola, internet, salários… lançados com um toque. Contas de valor variável pedem confirmação do valor. |
 | **Metas** | Entrada da casa, reserva, viagens: progresso, prazo e quanto guardar por mês. |
@@ -157,6 +158,9 @@ js/store.js             modelo de dados, categorias, migração, cálculos
 js/fx.js                câmbio oficial (PTAX/BCB, reserva BCE)
 js/institutions.js      catálogo de bancos/cartões, ícones, fatura
 js/dupes.js             possíveis lançamentos duplicados
+js/places.js            cidade do lançamento: leitura, busca e soma por lugar
+js/spendmap.js          mapa dos gastos (mundo, país e cidades)
+geo/                    contornos e cidades (Natural Earth e GeoNames, créditos em geo/LEIA-ME.md)
 repo-dados/             robô de cotações (vai no repositório PRIVADO de dados)
 js/i18n.js, i18n-en.js  idioma (português/inglês)
 js/github.js            leitura/gravação no GitHub

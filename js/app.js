@@ -21,6 +21,10 @@ import { GitHubStore, makeInvite, parseInvite, serialize } from './github.js';
 import { parseCSV, guessMapping, rowsToTx, toCSV } from './csv.js';
 import { ratesOn, rateFromBRL, fxTable } from './fx.js';
 import { parseInvestmentsCsv, similarity } from './invimport.js';
+import {
+  placeKey, placeLabel, hasCity, normPlace, countryName, countryFlag, usedPlaces, searchCities, resolveTyped, pickPlace, citiesOf, topCities,
+  parseStatementPlace, parseCityCell, parseReceiptPlace, spendByPlace,
+} from './places.js';
 import { t, setLang, lang, catName, catHint, catDefaults, groupName, className } from './i18n.js';
 import {
   INST, NETWORKS, CARD_COLORS, iconUrls, initials, monoColor, searchInstitutions, imageToDataUrl, openStatement,
@@ -39,6 +43,7 @@ const S = {
   sync: { status: 'local', msg: '' },
   imp: null,
   onboarding: null,
+  geo: { period: 'tudo', cc: '', sel: null, view: null, all: false }, // relatório "Gastos no mapa"
   connectMode: null,
   showArchived: false,
   fxBusy: false,
@@ -49,7 +54,7 @@ const S = {
   mView: (() => { try { return localStorage.getItem('ff.mView') === 'mtd' ? 'mtd' : 'proj'; } catch { return 'proj'; } })(),
 };
 
-const APP_VERSION = '5.23';
+const APP_VERSION = '5.24';
 const svg = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
   painel: svg('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>'),
@@ -402,6 +407,7 @@ function render() {
     }
   }
   window.scrollTo(0, scrollY);
+  if (S.view === 'relatorios') paintGeo();
 }
 
 function tab(k, actives = [k]) {
@@ -753,6 +759,7 @@ function viewReports() {
       <div class="legend"><span><i class="sw inc"></i>${t('Receitas')}</span><span><i class="sw exp"></i>${t('Despesas')}</span></div></div>
     ${trendChart(mk)}
   </section>
+  ${spendMapSection(mk)}
   <div class="grid2">
     <section class="card rep-card">
       <div class="card-head"><h2>${t('Despesas por grupo')} · ${monthLabel(mk, true)}</h2>${categoriesSorted('expense').some((c) => budgetFor(c.id, mk) > 0) ? `<div class="legend"><span><i class="sw bar"></i>${t('Gasto')}</span><span><i class="sw tk"></i>${t('Orçamento')}</span></div>` : ''}</div>
@@ -763,6 +770,122 @@ function viewReports() {
       ${topExpenses(mk)}
     </section>
   </div>`;
+}
+
+// ---------- Gastos no mapa (mundo → país → cidade) ----------
+// As mesmas despesas dos outros relatórios: sem transferências, receitas e aportes em poupança.
+function geoRows(mk = S.month) {
+  const p = S.geo.period;
+  return byCategoryRows(store.list('transactions').filter((tx) => tx.type === 'expense' && (p === 'tudo' || (tx.date || '').startsWith(p === 'ano' ? mk.slice(0, 4) : mk))))
+    .filter((tx) => !store.get('categories', tx.categoryId)?.savings)
+    .map((tx) => ({ tx, v: baseAmount(tx) }));
+}
+const geoPeriod = (mk = S.month) => (S.geo.period === 'tudo' ? t('todo o período') : S.geo.period === 'ano' ? mk.slice(0, 4) : monthLabel(mk));
+const ccName = (cc) => countryName(cc, lang());
+
+function spendMapSection(mk) {
+  const g = S.geo;
+  const sum = spendByPlace(geoRows(mk));
+  const c = g.cc ? sum.countries.find((x) => x.cc === g.cc) || { cc: g.cc, v: 0, n: 0, cities: [], noCity: { v: 0, n: 0 } } : null;
+  const nLanc = (n) => plural(n, '{n} lançamento', '{n} lançamentos');
+  const row = ({ act, k, icon, name, sub, v, tot, cls = '' }) => `<li><button type="button" class="geo-row ${cls}" data-act="${act}" data-k="${esc(k)}">
+      <span class="gr-n">${icon ? `<i>${icon}</i>` : ''}<span>${esc(name)}<small class="muted">${sub}</small></span></span>
+      <span class="gr-v"><b>${fm0(v)}</b><small class="muted">${pct(tot ? v / tot : 0)}</small></span>
+      <span class="hb-track"><i style="width:${tot ? Math.max(1, (v / tot) * 100) : 0}%"></i></span></button></li>`;
+  const guess = (x) => (x.guess <= 0.5 ? '' : x.guess > x.v - 0.5 ? ` · ${t('deduzida')}` : ` · ${t('{v} deduzidos', { v: fm0(x.guess) })}`);
+  const list = [];
+  let more = 0;
+  if (c) {
+    const shown = g.all ? c.cities : c.cities.slice(0, 10);
+    more = c.cities.length - shown.length;
+    for (const x of shown) list.push(row({ act: 'geoDrill', k: x.key, name: placeLabel(x.place), sub: nLanc(x.n) + guess(x) + (x.place.lat == null ? ` · ${t('sem ponto no mapa')}` : ''), v: x.v, tot: c.v }));
+    if (c.noCity.n && !more) list.push(row({ act: 'geoDrill', k: `${c.cc}||`, icon: '❔', name: t('Cidade não informada'), sub: nLanc(c.noCity.n), v: c.noCity.v, tot: c.v, cls: 'rest' }));
+  } else {
+    for (const x of sum.countries) list.push(row({ act: 'geoOpen', k: x.cc, icon: countryFlag(x.cc), name: ccName(x.cc), sub: `${plural(x.cities.length, '{n} cidade', '{n} cidades')} · ${nLanc(x.n)}${guess(x)}`, v: x.v, tot: sum.total }));
+    if (sum.online.n) list.push(row({ act: 'geoDrill', k: 'online', icon: '🌐', name: t('Online'), sub: `${nLanc(sum.online.n)} · ${t('compra pela internet, sem cidade')}`, v: sum.online.v, tot: sum.total, cls: 'rest' }));
+    if (sum.none.n) list.push(row({ act: 'geoDrill', k: '', icon: '❔', name: t('Sem cidade'), sub: `${nLanc(sum.none.n)} · ${t('toque para ver e preencher')}`, v: sum.none.v, tot: sum.total, cls: 'rest' }));
+  }
+  const onMap = sum.countries.reduce((a, x) => a + x.v, 0);
+  return `<section class="card rep-card geo-card" id="mapa">
+    <div class="card-head"><h2>${t('Gastos no mapa')}</h2>
+      <div class="seg mini" role="group" aria-label="${t('Período')}">${[['mes', monthLabel(mk, true)], ['ano', mk.slice(0, 4)], ['tudo', t('Tudo')]].map(([k, l]) => `<button type="button" class="${g.period === k ? 'on' : ''}" aria-pressed="${g.period === k}" data-act="geoPeriod" data-k="${k}">${l}</button>`).join('')}</div></div>
+    <div class="geo-bar">${c
+      ? `<button type="button" class="btn ghost sm" data-act="geoWorld">‹ ${t('Mundo')}</button><span><b>${countryFlag(c.cc)} ${esc(ccName(c.cc))}</b> ${fm0(c.v)}</span>`
+      : `<span>${t('{v} de {tot} têm lugar', { v: `<b>${fm0(onMap)}</b>`, tot: fm0(sum.total) })} · ${pct(sum.total ? onMap / sum.total : 0)}</span>`}</div>
+    <div class="geo-wrap"><div class="geo-map" id="geo-map" data-cc="${g.cc}"><span class="spinner"></span></div>
+      <div class="geo-zoom"><button type="button" class="gz-all" data-act="geoZoom" data-k="all" aria-label="${t('Ver o mapa inteiro')}">⤢</button><button type="button" data-act="geoZoom" data-k="in" aria-label="${t('Aproximar')}">+</button><button type="button" data-act="geoZoom" data-k="out" aria-label="${t('Afastar')}">−</button></div></div>
+    <div class="geo-cap" id="geo-cap" aria-live="polite">${geoCaption(sum)}</div>
+    ${list.length ? `<ul class="geo-list">${list.join('')}</ul>` : `<p class="empty">${c ? t('Nenhum gasto neste país no período.') : t('Sem despesas neste período.')}</p>`}
+    ${more > 0 ? `<button type="button" class="link" data-act="geoAll">${t('Ver as outras {n} cidades', { n: more })}</button>` : ''}
+  </section>`;
+}
+
+/** Texto embaixo do mapa: o que está selecionado (com botão) ou como usar. */
+function geoCaption(sum) {
+  const sel = S.geo.sel;
+  if (!sel) return `<span class="muted">${S.geo.cc ? t('Toque duas vezes num grupo para separar, ou numa cidade para ver os gastos.') : t('Toque duas vezes num país para ver as cidades.')}</span>`;
+  const box = (name, v, btn) => `<span><b>${esc(name)}</b> ${v}</span>${btn}`;
+  if (sel.kind === 'country') {
+    const c = sum.countries.find((x) => x.cc === sel.key);
+    return box(sel.key ? ccName(sel.key) : '—', c ? fm0(c.v) : `<span class="muted">${t('sem gastos')}</span>`, c ? `<button type="button" class="btn sm" data-act="geoOpen" data-k="${sel.key}">${t('Ver cidades')}</button>` : '');
+  }
+  const cities = sum.countries.find((x) => x.cc === S.geo.cc)?.cities || [];
+  const got = cities.filter((x) => (sel.keys || [sel.key]).includes(x.key));
+  if (!got.length) return '';
+  const v = fm0(got.reduce((a, x) => a + x.v, 0));
+  if (got.length === 1) return box(placeLabel(got[0].place), v, `<button type="button" class="btn sm" data-act="geoDrill" data-k="${esc(got[0].key)}">${t('Ver lançamentos')}</button>`);
+  return box(`${got.slice(0, 3).map((x) => x.place.city).join(', ')}${got.length > 3 ? ` +${got.length - 3}` : ''}`, v, `<button type="button" class="btn sm" data-act="geoFocus">${t('Separar')}</button>`);
+}
+
+let geoApi = null;
+let geoMod = null;
+async function paintGeo() {
+  const host = $('#geo-map');
+  if (!host) return;
+  const g = S.geo;
+  geoApi = null;
+  const sum = spendByPlace(geoRows());
+  const c = sum.countries.find((x) => x.cc === g.cc);
+  const open = (cc) => { S.geo = { ...S.geo, cc, sel: null, view: null, all: false }; render(); };
+  try {
+    geoMod ||= import('./spendmap.js').catch((e) => { geoMod = null; throw e; });
+    const M = await geoMod;
+    if (!host.isConnected) return;
+    geoApi = await M.drawSpendMap(host, {
+      cc: g.cc,
+      points: (c?.cities || []).map((x) => ({ key: x.key, lat: x.place.lat, lon: x.place.lon, v: x.v, name: x.place.city })),
+      totals: Object.fromEntries(sum.countries.map((x) => [x.cc, { v: x.v, name: ccName(x.cc) }])),
+      money: fm0, view: g.view, selected: g.sel?.key || '',
+      aria: g.cc ? t('Mapa de gastos por cidade: {c}', { c: ccName(g.cc) }) : t('Mapa-múndi de gastos por país'),
+      onSelect: (sel) => { S.geo.sel = sel; const cap = $('#geo-cap'); if (cap) cap.innerHTML = geoCaption(sum); },
+      onOpen: open,
+      onOpenCity: (key) => openPlaceDrill(key),
+      onView: (v) => { S.geo.view = v; },
+    });
+  } catch (e) {
+    console.warn(e);
+    if (host.isConnected) host.innerHTML = `<p class="muted small">${t('Não consegui baixar o mapa (sem conexão?). A lista abaixo continua valendo.')}</p>`;
+  }
+}
+
+/** Lançamentos de um lugar: cidade, 'online', '' (sem lugar) ou 'XX||' (país sem cidade). */
+function openPlaceDrill(key) {
+  const rows = geoRows().filter(({ tx }) => placeKey(tx.place?.online || tx.place?.country ? tx.place : null) === key);
+  const noPlace = key === '' || key.endsWith('||');
+  rows.sort(noPlace ? (a, b) => b.v - a.v : (a, b) => b.tx.date.localeCompare(a.tx.date));
+  const total = rows.reduce((a, r) => a + r.v, 0);
+  const title = key === '' ? t('Sem cidade') : key === 'online' ? t('Online') : key.endsWith('||') ? `${ccName(key.slice(0, 2))} · ${t('Cidade não informada')}` : placeLabel(rows[0]?.tx.place);
+  const MAX = 100;
+  openModal(`${modalHead(`${esc(title)} · ${geoPeriod()}`)}
+    <div class="drill"><div class="dr-sum"><div class="tot"><span>${t('Total')}</span><b>${fm0(total)}</b><small>${plural(new Set(rows.map((r) => r.tx.id)).size, '{n} lançamento', '{n} lançamentos')}</small></div></div>
+    <p class="muted small">${noPlace ? t('Do maior para o menor. Toque num lançamento para informar a cidade.') : t('Toque num lançamento para editar.')}</p>
+    <ul class="dr-list geo-dr">${rows.slice(0, MAX).map(({ tx, v }) => {
+      const foreign = (tx.currency || base()) !== base();
+      return `<li class="dr-tx" data-act="drillEdit" data-id="${tx.id}"><span class="dr-d">${shortDate(tx.date).slice(0, 5)}</span>
+        <span class="dr-l"><b>${esc(tx.desc || cname(cat(tx.categoryId)))}</b><small class="muted">${tx.date.slice(0, 4)} · ${esc(cname(cat(tx.categoryId)))}${tx.part ? ' · ✂️' : ''}${tx.place?.src === 'guess' ? ` · ${t('cidade deduzida')}` : ''}</small></span>
+        <span class="dr-v">${fm(v)}${foreign ? `<small class="muted">${flag(tx.currency)}${fmc(tx.amount, tx.currency)}</small>` : ''}</span></li>`;
+    }).join('')}</ul>
+    ${rows.length > MAX ? `<p class="muted small">${t('Mostrando {a} de {n}.', { a: MAX, n: rows.length })}</p>` : ''}</div>`, { wide: true });
 }
 
 /** Linha de variação: "vs. nov/26  +$1,234 (+12,3%)" — verde quando melhora, vermelha quando piora.
@@ -1057,7 +1180,7 @@ function filteredTx() {
   let list = qRaw ? store.list('transactions') : txOfMonth(S.month);
   if (qRaw) {
     list = list.filter((tx) => normDesc(tx.desc).includes(q) || (tx.desc || '').toLowerCase().includes(qRaw)
-      || (tx.notes || '').toLowerCase().includes(qRaw) || txParts(tx).some((x) => cname(cat(x.categoryId)).toLowerCase().includes(qRaw))
+      || (tx.notes || '').toLowerCase().includes(qRaw) || (tx.place && placeLabel(tx.place).toLowerCase().includes(qRaw)) || txParts(tx).some((x) => cname(cat(x.categoryId)).toLowerCase().includes(qRaw))
       || String(tx.amount).includes(qRaw));
   }
   const { cat: fc, person, account: fa, type } = S.f;
@@ -1137,7 +1260,7 @@ function txRow(tx) {
       : [cname(c)].filter(Boolean).map(esc).join(' · ') + (a ? ` · ${acctLogo(a, 'xs')}${esc(a.name)}` : '');
   return `<li><button class="tx" data-act="editTx" data-id="${tx.id}">
     <span class="tx-ic">${split ? '✂️' : esc(c.icon)}</span>
-    <span class="tx-main"><b>${esc(tx.desc || (isT ? t('Transferência') : cname(c)))}</b><small ${split ? `title="${esc(parts.map((x) => `${cname(cat(x.categoryId))}: ${fmc(x.amount, cur)}`).join(' · '))}"` : ''}>${tx.createdBy ? `<i class="by" title="${esc(t('Lançado por {n}', { n: personName(tx.createdBy) }))}">${esc(initial(tx.createdBy))}</i>` : ''}${meta1}${tx.recurringId ? ' · ↻' : ''}${tx.notes ? ' · ✎' : ''}${tx.receipt?.path ? ' · 📎' : ''}</small></span>
+    <span class="tx-main"><b>${esc(tx.desc || (isT ? t('Transferência') : cname(c)))}</b><small ${split ? `title="${esc(parts.map((x) => `${cname(cat(x.categoryId))}: ${fmc(x.amount, cur)}`).join(' · '))}"` : ''}>${tx.createdBy ? `<i class="by" title="${esc(t('Lançado por {n}', { n: personName(tx.createdBy) }))}">${esc(initial(tx.createdBy))}</i>` : ''}${meta1}${hasCity(tx.place) && !normPlace(tx.desc).includes(normPlace(tx.place.city)) ? ` · ${esc(tx.place.city)}` : ''}${tx.recurringId ? ' · ↻' : ''}${tx.notes ? ' · ✎' : ''}${tx.receipt?.path ? ' · 📎' : ''}</small></span>
     <span class="tx-amt ${tx.type === 'income' ? 'pos' : isT ? 'xfer' : ''}"><span class="amt-line">${flag(tx.currency)}${tx.type === 'income' ? '+' : isT ? '⇄' : '−'} ${fmc(tx.amount, tx.currency || base())}</span>
       ${isT && tx.toAmount ? `<small>→ ${fmc(tx.toAmount, tx.toCurrency)}</small>` : foreign ? `<small>≈ ${fm(baseAmount(tx))}</small>` : ''}</span>
   </button></li>`;
@@ -2434,7 +2557,13 @@ async function applyReceipt(f, text, file) {
     if (alt) alt.click();
   }
   updateFx(f);
-  const found = [r.total && t('valor'), r.date && t('data'), r.merchant && t('loja'), r.service && t('serviço'), r.currency && t('moeda')].filter(Boolean);
+  let placeFound = null;
+  if (f.type.value !== 'transfer' && !f._place && !f.city.value.trim()) {
+    const [us, br] = await Promise.all([citiesOf('US').catch(() => []), citiesOf('BR').catch(() => [])]);
+    placeFound = parseReceiptPlace(text, { us, br });
+    if (placeFound && !f.city.value.trim()) setPlace(f, placeFound);
+  }
+  const found = [r.total && t('valor'), r.date && t('data'), r.merchant && t('loja'), r.service && t('serviço'), r.currency && t('moeda'), placeFound && t('cidade')].filter(Boolean);
   box.hidden = false;
   box.innerHTML = `
     ${file ? `<img class="receipt-thumb" alt="" src="${URL.createObjectURL(file)}">` : ''}
@@ -2585,6 +2714,7 @@ function openTx(tx) {
     <label class="dest-field" hidden>${t('Para onde foi o dinheiro')}<select name="destId" ${tr.destId != null ? 'data-touched="1"' : ''}>${destOptions(savingsDest(tr) || tr.destId || '')}</select>
       <small class="muted">${t('O valor sai da conta e entra aqui: o patrimônio não muda e o saldo do destino sobe até o próximo extrato.')}</small></label>
     <label>${t('Data')}<input type="date" name="date" value="${tr.date}" required></label>
+    ${placeField(tr, cur)}
     <details class="more-opts" ${tr.notes || tr.receipt?.path || tr.taxTag ? 'open' : ''}><summary>${t('Mais opções')}${tr.notes ? ' · ✎' : ''}${tr.receipt?.path ? ' · 📎' : ''}${tr.taxTag ? ' · 🧾' : ''}</summary>
     <label>${t('Observações')}<input name="notes" value="${esc(tr.notes || '')}" placeholder="${t('opcional')}"></label>
     <label>${t('Imposto (EUA)')}<select name="taxTag"><option value="">${t('— não entra na declaração —')}</option>
@@ -2611,9 +2741,111 @@ function openTx(tx) {
       updateFx(f);
       if (cur !== base()) fillFxForDate(f);
       updateXfer(f);
+      f._place = tr.place || null;
+      updatePlace(f);
       if (isNew) setTimeout(() => f.amount.focus(), 50);
     },
   });
+}
+
+// ---- Cidade do lançamento ----
+// f._place guarda o lugar escolhido ({ city, region, country, lat, lon, src } ou { online: true }).
+const ccOfCurrency = { BRL: 'BR', USD: 'US' };
+function placeField(tr, cur) {
+  const cc = tr.place?.country || ccOfCurrency[cur] || usedPlaces(store.list('transactions'))[0]?.country || 'US';
+  const used = [...new Set(['US', 'BR', cc, ...usedPlaces(store.list('transactions')).map((p) => p.country)].filter(Boolean))];
+  return `<div class="field place-field" ${tr.type === 'transfer' ? 'hidden' : ''}><span class="flabel">${t('Cidade')}</span>
+      <div class="place-row"><input name="city" value="${esc(placeLabel(tr.place))}" placeholder="${t('onde foi a compra')}" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done">
+        <select name="placeCc" aria-label="${t('País')}" data-changed="">${used.map((c) => `<option value="${c}" ${c === cc ? 'selected' : ''}>${countryFlag(c)} ${esc(ccName(c))}</option>`).join('')}<option value="+">${t('Outro país…')}</option></select></div>
+      <div class="chips place-sug"></div>
+      <label class="check small place-same" hidden><input type="checkbox" name="placeSame"> <span></span></label>
+      <small class="place-hint muted"></small></div>`;
+}
+/** Lançamentos com a mesma descrição e ainda sem lugar (para preencher de uma vez). */
+function sameWithoutPlace(desc, type, id) {
+  const k = normDesc(desc);
+  return k ? store.list('transactions').filter((x) => x.id !== id && x.type === type && !x.place && normDesc(x.desc) === k) : [];
+}
+/** Lugar do último lançamento com a mesma descrição. */
+function placeOfDesc(desc) {
+  const k = normDesc(desc);
+  if (!k) return null;
+  return store.list('transactions').filter((x) => x.place && (x.place.online || x.place.city) && normDesc(x.desc) === k).sort((a, b) => b.date.localeCompare(a.date))[0]?.place || null;
+}
+const placeChip = (p) => `<button type="button" class="chip" data-act="pickPlace" data-p="${esc(JSON.stringify(p))}">${p.online ? '🌐 ' : ''}${esc(placeLabel(p))}${p.online ? '' : ` ${countryFlag(p.country)}`}</button>`;
+/** Redesenha sugestões, aviso e "aplicar também" conforme o que está escolhido. */
+function updatePlace(f) {
+  const box = f.querySelector('.place-field');
+  if (!box) return;
+  const p = f._place;
+  const sug = box.querySelector('.place-sug'), hint = box.querySelector('.place-hint'), same = box.querySelector('.place-same');
+  const typed = f.city.value.trim();
+  f.placeCc.hidden = !!p?.online;
+  if (p?.country && f.placeCc.value !== p.country) setCc(f, p.country);
+  let chips = [];
+  if (!p && !typed) {
+    const last = placeOfDesc(f.desc.value);
+    chips = [last, ...usedPlaces(store.list('transactions')).slice(0, 4), { online: true }].filter(Boolean)
+      .filter((x, i, a) => a.findIndex((y) => placeKey(y) === placeKey(x)) === i).slice(0, 6);
+  }
+  sug.innerHTML = chips.map((x) => placeChip(x.online ? { online: true } : pickPlace(x))).join('');
+  hint.textContent = !p ? '' : p.src === 'guess' ? t('Deduzida, não estava escrita no extrato. Corrija se estiver errada.')
+    : p.online ? t('Compra pela internet: não entra em nenhuma cidade do mapa.')
+    : p.city && p.lat == null ? t('Não achei esta cidade na lista: ela conta no país, sem ponto no mapa.') : '';
+  const n = p && f._placeTouched ? sameWithoutPlace(f.desc.value, f.type.value, f.dataset.id).length : 0;
+  same.hidden = !n;
+  if (n) same.querySelector('span').textContent = plural(n, 'usar também em {n} lançamento igual sem cidade', 'usar também em {n} lançamentos iguais sem cidade');
+  else f.placeSame.checked = false;
+}
+function setCc(f, cc) {
+  const s = f.placeCc;
+  if (![...s.options].some((o) => o.value === cc)) s.insertAdjacentHTML('afterbegin', `<option value="${esc(cc)}">${countryFlag(cc)} ${esc(ccName(cc))}</option>`);
+  s.value = cc;
+}
+function setPlace(f, p, { touched = true } = {}) {
+  f._place = p;
+  f._placeTouched = touched;
+  f.city.value = placeLabel(p);
+  updatePlace(f);
+}
+/** Busca enquanto digita: as cidades já usadas, as do país escolhido e as grandes do mundo. */
+async function searchPlace(f) {
+  const q = f.city.value.trim();
+  const sug = f.querySelector('.place-sug');
+  f._place = null;
+  f._placeTouched = true;
+  if (!q) { updatePlace(f); return; }
+  const used = usedPlaces(store.list('transactions'));
+  const cc = f.placeCc.value;
+  const show = (lists) => {
+    if (f.city.value.trim() !== q || f._place) return;
+    const hits = searchCities(q, { used, ...lists });
+    sug.innerHTML = [...hits.map((c) => pickPlace(c)), ...(/^on/i.test(q) ? [{ online: true }] : [])].map(placeChip).join('');
+  };
+  updatePlace(f);
+  show({});
+  const [cities, top] = await Promise.all([citiesOf(cc).catch(() => []), topCities().catch(() => [])]);
+  if (f.placeCc.value === cc) f._cities = { cc, cities };
+  show({ cities, top });
+}
+/** "Outro país…": troca a lista curta pela completa, em ordem alfabética. */
+function allCountries(sel) {
+  const codes = [];
+  const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  for (const a of A) for (const b of A) { const c = a + b; const n = ccName(c); if (n !== c && !/^(EU|EZ|UN|QO|XA|XB|AC|CP|DG|EA|IC|TA|ZZ|AN|BU|CS|DD|DY|FX|HV|NH|NT|RH|SU|TP|UK|VD|YD|YU|ZR|CQ|CT|FQ|JT|MI|NQ|PC|PU|PZ|WK)$/.test(c)) codes.push([c, n]); }
+  codes.sort((a, b) => a[1].localeCompare(b[1], lang()));
+  sel.innerHTML = `<option value="">${t('Escolha o país')}</option>${codes.map(([c, n]) => `<option value="${c}">${countryFlag(c)} ${esc(n)}</option>`).join('')}`;
+  sel.value = '';
+  sel.focus();
+}
+function readPlace(f) {
+  if (f.type.value === 'transfer') return null;
+  const txt = f.city.value.trim();
+  if (!txt) return null;
+  if (f._place) return f._place;
+  if (/^online$/i.test(txt)) return { online: true, src: 'user' };
+  const cc = f.placeCc.value === '+' ? '' : f.placeCc.value;
+  return resolveTyped(txt, cc, { used: usedPlaces(store.list('transactions')), cities: f._cities?.cc === cc ? f._cities.cities : [] });
 }
 
 /** Opções de destino de uma poupança: investimentos por saldo e contas bancárias (não cartões). */
@@ -2784,8 +3016,12 @@ function saveTx(f, again) {
     deleteReceiptFile(prevTx.receipt.path);
   }
   if (rec.accountId && store.device.lastAccount !== rec.accountId) { store.device.lastAccount = rec.accountId; store.saveDevice(); }
+  const place = readPlace(f);
+  if (place || prevTx?.place) rec.place = place;
+  const spread = place && f.placeSame?.checked ? sameWithoutPlace(rec.desc, rec.type, rec.id).map((x) => ({ id: x.id, place: { ...place, src: 'guess' }, updatedBy: store.device.me })) : [];
   const label = `${f.dataset.id ? t('Editou') : t('Lançou')} ${rec.desc || (isTransfer ? t('Transferência') : cname(cat(rec.categoryId)))} ${fmc(amount, currency)}`;
   store.upsert('transactions', rec, label);
+  if (spread.length) store.upsertMany('transactions', spread, t('Cidade {c} em {n} lançamentos iguais', { c: placeLabel(place), n: spread.length }));
   syncXferCosts(rec, { fees: Math.abs(parseAmount(f.fees?.value) || 0), fxCost: !!f.fxCost?.checked });
   if (monthOf(rec.date) !== S.month && !f.dataset.id) S.month = monthOf(rec.date);
   toast(f.dataset.id ? t('Lançamento atualizado') : t('Lançamento salvo'));
@@ -3463,6 +3699,7 @@ function renderImport() {
         ${colSel('date', t('Data'), false)}${colSel('desc', t('Descrição'), false)}${colSel('amount', t('Valor (com sinal)'))}
         ${st.map.amount < 0 ? colSel('debit', t('Débito')) + colSel('credit', t('Crédito')) : ''}
         ${colSel('cat', t('Categoria (opcional)'))}
+        ${colSel('city', t('Cidade (opcional)'))}
         <label>${t('Formato da data')}<select data-change="impMap" data-k="fmt">
           ${[['MDY', t('MM/DD/AAAA (EUA)')], ['DMY', t('DD/MM/AAAA (Brasil)')], ['YMD', t('AAAA-MM-DD')]].map(([v, l]) => `<option value="${v}" ${st.map.fmt === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
         ${st.map.amount >= 0 ? `<label>${t('Sinal dos valores')}<select data-change="impMap" data-k="negIsExpense">
@@ -3474,7 +3711,7 @@ function renderImport() {
         <tbody>${rows.map((r, i) => `<tr class="${r.include ? '' : 'skip'}">
           <td><input type="checkbox" data-change="impRow" data-i="${i}" ${r.include ? 'checked' : ''}></td>
           <td class="nowrap">${shortDate(r.date)}</td>
-          <td>${esc(r.desc)}${r.dup ? ` <em class="tag warn">${t('já lançado?')}</em>` : ''}${r.untracked && r.type === 'expense' ? ` <em class="tag" title="${esc(t('Pagamento de fatura do {c} sem as compras no app: conta como despesa', { c: r.untracked }))}">${t('fatura sem compras no app')}</em>` : ''}</td>
+          <td>${esc(r.desc)}${r.place && r.type !== 'transfer' ? ` <em class="tag">${r.place.online ? '🌐' : '📍'} ${esc(placeLabel(r.place) || ccName(r.place.country))}</em>` : ''}${r.dup ? ` <em class="tag warn">${t('já lançado?')}</em>` : ''}${r.untracked && r.type === 'expense' ? ` <em class="tag" title="${esc(t('Pagamento de fatura do {c} sem as compras no app: conta como despesa', { c: r.untracked }))}">${t('fatura sem compras no app')}</em>` : ''}</td>
           <td class="r nowrap ${r.type === 'income' ? 'pos' : ''}">${r.type === 'income' ? '+' : r.type === 'transfer' ? '⇄' : '−'}${fmc(r.amount, st.currency)}</td>
           <td>${r.type === 'transfer' ? `<span class="tag">⇄ ${r.fromId === st.accountId ? `→ ${esc(account(r.toId)?.name || t('fora do app'))}` : `${esc(account(r.fromId)?.name || t('fora do app'))} →`}</span> <button type="button" class="link small" data-act="impUnTransfer" data-i="${i}">${t('é gasto/receita')}</button>`
             : `<select data-change="impCat" data-i="${i}">${groupsOf(r.type).map((g) => `<optgroup label="${esc(groupName(g))}">${
@@ -3542,6 +3779,20 @@ function impBuildRows() {
   });
 }
 
+/** Cidade de cada linha: a coluna de cidade do arquivo ou o que a descrição do cartão traz ("LOJA 12 BOULDER CO"). */
+async function impPlaces() {
+  const st = S.imp;
+  if (!st?.rows?.length) return;
+  const rows = st.rows;
+  const [us, br] = await Promise.all([citiesOf('US').catch(() => []), citiesOf('BR').catch(() => [])]);
+  const used = usedPlaces(store.list('transactions'));
+  for (const r of rows) {
+    r.place = r.cityText ? parseCityCell(r.cityText, { us, br, used, region: r.regionText, country: r.countryText || ccOfCurrency[st.currency] || '' }) : null;
+    if (!r.place && st.currency === 'USD') r.place = parseStatementPlace(r.desc, { us, used });
+  }
+  if (S.imp === st && st.rows === rows && st.step === 2) renderImport();
+}
+
 async function impDo() {
   const st = S.imp;
   let fxFor = () => rateFor(st.currency);
@@ -3560,6 +3811,7 @@ async function impDo() {
     fx: st.currency === base() ? 1 : fxFor(r.date), categoryId: r.categoryId,
     accountId: st.accountId, notes: r.notes || '', createdBy: store.device.me, source: 'csv',
     ...(r.type === 'transfer' ? { accountId: r.fromId || undefined, ...(r.toId ? { toAccountId: r.toId } : {}) } : {}),
+    ...(r.place && r.type !== 'transfer' ? { place: r.place } : {}),
     ...(r.review ? { review: true } : {}),
   }));
   store.upsertMany('transactions', recs, t('Importou {n} lançamentos de {f}', { n: recs.length, f: st.fileName }));
@@ -3753,6 +4005,14 @@ const ACTIONS = {
     updateFx(f);
   },
   closeModal,
+  geoPeriod: (el) => { S.geo = { ...S.geo, period: el.dataset.k, sel: null, view: null }; render(); },
+  geoOpen: (el) => { S.geo = { ...S.geo, cc: el.dataset.k, sel: null, view: null, all: false }; render(); $('#mapa')?.scrollIntoView({ block: 'start' }); },
+  geoWorld: () => { S.geo = { ...S.geo, cc: '', sel: null, view: null, all: false }; render(); },
+  geoAll: () => { S.geo.all = true; render(); },
+  geoZoom: (el) => ({ in: geoApi?.zoomIn, out: geoApi?.zoomOut, all: geoApi?.reset })[el.dataset.k]?.(),
+  geoFocus: () => geoApi?.focus(S.geo.sel?.keys || []),
+  geoDrill: (el) => openPlaceDrill(el.dataset.k),
+  pickPlace: (el) => { const p = JSON.parse(el.dataset.p); setPlace(el.closest('form'), { ...p, src: 'user' }); },
   newTx: () => openTx(),
   editTx: (el) => openTx(store.get('transactions', el.dataset.id)),
   deleteTx: () => {
@@ -4041,13 +4301,13 @@ const ACTIONS = {
 };
 
 function exportCsv(list, tag) {
-  const rows = [[t('Data'), t('Tipo'), t('Descrição'), t('Categoria'), t('Grupo'), t('Lançado por'), t('Conta'), t('Moeda'), t('Valor'), t('Câmbio'), `${t('Valor')} ${base()}`, t('Observações')]];
+  const rows = [[t('Data'), t('Tipo'), t('Descrição'), t('Categoria'), t('Grupo'), t('Lançado por'), t('Conta'), t('Moeda'), t('Valor'), t('Câmbio'), `${t('Valor')} ${base()}`, t('Cidade'), t('Estado'), t('País'), t('Observações')]];
   // Lançamento dividido: uma linha por parte (a soma por categoria fica certa na planilha).
   for (const tx of byCategoryRows(list)) {
     const c = cat(tx.categoryId);
     const note = [tx.part ? t('parte {i} de {n} · total {v}', { i: tx.part.i + 1, n: tx.part.n, v: fmc(tx.part.total, tx.currency || base()) }) : '', tx.notes || ''].filter(Boolean).join(' · ');
     rows.push([tx.date, tx.type === 'income' ? t('Receita') : tx.type === 'transfer' ? t('Transferência') : t('Despesa'), tx.desc, cname(c), groupName(c.group), personName(tx.createdBy),
-      account(tx.accountId)?.name || '', tx.currency || base(), tx.amount, tx.fx || 1, baseAmount(tx), note]);
+      account(tx.accountId)?.name || '', tx.currency || base(), tx.amount, tx.fx || 1, baseAmount(tx), tx.place?.online ? 'Online' : tx.place?.city || '', tx.place?.region || '', tx.place?.country || '', note]);
   }
   download(`lancamentos-${tag}.csv`, '﻿' + toCSV(rows), 'text/csv');
 }
@@ -4211,11 +4471,12 @@ const CHANGES = {
     S.imp = { ...S.imp, step: 2, fileName: file.name, header, raw, map: guessMapping(header, raw) };
     impBuildRows();
     renderImport();
+    await impPlaces();
   },
   impMap: (el) => {
     const k = el.dataset.k;
     S.imp.map[k] = k === 'fmt' ? el.value : k === 'negIsExpense' ? el.value === '1' : Number(el.value);
-    impBuildRows(); renderImport();
+    impBuildRows(); renderImport(); impPlaces();
   },
   impRow: (el) => { S.imp.rows[Number(el.dataset.i)].include = el.checked; renderImport(); },
   impAll: (el) => { S.imp.rows.forEach((r) => { r.include = el.checked; }); renderImport(); },
@@ -4591,6 +4852,7 @@ function bindGlobalEvents() {
           if (!tr && f.fromOut.value === '1') { f.fromOut.value = ''; out.classList.remove('on'); }
           updateXfer(f);
           updateDest(f);
+          f.querySelector('.place-field').hidden = tr;
         }
         if (!tr) fillCategories(f, '');
         if (f.dataset.form === 'tx' && splitOn(f)) { if (tr) splitClose(f); else splitOpen(f, [{}, {}]); }
@@ -4602,6 +4864,13 @@ function bindGlobalEvents() {
       }
       if (f.dataset.form === 'tx') {
         if (el.name === 'currency') { f.fx.value = rateFor(el.value); f.fx.dataset.manual = ''; fillFxForDate(f); updateXfer(f); }
+        if (el.name === 'placeCc') {
+          if (el.value === '+') allCountries(el);
+          else if (f._place && !f._place.online) setPlace(f, null);
+          if (f.city.value.trim() && !f._place) searchPlace(f);
+        }
+        if (el.name === 'currency' && !f.city.value.trim() && ccOfCurrency[el.value]) setCc(f, ccOfCurrency[el.value]);
+        if (el.name === 'desc') updatePlace(f);
         if (el.name === 'date' && f.currency.value !== base()) fillFxForDate(f);
         if (el.name === 'date') updateXfer(f);
         if (el.name === 'desc' && !f.categoryId.value) {
@@ -4653,6 +4922,7 @@ function bindGlobalEvents() {
     if (el.form?.dataset.form === 'paystub') checkPaystub(el.form);
     if (el.form?.dataset.form === 'tx') {
       if (el.name === 'fx') { el.dataset.manual = '1'; const n = el.form.querySelector('.fx-src'); if (n) n.textContent = t('informado manualmente'); }
+      if (el.name === 'city') searchPlace(el.form);
       if (el.name === 'amount' || el.name === 'fx') updateFx(el.form);
       if (el.name === 'amount' || el.classList.contains('sp-amt')) updateSplit(el.form);
       if (['amount', 'fx', 'toAmount', 'fees'].includes(el.name)) updateXfer(el.form);

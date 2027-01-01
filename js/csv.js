@@ -64,6 +64,9 @@ export function guessMapping(header, rows) {
     credit: find('credit', 'crédito', 'credito', 'deposit', 'entrada'),
     cat: h.findIndex((x) => /^(categoria|category)$/.test(x.trim())),
     person: h.findIndex((x) => /^(pessoa|person|quem|who)$/.test(x.trim())),
+    city: h.findIndex((x) => /^(cidade|city|city\/state|cidade\/estado|merchant city|address)$/.test(x.trim())),
+    region: h.findIndex((x) => /^(estado|state|uf)$/.test(x.trim())),
+    country: h.findIndex((x) => /^(pa[ií]s|country)$/.test(x.trim())),
     notes: h.findIndex((x) => /^(observa[çc][õo]es|obs|notes?|memo)$/.test(x.trim())),
   };
   if (map.amount >= 0) { map.debit = -1; map.credit = -1; }
@@ -87,6 +90,8 @@ export function guessMapping(header, rows) {
   return { ...map, fmt, negIsExpense };
 }
 
+const countryCode = (s) => (/^[A-Za-z]{2}$/.test(s) ? s.toUpperCase() : /^(united states|usa|eua|estados unidos)/i.test(s) ? 'US' : /^bra[sz]il/i.test(s) ? 'BR' : '');
+
 /** Converte linhas em lançamentos brutos {date, desc, amount, type}. */
 export function rowsToTx(rows, map) {
   const out = [];
@@ -107,7 +112,8 @@ export function rowsToTx(rows, map) {
     }
     if (!date || !signed) continue;
     const extra = (k) => (map[k] >= 0 ? (r[map[k]] || '').trim() : '');
-    out.push({ date, desc, amount: Math.abs(signed), type: signed < 0 ? 'expense' : 'income', catName: extra('cat'), personName: extra('person'), notes: extra('notes') });
+    out.push({ date, desc, amount: Math.abs(signed), type: signed < 0 ? 'expense' : 'income', catName: extra('cat'), personName: extra('person'), notes: extra('notes'),
+      cityText: extra('city'), regionText: extra('region'), countryText: countryCode(extra('country')) });
   }
   return out;
 }
