@@ -1,8 +1,10 @@
 // Cidade do lançamento (`place`) e gastos por lugar.
 //
 // tx.place: { city, region, country, lat, lon, src } — country em ISO de 2 letras; region é a sigla do estado (EUA, Brasil,
-// Canadá, Austrália). Compra pela internet não tem cidade: { online: true, src }.
-// src: 'user' (informada à mão), 'doc' (lida do extrato ou recibo), 'guess' (deduzida, não estava escrita).
+// Canadá, Austrália). Compra pela internet leva online: true e a cidade de referência (a de entrega, ou onde a família estava);
+// sem cidade de referência fica { online: true, src }.
+// src: 'user' (informada ou confirmada à mão), 'doc' (lida do extrato ou recibo), 'guess' (sugerida, não estava escrita).
+// Na sugestão: weak: true quando o indício é fraco, e why, uma frase com o motivo. As duas somem quando alguém confirma.
 // Lançamento sem `place`: lugar não informado. As coordenadas ficam no próprio lançamento, então o mapa não depende da lista de cidades.
 
 const strip = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -78,13 +80,12 @@ export function resolveTyped(text, country, { used = [], cities = [] } = {}) {
 
 // ---------------------------------------------------------------- texto
 export const isOnline = (p) => !!p?.online;
-export const hasCity = (p) => !!(p && !p.online && p.city);
+export const hasCity = (p) => !!p?.city;
 export function placeKey(p) {
   if (!p) return '';
-  if (p.online) return 'online';
   return p.city ? `${p.country || ''}|${p.region || ''}|${normPlace(p.city)}` : p.country ? `${p.country}||` : '';
 }
-export const placeLabel = (p) => (!p ? '' : p.online ? 'Online' : [p.city, p.region].filter(Boolean).join(', '));
+export const placeLabel = (p) => (!p ? '' : p.city ? [p.city, p.region].filter(Boolean).join(', ') : p.online ? 'Online' : '');
 const names = {};
 export function countryName(cc, lang = 'pt') {
   if (!cc) return '';
@@ -100,11 +101,41 @@ export function usedPlaces(txs) {
     const k = placeKey(tx.place);
     const at = tx.date || '';
     const e = by.get(k);
-    if (!e) by.set(k, { ...tx.place, at, n: 1 });
+    if (!e) by.set(k, { ...pickPlace(tx.place, tx.place.src), at, n: 1 });
     else { e.n++; if (at > e.at) e.at = at; if (e.lat == null && tx.place.lat != null) { e.lat = tx.place.lat; e.lon = tx.place.lon; } }
   }
   return [...by.values()].sort((a, b) => b.at.localeCompare(a.at) || b.n - a.n);
 }
+
+/** Cidade de referência das compras pela internet: a da compra online mais recente na mesma moeda (nas empatadas, a mais comum). */
+export function onlineCity(txs, currency = '') {
+  const of = txs.filter((tx) => tx.place?.online && tx.place.city && (!currency || tx.currency === currency));
+  const last = of.reduce((a, tx) => ((tx.date || '') > a ? tx.date : a), '');
+  const p = usedPlaces(of.filter((tx) => (tx.date || '') === last))[0];
+  return p ? { ...pickPlace(p, 'guess'), online: true } : { online: true, src: 'guess' };
+}
+
+/** Quem recebeu, sem o código de cada compra nem o estado: "LOJA* 5X4AB SITE.COM/ABWA" e "LOJA* 77KQ2 SITE.COM/ABWA" são a mesma. */
+export const payeeKey = (desc) => strip(desc).replace(/\s[A-Z]{2}$/, '').toLowerCase().replace(/\S*\d\S*/g, ' ').replace(/(\S+?)\.\S+/g, '$1').replace(/[^a-z]+/g, ' ').trim()
+  .split(' ').slice(0, 4).join(' ') || normPlace(desc);
+
+/** Sugestões de cidade por quem recebeu, da maior soma para a menor. rows: [{ tx, v }] (v na moeda-base). */
+export function suggestedGroups(rows) {
+  const by = new Map();
+  for (const { tx, v } of rows) {
+    const p = tx.place;
+    if (p?.src !== 'guess' || !(p.city || p.country)) continue;
+    const k = [payeeKey(tx.desc), tx.type, placeKey(p), p.online ? 1 : 0, p.weak ? 1 : 0].join('~');
+    if (!by.has(k)) by.set(k, { key: k, desc: tx.desc || '', type: tx.type, place: p, weak: !!p.weak, why: p.why || '', v: 0, txs: [] });
+    const g = by.get(k);
+    g.v += v;
+    g.txs.push(tx);
+    if (!g.why && p.why) g.why = p.why;
+  }
+  return [...by.values()].sort((a, b) => b.v - a.v);
+}
+/** Lugar confirmado por alguém: deixa de ser sugestão. */
+export function confirmPlace({ weak, why, ...p }) { return { ...p, src: 'user' }; }
 
 // ---------------------------------------------------------------- leitura do extrato
 const DOMAIN = /[a-z0-9]{3,}\.(?:[a-z]{2,}|c\b|m\b)|\bwww\.|[a-z]{4,}\.c[a-z]{0,3}$/i;
@@ -205,8 +236,8 @@ export function parseReceiptPlace(text, { us = [], br = [] } = {}) {
 // ---------------------------------------------------------------- relatório
 /**
  * Soma por lugar. rows: [{ tx, v }] (v na moeda-base). Devolve
- * { total, n, countries: [{ cc, v, n, guess, cities: [{ key, place, v, n, guess }], noCity: { v, n } }], online: { v, n }, none: { v, n } }.
- * A soma de países + online + sem lugar é sempre o total.
+ * { total, n, countries: [{ cc, v, n, guess, cities: [{ key, place, v, n, guess, online }], noCity: { v, n } }], online: { v, n }, none: { v, n } }.
+ * A soma de países + sem lugar é sempre o total. online é um recorte: as compras pela internet, já contadas nas cidades (ou sem lugar).
  */
 export function spendByPlace(rows) {
   const out = { total: 0, n: 0, countries: [], online: { v: 0, n: 0 }, none: { v: 0, n: 0 } };
@@ -218,7 +249,7 @@ export function spendByPlace(rows) {
     const inc = (o) => { o.v += v; if (first) o.n++; };
     out.total += v; if (first) out.n++;
     const p = tx.place;
-    if (p?.online) { inc(out.online); continue; }
+    if (p?.online) inc(out.online);
     if (!p || !p.country) { inc(out.none); continue; }
     if (!by.has(p.country)) by.set(p.country, { cc: p.country, v: 0, n: 0, guess: 0, cities: new Map(), noCity: { v: 0, n: 0 } });
     const c = by.get(p.country);
@@ -226,10 +257,11 @@ export function spendByPlace(rows) {
     if (p.src === 'guess') c.guess += v;
     if (!p.city) { inc(c.noCity); continue; }
     const k = placeKey(p);
-    if (!c.cities.has(k)) c.cities.set(k, { key: k, place: p, v: 0, n: 0, guess: 0 });
+    if (!c.cities.has(k)) c.cities.set(k, { key: k, place: p, v: 0, n: 0, guess: 0, online: 0 });
     const ct = c.cities.get(k);
     inc(ct);
     if (p.src === 'guess') ct.guess += v;
+    if (p.online) ct.online += v;
     if (ct.place.lat == null && p.lat != null) ct.place = p;
   }
   out.countries = [...by.values()].map((c) => ({ ...c, cities: [...c.cities.values()].sort((a, b) => b.v - a.v) })).sort((a, b) => b.v - a.v);

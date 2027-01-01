@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {
-  setGeoReader, citiesOf, topCities, searchCities, resolveTyped, parseStatementPlace, parseCityCell, parseReceiptPlace, spendByPlace, usedPlaces, placeKey, placeLabel,
+  setGeoReader, citiesOf, topCities, searchCities, resolveTyped, parseStatementPlace, parseCityCell, parseReceiptPlace, spendByPlace, usedPlaces, placeKey, placeLabel, onlineCity, payeeKey, suggestedGroups, confirmPlace,
 } from '../js/places.js';
 import { guessMapping, rowsToTx } from '../js/csv.js';
 import { cluster, fitBox, projWorld, projCountry, decodeRing } from '../js/spendmap.js';
@@ -75,14 +75,47 @@ test('soma por lugar fecha com o total', () => {
     { tx: { id: 'a', place: P('Boulder', 'US') }, v: 10 }, { tx: { id: 'a', place: P('Boulder', 'US') }, v: 5 }, // dividido em duas partes
     { tx: { id: 'b', place: P('Denver', 'US', 'guess') }, v: 20 }, { tx: { id: 'c', place: P('Londrina', 'BR') }, v: 7 },
     { tx: { id: 'd', place: { online: true } }, v: 3 }, { tx: { id: 'e' }, v: 2 }, { tx: { id: 'f', place: { country: 'US', city: '' } }, v: 1 },
+    { tx: { id: 'g', place: { ...P('Boulder', 'US'), online: true } }, v: 4 },
   ];
   const s = spendByPlace(rows);
-  assert.equal(s.total, 48);
-  assert.equal(s.n, 6);
-  assert.equal(s.countries.reduce((x, c) => x + c.v, 0) + s.online.v + s.none.v, s.total);
+  assert.equal(s.total, 52);
+  assert.equal(s.n, 7);
+  assert.equal(s.countries.reduce((x, c) => x + c.v, 0) + s.none.v, s.total);
+  assert.deepEqual([s.online, s.none], [{ v: 7, n: 2 }, { v: 5, n: 2 }]); // online é um recorte; sem cidade de referência, também conta em "sem cidade"
   const c = s.countries[0];
-  assert.deepEqual([c.cc, c.v, c.n, c.guess, c.noCity.v], ['US', 36, 3, 20, 1]);
-  assert.deepEqual(c.cities.map((x) => [x.place.city, x.v, x.n]), [['Denver', 20, 1], ['Boulder', 15, 1]]);
+  assert.deepEqual([c.cc, c.v, c.n, c.guess, c.noCity.v], ['US', 40, 4, 20, 1]);
+  assert.deepEqual(c.cities.map((x) => [x.place.city, x.v, x.n, x.online]), [['Denver', 20, 1, 0], ['Boulder', 19, 2, 4]]);
+});
+
+test('compra pela internet: guarda a cidade de referência sem deixar de ser online', () => {
+  const B = { city: 'Boulder', region: 'CO', country: 'US', lat: 1, lon: 1 };
+  assert.equal(placeLabel({ ...B, online: true }), 'Boulder, CO');
+  assert.equal(placeLabel({ online: true }), 'Online');
+  assert.equal(placeKey({ ...B, online: true }), placeKey(B));
+  const txs = [{ date: '2030-01-01', place: { ...B, city: 'Denver', online: true } }, { date: '2030-02-01', place: { ...B, online: true, weak: true, why: 'x' } }, { date: '2030-03-01', place: { ...B, city: 'Aspen' } }];
+  assert.deepEqual(onlineCity(txs), { ...B, src: 'guess', online: true });
+  assert.equal(onlineCity([{ ...txs[0], currency: 'USD' }, { ...txs[1], currency: 'BRL' }], 'USD').city, 'Denver'); // cada moeda com a sua
+  assert.deepEqual(onlineCity([]), { online: true, src: 'guess' });
+  assert.equal(usedPlaces(txs).some((p) => p.online || p.why), false);
+});
+
+test('sugestões por quem recebeu: juntam códigos diferentes, separam cidades e somem ao confirmar', () => {
+  assert.equal(payeeKey('LOJA MARK* 5X4AB SITE.COM/ABWA'), payeeKey('LOJA MARK* 77KQ2 SITE.COM/ABWA'));
+  assert.equal(payeeKey('LOJA.COM 800-555-0100 CA'), payeeKey('LOJA.COM'));
+  assert.notEqual(payeeKey('LOJA.COM 800-555-0100 CA'), payeeKey('OUTRA.COM/BILL 800-555-0100 CA'));
+  const p = (city, x = {}) => ({ city, region: 'CO', country: 'US', lat: 1, lon: 1, src: 'guess', ...x });
+  const rows = [
+    { tx: { id: 'a', type: 'expense', desc: 'Pix — Fulano Teste', place: p('Boulder', { weak: true, why: 'motivo' }) }, v: 10 },
+    { tx: { id: 'b', type: 'expense', desc: 'Pix — Fulano Teste', place: p('Boulder', { weak: true, why: 'motivo' }) }, v: 15 },
+    { tx: { id: 'c', type: 'expense', desc: 'Pix — Fulano Teste', place: p('Denver') }, v: 90 },
+    { tx: { id: 'd', type: 'expense', desc: 'Loja', place: p('Denver', { src: 'doc' }) }, v: 500 },
+    { tx: { id: 'e', type: 'expense', desc: 'Outra' }, v: 500 },
+  ];
+  const g = suggestedGroups(rows);
+  assert.deepEqual(g.map((x) => [x.place.city, x.v, x.txs.length, x.weak, x.why]), [['Denver', 90, 1, false, ''], ['Boulder', 25, 2, true, 'motivo']]);
+  const ok = confirmPlace(rows[0].tx.place);
+  assert.deepEqual(ok, { city: 'Boulder', region: 'CO', country: 'US', lat: 1, lon: 1, src: 'user' });
+  assert.equal(suggestedGroups([{ tx: { ...rows[0].tx, place: ok }, v: 1 }]).length, 0);
 });
 
 test('lugares usados: sem repetir, mais recente primeiro', () => {
